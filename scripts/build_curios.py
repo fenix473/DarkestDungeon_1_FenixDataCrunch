@@ -83,7 +83,7 @@ for c in curios:
             eff = clean(r["effect"])
             parts.append(f"{pct(r['chance']):g}% {label}" + (f" ({eff})" if eff else ""))
             longrows.append(OrderedDict(
-                curio_id=cid, curio=name, dungeons=", ".join(dungeons), location=LOCATIONS.get(c["location"], c["location"]),
+                dungeon=dungeons[0], curio_id=cid, curio=name, location=LOCATIONS.get(c["location"], c["location"]),
                 item=disp, chance_pct=pct(r["chance"]), outcome=label, good_bad=st, effect=eff,
                 flavour_text=clean(r["description"])))
         txt = "; ".join(parts)
