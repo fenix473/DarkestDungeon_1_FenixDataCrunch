@@ -36,3 +36,8 @@ for i in range(0,len(titles),50):
         if "revisions" not in p: print("missing",p["title"]); continue
         c=p["revisions"][0]["slots"]["main"]["content"]
         open(os.path.join(OUT,p["title"].replace("/","_")+".wiki"),"w").write(c)
+
+# curio data lives in a Lua data module, saved separately for scripts/build_curios.py
+os.makedirs(os.path.join(OUT, "curios"), exist_ok=True)
+r=api(action="query",prop="revisions",rvprop="content",rvslots="main",titles="Module:Curios/Data")
+open(os.path.join(OUT, "curios", "Module_Curios_Data.lua"),"w").write(r["query"]["pages"][0]["revisions"][0]["slots"]["main"]["content"])

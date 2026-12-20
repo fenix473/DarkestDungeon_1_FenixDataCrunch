@@ -15,6 +15,9 @@ Enemy and hero data for **Darkest Dungeon 1** (base game + The Crimson Court, Th
 | `data/hero_skills.csv` | Every hero combat skill (142): usable-from and target ranks, effects at level 1 and level 5, status chances (stun/blight/bleed/move), marks, burn, and bonuses against enemy types. |
 | `data/hero_dungeon_fit.csv` | **The party-picking table.** For every hero × dungeon × difficulty: that hero's best stun, blight and bleed skill, and **how often it actually lands** on that dungeon's regular enemies (average landing %, and the % of enemies it lands on at least half the time). Also the share of enemies matching the hero's type bonus (e.g. Crusader vs Unholy). |
 | `data/dungeon_resist_summary.csv` | Per dungeon and difficulty: median, mean, min and max of each resistance, and the share of enemies at ≤40% / ≥100% / ≥140%. |
+| `data/curios.csv` | **One row per (dungeon, curio)**, same key as the monsters table. One reaction column per item (`no_item_reaction`, `holy_water_reaction`, `torch_reaction`, `shovel_reaction`, `skeleton_key_reaction`, `medicinal_herbs_reaction`, `antivenom_reaction`, `bandage_reaction`, `dog_treats_reaction`, `the_blood_reaction`, `quest_item_reaction`), each summarising every possible outcome with its chance. Also room type, curio types, good/bad chance without an item, the best item and a one-line `advice`. |
+| `data/curio_outcomes.csv` | The same curio data in long form: one row per (curio, item, outcome) with chance %, outcome, good/bad/neutral, effect and flavour text. Use this one for filtering and maths. |
+| `data/dungeon_curio_provisions.csv` | Per dungeon and provision: how many curios it's **good** to use it on (and which), plus the curios where it does nothing useful or backfires. A shopping list for provisions. |
 | `data/DarkestDungeon1_data.xlsx` | All of the above in one workbook, with filters and colour scales (green = easy to land, red = resisted). |
 | `data/qa_discrepancies.txt` | The 33 values where the wiki contradicts itself (monster page vs. enemy list), so you know where to be sceptical. |
 | `scripts/` | `fetch_wiki.py` re-downloads the source pages; `build.py` rebuilds every CSV; `make_xlsx.py` rebuilds the workbook. |
@@ -76,6 +79,16 @@ At Champion, the average landing chance of a maxed (level 5) skill against nativ
 
 Filter `hero_dungeon_fit.csv` by `hero` to see every dungeon and difficulty for one class, or by `dungeon` to rank all classes. The `enemy_pool` column switches between `native only` and `native + wandering` (wandering enemies have low resists and soften every dungeon's numbers).
 
+## Curios
+
+79 curios (base game, Crimson Court and Color of Madness). Curio data comes from the wiki's [Module:Curios/Data](https://darkestdungeon.wiki.gg/wiki/Module:Curios/Data), the structured table behind the wiki's [Curios](https://darkestdungeon.wiki.gg/wiki/Curios) page.
+
+* **Shared curios** ("may appear in any dungeon") are listed under Ruins, Weald, Warrens, Cove and Courtyard (`shared_curio = yes`). The Farmstead has its own curio set, and the Darkest Dungeon isn't covered.
+* `location`: Corridor, Curio Room, Treasure Room, Secret Room, or Anywhere.
+* `advice` is a simple rule: use the provision with the best chance of a good outcome and no bad one. If there's no such provision, skip the curio when the bad chance by hand is higher than the good chance; otherwise interact by hand. When two items both guarantee a good outcome, `best_item` lists both, but the rewards can differ (e.g. Heirloom Chest: Skeleton Key gives 4 heirlooms, Antivenom 3), so check the reaction columns.
+* Good / bad: loot, heirlooms, buffs, heals, stress heals, scouting, light and positive quirks count as good; stress, bleed, blight, debuffs, diseases, negative quirks, light drops, ambushes and the Crimson Curse count as bad; "nothing" and quest-item uses are neutral.
+* Two curios have outcome chances that don't add up to 100% on the wiki: Heirloom Chest (1) by hand (125%, the trap is probably bleed *or* blight) and Hooded Shrew (93%). They're kept as published and flagged in `notes`.
+
 ## Where the data comes from
 
 Everything is parsed from the community [Darkest Dungeon Wiki](https://darkestdungeon.wiki.gg) (wiki.gg):
@@ -104,7 +117,8 @@ For those, the Veteran and Champion values are **estimated** as Apprentice +20 a
 
 ```bash
 python3 scripts/fetch_wiki.py raw_wikitext   # optional: refresh the wiki snapshot
-python3 scripts/build.py                      # -> data/*.csv
+python3 scripts/build.py                      # -> monster / hero CSVs
+python3 scripts/build_curios.py               # -> curio CSVs
 python3 scripts/make_xlsx.py                  # -> data/DarkestDungeon1_data.xlsx (needs openpyxl)
 ```
 

@@ -1,0 +1,41 @@
+dungeon,item,good_uses,curios_where_good,curios_where_not_good
+Ruins,Holy Water,5,"Altar of Light, Confession Booth, Decorative Urn, Eldritch Altar, Holy Fountain",
+Ruins,Skeleton Key,5,"Ancient Artifact, Heirloom Chest (1), Heirloom Chest (2), Locked Display Cabinet, Locked Sarcophagus",
+Ruins,Shovel,3,"Heirloom Chest (2), Locked Display Cabinet, Locked Sarcophagus",Decorative Urn (bad)
+Ruins,Medicinal Herbs,2,"Alchemy Table, Iron Maiden",
+Ruins,Antivenom,1,Heirloom Chest (1),
+Ruins,Torch,1,Alchemy Table,"Shambler's Altar (bad), Stack of Books (bad)"
+Ruins,Consecrated Essence,0,,Corrupted Altar (neutral)
+Weald,Skeleton Key,4,"Ancient Artifact, Heirloom Chest (1), Heirloom Chest (2), Left Luggage",
+Weald,Antivenom,3,"Heirloom Chest (1), Left Luggage, Old Tree",
+Weald,Holy Water,3,"Eldritch Altar, Pristine Fountain, Troubling Effigy",
+Weald,Bandage,2,"Eerie Spiderweb, Mummified Remains",
+Weald,Shovel,2,"Heirloom Chest (2), Shallow Grave",
+Weald,Medicinal Herbs,1,Beast Carcass,
+Weald,Potent Salve,0,,Infected Corpse (neutral)
+Weald,Torch,0,,"Shambler's Altar (bad), Stack of Books (bad)"
+Warrens,Medicinal Herbs,3,"Dinner Cart, Makeshift Dining Table, Moonshine Barrel",
+Warrens,Skeleton Key,3,"Ancient Artifact, Heirloom Chest (1), Heirloom Chest (2)",
+Warrens,Holy Water,2,"Eldritch Altar, Pile of Bones",Occult Scrawlings (bad)
+Warrens,Antivenom,1,Heirloom Chest (1),
+Warrens,Bandage,1,Rack of Blades,
+Warrens,Shovel,1,Heirloom Chest (2),
+Warrens,Torch,1,Pile of Scrolls,"Shambler's Altar (bad), Stack of Books (bad)"
+Warrens,Pick-Axe,0,,Animalistic Shrine (neutral)
+Cove,Shovel,3,"Barnacle Crusted Chest, Giant Oyster, Heirloom Chest (2)",Bas-Relief (bad)
+Cove,Skeleton Key,3,"Ancient Artifact, Heirloom Chest (1), Heirloom Chest (2)",
+Cove,Antivenom,2,"Brackish Tide Pool, Heirloom Chest (1)",
+Cove,Holy Water,2,"Eldritch Altar, Fish Idol",
+Cove,Medicinal Herbs,2,"Eerie Coral, Fish Carcass",
+Cove,Dog Treats,1,Giant Oyster,
+Cove,Pineal Gland,0,,Protective Ward (neutral)
+Cove,Torch,0,,"Shambler's Altar (bad), Stack of Books (bad)"
+Courtyard,Skeleton Key,5,"Ancient Artifact, Heirloom Chest (1), Heirloom Chest (2), Lost Treasure Box, Trinket Chest",
+Courtyard,Shovel,4,"Bloodflowers, Disturbing Diversion, Heirloom Chest (2), Wine Crate",
+Courtyard,Antivenom,2,"Heirloom Chest (1), Wine Crate",
+Courtyard,Holy Water,2,"Damned Fountain, Eldritch Altar",Bloodflowers (bad)
+Courtyard,The Blood,2,"Hooded Shrew, Wizened Shrew","Bloodflowers (neutral), Pile of Strange Bones (bad)"
+Courtyard,Torch,2,"Throbbing Cocoons, Thronging Hive","Damned Fountain (bad), Shambler's Altar (bad), Stack of Books (bad)"
+Courtyard,Bandage,1,Pile of Strange Bones,
+Courtyard,Medicinal Herbs,1,Forgotten Delicacies,
+Farmstead,Skeleton Key,1,Stockpile,

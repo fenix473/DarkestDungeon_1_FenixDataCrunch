@@ -1,0 +1,283 @@
+curio_id,curio,dungeons,location,item,chance_pct,outcome,good_bad,effect,flavour_text
+crate,Crate,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,75.0,heirloom,good,Heirloom,The crate contains stashed heirlooms!
+crate,Crate,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,25.0,nothing,neutral,,The crate is empty
+discarded_pack,Discarded Pack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,60.0,loot,good,Supplies x1 + Gold/Gems x2 + Journal Entry,The pack contains loot!
+discarded_pack,Discarded Pack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,20.0,scouting,good,,The pack has a map inside it!
+discarded_pack,Discarded Pack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,20.0,nothing,neutral,,The pack has already been looted.
+sack,Sack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,75.0,loot,good,Gold,The sack's contents are yours...
+sack,Sack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,25.0,nothing,neutral,,The sack is empty.
+sconce,Sconce,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,100.0,torch,good,Torch,You salvage the unburned torch.
+shambler_s_altar,Shambler's Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,Torch,100.0,ambush (fight),bad,Shambler,A terrifying figure emerges from the darkness!
+shambler_s_altar,Shambler's Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,100.0,nothing,neutral,,Touching the altar has no effect.
+stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,Torch,100.0,stress,bad,+100,"The hero destroyed knowledge, and now must bear the guilt of it!"
+stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,22.2,random positive quirk,good,,Reading a few pages has a lasting effect on the hero...
+stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,16.7,journal,good,,
+stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,22.2,stress,bad,+25,The hero reads a most unsettling passage.
+stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,11.1,random negative quirk,bad,,Reading a few pages has a lasting effect on the hero...
+stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,11.1,light drop,bad,Decrease Light Meter by 25,The hero reads a most unsettling passage.
+stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,16.7,nothing,neutral,,The volumes are desiccated and unremarkable.
+throbbing_cocoons_infestation,Throbbing Cocoons (Infestation),"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,100.0,ambush (fight),bad,"Gatekeeper and mixture of Manservants, Supplicants, or Sycophants",
+eldritch_altar,Eldritch Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Curio Room,Holy Water,100.0,remove negative quirk,good,,The holy water purifies the altar!
+eldritch_altar,Eldritch Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Curio Room,No item,40.0,stress,bad,+25,A terrifying presence is felt nearby!
+eldritch_altar,Eldritch Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Curio Room,No item,10.0,remove negative quirk,good,,The hero is absolved of a sin.
+eldritch_altar,Eldritch Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Curio Room,No item,50.0,nothing,neutral,,The altar's purpose is purely decorative.
+heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Skeleton Key,100.0,heirloom,good,Heirloom x4,The key unlocks a hidden compartment!
+heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Antivenom,100.0,heirloom,good,Heirloom x3,The antivenom neutralizes a poison trap in a hidden compartment!
+heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,75.0,heirloom,good,Heirloom x2,The contents are yours!
+heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,bleed,bad,,It's trapped!
+heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,blight,bad,,It's trapped!
+heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Skeleton Key,100.0,loot,good,Any loot x3,The key unlocks a hidden compartment!
+heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Shovel,66.7,loot,good,Any loot x2,The contents are yours!
+heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Shovel,33.3,nothing,neutral,,
+heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,50.0,loot,good,Any loot x2,The contents are yours!
+heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,bleed,bad,,It's trapped!
+heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,blight,bad,,It's trapped!
+unlocked_strongbox,Unlocked Strongbox,"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,75.0,loot,good,Any Loot x2,The contents are yours!
+unlocked_strongbox,Unlocked Strongbox,"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,blight,bad,,It's trapped!
+ancient_artifact,Ancient Artifact,"Ruins, Weald, Warrens, Cove, Courtyard",Secret Room,Skeleton Key,100.0,loot,good,Collector Trinket or Puzzling Trapezohedron x3,The secret compartment contains great treasures!
+ancient_artifact,Ancient Artifact,"Ruins, Weald, Warrens, Cove, Courtyard",Secret Room,No item,100.0,loot,good,Gold/Gems x3,Someone left behind quite a stash.
+alchemy_table,Alchemy Table,Ruins,Corridor,Medicinal Herbs,100.0,loot,good,Gold/Gems x2,"The herbs disinfect the station, allowing for successful research."
+alchemy_table,Alchemy Table,Ruins,Corridor,Torch,100.0,torchlight,good,Increase Light Meter to 100,The torch oil helps create a powerful blazing mixture!
+alchemy_table,Alchemy Table,Ruins,Corridor,No item,50.0,blight,bad,,An accident occurs during the experiment.
+alchemy_table,Alchemy Table,Ruins,Corridor,No item,25.0,loot,good,Gold/Gems x1,New metals are synthesized.
+alchemy_table,Alchemy Table,Ruins,Corridor,No item,25.0,nothing,neutral,,The experiments do not yield any findings.
+altar_of_light,Altar of Light,Ruins,Corridor,Holy Water,100.0,buff,good,+30% DMG,You have curried favor from the gods!
+altar_of_light,Altar of Light,Ruins,Corridor,No item,100.0,buff,good,+20% DMG,
+bookshelf,Bookshelf,Ruins,Corridor,No item,20.0,scouting,good,,A map is found tucked between the volumes.
+bookshelf,Bookshelf,Ruins,Corridor,No item,20.0,stress,bad,+15,The hero reads a most unsettling passage.
+bookshelf,Bookshelf,Ruins,Corridor,No item,13.3,random positive quirk,good,,The knowledge forever changes the hero.
+bookshelf,Bookshelf,Ruins,Corridor,No item,6.7,random negative quirk,bad,,The knowledge forever changes the hero.
+bookshelf,Bookshelf,Ruins,Corridor,No item,20.0,journal,good,,
+bookshelf,Bookshelf,Ruins,Corridor,No item,20.0,nothing,neutral,,The volumes are dull and uninteresting.
+confession_booth,Confession Booth,Ruins,Corridor,Holy Water,100.0,stress heal,good,-30,The ritual relieves the hero.
+confession_booth,Confession Booth,Ruins,Corridor,No item,50.0,stress,bad,+15,The hero's history of sins is too much to bear.
+confession_booth,Confession Booth,Ruins,Corridor,No item,25.0,loot,good,Gold/Trinket x6 + Journal Entry,The booth contains hidden treasure...
+confession_booth,Confession Booth,Ruins,Corridor,No item,25.0,remove negative quirk,good,,The hero is absolved of a sin.
+decorative_urn,Decorative Urn,Ruins,Corridor,Holy Water,100.0,loot,good,Gems/Trinket x2 + Gems x2,The consecrated water dissolves the ashes. Valuables remain!
+decorative_urn,Decorative Urn,Ruins,Corridor,Shovel,100.0,negative quirk,bad,Guilty Conscience,What sort of person defiles the dead?
+decorative_urn,Decorative Urn,Ruins,Corridor,No item,44.4,loot,good,Gems/Trinket x1 + Gems x2,Sentimental gifts are hidden inside.
+decorative_urn,Decorative Urn,Ruins,Corridor,No item,22.2,blight,bad,,The hero becomes infected by the ashes.
+decorative_urn,Decorative Urn,Ruins,Corridor,No item,7.4,disease,bad,Creeping Cough,The ashes make the hero cough violently.
+decorative_urn,Decorative Urn,Ruins,Corridor,No item,3.7,random disease,bad,,The hero contracts a deadly disease.
+decorative_urn,Decorative Urn,Ruins,Corridor,No item,22.2,nothing,neutral,,The urn's purpose is purely decorative.
+iron_maiden,Iron Maiden,Ruins,Corridor,Medicinal Herbs,100.0,loot,good,Any Loot x2,"The herbs cleanse the maiden, allowing a thorough search."
+iron_maiden,Iron Maiden,Ruins,Corridor,No item,40.0,loot,good,Any Loot x2,A few treasures are hidden in the iron maiden.
+iron_maiden,Iron Maiden,Ruins,Corridor,No item,20.0,negative quirk,bad,Claustrophobia,
+iron_maiden,Iron Maiden,Ruins,Corridor,No item,13.3,disease,bad,Tetanus,The hero inhales foul vapours.
+iron_maiden,Iron Maiden,Ruins,Corridor,No item,6.7,random disease,bad,,
+iron_maiden,Iron Maiden,Ruins,Corridor,No item,20.0,nothing,neutral,,
+locked_display_cabinet,Locked Display Cabinet,Ruins,Corridor,Skeleton Key,100.0,loot,good,Gold/Heirlooms x3 + Gold/Gems x2,Treasures are stashed in the cabinet!
+locked_display_cabinet,Locked Display Cabinet,Ruins,Corridor,Shovel,100.0,loot,good,Gold/Heirlooms x2 + Gold/Gems x2,Smashed the cabinet open...
+locked_display_cabinet,Locked Display Cabinet,Ruins,Corridor,No item,50.0,bleed,bad,,It's trapped!
+locked_display_cabinet,Locked Display Cabinet,Ruins,Corridor,No item,50.0,blight,bad,,It's trapped!
+holy_fountain,Holy Fountain,Ruins,Curio Room,Holy Water,100.0,stress heal,good,"-20, Cure Status Effects, Heal 12 HP",Divine benefit!
+holy_fountain,Holy Fountain,Ruins,Curio Room,No item,50.0,stress heal,good,"-10, Cure Status Effects, Heal 5 HP",
+holy_fountain,Holy Fountain,Ruins,Curio Room,No item,50.0,loot,good,Gold/Gems x2,Propitiations are found at the bottom of the fountain.
+locked_sarcophagus,Locked Sarcophagus,Ruins,Curio Room,Skeleton Key,100.0,loot,good,Gold/Heirlooms x2 + Gold/Trinket x1,The Skeleton Key opens the sarcophagus to reveal its contents.
+locked_sarcophagus,Locked Sarcophagus,Ruins,Curio Room,Shovel,100.0,loot,good,Gold/Heirlooms x1 + Gold/Trinket x1,Broke into the sarcophagus...
+locked_sarcophagus,Locked Sarcophagus,Ruins,Curio Room,No item,50.0,bleed,bad,,It's trapped!
+locked_sarcophagus,Locked Sarcophagus,Ruins,Curio Room,No item,50.0,blight,bad,,It's trapped!
+sarcophagus,Sarcophagus,Ruins,Curio Room,No item,60.0,loot,good,Gold/Heirlooms x2,Hidden treasures!
+sarcophagus,Sarcophagus,Ruins,Curio Room,No item,20.0,negative quirk,bad,Thanatophobia,The hero contemplates mortality...
+sarcophagus,Sarcophagus,Ruins,Curio Room,No item,20.0,nothing,neutral,,
+suit_of_armor,Suit of Armor,Ruins,Curio Room,No item,75.0,buff,good,"+15% PROT, +10 DODGE",The armor protects the hero with a knightly aura.
+suit_of_armor,Suit of Armor,Ruins,Curio Room,No item,12.5,positive quirk,good,Ruins Adventurer,
+suit_of_armor,Suit of Armor,Ruins,Curio Room,No item,12.5,positive quirk,good,Ruins Tactician,
+reliquary,Reliquary,Ruins,Anywhere,No item,100.0,holy relic,neutral,,A Holy Relic - the object of the search!
+corrupted_altar,Corrupted Altar,Ruins,Anywhere,Consecrated Essence,100.0,quest activate,neutral,,The altar has been purified!
+beast_carcass,Beast Carcass,Weald,Corridor,Medicinal Herbs,100.0,loot,good,Food x2,The medicinal herbs rid the carcass of any diseases.
+beast_carcass,Beast Carcass,Weald,Corridor,No item,42.9,loot,good,Food x1,There is still some meat on these bones.
+beast_carcass,Beast Carcass,Weald,Corridor,No item,19.0,random disease,bad,,Exploring the carcass was not without risk of disease...
+beast_carcass,Beast Carcass,Weald,Corridor,No item,9.5,disease,bad,Rabies,Exploring the carcass was not without risk of disease...
+beast_carcass,Beast Carcass,Weald,Corridor,No item,14.3,negative quirk,bad,Zoophobia,The hero is distraught by the sight of the carcass.
+beast_carcass,Beast Carcass,Weald,Corridor,No item,14.3,nothing,neutral,,The beast has nothing left to offer.
+eerie_spiderweb,Eerie Spiderweb,Weald,Corridor,Bandage,100.0,loot,good,Gold/Gems x2 + Gems/Trinket x1,The bandages protect the hero's hands during the search.
+eerie_spiderweb,Eerie Spiderweb,Weald,Corridor,No item,40.0,loot,good,Gold/Gems x1 + Gems/Trinket x1,
+eerie_spiderweb,Eerie Spiderweb,Weald,Corridor,No item,10.0,negative quirk,bad,Slow Reflexes,The hero is covered in a sticky goo.
+eerie_spiderweb,Eerie Spiderweb,Weald,Corridor,No item,10.0,negative quirk,bad,Slowdraw,The hero is covered in a sticky goo.
+eerie_spiderweb,Eerie Spiderweb,Weald,Corridor,No item,40.0,nothing,neutral,,
+left_luggage,Left Luggage,Weald,Corridor,Skeleton Key,100.0,loot,good,Any Loot x3,The Skeleton Key unlocks a hidden compartment.
+left_luggage,Left Luggage,Weald,Corridor,Antivenom,100.0,loot,good,Any Loot x3,The Antivenom neutralizes a poison trap in a hidden compartment!
+left_luggage,Left Luggage,Weald,Corridor,No item,50.0,loot,good,Any Loot x4 + Journal Entry,The luggage clearly shouldn't have been abandoned. Valuables inside!
+left_luggage,Left Luggage,Weald,Corridor,No item,50.0,blight,bad,,It's trapped!
+mummified_remains,Mummified Remains,Weald,Corridor,Bandage,100.0,loot,good,Gold/Trinkets x2,A bandage provides protection for a thorough search!
+mummified_remains,Mummified Remains,Weald,Corridor,No item,40.0,loot,good,Gold/Trinkets x1,Treasures are encased within the remains.
+mummified_remains,Mummified Remains,Weald,Corridor,No item,40.0,blight,bad,,
+mummified_remains,Mummified Remains,Weald,Corridor,No item,20.0,nothing,neutral,,
+old_tree,Old Tree,Weald,Corridor,Antivenom,100.0,loot,good,Any Loot x3,"The antivenom protects against the poisonous sap, allowing a thorough search..."
+old_tree,Old Tree,Weald,Corridor,No item,50.0,loot,good,Any Loot x2,Someone couldn't resist stashing treasures inside.
+old_tree,Old Tree,Weald,Corridor,No item,25.0,blight,bad,,The hero is covered in poisonous sap.
+old_tree,Old Tree,Weald,Corridor,No item,25.0,nothing,neutral,,Sometimes a tree is just a tree.
+shallow_grave,Shallow Grave,Weald,Corridor,Shovel,100.0,loot,good,Gems/Heirlooms x3,Looks like grave robbing pays off sometimes!
+shallow_grave,Shallow Grave,Weald,Corridor,No item,50.0,blight,bad,,Gravedigging is not the healthiest of professions...
+shallow_grave,Shallow Grave,Weald,Corridor,No item,50.0,random disease,bad,,Gravedigging is not the healthiest of professions...
+troubling_effigy,Troubling Effigy,Weald,Corridor,Holy Water,100.0,random positive quirk,good,,The holy water has a powerful effect!
+troubling_effigy,Troubling Effigy,Weald,Corridor,No item,18.8,random positive quirk,good,,The effigy imbues the hero with energy...
+troubling_effigy,Troubling Effigy,Weald,Corridor,No item,18.8,random negative quirk,bad,,The effigy imbues the hero with energy...
+troubling_effigy,Troubling Effigy,Weald,Corridor,No item,18.8,bleed,bad,,"The effigy lashes out, rejecting the hero!"
+troubling_effigy,Troubling Effigy,Weald,Corridor,No item,9.4,blight,bad,,"The effigy lashes out, rejecting the hero!"
+troubling_effigy,Troubling Effigy,Weald,Corridor,No item,9.4,stress,bad,+15,"The effigy lashes out, rejecting the hero!"
+troubling_effigy,Troubling Effigy,Weald,Corridor,No item,25.0,nothing,neutral,,Any power the effigy once had is now lost.
+ancient_coffin,Ancient Coffin,Weald,Curio Room,No item,50.0,loot,good,Gold/Heirloom x2,The coffin contains hidden treasures.
+ancient_coffin,Ancient Coffin,Weald,Curio Room,No item,8.3,positive quirk,good,Weald Adventurer,Findings in the coffin give the hero insight into the nature of this world.
+ancient_coffin,Ancient Coffin,Weald,Curio Room,No item,8.3,positive quirk,good,Weald Explorer,Findings in the coffin give the hero insight into the nature of this world.
+ancient_coffin,Ancient Coffin,Weald,Curio Room,No item,33.3,nothing,neutral,,There is nothing of value inside.
+pristine_fountain,Pristine Fountain,Weald,Curio Room,Holy Water,100.0,stress heal,good,-30,The hero consecrates the fountain.
+pristine_fountain,Pristine Fountain,Weald,Curio Room,No item,100.0,stress heal,good,-20,The fountain reinvigorates the hero.
+traveler_s_tent,Traveler's Tent,Weald,Curio Room,No item,37.5,loot,good,Gold/Supplies x4 + Gold/Heirlooms x4 + Journal Entry,Someone left valuables inside the tent.
+traveler_s_tent,Traveler's Tent,Weald,Curio Room,No item,37.5,scouting,good,,A map of the area is found inside the tent.
+traveler_s_tent,Traveler's Tent,Weald,Curio Room,No item,12.5,stress,bad,+25,The fate of the tent's occupant is found inside...
+traveler_s_tent,Traveler's Tent,Weald,Curio Room,No item,12.5,nothing,neutral,,Nothing is left inside the tent.
+chirurgeon_s_satchel,Chirurgeon's Satchel,Weald,Anywhere,No item,100.0,medicine,neutral,,A vial of powerful medicines - the object of your search!
+infected_corpse,Infected Corpse,Weald,Anywhere,Potent Salve,100.0,quest activate,neutral,,The infected corpse has been cleansed!
+barnacle_crusted_chest,Barnacle Crusted Chest,Cove,Corridor,Shovel,100.0,loot,good,Any Loot x3,The shovel makes easy work of the barnacles.
+barnacle_crusted_chest,Barnacle Crusted Chest,Cove,Corridor,No item,50.0,loot,good,Any loot x2,There's still booty inside!
+barnacle_crusted_chest,Barnacle Crusted Chest,Cove,Corridor,No item,25.0,bleed,bad,,The hero received a nasty gash.
+barnacle_crusted_chest,Barnacle Crusted Chest,Cove,Corridor,No item,25.0,nothing,neutral,,Nothing inside.
+bas_relief,Bas-Relief,Cove,Corridor,Shovel,100.0,stress,bad,+100,The bas-relief is crushed with the shovel. Doesn't feel right...
+bas_relief,Bas-Relief,Cove,Corridor,No item,66.7,random positive quirk,good,,The message has a lasting impact on the hero...
+bas_relief,Bas-Relief,Cove,Corridor,No item,22.2,random negative quirk,bad,,The message has a lasting impact on the hero...
+bas_relief,Bas-Relief,Cove,Corridor,No item,11.1,random disease,bad,,
+brackish_tide_pool,Brackish Tide Pool,Cove,Corridor,Antivenom,50.0,heal,good,+5 HP,The water is purified and cleanses the hero.
+brackish_tide_pool,Brackish Tide Pool,Cove,Corridor,Antivenom,50.0,stress heal,good,-6,The water is purified and cleanses the hero.
+brackish_tide_pool,Brackish Tide Pool,Cove,Corridor,No item,75.0,buff,good,"+33% Blight, Bleed, Disease, Debuff Resistances",The hero's resilience is heightened!
+brackish_tide_pool,Brackish Tide Pool,Cove,Corridor,No item,25.0,random disease,bad,,The water is contaminated...
+eerie_coral,Eerie Coral,Cove,Corridor,Medicinal Herbs,100.0,remove negative quirk,good,,Cleansing the coral brings out its profound healing qualities.
+eerie_coral,Eerie Coral,Cove,Corridor,No item,50.0,stress heal,good,-10,This coral is soothing to the mind.
+eerie_coral,Eerie Coral,Cove,Corridor,No item,25.0,stress,bad,+25,The coral is abrasive and unnerving
+eerie_coral,Eerie Coral,Cove,Corridor,No item,25.0,nothing,neutral,,Nothing here after all.
+fish_carcass,Fish Carcass,Cove,Corridor,Medicinal Herbs,100.0,loot,good,Gem/Trinkets x2 + Gem/Gold x1 + Supplies x2,"The gut is cleansed, allowing a safe search of its contents."
+fish_carcass,Fish Carcass,Cove,Corridor,No item,16.7,loot,good,Gem/Trinkets x1 Gold/Gem x1 + Supply x1,The fish ate more than its fair share.
+fish_carcass,Fish Carcass,Cove,Corridor,No item,16.7,disease,bad,The Red Plague,The creature is harbouring a dangerous infection.
+fish_carcass,Fish Carcass,Cove,Corridor,No item,11.1,blight,bad,,It's a trap!
+fish_carcass,Fish Carcass,Cove,Corridor,No item,5.6,bleed,bad,,It's a trap!
+fish_carcass,Fish Carcass,Cove,Corridor,No item,50.0,nothing,neutral,,Only digested fish inside.
+fish_idol,Fish Idol,Cove,Curio Room,Holy Water,100.0,buff,good,+18% DMG,An aura of strength engulfs the hero!
+fish_idol,Fish Idol,Cove,Curio Room,No item,50.0,debuff,bad,"-25% DMG, -10 ACC",An evil force strength engulfs the hero!
+fish_idol,Fish Idol,Cove,Curio Room,No item,50.0,debuff,bad,-12 DODGE,An evil force strength engulfs the hero!
+giant_oyster,Giant Oyster,Cove,Curio Room,Shovel,100.0,loot,good,Gold/Trinkets x3,The shovel prevents the oyster from closing.
+giant_oyster,Giant Oyster,Cove,Curio Room,Dog Treats,100.0,buff,good,+25 DODGE,The oyster seems to like these...
+giant_oyster,Giant Oyster,Cove,Curio Room,No item,40.0,loot,good,Gold/Trinkets x2,There are treasures hidden inside!
+giant_oyster,Giant Oyster,Cove,Curio Room,No item,40.0,bleed,bad,,The oyster slams shut!
+giant_oyster,Giant Oyster,Cove,Curio Room,No item,20.0,nothing,neutral,,Someone has already cleaned house.
+ship_s_figurehead,Ship's Figurehead,Cove,Curio Room,No item,66.7,stress heal,good,-25 to -30,The great artifact inspires the hero!
+ship_s_figurehead,Ship's Figurehead,Cove,Curio Room,No item,33.3,buff,good,"+20% DMG, +4 SPD",The great artifact inspires the hero!
+shipment_crate,Shipment Crate,Cove,Anywhere,No item,100.0,ancestors relic,neutral,,The object of your search!
+protective_ward,Protective Ward,Cove,Anywhere,Pineal Gland,100.0,quest activate,neutral,,The ward is now lit!
+dinner_cart,Dinner Cart,Warrens,Corridor,Medicinal Herbs,100.0,loot,good,Food x3 + Gold/Trinket x1,"The herbs cleanse the meat, making some of it edible."
+dinner_cart,Dinner Cart,Warrens,Corridor,No item,37.5,loot,good,Food x1 + Gold/Trinket x1,Some of this meat looks edible...
+dinner_cart,Dinner Cart,Warrens,Corridor,No item,25.0,blight,bad,,The meat makes the hero violently ill.
+dinner_cart,Dinner Cart,Warrens,Corridor,No item,12.5,disease,bad,The Black Plague,The swine are not cleanly folk...
+dinner_cart,Dinner Cart,Warrens,Corridor,No item,25.0,nothing,neutral,,Nothing but rotting bodies.
+moonshine_barrel,Moonshine Barrel,Warrens,Corridor,Medicinal Herbs,100.0,buff,good,+30% DMG,"Medicinal herbs purify the brew, and it is ever potent!"
+moonshine_barrel,Moonshine Barrel,Warrens,Corridor,No item,33.3,loot,good,Food x1 + Gold/Supplies x1,The barrel contains stashed treasures.
+moonshine_barrel,Moonshine Barrel,Warrens,Corridor,No item,33.3,blight,bad,,The moonshine is kicked-off making the hero ill.
+moonshine_barrel,Moonshine Barrel,Warrens,Corridor,No item,11.1,negative quirk,bad,Tippler,The hero acquires a taste for this magnificent sauce...
+moonshine_barrel,Moonshine Barrel,Warrens,Corridor,No item,22.2,nothing,neutral,,The barrel is completely empty.
+occult_scrawlings,Occult Scrawlings,Warrens,Corridor,Holy Water,100.0,debuff,bad,-20 DODGE,The holy water hisses and the hero feels... wrong.
+occult_scrawlings,Occult Scrawlings,Warrens,Corridor,No item,33.3,random positive quirk,good,,The scrawling forever changes the hero.
+occult_scrawlings,Occult Scrawlings,Warrens,Corridor,No item,16.7,random negative quirk,bad,,The scrawling forever changes the hero.
+occult_scrawlings,Occult Scrawlings,Warrens,Corridor,No item,25.0,stress,bad,+25,The sight is too much for the hero to bear.
+occult_scrawlings,Occult Scrawlings,Warrens,Corridor,No item,25.0,nothing,neutral,,The scrawlings are dull and uninteresting.
+pile_of_bones,Pile of Bones,Warrens,Corridor,Holy Water,100.0,loot,good,Any Loot x2,"The pile is purified, allowing a thorough search!"
+pile_of_bones,Pile of Bones,Warrens,Corridor,No item,25.0,loot,good,Any Loot x2,The bones house some supplies.
+pile_of_bones,Pile of Bones,Warrens,Corridor,No item,25.0,negative quirk,bad,Bloodthirsty,The hero becomes fascinated with the remains...
+pile_of_bones,Pile of Bones,Warrens,Corridor,No item,25.0,random disease,bad,,The hero is infected by the rotten pile.
+pile_of_bones,Pile of Bones,Warrens,Corridor,No item,25.0,nothing,neutral,,Nothing is found amongst the remains.
+pile_of_scrolls,Pile of Scrolls,Warrens,Corridor,Torch,100.0,remove negative quirk,good,,The scrolls are full of evil writings. Burning them is a weight off the hero's shoulders...
+pile_of_scrolls,Pile of Scrolls,Warrens,Corridor,No item,28.6,scouting,good,,The scrolls are a well-rendered map of the road ahead...
+pile_of_scrolls,Pile of Scrolls,Warrens,Corridor,No item,14.3,stress,bad,+15,The scrolls contain hideous portents.
+pile_of_scrolls,Pile of Scrolls,Warrens,Corridor,No item,14.3,journal,good,,
+pile_of_scrolls,Pile of Scrolls,Warrens,Corridor,No item,9.5,random positive quirk,good,,The scrolls forever change the hero.
+pile_of_scrolls,Pile of Scrolls,Warrens,Corridor,No item,4.8,random negative quirk,bad,,The scrolls forever change the hero.
+pile_of_scrolls,Pile of Scrolls,Warrens,Corridor,No item,28.6,nothing,neutral,,The scrolls are merely records of dull transactions...
+rack_of_blades,Rack of Blades,Warrens,Corridor,Bandage,100.0,loot,good,Gold/Gems x2 + Food x1,The bandage protects the hero's hands during the search.
+rack_of_blades,Rack of Blades,Warrens,Corridor,No item,40.0,loot,good,Gold/Gems x1 + Food x1,Extra supplies are found amongst the knives.
+rack_of_blades,Rack of Blades,Warrens,Corridor,No item,40.0,bleed,bad,,The hero receives a nasty gash.
+rack_of_blades,Rack of Blades,Warrens,Corridor,No item,20.0,nothing,neutral,,Nothing useful here.
+bone_altar,Bone Altar,Warrens,Curio Room,No item,100.0,buff,good,"+15% DMG, +10 ACC, +5% CRT, Cure Status Effects",The altar infuses the hero with great power.
+makeshift_dining_table,Makeshift Dining Table,Warrens,Curio Room,Medicinal Herbs,100.0,loot,good,Food x2 + Gold/Supplies x1,The herbs kill any diseases harbored in the food.
+makeshift_dining_table,Makeshift Dining Table,Warrens,Curio Room,No item,25.0,loot,good,Food x1 + Gold/Supplies x1,The table contains leftovers from a previous meal.
+makeshift_dining_table,Makeshift Dining Table,Warrens,Curio Room,No item,25.0,blight,bad,,
+makeshift_dining_table,Makeshift Dining Table,Warrens,Curio Room,No item,25.0,disease,bad,Tapeworm,The meat is not fully cooked...
+makeshift_dining_table,Makeshift Dining Table,Warrens,Curio Room,No item,25.0,nothing,neutral,,
+sacrificial_stone,Sacrificial Stone,Warrens,Curio Room,No item,50.0,stress,bad,+50,The hero is deeply disturbed.
+sacrificial_stone,Sacrificial Stone,Warrens,Curio Room,No item,25.0,remove negative quirk,good,,A sinful behaviour is vanquished.
+sacrificial_stone,Sacrificial Stone,Warrens,Curio Room,No item,12.5,positive quirk,good,Warrens Explorer,The stone's carvings give great insight into these Warrens...
+sacrificial_stone,Sacrificial Stone,Warrens,Curio Room,No item,12.5,positive quirk,good,Warrens Scrounger,The stone's carvings give great insight into these Warrens...
+foodstuff_crate,Foodstuff Crate,Warrens,Anywhere,No item,100.0,grain sack,neutral,,A sack of uneaten grain - the object of your search!
+animalistic_shrine,Animalistic Shrine,Warrens,Anywhere,Pick-Axe,100.0,quest activate,neutral,,The shrine has been decimated!
+pile_of_strange_bones,Pile of Strange Bones,Courtyard,Corridor,Bandage,50.0,loot,good,Any Loot x1,Cloth is used to protect fragile flesh against the barbs and mandibles.
+pile_of_strange_bones,Pile of Strange Bones,Courtyard,Corridor,Bandage,50.0,blood,good,The Blood,Cloth is used to protect fragile flesh against the barbs and mandibles.
+pile_of_strange_bones,Pile of Strange Bones,Courtyard,Corridor,The Blood,100.0,ambush (fight),bad,"Supplicant, Sycophant, and Esquire",
+pile_of_strange_bones,Pile of Strange Bones,Courtyard,Corridor,No item,50.0,bleed,bad,,An insectoid mandible pierces the hero's skin!
+pile_of_strange_bones,Pile of Strange Bones,Courtyard,Corridor,No item,20.0,loot,good,Any Loot x2 + 16.7% The Blood,Baubles and other items of value are found in the grisly remains!
+pile_of_strange_bones,Pile of Strange Bones,Courtyard,Corridor,No item,10.0,Crimson Curse,bad,,Your blood is tainted with a strange infection!
+pile_of_strange_bones,Pile of Strange Bones,Courtyard,Corridor,No item,20.0,nothing,neutral,,These remains hold no danger nor anything of value either.
+bloodflowers,Bloodflowers,Courtyard,Anywhere,Shovel,100.0,loot,good,Heirlooms x2 + Any Loot x1,Digging reveals loot!
+bloodflowers,Bloodflowers,Courtyard,Anywhere,Holy Water,100.0,stress,bad,+15,The wilting gives off a noxious odour!
+bloodflowers,Bloodflowers,Courtyard,Anywhere,The Blood,100.0,nothing,neutral,,The flowers surge with growth! But the blood invites no other occurence.
+bloodflowers,Bloodflowers,Courtyard,Anywhere,No item,38.5,stress,bad,+15,"The blossoms reek of death, pestilence and unfathomable nightmares!"
+bloodflowers,Bloodflowers,Courtyard,Anywhere,No item,23.1,scouting,good,,A map is nestled between the thorns and blossoms!
+bloodflowers,Bloodflowers,Courtyard,Anywhere,No item,15.3,loot,good,Any Loot x2 + 16.7% The Blood,The potting soil reveals its treasure!
+bloodflowers,Bloodflowers,Courtyard,Anywhere,No item,5.1,disease,bad,Tetanus,"Thorns hook into the flesh, a cloying sap seeps into the hero's blood!"
+bloodflowers,Bloodflowers,Courtyard,Anywhere,No item,2.5,random disease,bad,,
+bloodflowers,Bloodflowers,Courtyard,Anywhere,No item,15.3,nothing,neutral,,Apparently these ghoulish flowers are harmless.
+damned_fountain,Damned Fountain,Courtyard,Anywhere,Holy Water,100.0,stress heal,good,-30,The purified liquid offers a surprising boon!
+damned_fountain,Damned Fountain,Courtyard,Anywhere,Torch,100.0,stress,bad,+5,Burning the blood stings the nostrils and turns the stomach.
+damned_fountain,Damned Fountain,Courtyard,Anywhere,No item,60.0,bleed,bad,,The hero's scars weep open when bathed in the crimson fluid!
+damned_fountain,Damned Fountain,Courtyard,Anywhere,No item,20.0,Crimson Curse,bad,,This bloody artifact invites ailment!
+damned_fountain,Damned Fountain,Courtyard,Anywhere,No item,20.0,loot,good,Any Loot x2 + 16.7% Bleed,Treasure lies in the gore-filled basin!
+disturbing_diversion,Disturbing Diversion,Courtyard,Anywhere,Shovel,100.0,heirloom,good,Heirlooms x3,What sadist put treasure in its skull?
+disturbing_diversion,Disturbing Diversion,Courtyard,Anywhere,No item,40.0,stress,bad,+25,You picture debauched and bloody games...
+disturbing_diversion,Disturbing Diversion,Courtyard,Anywhere,No item,15.0,random positive quirk,good,,Suppressed desires awaken!
+disturbing_diversion,Disturbing Diversion,Courtyard,Anywhere,No item,15.0,random negative quirk,bad,,Suppressed desires awaken!
+disturbing_diversion,Disturbing Diversion,Courtyard,Anywhere,No item,10.0,loot,good,Any Loot x2 + 16.7% The Blood x2,Wagers long forgotten.
+disturbing_diversion,Disturbing Diversion,Courtyard,Anywhere,No item,20.0,nothing,neutral,,The remains yield nothing.
+forgotten_delicacies,Forgotten Delicacies,Courtyard,Anywhere,Medicinal Herbs,100.0,loot,good,Food x2 + Gold/Supplies x1,Precise use of herbs purifies the tainted remains.
+forgotten_delicacies,Forgotten Delicacies,Courtyard,Anywhere,No item,20.0,loot,good,Gold/Supplies x4 + Supplies x1 + 25% The Blood,There are valuables scattered about the repast.
+forgotten_delicacies,Forgotten Delicacies,Courtyard,Anywhere,No item,20.0,negative quirk,bad,Stress Eater,What a peculiar flavour...
+forgotten_delicacies,Forgotten Delicacies,Courtyard,Anywhere,No item,20.0,blight,bad,,It is tainted!
+forgotten_delicacies,Forgotten Delicacies,Courtyard,Anywhere,No item,13.3,Crimson Curse,bad,,There is nothing but rot inside the seemingly fresh morsels!
+forgotten_delicacies,Forgotten Delicacies,Courtyard,Anywhere,No item,6.7,random disease,bad,,There is nothing but rot inside the seemingly fresh morsels!
+forgotten_delicacies,Forgotten Delicacies,Courtyard,Anywhere,No item,20.0,nothing,neutral,,There remains nothing worthy of your time.
+hooded_shrew,Hooded Shrew,Courtyard,Anywhere,The Blood,100.0,loot,good,(non-set) Trinkets x2,Blood for treasure!
+hooded_shrew,Hooded Shrew,Courtyard,Anywhere,No item,42.8,stress,bad,+15,The urchin's arcane mutterings stir deep terror within!
+hooded_shrew,Hooded Shrew,Courtyard,Anywhere,No item,28.5,loot,good,Any Loot x1,The shrew seems oblivious to the hero's pilfering.
+hooded_shrew,Hooded Shrew,Courtyard,Anywhere,No item,7.6,random disease,bad,,The shrew's filthy grasp is like iron and its nails rake the hero!
+hooded_shrew,Hooded Shrew,Courtyard,Anywhere,No item,14.2,nothing,neutral,,The supplicant does not seem to notice the hero.
+throbbing_cocoons,Throbbing Cocoons,Courtyard,Anywhere,Torch,100.0,stress heal,good,-30,Sweet relief as the eggs turn to ash.
+throbbing_cocoons,Throbbing Cocoons,Courtyard,Anywhere,No item,75.0,ambush (fight),bad,"Supplicant, Sycophant, and Esquire",Gestating creatures burst forth from the eggs!
+throbbing_cocoons,Throbbing Cocoons,Courtyard,Anywhere,No item,12.5,loot,good,Any Loot x3 + 16.7% The Blood,Valuables found beneath the eggs!
+throbbing_cocoons,Throbbing Cocoons,Courtyard,Anywhere,No item,12.5,nothing,neutral,,Disgusting viscera... and not much else.
+thronging_hive,Thronging Hive,Courtyard,Anywhere,Torch,100.0,loot,good,Any Loot x3 + 16.7% Blood,The vermin sizzle and pop as the hive burns to ash.
+thronging_hive,Thronging Hive,Courtyard,Anywhere,No item,75.0,loot,good,Any Loot x2 + 20% Blood,The hive holds valuables!
+thronging_hive,Thronging Hive,Courtyard,Anywhere,No item,25.0,bleed,bad,,The hive's inhabitants sting and bite the hero's exposed flesh!
+wine_crate,Wine Crate,Courtyard,Anywhere,Shovel,100.0,firewood,good,Firewood,Smashing the bottles reveals treasure!
+wine_crate,Wine Crate,Courtyard,Anywhere,Antivenom,100.0,stress heal,good,-30,A pleasant vintage!
+wine_crate,Wine Crate,Courtyard,Anywhere,No item,41.7,loot,good,The Blood (33.3%) x2 + Any Loot x1 + Gold/Supplies x4,There is loot in the broken glass!
+wine_crate,Wine Crate,Courtyard,Anywhere,No item,16.7,Crimson Curse,bad,,What terrible fortune!
+wine_crate,Wine Crate,Courtyard,Anywhere,No item,16.7,negative quirk,bad,Tippler,A sip uncorks a disturbing new habit!
+wine_crate,Wine Crate,Courtyard,Anywhere,No item,8.3,scouting,good,,You find a map in an empty bottle!
+wine_crate,Wine Crate,Courtyard,Anywhere,No item,8.3,bleed,bad,,Take more care sorting through broken glass!
+wine_crate,Wine Crate,Courtyard,Anywhere,No item,8.3,nothing,neutral,,Nothing but broken glass and wood splinters.
+wizened_shrew,Wizened Shrew,Courtyard,Anywhere,The Blood,100.0,loot,good,(non-set) Trinkets x3,"From a hidden fold, the shrew offers up a rare treasure!"
+wizened_shrew,Wizened Shrew,Courtyard,Anywhere,No item,33.3,scouting,good,,A greasy vellum is proffered to the hero.
+wizened_shrew,Wizened Shrew,Courtyard,Anywhere,No item,16.7,random disease,bad,,The shrew's filthy grasp is like iron and its nails rake the hero!
+wizened_shrew,Wizened Shrew,Courtyard,Anywhere,No item,33.3,nothing,neutral,,"The shrew performs a strange ritual, but the results seem positive!"
+wizened_shrew,Wizened Shrew,Courtyard,Anywhere,No item,16.7,nothing,neutral,,The supplicant is incoherent and penniless. Harmless.
+winemaker_s_reserve,Winemaker's Reserve,Courtyard,Anywhere,No item,100.0,blood,good,The Blood x3-5,The object of your search!
+lost_treasure_box,Lost Treasure Box,Courtyard,Treasure Room,Skeleton Key,100.0,loot,good,Heirlooms x2 + Any Loot x1,You are certain to put this to good use!
+lost_treasure_box,Lost Treasure Box,Courtyard,Treasure Room,No item,100.0,loot,good,Any loot x1 + (non-set) Trinket x2 + Gems x1,You are certain to put this to good use!
+trinket_chest,Trinket Chest,Courtyard,Treasure Room,Skeleton Key,100.0,loot,good,Heirlooms x2 + Any Loot x1,
+trinket_chest,Trinket Chest,Courtyard,Treasure Room,No item,100.0,loot,good,#Trinket Sets|Set Trinket x1,
+corrupted_harvest,Corrupted Harvest,Farmstead,Curio Room,No item,100.0,stress heal,good,-60 (Party),
+fresh_harvest,Fresh Harvest,Farmstead,Curio Room,No item,100.0,heal,good,90% of MAX HP,
+gleaming_shards,Gleaming Shards,Farmstead,Curio Room,No item,100.0,shards,neutral,Comet Shards x5 to 15,
+miller_s_hearth,Miller's Hearth,Farmstead,Curio Room,No item,100.0,firewood,good,Camp,
+plentiful_bounty,Plentiful Bounty,Farmstead,Curio Room,No item,100.0,heal,good,65% of MAX HP (Party),
+rotted_fare,Rotted Fare,Farmstead,Curio Room,No item,100.0,stress heal,good,-100,
+stockpile,Stockpile,Farmstead,Curio Room,Skeleton Key,100.0,loot,good,Food x6-12 + Any Supplies + Trinket,Opens a hidden compartment!
+stockpile,Stockpile,Farmstead,Curio Room,No item,66.7,loot,good,Laudanum/Medicinal Herbs/Food,
+stockpile,Stockpile,Farmstead,Curio Room,No item,33.3,nothing,neutral,,
+mildred,Mildred,Farmstead,Curio Room,No item,100.0,loot,good,Trinket: Mildred's Locket (First encounter only)Any Trinket/Shards (Subsequent encounters),
