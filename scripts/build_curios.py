@@ -16,7 +16,7 @@ SRC = os.path.join(ROOT, "raw_wikitext", "curios", "Module_Curios_Data.lua")
 OUT = os.path.join(ROOT, "data")
 WIKI = "https://darkestdungeon.wiki.gg/wiki/Curios"
 
-GROUP_DUNGEONS = {"All": ["Ruins", "Weald", "Warrens", "Cove", "Courtyard"]}  # "may appear in any dungeon"
+GROUP_DUNGEONS = {"All": ["Any"]}  # wiki: "may appear in any dungeon"; every other curio belongs to exactly one dungeon
 LOCATIONS = {"corridor": "Corridor", "curio_room": "Curio Room", "treasure_room": "Treasure Room",
              "secret_room": "Secret Room", None: "Anywhere"}
 # item id -> (column, display name)
@@ -113,7 +113,6 @@ for c in curios:
         row = OrderedDict()
         row["dungeon"], row["curio"], row["curio_id"] = d, name, cid
         row["location"] = LOCATIONS.get(c["location"], c["location"])
-        row["shared_curio"] = "yes" if region == "All" else ""
         row["curio_types"] = ", ".join(t.capitalize() if t != "ccrave" else "Crimson Court craving" for t in c["types"])
         for _, (col, _) in ITEMS.items():
             if col + "_reaction" not in row:
@@ -132,8 +131,8 @@ for c in curios:
                 g, b = item_good[disp]
                 prov[d][disp].append((name, "bad" if b > 0 else "good" if g > 0 else "neutral"))
 
-ORDER = ["Ruins", "Weald", "Warrens", "Cove", "Courtyard", "Farmstead"]
-wide.sort(key=lambda r: (ORDER.index(r["dungeon"]), r["shared_curio"] == "yes", r["curio"]))
+ORDER = ["Any", "Ruins", "Weald", "Warrens", "Cove", "Courtyard", "Farmstead"]
+wide.sort(key=lambda r: (ORDER.index(r["dungeon"]), r["curio"]))
 provrows = []
 for d in ORDER:
     for item, uses in sorted(prov[d].items(), key=lambda kv: (-sum(u[1] == "good" for u in kv[1]), kv[0])):

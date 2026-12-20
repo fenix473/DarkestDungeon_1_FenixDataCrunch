@@ -1,41 +1,41 @@
 curio_id,curio,dungeons,location,item,chance_pct,outcome,good_bad,effect,flavour_text
-crate,Crate,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,75.0,heirloom,good,Heirloom,The crate contains stashed heirlooms!
-crate,Crate,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,25.0,nothing,neutral,,The crate is empty
-discarded_pack,Discarded Pack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,60.0,loot,good,Supplies x1 + Gold/Gems x2 + Journal Entry,The pack contains loot!
-discarded_pack,Discarded Pack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,20.0,scouting,good,,The pack has a map inside it!
-discarded_pack,Discarded Pack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,20.0,nothing,neutral,,The pack has already been looted.
-sack,Sack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,75.0,loot,good,Gold,The sack's contents are yours...
-sack,Sack,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,25.0,nothing,neutral,,The sack is empty.
-sconce,Sconce,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,100.0,torch,good,Torch,You salvage the unburned torch.
-shambler_s_altar,Shambler's Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,Torch,100.0,ambush (fight),bad,Shambler,A terrifying figure emerges from the darkness!
-shambler_s_altar,Shambler's Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,100.0,nothing,neutral,,Touching the altar has no effect.
-stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,Torch,100.0,stress,bad,+100,"The hero destroyed knowledge, and now must bear the guilt of it!"
-stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,22.2,random positive quirk,good,,Reading a few pages has a lasting effect on the hero...
-stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,16.7,journal,good,,
-stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,22.2,stress,bad,+25,The hero reads a most unsettling passage.
-stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,11.1,random negative quirk,bad,,Reading a few pages has a lasting effect on the hero...
-stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,11.1,light drop,bad,Decrease Light Meter by 25,The hero reads a most unsettling passage.
-stack_of_books,Stack of Books,"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,16.7,nothing,neutral,,The volumes are desiccated and unremarkable.
-throbbing_cocoons_infestation,Throbbing Cocoons (Infestation),"Ruins, Weald, Warrens, Cove, Courtyard",Corridor,No item,100.0,ambush (fight),bad,"Gatekeeper and mixture of Manservants, Supplicants, or Sycophants",
-eldritch_altar,Eldritch Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Curio Room,Holy Water,100.0,remove negative quirk,good,,The holy water purifies the altar!
-eldritch_altar,Eldritch Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Curio Room,No item,40.0,stress,bad,+25,A terrifying presence is felt nearby!
-eldritch_altar,Eldritch Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Curio Room,No item,10.0,remove negative quirk,good,,The hero is absolved of a sin.
-eldritch_altar,Eldritch Altar,"Ruins, Weald, Warrens, Cove, Courtyard",Curio Room,No item,50.0,nothing,neutral,,The altar's purpose is purely decorative.
-heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Skeleton Key,100.0,heirloom,good,Heirloom x4,The key unlocks a hidden compartment!
-heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Antivenom,100.0,heirloom,good,Heirloom x3,The antivenom neutralizes a poison trap in a hidden compartment!
-heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,75.0,heirloom,good,Heirloom x2,The contents are yours!
-heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,bleed,bad,,It's trapped!
-heirloom_chest_1,Heirloom Chest (1),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,blight,bad,,It's trapped!
-heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Skeleton Key,100.0,loot,good,Any loot x3,The key unlocks a hidden compartment!
-heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Shovel,66.7,loot,good,Any loot x2,The contents are yours!
-heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,Shovel,33.3,nothing,neutral,,
-heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,50.0,loot,good,Any loot x2,The contents are yours!
-heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,bleed,bad,,It's trapped!
-heirloom_chest_2,Heirloom Chest (2),"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,blight,bad,,It's trapped!
-unlocked_strongbox,Unlocked Strongbox,"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,75.0,loot,good,Any Loot x2,The contents are yours!
-unlocked_strongbox,Unlocked Strongbox,"Ruins, Weald, Warrens, Cove, Courtyard",Treasure Room,No item,25.0,blight,bad,,It's trapped!
-ancient_artifact,Ancient Artifact,"Ruins, Weald, Warrens, Cove, Courtyard",Secret Room,Skeleton Key,100.0,loot,good,Collector Trinket or Puzzling Trapezohedron x3,The secret compartment contains great treasures!
-ancient_artifact,Ancient Artifact,"Ruins, Weald, Warrens, Cove, Courtyard",Secret Room,No item,100.0,loot,good,Gold/Gems x3,Someone left behind quite a stash.
+crate,Crate,Any,Corridor,No item,75.0,heirloom,good,Heirloom,The crate contains stashed heirlooms!
+crate,Crate,Any,Corridor,No item,25.0,nothing,neutral,,The crate is empty
+discarded_pack,Discarded Pack,Any,Corridor,No item,60.0,loot,good,Supplies x1 + Gold/Gems x2 + Journal Entry,The pack contains loot!
+discarded_pack,Discarded Pack,Any,Corridor,No item,20.0,scouting,good,,The pack has a map inside it!
+discarded_pack,Discarded Pack,Any,Corridor,No item,20.0,nothing,neutral,,The pack has already been looted.
+sack,Sack,Any,Corridor,No item,75.0,loot,good,Gold,The sack's contents are yours...
+sack,Sack,Any,Corridor,No item,25.0,nothing,neutral,,The sack is empty.
+sconce,Sconce,Any,Corridor,No item,100.0,torch,good,Torch,You salvage the unburned torch.
+shambler_s_altar,Shambler's Altar,Any,Corridor,Torch,100.0,ambush (fight),bad,Shambler,A terrifying figure emerges from the darkness!
+shambler_s_altar,Shambler's Altar,Any,Corridor,No item,100.0,nothing,neutral,,Touching the altar has no effect.
+stack_of_books,Stack of Books,Any,Corridor,Torch,100.0,stress,bad,+100,"The hero destroyed knowledge, and now must bear the guilt of it!"
+stack_of_books,Stack of Books,Any,Corridor,No item,22.2,random positive quirk,good,,Reading a few pages has a lasting effect on the hero...
+stack_of_books,Stack of Books,Any,Corridor,No item,16.7,journal,good,,
+stack_of_books,Stack of Books,Any,Corridor,No item,22.2,stress,bad,+25,The hero reads a most unsettling passage.
+stack_of_books,Stack of Books,Any,Corridor,No item,11.1,random negative quirk,bad,,Reading a few pages has a lasting effect on the hero...
+stack_of_books,Stack of Books,Any,Corridor,No item,11.1,light drop,bad,Decrease Light Meter by 25,The hero reads a most unsettling passage.
+stack_of_books,Stack of Books,Any,Corridor,No item,16.7,nothing,neutral,,The volumes are desiccated and unremarkable.
+throbbing_cocoons_infestation,Throbbing Cocoons (Infestation),Any,Corridor,No item,100.0,ambush (fight),bad,"Gatekeeper and mixture of Manservants, Supplicants, or Sycophants",
+eldritch_altar,Eldritch Altar,Any,Curio Room,Holy Water,100.0,remove negative quirk,good,,The holy water purifies the altar!
+eldritch_altar,Eldritch Altar,Any,Curio Room,No item,40.0,stress,bad,+25,A terrifying presence is felt nearby!
+eldritch_altar,Eldritch Altar,Any,Curio Room,No item,10.0,remove negative quirk,good,,The hero is absolved of a sin.
+eldritch_altar,Eldritch Altar,Any,Curio Room,No item,50.0,nothing,neutral,,The altar's purpose is purely decorative.
+heirloom_chest_1,Heirloom Chest (1),Any,Treasure Room,Skeleton Key,100.0,heirloom,good,Heirloom x4,The key unlocks a hidden compartment!
+heirloom_chest_1,Heirloom Chest (1),Any,Treasure Room,Antivenom,100.0,heirloom,good,Heirloom x3,The antivenom neutralizes a poison trap in a hidden compartment!
+heirloom_chest_1,Heirloom Chest (1),Any,Treasure Room,No item,75.0,heirloom,good,Heirloom x2,The contents are yours!
+heirloom_chest_1,Heirloom Chest (1),Any,Treasure Room,No item,25.0,bleed,bad,,It's trapped!
+heirloom_chest_1,Heirloom Chest (1),Any,Treasure Room,No item,25.0,blight,bad,,It's trapped!
+heirloom_chest_2,Heirloom Chest (2),Any,Treasure Room,Skeleton Key,100.0,loot,good,Any loot x3,The key unlocks a hidden compartment!
+heirloom_chest_2,Heirloom Chest (2),Any,Treasure Room,Shovel,66.7,loot,good,Any loot x2,The contents are yours!
+heirloom_chest_2,Heirloom Chest (2),Any,Treasure Room,Shovel,33.3,nothing,neutral,,
+heirloom_chest_2,Heirloom Chest (2),Any,Treasure Room,No item,50.0,loot,good,Any loot x2,The contents are yours!
+heirloom_chest_2,Heirloom Chest (2),Any,Treasure Room,No item,25.0,bleed,bad,,It's trapped!
+heirloom_chest_2,Heirloom Chest (2),Any,Treasure Room,No item,25.0,blight,bad,,It's trapped!
+unlocked_strongbox,Unlocked Strongbox,Any,Treasure Room,No item,75.0,loot,good,Any Loot x2,The contents are yours!
+unlocked_strongbox,Unlocked Strongbox,Any,Treasure Room,No item,25.0,blight,bad,,It's trapped!
+ancient_artifact,Ancient Artifact,Any,Secret Room,Skeleton Key,100.0,loot,good,Collector Trinket or Puzzling Trapezohedron x3,The secret compartment contains great treasures!
+ancient_artifact,Ancient Artifact,Any,Secret Room,No item,100.0,loot,good,Gold/Gems x3,Someone left behind quite a stash.
 alchemy_table,Alchemy Table,Ruins,Corridor,Medicinal Herbs,100.0,loot,good,Gold/Gems x2,"The herbs disinfect the station, allowing for successful research."
 alchemy_table,Alchemy Table,Ruins,Corridor,Torch,100.0,torchlight,good,Increase Light Meter to 100,The torch oil helps create a powerful blazing mixture!
 alchemy_table,Alchemy Table,Ruins,Corridor,No item,50.0,blight,bad,,An accident occurs during the experiment.
