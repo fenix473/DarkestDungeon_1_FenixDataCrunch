@@ -1,0 +1,166 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Brigand Bloodletter
+| image = [[File:Brigand-bloodletter.gif|230px]]
+| turns = [[File:Turnticker.png|20px]] 
+| enemyclass = [[Enemy Type|Human]]
+| size = [[Size|Large]]
+| varA = Brigand<br />Bloodletter
+| varB = Outlaw<br />Bloodletter
+| varC = Infamous<br />Bloodletter
+| hpA = 35
+| hpB = 49
+| hpC = 68
+| dodge = 0
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 1
+| speedB = 2
+| speedC = 3
+| stun = 50
+| blight = 20
+| bleed = 20
+| debuff = 15
+| mov = 75
+}}
+
+</div>
+'''Brigand Bloodletter''' is a hulking, battle-scarred brute who typically shields his smaller allies. Armed with a vicious cat o' nine tails whip and a deadly flintlock pistol, he is ready to give his enemies deep and bloody scars to match his.
+
+__TOC__
+== Behaviour ==
+Brigand Bloodletter is always found accompanied by a Cutthroat and/or a Fusilier (or, on Champion in the [[Ruins]], a Hunter and/or Raider). While his primary role is to soak up melee damage for his allies and soften foes with widespread bleeding, his uncommon but devastating ''Point Blank Shot'' can inflict massive damage, even more so with a fearsome critical chance. Furthermore, should his Rain of Whips crit, your party will suffer a lot of stress on top of bleeding. Despite this, it's usually better to deal with the other, frailer bandits first, in order to limit incoming damage: focusing the Bloodletter will just give them time to get off more attacks. Pulling the Fusilier to the front is also very useful: it forces both the Fusilier and Cutthroat to use their weaker abilities to get back into position, reducing their damage potential and buying you time to cut them down. On top of that, attacks aimed at the two front positions such as the [[Crusader|Crusader's]] Zealous Accusation or the [[Leper|Leper's]] Hew can strike both the Bloodletter and the pulled unit, soon leaving a corpse that can continue to block the Bloodletter from using his ''Point Blank Shot''.
+
+While in Apprentice dungeons, the Point Blank Shot ability will not be used twice in a row. The ability is more likely to be used at the start of the battle (thrice more likely for Apprentice and Veteran dungeons, 5x more likely for Champion dungeons) than afterwards. 
+
+Due to his synergy with the [[Brigand Cutthroat|Brigand Cutthroat's]] bleed resistance debuff from ''Slice and Dice'', Brigand Bloodletter will be more prone to use his ''Rain of Whips'' if the former is still alive. The exact chances are, 2x, 3x, and 4x greater chance respectively for each difficulty compared to Point Blank Shot or Punishment.
+
+In Champion dungeons, Brigand Bloodletter will still have double the chance to use Rain of Whip instead of Punishment or Point Blank Shot even if there are no [[Brigand Cutthroat|Brigand Cutthroats]] left.
+
+===Abilities===
+<tabber>
+|-|Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Rain of Whips
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1+2+3+4
+|attack1acc=82.5
+|attack1crit=0
+|attack1damage=1
+|attack1effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 1<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack1self=
+|attack2name=Punishment
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=82.5
+|attack2crit=12
+|attack2damage=2-4
+|attack2effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack2self=
+|attack3name=Point Blank Shot
+|attack3type=Ranged
+|attack3req=1
+|attack3tar=1
+|attack3acc=82.5
+|attack3crit=16
+|attack3damage=4-11
+|attack3effect=[[File:Poptext_move.png|20px]] 100% [[Move|Knockback]] 1
+|attack3self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -2 SPD
+}}
+|-|Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Rain of Whips
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1+2+3+4
+|attack1acc=88.75
+|attack1crit=4
+|attack1damage=1-2
+|attack1effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 2<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack1self=
+|attack2name=Punishment
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=88.75
+|attack2crit=16
+|attack2damage=3-5
+|attack2effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 3<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack2self=
+|attack3name=Point Blank Shot
+|attack3type= Ranged
+|attack3req=1
+|attack3tar=1
+|attack3acc=92.5
+|attack3crit=22
+|attack3damage=5-14
+|attack3effect=[[File:Poptext_move.png|20px]] 120% [[Move|Knockback]] 1
+|attack3self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -2 SPD
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Rain of Whips
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1+2+3+4
+|attack1acc=102.5
+|attack1crit=7
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 3<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack1self=
+|attack2name=Punishment
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=102.5
+|attack2crit=19
+|attack2damage=4-7
+|attack2effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 4<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack2self=
+|attack3name=Point Blank Shot
+|attack3type=Ranged
+|attack3req=1
+|attack3tar=1
+|attack3acc=100
+|attack3crit=24
+|attack3damage=7-20
+|attack3effect=[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 1
+|attack3self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -2 SPD
+}}
+</tabber>
+
+==Strategy==
+You are likely to encounter Brigand Bloodletter with one [[Brigand Cutthroat]] in rank 3 and a [[Brigand Fusilier]] in rank 4. One of the better strategies is to pull [[Brigand Fusilier]] forward, because of the above-average move resist of Brigand Bloodletter, [[Brigand Fusilier]] will be pulled to rank 1 and push  [[Brigand Cutthroat]] back to rank 4. Neither enemy has abilities that pose great threat to the player's party in these positions. Doing so will create opportunities for dispatching Brigand Bloodletter and deny his usage of the Point Blank Shot ability. 
+
+Since Brigand Bloodletter is often more resilient than the other enemies, focusing on the rest of the enemies is also viable, assuming that his Point Blank Shot is of no concern to your hero in rank 1.
+
+== Related Enemies ==
+===All Areas===
+*[[Brigand Cutthroat]]
+*[[Brigand Fusilier]]
+*[[Brigand Raider]]
+*[[Brigand Hunter]]
+===Bosses===
+*[[Brigand Pounder]]
+*[[Brigand Matchman]]
+*[[Brigand Vvulf]]
+*[[Barrel O' Bombs]]
+
+==Gallery==
+<gallery>
+Brigand-bloodletter.gif|Brigand Bloodletter's combat animation
+Brigand Bloodletter.png|Brigand Bloodletter using Rain of Whips and Punishment.
+Bloodletter PBS.png|Brigand Bloodletter using Point Blank Shot.
+Bloodletter Defend.png|Brigand Bloodletter defending.
+Bloodletter Dead.png|Brigand Bloodletter's corpse.
+</gallery>
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category: Human]]

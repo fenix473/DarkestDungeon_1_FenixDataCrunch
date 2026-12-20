@@ -1,0 +1,418 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Houndmaster (disambiguation)}}
+{{HeroTabs}}
+<div class="floatright">
+{{CharacterInfobox
+| name = Houndmaster
+| image = [[File:Hound Master.png|300px]]
+| maxhp = 21
+| maxhpperrank = 4
+| dodge = 10
+| dodgeperrank = 5
+| protection = 0
+| speed = 5
+| speed2 = 5
+| speed3 = 6
+| speed4 = 6
+| speed5 = 7
+| accuracy = 0
+| criticalhit = 4
+| criticalhit2 = 5
+| criticalhit3 = 6
+| criticalhit4 = 7
+| criticalhit5 = 8
+| damage = 4-7
+| damage2 = 5-8
+| damage3 = 6-10
+| damage4 = 6-11
+| damage5 = 7-13
+| stun = 40
+| blight = 40
+| disease = 30
+| deathblow = 67
+| mov = 40
+| bleed = 40
+| debuff = 30
+| trap = 40
+| forward = 2
+| backward = 2
+| provisions = 2 [[Dog Treats]]
+|critbonus=+20% <span class="bleed">Bleed</span> Skill Chance}}
+</div>
+{{quote|A lawman and his faithful beast - a bond forged by battle and bloodshed.|[[The Ancestor]]}}
+
+The '''Houndmaster''' is one of the playable [[Heroes]] in ''[[Darkest Dungeon]]''. Extremely well-rounded and flexible, he can hit any rank from almost any rank, has strong {{Mark|-}} synergies, can {{Guard|-}} allies, DODGE tank, {{stun|-}} enemies, heal party [[stress]], heal his own health, and prevent [[Night-Time Ambush]]. And with overall decent stats (including very high {{Trap|-}} disarm chance), there are very few things the Houndmaster ''can't'' do. Provided that he is equipped with the right trinkets and skills, the Houndmaster can have great synergy with almost any party composition.
+
+__TOC__
+
+==Combat Skills==
+{{quote|A tough and uncommonly compassionate ex-lawman, the Houndmaster and his faithful Wolfhound work in tandem to bring down their enemies and protect the innocent. Together they stalk the back ranks, bursting forth in a flurry of harrying bleeds, gnashing teeth, and stunning blows. Should the tide of battle turn, the pair can support an ailing party by protecting the weak, and rallying the stressed. |[[Guild]]}}
+
+Note: New Houndmasters will always come with the Hound's Rush skill.
+
+(All buffs and debuffs last for 3 rounds unless otherwise specified.) 
+{{Heroability
+| name=Hound's Rush
+| image=Hounds_rush.png
+| heal=
+| range=ranged
+| rank=234
+| target=1234
+| value=+0%
+| accuracy=85
+| crit=5%
+| effect=<span class="bleed">Bleed</span> (100% base)<br>1 pts/rd for 3 rds<br>+15% DMG vs Beast<br>+60% DMG vs <span class="mark">Marked</span>
+| self=
+| valuelv2=+0%
+| accuracylv2=90
+| critlv2=6%
+| effectlv2=<span class="bleed">Bleed</span> (110% base)<br>1 pts/rd for 3 rds<br>+20% DMG vs Beast<br>+70% DMG vs <span class="mark">Marked</span>
+| selflv2=
+| valuelv3=+0%
+| accuracylv3=95
+| critlv3=7%
+| effectlv3=<span class="bleed">Bleed</span> (120% base)<br>1 pts/rd for 3 rds<br>+25% DMG vs Beast<br>+80% DMG vs <span class="mark">Marked</span>
+| selflv3=
+| valuelv4=+0%
+| accuracylv4=100
+| critlv4=8%
+| effectlv4=<span class="bleed">Bleed</span> (130% base)<br>2 pts/rd for 3 rds<br>+30% DMG vs Beast<br>+90% DMG vs <span class="mark">Marked</span>
+| selflv4=
+| valuelv5=+0%
+| accuracylv5=105
+| critlv5=9%
+| effectlv5=<span class="bleed">Bleed</span> (140% base)<br>2 pts/rd for 3 rds<br>+35% DMG vs Beast<br>+100% DMG vs <span class="mark">Marked</span>
+| selflv5=
+|sound1=[[File:Char al hnd hounds rush.wav]]
+|sound2=[[File:Char al hnd hounds rush miss.wav]]
+}}
+{{Heroability
+|name=Hound's Harry
+|image=Hounds_harry.png
+|heal=
+|range=ranged
+|rank=1234
+|target=1+2+3+4
+|value=-75%
+|accuracy=85
+|crit=-5%
+|effect=<span class="bleed">Bleed</span> (110% base)<br>1 pts/rd for 3 rds
+|self=
+|valuelv2=-75%
+|accuracylv2=90
+|critlv2=-4%
+|effectlv2=<span class="bleed">Bleed</span> (120% base)<br>1 pts/rd for 3 rds
+|selflv2=
+|valuelv3=-75%
+|accuracylv3=95
+|critlv3=-3%
+|effectlv3=<span class="bleed">Bleed</span> (130% base)<br>2 pts/rd for 3 rds
+|selflv3=
+|valuelv4=-75%
+|accuracylv4=100
+|critlv4=-2%
+|effectlv4=<span class="bleed">Bleed</span> (140% base)<br>2 pts/rd for 3 rds
+|selflv4=
+|valuelv5=-75%
+|accuracylv5=105
+|critlv5=-1%
+|effectlv5=<span class="bleed">Bleed</span> (150% base)<br>3 pts/rd for 3 rds
+|selflv5=
+|sound1=[[File:Char al hnd hounds harry.wav]]
+|sound2=[[File:Char al hnd hounds harry miss.wav]]
+}}
+{{Heroability
+|name=Target Whistle
+|image=Whistle.png
+|heal=
+|range=ranged
+|rank=1234
+|target=1234
+|value=-100%
+|accuracy=100
+|crit=
+|effect=<span class="mark">Mark</span> Target (3 rds)<br>-20% PROT (130% base, 4 rds)
+|self=
+|valuelv2=-100%
+|accuracylv2=105
+|critlv2=
+|effectlv2=<span class="mark">Mark</span> Target (3 rds)<br>-22% PROT (140% base, 4 rds)
+|selflv2=
+|valuelv3=-100%
+|accuracylv3=110
+|critlv3=
+|effectlv3=<span class="mark">Mark</span> Target (3 rds)<br>-25% PROT (150% base, 4 rds)
+|selflv3=
+|valuelv4=-100%
+|accuracylv4=115
+|critlv4=
+|effectlv4=<span class="mark">Mark</span> Target (3 rds)<br>-27% PROT (160% base, 4 rds)
+|selflv4=
+|valuelv5=-100%
+|accuracylv5=120
+|critlv5=
+|effectlv5=<span class="mark">Mark</span> Target (3 rds)<br>-30% PROT (170% base, 4 rds)
+|selflv5=
+|sound1=[[File:Char al hnd whistle.wav]]
+|sound2=[[File:Char al hnd whistle miss.wav]]
+}}
+{{Heroability
+|name=Cry Havoc
+|image=Howl.png
+|heal=buff
+|range=
+|rank=34
+|target=1+2+3+4
+|value=
+|accuracy=
+|crit=
+|effect='''Stress''' -2 (66% base)
+|self=
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2='''Stress''' -3 (68% base)
+|selflv2=
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3='''Stress''' -4 (70% base)
+|selflv3=
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4='''Stress''' -5 (72% base)
+|selflv4=
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5='''Stress''' -6 (74% base)
+|selflv5=
+|sound1=[[File:Char al hnd howl.wav]]
+}}
+{{Heroability
+|name=Guard Dog
+|image=Guard_dog.png
+|heal=buff
+|range=
+|rank=1234
+|target=1234
+|value=
+|accuracy=
+|crit=
+|effect=<span class="guard">Guard</span> Ally (2 rds)
+|self=+10 DODGE (3 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=<span class="guard">Guard</span> Ally (2 rds)
+|selflv2=+12 DODGE (3 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=<span class="guard">Guard</span> Ally (2 rds)
+|selflv3=+14 DODGE (3 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=<span class="guard">Guard</span> Ally (2 rds)
+|selflv4=+17 DODGE (3 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=<span class="guard">Guard</span> Ally (2 rds)
+|selflv5=+20 DODGE (3 rds)
+|sound1=[[File:Char al hnd guard dog.wav]]
+}}
+{{Heroability
+|name=Lick Wounds
+|image=Lick_wounds.png
+|heal=yes
+|range=
+|rank=234
+|target=self
+|value=4
+|accuracy=
+|crit=
+|effect=
+|self=
+|valuelv2=5
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=
+|valuelv3=6
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=
+|valuelv4=7
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=
+|valuelv5=8
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=
+|sound1=[[File:Char al hnd lick wounds.wav]]
+}}
+{{Heroability
+|name=Blackjack
+|image=Blackjack.png
+|heal=
+|range=melee
+|rank=12
+|target=123
+|value=-65%
+|accuracy=95
+|crit=5%
+|effect=<span class="stun">Stun</span> (110% base)
+|self=
+|valuelv2=-65%
+|accuracylv2=100
+|critlv2=6%
+|effectlv2=<span class="stun">Stun</span> (120% base)
+|selflv2=
+|valuelv3=-65%
+|accuracylv3=105
+|critlv3=7%
+|effectlv3=<span class="stun">Stun</span> (130% base)
+|selflv3=
+|valuelv4=-65%
+|accuracylv4=110
+|critlv4=8%
+|effectlv4=<span class="stun">Stun</span> (140% base)
+|selflv4=
+|valuelv5=-65%
+|accuracylv5=115
+|critlv5=9%
+|effectlv5=<span class="stun">Stun</span> (150% base)
+|selflv5=
+|sound1=[[File:Char al hnd blackjack.wav]]
+|sound2=[[File:Char al hnd blackjack miss.wav]]
+}}
+
+==Camping Skills==
+{{quote|A clever lawman knows the value of preparedness and information. To this end, the Houndmaster can send his Wolfhound to scout ahead, or put him on watch to ensure a good night's rest. If spirits are low, the dog's affectionate companionship can soften the heart, and ease the mind.|[[Survivalist]]}}
+
+{{CampSkills
+| name1 =Hound's Watch
+| image1 =Camp_skill_hounds_watch.png
+| timecost1 =4
+| target1 =Self
+| description1 =-20% Chance Party <span class="surprise">Surprised</span> (4 Battles)<br>+20% Chance Monsters <span class="surprise">Surprised</span> (4 Battles)<br>Prevents nighttime ambush
+| name2 =Therapy Dog
+| image2 =Camp_skill_therapy_dog.png
+| timecost2 =3
+| target2 =All Companions
+| description2 =-10 '''Stress'''<br> -10% '''Stress''' (4 Battles)
+| name3 =Man's Best Friend
+| image3 =Camp_skill_pet_the_hound.png
+| timecost3 =2
+| target3 =Self
+| description3 =-20 '''Stress'''
+| name4 =Release the Hound
+| image4 =Camp_skill_release_the_hound.png
+| timecost4 =4
+| target4 =Self
+| description4 =+30% <span class="scouting">Scouting</span> Chance (4 Battles)
+| info = The Houndmaster focuses on using his hound to keep the party safe and set their minds at ease. His hound can also scout ahead or keep watch [[Night-Time Ambush|during the night]].
+| barkE =Keep your minds clear and watch each other's back.  We're partners, after all."''<br>''"Give her a pet - always brightens the spirit."''<br>''"We are the hunters, and the law is on our side.
+| barkW =The hound's tongue will clean your wounds."''<br>''"Have a nip of this, always worked for me if some lout cut me on patrol."''<br>''"Standard constabulatory<!--typo is in the game files--> issue for that sort of ailment.
+| barkP =The hound has the trail. We are certain to succeed."''<br>''"Every brigand, every miscreant is terrified of those who serve law and order."''<br>''"We work together, stay focused.  We'll get out of this mess.
+| bark1 =I must rest now, girl. Your nose must guard us tonight.
+| bark2 =An affectionate nuzzle should put your hearts right.
+| bark3 =Whatever tomorrow brings, six legs are better than two!
+| bark4 =Off with you, girl! See what miscreants await us ahead!
+|sound1=[[File:Camp skill hound watch.wav]]
+|sound2=[[File:Camp skill hound therapy.wav]]
+|sound3=[[File:Camp skill hound pet.wav]]
+|sound4=[[File:Camp skill hound release.wav]]
+}}
+
+== Equipment ==
+{{quote|Still clad in his worn Gendarme's uniform, the Houndmaster's focus is on evasion over mitigation. His cudgel is an effective stunning tool, but it is the Hound who delivers the pair's most crippling blows, especially when he's been fed an invigorating snack!|[[Blacksmith]]}}
+{{EquipmentInfoBox
+| weapon = Cudgel & Collar
+| imagelv1w =[[File:Eqp_weapon_0hm.png]]
+| imagelv2w =[[File:Eqp_weapon_1hm.png]]
+| imagelv3w =[[File:Eqp_weapon_2hm.png]]
+| imagel4vw =[[File:Eqp_weapon_3hm.png]]
+| imagelv5w =[[File:Eqp_weapon_4hm.png]]
+| namelv1w =Crude Cudgel, Frayed Collar
+| namelv2w =Sturdy Cudgel, Rope Collar
+| namelv3w =Fine Cudgel, Leather Collar
+| namelv4w =Studded Cudgel & Collar
+| namelv5w ='''''Lawbringer'''''
+| DMG1 =4-7
+| DMG2 =5-8
+| DMG3 =6-10
+| DMG4 =6-11
+| DMG5 =7-13
+| CRT1 =4.0%
+| CRT2 =5.0%
+| CRT3 =6.0%
+| CRT4 =7.0%
+| CRT5 =8.0%
+| SPD1 =5
+| SPD2 =5
+| SPD3 =6
+| SPD4 =6
+| SPD5 =7
+| armor =Leather Vest
+| imagelv1a =[[File:Eqp_armour_0hm.png]]
+| imagelv2a =[[File:Eqp_armour_1hm.png]]
+| imagelv3a =[[File:Eqp_armour_2hm.png]]
+| imagelv4a =[[File:Eqp_armour_3hm.png]]
+| imagelv5a =[[File:Eqp_armour_4hm.png]]
+| namelv1a =Ragged Leather Vest
+| namelv2a =Stitched Leather Vest
+| namelv3a =Resilient Leather Vest
+| namelv4a =Splinted Leather Vest
+| namelv5a ='''''Gendarme's Pride'''''
+| DODGE1 =10
+| DODGE2 =15
+| DODGE3 =20
+| DODGE4 =25
+| DODGE5 =30
+| HP1 =21
+| HP2 =25
+| HP3 =29
+| HP4 =33
+| HP5 =37
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Houndmaster has seven; 2 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, his common trinkets are whistles, his uncommon trinket is a weight for his club and his high level trinkets are dog collars. The Color of Madness DLC adds another whistle, though one covered in crystal, while The Crimson Court DLC adds incriminating evidence and his old badge from when he was a lawman. 
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Houndmaster}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Houndmaster}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Houndmaster}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Training Ring}}
+}}
+
+==Trivia==
+* The Houndmaster was released in the ''Corpse and Hound'' update on [[15 July 2015 patch|July 15th, 2015]].
+* The Battered Lawman's Badge and Evidence of Corruption trinkets reference the Houndmaster's lore comic which depicts other lawmen killing a missing woman that the Houndmaster was searching for.
+** This is further evidenced with the quote that is attached to the trinkets.
+* The current predetermined name for the Houndmaster is Willam, and his hound is named Fergus.
+* The Dog Treats are a reference to the Scooby Snacks from Scooby Doo.
+** This is further reinforced by the previous predetermined name for the Houndmaster, Shag and Scoob.
+* The meaning of ''Gendarme'' in the Houndmaster's last armor upgrade, ''Gendarme's Pride'' is a [https://en.wikipedia.org/wiki/Gendarmerie French word] referring to "a soldier who is employed on police duties." This makes sense as the Houndmaster was previously a lawman and it may also hint that he is French in origin.
+* In the Houndmaster's artwork, he is shown with a bloodhound, but in the game, he has an Irish Wolfhound.
+* One of the lines uttered upon turning Irrational references Laika, the female dog that was loaded on the Sputnik 2 satellite, becoming the first animal to be put on an orbiting space vessel.
+* The skill ''Cry Havoc'' was named after Mark Anthony's line: "... Cry 'Havoc!', and let slip the dogs of war..." in Act 3, Scene 1, line 273 of [[wikipedia:William%20Shakespeare|William Shakespeare]]'s ''[[wikipedia:Julius%20Caesar%20(play)|Julius Caesar]].'' 
+* The "I am the Law!" bark when the Houndmaster becomes courageous is a direct quote from Judge Dredd. 
+* The Hopeless dialogue line "Ah! The old familiar sting" is likely a reference to the song "Hurt" by Nine Inch Nails.
+*There is a small inconsistency of the dog's gender. The blacksmith says "''when he's been fed an invigorating snack"'' implying the dog is male. However, many barks from the Houndmaster himself refer to the dog as "girl", "princess" and other related terms, implying that it is actually female. However in English a masculine neutral is common, such as saying "you guys" to a group of males and females. So, the Blacksmith not knowing the dog's gender would refer to it as such while the owner would appropriately call them female. 
+
+{{HeroesNav}}

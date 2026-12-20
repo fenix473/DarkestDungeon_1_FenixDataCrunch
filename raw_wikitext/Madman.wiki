@@ -1,0 +1,131 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Madman
+| image = [[File:Madman.png|150px]]
+| enemyclass = [[Enemy Type|Human]]
+| size = 1
+| turns = {{turn}}
+| varA = Madman
+| varB = Frothing<br/>Madman
+| varC = Raving<br/>Madman
+| hpA = 14
+| hpB = 20
+| hpC = 27
+| dodge = 20
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 9
+| speedB = 10
+| speedC = 11
+| stun = 10
+| blight = 10
+| bleed = 10
+| debuff = 15
+| mov = 10
+}}
+</div>
+The '''Madman''' is a [[Enemy_Type#Human|Human]] type enemy found in all regions except the [[Courtyard]]{{excl|dlc=cc|size=small}}. A deranged lunatic driven to drag any poor adventurer who crosses his path to insanity with his great and terrible revelations, the Madman poses very little danger in terms of direct damage. However, his ''Doomsay'' ability can hit the entire party for serious [[stress]] damage (especially at low [[Light_Meter|light]]), and ''Accusation'' can also apply a [[debuff]] which increases a hero's incoming stress damage until the next time you [[camp]], as well as a potent [[Horror]] to accompany it. It's best to eliminate him as soon as possible, before he can drive your whole party insane.
+
+__TOC__
+==Behavior==
+Madmen have two skills: ''Doomsay'', a party stress attack, and ''Accusation'', a Horror attack with a debuff for +Stress that lasts '''until camp'''. Both moves have an equal chance. They have no significant targeting bias, except that ''Accusation'' is more likely (2x/3x/4x) to target whatever hero has the highest stress.
+
+== Strategy ==
+The Madman should be a very high-priority target, as his stress, though not at the same level as the [[Cultist Acolyte]], is still for the entire party, and ''Accusation'''s debuff can be terrible in the wrong situation. Debuffs which reduce the Madman's high [[Dodge|DODGE]] stat can come in handy. As with many other opponents, [[Stun|stunning]] him can buy you some extra time to finish him off, especially because his resistances are very low.
+
+Accusation's debuff may not seem that dangerous on its own, but it lasts until the next time you [[camp]], and can be stacked for a devastating vulnerability to stress. This means that the next enemy capable of inflicting heavy stress damage (such as the [[Cultist Acolyte]]) will hit that much harder. However, it can be easily cleansed with [[Medicinal Herbs]].
+
+== Loot ==
+The Madman has a 1/6 chance to drop a trinket instead of a regular provision item. The trinket has a 1/4 chance each to be a very common trinket, common trinket, uncommon trinket, or one of the '''Music Boxes''' below. That is, there is a 1/24, or about '''4.17% chance''' for a Madman to drop a music box. Music boxes are unique, and only one of each music box can be in the inventory at once.
+{{TrinketsTable|
+{{Trinkets/Unique/Madman}}
+}}
+
+==Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Doomsay
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=102.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect={{EnemyEffect|stress|p=80|val=7}}
+|attack1self=
+|attack2name=Accusation
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=102.5
+|attack2crit=0
+|attack2damage=1
+|attack2effect={{EnemyEffect|horror|val=3|dur=4}}<br/>{{EnemyEffect|debuff|p=100|val=+15% <b>Stress</b>|dur=c}}
+|attack2self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Doomsay
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=108.75
+|attack1crit=0
+|attack1damage=0
+|attack1effect={{EnemyEffect|stress|p=80|val=9}}
+|attack1self=
+|attack2name=Accusation
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=108.75
+|attack2crit=0
+|attack2damage=1-2
+|attack2effect={{EnemyEffect|horror|val=4|dur=4}}<br/>{{EnemyEffect|debuff|p=120|val=+15% <b>Stress</b>|dur=c}}
+|attack2self=
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Doomsay
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=122.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect={{EnemyEffect|stress|p=80|val=9}}
+|attack1self=
+|attack2name=Accusation
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=122.5
+|attack2crit=0
+|attack2damage=1-3
+|attack2effect={{EnemyEffect|horror|val=4|dur=4}}<br/>{{EnemyEffect|debuff|p=140|val=+15% <b>Stress</b>|dur=c}}
+|attack2self=
+}}
+</tabber>
+
+==Gallery==
+<gallery>
+Madman.gif|Madman's combat animation
+Madman Shout.png|Madman using Doomsay
+Madman Point.png|Madman using Accusation
+Madman Defend.png|Madman defending
+Madman Dead.png|Madman's corpse.
+</gallery>
+
+== Trivia ==
+* The Madman was added in the [[30 November 2015 patch|''Inhuman Bondage'']] update, along with [[The Collector]] and [[Abomination]].
+* The music boxes the Madman drops are named after different keywords in music. An [[Wikipedia:Aria|Aria]] is a long song that usually, but not always, accompanies a solo singer, though was originally any expressive melody. A [[Wikipedia:Dynamics_(music)#Changes|Crescendo]] is a passage of music during which the volume gradually increases and in Italian literally translates to "increasing." And an [[Wikipedia:Overture|Overture]] is an orchestral score used at the beginning of an opera.
+
+{{EnemyNav}}
+[[Category:Human]]

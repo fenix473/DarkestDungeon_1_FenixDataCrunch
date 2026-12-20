@@ -1,0 +1,121 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Sea Maggot
+| image = [[File:Sea-maggot.gif|150px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Sea<br/>Maggot
+| varB = Plated<br/>Maggot
+| varC = Armored<br/>Maggot
+| hpA = 5
+| hpB = 7
+| hpC = 10
+| hpD = 6
+| hpE = 9
+| hpF = 12
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 75%
+| protectionB = 75%
+| protectionC = 75%
+| speedA = −5
+| speedB = −4
+| speedC = −3
+| stunA = 50%
+| stunB = 70%
+| stunC = 95%
+| blightA = 20%
+| blightB = 40%
+| blightC = 65%
+| bleedA = 40%
+| bleedB = 60%
+| bleedC = 85%
+| debuffA = 10%
+| debuffB = 30%
+| debuffC = 55%
+| movA = 10%
+| movB = 30%
+| movC = 55% 
+}}
+</div>
+
+The Sea Maggot is an [[Enemy_Type|Eldritch]] type enemy that appears in the [[Cove]]. It is an incredibly slow enemy with pitiful amount of hit points. However, it makes up for this with a massive [[Protection Points|PROT]] bonus and the ability to inflict [[Disease|diseases]] on [[Heroes (Darkest Dungeon)|heroes]]. 
+__TOC__
+==Strategy==
+[[Stun|Stuns]] and [[Blight|blight]] can be used to bypass their armor. Alternatively, [[Grave Robber|Grave Robber's]] or [[Shieldbreaker|Shieldbreaker's]] armor-piercing attacks can reliably end a Sea Maggot. 
+{{clear}}
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Brine
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=62.5
+|attack1crit=2
+|attack1damage=2-4
+|attack1effect=[[File:Poptext_disease.png|20px]] 8% [[Disease]] (any)<br/>[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -20 DODGE, -3 SPD
+|attack1self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Brine
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=68.75
+|attack1crit=6
+|attack1damage=3-5
+|attack1effect=[[File:Poptext_disease.png|20px]] 8% Disease (any)<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -20 DODGE, -3 SPD
+|attack1self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Brine
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=82.5
+|attack1crit=7
+|attack1damage=4-8
+|attack1effect=[[File:Poptext_disease.png|20px]] 8% Disease (any)<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -20 DODGE, -3 SPD
+|attack1self=No Effect
+}}
+</tabber>
+==Related Enemies==
+
+'''Cove: The Pelagics'''
+*[[Pelagic Grouper]]
+*[[Pelagic Shaman]]
+*[[Pelagic Guardian]]
+*[[Deep Stinger]]
+*[[Uca Major]]
+
+'''Bosses'''
+*[[Siren]]
+
+'''Cove: The Drowned'''
+*[[Drowned Thrall]]
+*[[Squiffy Ghast]]
+
+'''Bosses'''
+*[[Drowned Crew]]
+*[[Drowned Anchorman]]
+
+==Gallery==
+<gallery>
+Sea-maggot.gif|Sea Magoot's combat animation
+Sea_Maggot.png|Using Brine
+Snail_defend.png|Defending
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Eldritch]]

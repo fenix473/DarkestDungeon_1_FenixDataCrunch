@@ -1,0 +1,323 @@
+<div id="infobox" style="float:right; padding: 10px; max-width:450px">
+<tabber>
+Brigand Pounder=
+{{EnemyInfobox
+| name = Brigand Pounder
+| image = [[File:Brigand_Pounder_SP.png|300px]]
+| enemyclass = [[Enemy Types|Ironwork]]
+| size = [[Size|Average]] (1)
+| turns = None [[File:Ability_move.png|20px|Uses "Reinforcements!" at the start of every round unless enemy party is full.]][[File:Ability_move.png|20px|At the end of the round, he forces the Brigand Matchman to use "Light Fuse" if he hasn't been killed that round.]]
+| varA = Brigand &#8199;8<br/>Pounder
+| varB = Brigand &#8199;12<br/>Pounder
+| varC = Brigand &#8199;16<br/>Pounder
+| hpA = 76
+| hpB = 114
+| hpC = 156
+| hpD = 92
+| hpE = 137
+| hpF = 188
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 20%
+| protectionB = 20%
+| protectionC = 25%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 200%
+| stunB = 220%
+| stunC = 245%
+| blightA = 200%
+| blightB = 220%
+| blightC = 245%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 200%
+| debuffB = 220%
+| debuffC = 245%
+| movA = 100%
+| movB = 120%
+| movC = 145% 
+}}
+|-|
+Brigand Matchman=
+{{EnemyInfobox
+| name = Brigand Matchman
+| image = [[File:Brigand_Fuseman.png|150px]]
+| enemyclass = [[Enemy_Type|Human]]
+| size = [[Size|Small]] (1)
+| turns = [[File:Turnticker.png|20px]]
+| varA = Brigand<br/>Matchman
+| varB = Brigand<br/>Fuseman
+| varC = Brigand<br/>Pyro
+| hpA = 8
+| hpB = 12
+| hpC = 16
+| hpD = 10
+| hpE = 15
+| hpF = 20
+| dodgeA = 12.5%
+| dodgeB = 21.25%
+| dodgeC = 35%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = −20
+| speedB = −19
+| speedC = −18
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 10%
+| bleedB = 30%
+| bleedC = 55%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}</tabber>
+</div>
+
+The '''Brigand 8-/12-/16-Pounder''' is a [[Boss]] which appears in the [[Weald]].
+
+__TOC__
+{{clear}}
+==Ancestor's Memoirs: The Brigand Pounder==
+
+{{quote|
+''Simple folk are by their nature loquacious, and the denizens of the hamlet were no exception. It was not long before rumors of my morbid genius and secretive excavations began to fill local legend. In the face of my increasingly egregious flaunting of public taboos, awe turned to ire, and demonstrations were held in the town square.''
+
+''The wild whispers of heresy roused the rabble to violent action. Such was the general air of rebellion that even my generous offer of gold to the local constabulary was rebuffed. To reassert my rule, I sought out unscrupulous men skilled in the application of force. Tight-lipped and terrifying, these mercenaries brought with them a war machine of terrible implication.''
+
+''Eager to end the tiresome domestic distraction, I instructed my newly formed militia of hardened bandits, brigands, and killers to go forth and do their work. Compliance and order were restored, and the noisome population of the Hamlet was culled to more manageable numbers.''
+
+[[File:Narration_load_weald_04.wav|60px]][[File:Narration_load_weald_05.wav|60px]][[File:Narration_load_weald_06.wav|60px]]|[[The Ancestor]]}}
+
+==Behaviour==
+The Brigand Pounder spawns on the second rank with an assortment of Brigands to support it in the other three ranks. The most important of these support units is a special Brigand called the [[Brigand Matchman|Matchman]].
+
+By itself, the Pounder has no turns. Instead it has a single Auto-Action, "Reinforcements!", which summons Brigand units at the beginning of each round."Reinforcements!" will always summon a Matchman if one is not already present, as well as a Brigand unit (Bloodletter, Cutthroat, or Fusilier) if there is enough space. On higher difficulties, the Brigand Fusiliers summoned by the Pounder have {{Stealth|-}} for 2 rounds.
+
+The Matchman has a single attack, "Fire in the Hole!", which gives the Pounder an extra turn, causing it to use one of two attacks:
+* The first, "BOOOOOOOM!", is a ranged attack that hits the entire party for ''very'' high damage and inflicts heavy stress.
+* The second, "MISFIRE!", does no damage and heals the party's stress.
+
+The likelihood of the Pounder using "BOOOOOOOM!" increases on veteran and champion difficulty.
+
+==Strategy==
+The biggest threat in this fight is the Pounder itself. "BOOOOOOOM!" deals massive damage to the entire party, enough to bring squishier heroes from full health to Death's Door by itself. Thus the highest priority in the fight is to prevent the Matchman from acting, by killing or stunning him. Since the Pounder will re-summon the Matchman every time he is killed, parties must be able to consistently hit the bank ranks in order to prevent the cannon from firing. It is also highly advised to bring heroes that can stun the back ranks, as stunning the Matchman buys the team an entire extra turn to deal with him.
+
+The Matchman has very high DODGE, meaning that heroes will require bonus ACC to consistently hit him—because of the cannon's extreme damage, missing the Matchman even once can cause a team wipe. Conversely, the Matchman's extremely low SPD means that he will almost always act after all heroes.
+
+Another crucial consideration when dealing with the Matchman is ''action efficiency''. The whole battle is a slog, and spending too many actions on the Matchman can cause the team kill the cannon too slowly, which in turn can lead to them dying from attrition from the other Bandits.
+* It is fairly easy to kill the Matchman with two actions per round. However, this means that the party will only have half their actions per round to do everything else: deal with the other bandits, recover, and attack the cannon itself.
+* Stuns are highly efficient in this respect: a party that normally needs two turns to kill the Matchman can simply stun the Matchman every other round. Now it only takes three actions every two rounds to deal with the Matchman, and the remaining five actions can be used to make progress on the boss fight. Stuns also have an additional benefit of making damage-over-time abilities much more effective.
+* Ideally a single hero can kill the Matchman every turn, so only 1/4th of the party's actions are spent on the Matchman. However, this requires a huge investment in ACC and DMG, and so in practice it is difficult to guarantee a kill. That said, having a hero who can one-shot the Matchman ''most'' of the time can be very helpful, as long as there are other heroes who can follow up and kill or stun him if he manages to survive.
+
+When taking care of the Brigands, try and kill the Cutthroats first, since Slice and Dice and Shank are both very damaging moves. After those, take care of Fusiliers and at last, Bloodletter, though you could let these live, that way the Pounder won't be able to bring out other scarier Brigands.
+
+There are two unconventional approaches to killing the Pounder that ignore the Matchman completely:
+* A DODGE build. "BOOOOOOOM!" has average accuracy, and it is fairly easy to boost the party's DODGE to the point where the cannon will only hit them 5% of the time. This is still somewhat risky, however, and a fast healer is required to mitigate risk in the cases when "BOOOOOOOM!" hits.
+* A PROT build:
+** A Solo/Duo Leper party can easily stack PROT to the maximum of 80%, greatly reducing the Pounder's damage.<ref>https://www.youtube.com/watch?v=ZzE7K8I5Yho</ref>.
+** A Quad Vestal party can stack PROT using her camping skill, ''Pray'', and give everyone in the party 45% PROT. Then the Vestal's innate healing ability, combined with other bonuses to PROT and healing, can allow the party to simply out-heal the cannon's damage.
+
+==Team Selection==
+All heroes are good for this Boss. It really depends on your party how good the heroes will perform.
+
+*[[Abomination]] - Can't hit Rank 4 and Transform is very risky since the fight is so long. Though, Rake can put damage pressure on the frontmost brigand and the Cannon at the same time, Rage can be used to deal a final push of damage to the cannon and his human form provides good control against the spawned brigands. 
+*[[Antiquarian]] - Flashpowder can de-stealth Gunners and lower their ACC, taking them out of the fight for potentially multiple turns. Festering Vapors can hit any rank for decent damage, allowing her to deal finishing blows to the Matchman. Plus, if you were to run a dodge team, she would provide immense help.
+*[[Arbalest]]/[[Musketeer]]{{MK-DLC}} - Can hit all 3 back ranks for good damage. Similar to Flashpowder, Suppressing Fire can lower the offense of brigands immensely. If a Mark is on the Cannon, she can deal a lot of damage to it. 
+*[[Bounty Hunter]] - Flashbang is one of the only two stuns that will be able to Stun the Matchman in Rank 4. Furthermore, he provides good control against the brigands, solid damage and reach with Finish Him and a Mark to allow others to deal more damage against Cannon.
+*[[Crusader]] - Can kill the Matchman very consistently with Holy Lance, while Zealous Accusation works as a frontline AOE for cumulative chip damage. Provides good recovery and damage against the Cannon as well. 
+*[[Duelist (Darkest Dungeon)|Duelist]]{{FE-DLC}} - With near-constant Riposte, she can help keep the brigands under control. With Blade Oil, landing finishing blows on the brigands maintains the guaranteed crits on her next Riposte, and she can chain Riposte crits on the attackers. However, she struggles with handling the Matchman as she usually needs two turns before her strongest attacks can hit the very back. Once enough brigands are cleared out such that the Matchman is on position 3 or 2, she can eliminate him more reliably.
+*[[Flagellant]]{{CC-DLC}} - Can always hit the Matchman with either Punish or Rain of Sorrows, but he struggles to deal damage directly to the Cannon. If the Cannon does manage to shoot, his Heal upon entering Deaths Door will automatically get the rest of the party off of deaths door, serving as a nice safety net. 
+*[[Grave Robber]] - Can deal damage to any Rank with either Poison Darts or Thrown Dagger. Pick to the Face is a decent option to deal damage to the Cannon, as it pierces PROT, however Lunge will still deal more damage. 
+*[[Hellion]] - Good damage to positions 1, 2, or 4. Can either snipe the Matchman with Iron Swan, or directly attack the Cannon with Wicked Hack.
+*[[Highwayman]] - Can hit any Rank and has Riposte to help clean up Brigands. His Riposte has a very high chance to trigger, since most of the Brigands have cleave attacks, though you have to plan around him moving forward and potentially not being able to hit the Matchman if he's stuck in Rank 1.
+*[[Houndmaster]] - Can hit any Rank with Hounds Rush and set up Mark. He also has a Stress heal or Stun for the long fight to either recover or control Brigands, as well as guard to protect allies from a Bloodletter's Point Blank Shot.
+*[[Jester]] - Battle Ballad goes a long way towards making heroes hit the Matchman consistently. Slice Off can still be used to deal damage and help kill Brigands, deal damage to the Cannon or kill the Matchman if he's in rank 2/3.
+*[[Leper]] - Deals immense damage to whatever sits in Rank 1/2. He can either kill whatever brigand sits in the front or use Intimidate to lower the offense of brigands by a lot. He might not be able to kill the Matchman by himself, but he can still help with Intimidate. Having a Revenge boosted Leper hit the Cannon every turn will make the fight go by very quickly. 
+*[[Man-at-Arms]] - Bolster gets a lot of value for this very long fight. Crush has decent damage into Rank 3, Rampart and Bellow can be used to control Brigands, his Riposte can help against the AoE effects of Brigands and Command can boost the parties offensive power. 
+*[[Occultist]] - Can take out a Brigand or the Matchman out of the fight with stuns for multiple turns, and sometimes pull the Matchman into range of your close-range fighters. Can Mark the Cannon for other heroes to hit it and deal decent damage with Sacrificial Stab. Although his Heal is unreliable, the fight is so slow that him having to heal multiple turns in a row isn't usually a problem. 
+*[[Plague Doctor]] - Has the second stun that can be used to stun Rank 4 in Disorienting Blast. Blinding Gas only has 3 Uses, making it prone to run out in this fight. She can Blight Brigands or the stunned Matchman to kill them over multiple Turns and remove the Brigands DoT's with Battlefield Medicine. She doesn't deal great damage against the Cannon without Incision though.
+*[[Runaway (Darkest Dungeon)|Runaway]]{{FE-DLC}} - The Pounder is not immune to Burn, so this becomes the one viable DoT effect for the fight. Burn inflicts its damage after the affected combatant acts; as the Pounder does not take a normal action, the Burn damage happens at the end of turn. Burn is less effective than Bleed or Blight at eliminating the Matchman since he has a chance to fire the Cannon before the flames get him.
+*[[Shieldbreaker]]{{SB-DLC}} - Can hit any Rank with either Pierce or Puncture. Pierce can also bypass the 25% PROT on the Cannon. Still lowered damage, but essentially a +damage on Pierce. Her Snake Eyes Camp Buff also lets the rest of your party punch through some of the Cannon's PROT.
+*[[Vestal]] - Judgement can hit any Rank and her Stun might be able to catch the Matchman in rank 3. She is one of the two chars that can get the entire party off of deaths door (the other being Flagellant), but she is usually too slow to out-speed the Brigands to use her heal.
+
+==Trophy==
+After completing the Brigand Pounder's champion quest, the [[Brigand Matchman|Matchman]] will drop his matchstick as a [[Trinkets|Trophy]].
+{{TrinketsTable|
+{{Trinkets/Unique/Brigand Pounder}}
+}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Reinforcements!*
+|attack1type=Support
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 [[Brigand Matchman]]<br/>[[File:New_game_plus_save_icon.png|20px]] 55% Summon 1 Brigand**
+|attack1self=No Effect
+|attack2name=BOOOOOOOM!***
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=82.5
+|attack2crit=0
+|attack2damage=9-27
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15
+|attack2self=No Effect
+|attack3name=MISFIRE!***
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Tray_virtued.png|20px]] [[Stress]] -10
+|attack3self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Reinforcements!*
+|attack1type=Support
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 [[Brigand Matchman|Brigand Fuseman]]<br/>[[File:New_game_plus_save_icon.png|20px]] 60% Summon 1 Brigand**
+|attack1self=No Effect
+|attack2name=BOOOOOOOM!***
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=88.75
+|attack2crit=0
+|attack2damage=12-37
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15
+|attack2self=No Effect
+|attack3name=MISFIRE!***
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Tray_virtued.png|20px]] [[Stress]] -10
+|attack3self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Reinforcements!*
+|attack1type=Support
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 [[Brigand Matchman|Brigand Pyro]]<br/>[[File:New_game_plus_save_icon.png|20px]] 67% Summon 1 Brigand**
+|attack1self=No Effect
+|attack2name=BOOOOOOOM!***
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=102.5
+|attack2crit=0
+|attack2damage=17-50
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15
+|attack2self=No Effect
+|attack3name=MISFIRE!***
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Tray_virtued.png|20px]] [[Stress]] -10
+|attack3self=No Effect
+}}
+</tabber>
+<nowiki>*</nowiki><sub>"Reinforcements!" is an [[Glossary|Auto-Action]] the Brigand Pounder will ALWAYS use at the start of every round unless no brigands are downed.
+
+<nowiki>**</nowiki><sub>"Reinforcement!" performs 2 summons, the first will summon a [[Brigand Matchman]]. The second is to summon either a [[Brigand Cutthroat]] or [[Brigand Fusilier]] (and [[Brigand Bloodletter]] on Veteran and Champion difficulties). The limit of each Brigand type during the fight is 1. This means that there will be no duplication of Brigands at any given time during the boss fight.</sub>
+
+<nowiki>***</nowiki><sub>The Brigand Pounder will only use BOOOOOOOM! and MISFIRE! after the [[Brigand Matchman]] uses Fire In The Hole, and regardless of any status effect (if any). BOOOOOOOM! and MISFIRE! are mutually exclusive. This means only one of them can be performed by the Brigand Pounder after the [[Brigand Matchman]] uses Fire In The Hole.</sub>
+
+NOTE: BOOOOOOOM! will have an increasingly greater chance of being used by the pounder as the dungeon level goes up. Conversely, it will be less probable that the shot misfires. Here are the exact values, from easiest to hardest dungeon;
+
+{| class="wikitable" float:left; width:300px"
+|-
+|style="background-color:transparent;"|
+|style="background-color:green;color:white;"|Apprentice
+|style="background-color:orange;color:white;"|Veteran
+|style="background-color:red;color:white;"|Champion
+|-
+|class="accent1tablecell"|BOOOOOOOM!
+| style="text-align: center;"|65%
+| style="text-align: center;"|70%
+| style="text-align: center;"|75%
+|-
+|class="accent1tablecell"|MISFIRE!
+| style="text-align: center;"|35%
+| style="text-align: center;"|30%
+| style="text-align: center;"|25%
+|}
+
+== Gallery ==
+<gallery>
+Brigand-pounder-optimized.gif|Brigand Pounder's combat animation
+</gallery>
+
+==Video==
+{{#ev:youtube|pHsfUZ7yDOQ|250|left|The Brigand 8 Pounder boss fight}}
+{{-}}
+
+==Trivia==
+* It's possible to [[surprise]] the Brigands upon entering the battle, but not the [[Brigand Matchman|Matchman]] and Pounder.
+* The Brigand Pounder gets its name (and the names of its variants) from the weights of the cannonballs it fires. The Pounder gets more difficult because each time it is a larger cannon that fires heavier (and therefore bigger) cannonballs.
+* The shields on the side of the Brigand Pounder are from the Town Militia; they include a shield from a [[Man-at-Arms]] and a Crusader.
+* The Brigand Pounder is featured prominently in the [[Man-at-Arms]]' story comic; he was the only survivor of a doomed unit that attempted to fight one of the emplacements.
+* Brigand Pounder is the only monster in the game that is of the ironwork enemy type.
+* Brigand Pounder is the only monster in the game that has an auto-action to initiate the attack of another [[Brigand Matchman|monster]].
+* When the Brigand Pounder is destroyed all other brigands are immediately slain.
+* The Brigand Pounder used to have a very high PROT of 40-50%. After the introduction of Armor Piercing attacks, its PROT has been reduced but it now has a permanent damage reduction buff, reducing the effectiveness of Armor Piercing against it.
+
+== Related Enemies ==
+===All Areas===
+*[[Brigand Cutthroat]]
+*[[Brigand Fusilier]]
+*[[Brigand Bloodletter]]
+*[[Brigand Raider]]
+*[[Brigand Hunter]]
+===Bosses===
+*[[Brigand Matchman]]
+*[[Brigand Vvulf]]
+*[[Barrel O' Bombs]]
+
+==See Also==
+* [[Implication]]
+
+{{BossesNav}}
+
+==References==
+<references/>
+[[Category:Brigands]]

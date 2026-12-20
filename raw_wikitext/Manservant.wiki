@@ -1,0 +1,311 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Manservant
+| image = 
+<tabber>
+Thirsty =
+[[File:Manservant.png|164px]]
+|-|
+Bloodlust =
+[[File:Manservant Monster.png|267px]]
+</tabber>
+| turns = [[File:Turnticker.png]]
+| enemyclass = [[Enemy Type|Bloodsucker]]
+| size = [[Size|Average]]
+| varA = Manservant
+| varB = Manservant
+| varC = Manservant
+| hpA = 10
+| hpB = 15
+| hpC =21
+| hpD =
+| hpE =
+| hpF =26
+| NG+ = Bloodmoon
+| dodgeA = 16
+| dodgeB =25
+| dodgeC =39
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 9
+| speedB = 10
+| speedC = 11
+| stunA = 40%
+| stunB = 60%
+| stunC = 85%
+| blightA = 40%
+| blightB = 60%
+| blightC = 85%
+| bleedA = 15%
+| bleedB = 35%
+| bleedC = 60%
+| debuffA = 30%
+| debuffB = 50%
+| debuffC = 75%
+| movA = 10%
+| movB = 30%
+| movC = 55%
+}}</div>
+'''Manservant''' is a [[Enemy Type#Bloodsucker|Bloodsucker]]-type enemy that is native to the [[Courtyard]], but can be found in any area when infestation is active.
+
+__TOC__
+== Behavior ==
+These diminutive monsters will try their best to support their masters, either by protecting them from attacks through their {{Guard|-}}, or disrupting your party with {{Stress}} [[Stress]] and {{Move|-}}. However, once they give in to their thirst for blood, they become threats in their own right, capable of causing far more serious troubles for unfortunate adventurers.
+{{clear}}
+== Abilities ==
+===Thirsty Form===
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Enraging Slight
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=82.5
+|attack1crit=2
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_move.png|20px]] 100% [[Move|Pull]] 2<br>[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +10<br>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=
+|attack2name=The Thirst
+|attack2type=Melee
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 3, 4
+|attack2acc=92.5
+|attack2crit=2
+|attack2damage=2-4
+|attack2effect=[[File:vampire_passive.png|20px]] 31% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +8<br>[[File:Poptext debuff.png|20px]] 100% [[Debuff]]:<br>[[File:Tray_afflicted.png|20px]] [[Stress]] +33%
+|attack2self=[[File:Skill_attribute_heal.png|20px]] Heal 4<br>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4<br>[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust
+|attack3name=Infallible Servitude
+|attack3type=Support
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4 (allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +33% PROT
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Enraging Slight
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=88.75
+|attack1crit=6
+|attack1damage=2-3
+|attack1effect=[[File:Poptext_move.png|20px]] 120% [[Move|Pull]] 2<br>[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +12<br>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=
+|attack2name=The Thirst
+|attack2type=Melee
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 3, 4
+|attack2acc=98.75
+|attack2crit=6
+|attack2damage=3-5
+|attack2effect=[[File:vampire_passive.png|20px]] 31% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +8<br>[[File:Poptext debuff.png|20px]] 120% [[Debuff]]:<br>[[File:Tray_afflicted.png|20px]] [[Stress]] +50%
+|attack2self=[[File:Skill_attribute_heal.png|20px]] Heal 6<br>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4<br>[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust
+|attack3name=Infallible Servitude
+|attack3type=Support
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4 (allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +33% PROT
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Enraging Slight
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=102.5
+|attack1crit=7
+|attack1damage=3-5
+|attack1effect=[[File:Poptext_move.png|20px]] 140% [[Move|Pull]] 2<br>[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +14<br>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=
+|attack2name=The Thirst
+|attack2type=Melee
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 3, 4
+|attack2acc=112.5
+|attack2crit=7
+|attack2damage=5-7
+|attack2effect=[[File:vampire_passive.png|20px]] 31% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +8<br>[[File:Poptext debuff.png|20px]] 140% [[Debuff]]:<br>[[File:Tray_afflicted.png|20px]] [[Stress]] +67%
+|attack2self=[[File:Skill_attribute_heal.png|20px]] Heal 9<br>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4<br>[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust
+|attack3name=Infallible Servitude
+|attack3type=Support
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4 (allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +33% PROT
+}}
+</tabber>
+===Bloodlust Form===
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Refined Palate
+|attack1type=ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=77.5
+|attack1crit=4
+|attack1damage=1-3
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br>[[File:Poptext_stun.png|20px]] 100% [[Stun]]
+|attack1self=
+|attack2name=Choice Cut
+|attack2type=Melee
+|attack2req=1, 2, 3, 4
+|attack2tar=3, 4
+|attack2acc=77.5
+|attack2crit=4
+|attack2damage=2-4
+|attack2effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2
+|attack2self=
+|attack3name=Gibbering Entourage
+|attack3type=support
+|attack3req=1, 2, 3, 4
+|attack3tar=1+2+3+4 (allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Poptext_guard.png|20px]] [[Guard]] All Allies
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +40% PROT<br>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack4name=The Thirst
+|attack4type=Melee
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4
+|attack4acc=82.5
+|attack4crit=5
+|attack4damage=2-6
+|attack4effect=[[File:vampire_passive.png|20px]] 31% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack4self=[[File:Skill_attribute_heal.png|20px]] Heal 4<br>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -20 ACC, -4 SPD<br>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Refined Palate
+|attack1type=ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=83.75
+|attack1crit=8
+|attack1damage=2-3
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br>[[File:Poptext_stun.png|20px]] 110% [[Stun]]
+|attack1self=
+|attack2name=Choice Cut
+|attack2type=Melee
+|attack2req=1, 2, 3, 4
+|attack2tar=3, 4
+|attack2acc=83.75
+|attack2crit=8
+|attack2damage=2-6
+|attack2effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 3
+|attack2self=
+|attack3name=Gibbering Entourage
+|attack3type=support
+|attack3req=1, 2, 3, 4
+|attack3tar=1+2+3+4 (allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Poptext_guard.png|20px]] [[Guard]] All Allies
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +50% PROT<br>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack4name=The Thirst
+|attack4type=Melee
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4
+|attack4acc=88.75
+|attack4crit=10
+|attack4damage=2-8
+|attack4effect=[[File:vampire_passive.png|20px]] 31% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack4self=[[File:Skill_attribute_heal.png|20px]] Heal 6<br>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -18 ACC, -3 SPD<br>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Refined Palate
+|attack1type=ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=97.5
+|attack1crit=9
+|attack1damage=3-5
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br>[[File:Poptext_stun.png|20px]] 120% [[Stun]]
+|attack1self=
+|attack2name=Choice Cut
+|attack2type=Melee
+|attack2req=1, 2, 3, 4
+|attack2tar=3, 4
+|attack2acc=97.5
+|attack2crit=9
+|attack2damage=4-8
+|attack2effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 3
+|attack2self=
+|attack3name=Gibbering Entourage
+|attack3type=support
+|attack3req=1, 2, 3, 4
+|attack3tar=1+2+3+4 (allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Poptext_guard.png|20px]] [[Guard]] All Allies
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +60% PROT<br>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack4name=The Thirst
+|attack4type=Melee
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4
+|attack4acc=102.5
+|attack4crit=11
+|attack4damage=3-13
+|attack4effect=[[File:vampire_passive.png|20px]] 31% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack4self=[[File:Skill_attribute_heal.png|20px]] Heal 9<br>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -15 ACC, -2 SPD<br>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+}}
+</tabber>
+==Related Enemies==
+===All Areas===
+* [[Supplicant]]
+* [[Sycophant]]
+* [[Gatekeeper]]
+* [[Chevalier]]
+===The Courtyard===
+<!--* [[Manservant]]-->
+* [[Esquire]]
+* [[Courtesan]]
+===Bosses===
+* [[Crocodilian]]
+* [[Baron]]
+* [[Viscount]]
+* [[Countess]]
+* [[Garden Guardian]]
+==Gallery==
+<gallery>
+Manservant.gif|Manservant's combat animation
+Manservant-edited.gif|Manservant's Bloodlust form combat animation
+Manservant.png|Manservant using ''Enraging Slight''
+Manservant Feed.png|Manservant using ''The Thirst'' in Thirsty form
+Manservant Monster Feed.png|Manservant using ''The Thirst'' in Bloodlust form
+Manservant Plate.png|Manservant using ''Refined Palate''
+Manservant Monster.png|Manservant using ''Choice Cut ''
+Manservant Defend.png|Manservant using ''Infallible Servitude'' or defending in Thirsty form
+Manservant Monster Defend.png|Manservant using ''Gibbering Entourage'' or defending in Bloodlust form
+Manservant Dead.png|Manservant's corpse
+</gallery>
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Bloodsucker]]

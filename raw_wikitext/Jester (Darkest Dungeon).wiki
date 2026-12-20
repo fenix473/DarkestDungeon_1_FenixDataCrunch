@@ -1,0 +1,416 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Jester (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Jester
+| image =  [[File:Jester.png|250px]]
+| maxhp = 19
+| maxhpperrank = 4
+| dodge = 15
+| dodgeperrank = 5
+| protection = 0
+| speed = 7
+| speed2 = 7
+| speed3 = 8
+| speed4 = 8
+| speed5 = 9
+| accuracy = 0
+| criticalhit = 4
+| criticalhit2 = 5
+| criticalhit3 = 6
+| criticalhit4 = 7
+| criticalhit5 = 8
+| damage = 4-7
+| damage2 = 5-8
+| damage3 = 6-10
+| damage4 = 6-11
+| damage5 = 7-13
+| stun = 20
+| blight = 40
+| disease = 20
+| deathblow = 67
+| mov = 20
+| bleed = 30
+| debuff = 40
+| trap = 30
+| forward = 3
+| backward = 3
+| provisions = Medicinal Herbs
+|critbonus=+40% Stress Healing Skills}}
+</div>
+{{quote|He will be laughing still... at the end.|[[The Ancestor]]}}
+
+The '''Jester''' is one of the playable [[Heroes (Darkest Dungeon)|Heroes]] in ''[[Darkest Dungeon]]''. In the {{Rank|ally|oo..}} back ranks (or while camping) he can greatly buff the party's offensive capabilities and heal their [[stress]], and in the {{Rank|ally|..oo}} front ranks he becomes [[/Strategy#Solo|one of the strongest DODGE tanks in the game]]. He can also inflict {{Bleed|-}} on the {{Rank|enemy|.oo.}} middle ranks.
+
+The Jester has high SPD, DODGE, and mobility, and fits well into dance parties. However, he has low HP, few ways to recover health, and his skills often move allies out of position—all of which should be accounted for when building a party.
+
+__TOC__
+==Combat Skills==
+{{quote|Combat is a power ballad - a slow build up, and a grand finale! On the offense, the Jester leaps to and fro in a bloody cacophony, positioning himself for a glorious end in the front ranks! Alternatively, he can hang back, delivering chilling melodies and unsettling riffs that terrorize his foes, and give strength to his allies.|[[Guild]]}}
+{{Heroability
+|name=Dirk Stab
+|image=Ability_Dirk_Stab.png
+|heal=
+|range=melee
+|rank=1234
+|target=123
+|value=+0%
+|accuracy=85
+|crit=5%
+|effect=
+|self=<span class="forward">Forward</span> 1<br>Bypass <span class="guard">Guard</span><br>''Finale'': +30% DMG (8 rds)
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=6%
+|effectlv2=
+|selflv2=<span class="forward">Forward</span> 1<br>Bypass <span class="guard">Guard</span><br>''Finale'': +30% DMG (8 rds)
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=7%
+|effectlv3=
+|selflv3=<span class="forward">Forward</span> 1<br>Bypass <span class="guard">Guard</span><br>''Finale'': +30% DMG (8 rds)
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=8%
+|effectlv4=
+|selflv4=<span class="forward">Forward</span> 1<br>Bypass <span class="guard">Guard</span><br>''Finale'': +30% DMG (8 rds)
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=9%
+|effectlv5=
+|selflv5=<span class="forward">Forward</span> 1<br>Bypass <span class="guard">Guard</span><br>''Finale'': +30% DMG (8 rds)
+|sound1=[[File:Jester dirk.wav]]
+}}
+{{Heroability
+|name=Harvest
+|image=Ability_Harvest.png
+|heal=
+|range=melee
+|rank=23
+|target=2+3
+|value=-50%
+|accuracy=90
+|crit=0%
+|effect=<span class="bleed">Bleed</span> (100% base)<br>2 pts/rd for 3 rds
+|self=''Finale'': +30% DMG (8 rds)
+|valuelv2=-50%
+|accuracylv2=95
+|critlv2=1%
+|effectlv2=<span class="bleed">Bleed</span> (110% base)<br>2 pts/rd for 3 rds
+|selflv2=''Finale'': +30% DMG (8 rds)
+|valuelv3=-50%
+|accuracylv3=100
+|critlv3=2%
+|effectlv3=<span class="bleed">Bleed</span> (120% base)<br>3 pts/rd for 3 rds
+|selflv3=''Finale'': +30% DMG (8 rds)
+|valuelv4=-50%
+|accuracylv4=105
+|critlv4=3%
+|effectlv4=<span class="bleed">Bleed</span> (130% base)<br>3 pts/rd for 3 rds
+|selflv4=''Finale'': +30% DMG (8 rds)
+|valuelv5=-50%
+|accuracylv5=110
+|critlv5=4%
+|effectlv5=<span class="bleed">Bleed</span> (140% base)<br>4 pts/rd for 3 rds
+|selflv5=''Finale'': +30% DMG (8 rds)
+|sound1=[[File:Jester harvest.wav]]
+}}
+{{Heroability
+|name=Finale
+|image=Ability_Heroic_End.png
+|heal=
+|range=melee
+|rank=12
+|target=1234
+|value=+50%
+|accuracy=140
+|crit=5%
+|effect=
+|Limit=1 Use per Battle
+|self=<span class="back">Back</span> 3<br>-25 DODGE<br>-3 SPD<br>+100% '''Stress'''<br>(1 Battle)
+|valuelv2=+50%
+|accuracylv2=145
+|critlv2=6%
+|effectlv2=
+|selflv2=<span class="back">Back</span> 3<br>-25 DODGE<br>-3 SPD<br>+100% '''Stress'''<br>(1 Battle)
+|valuelv3=+50%
+|accuracylv3=150
+|critlv3=7%
+|effectlv3=
+|selflv3=<span class="back">Back</span> 3<br>-25 DODGE<br>-3 SPD<br>+100% '''Stress'''<br>(1 Battle)
+|valuelv4=+50%
+|accuracylv4=155
+|critlv4=8%
+|effectlv4=
+|selflv4=<span class="back">Back</span> 3<br>-25 DODGE<br>-3 SPD<br>+100% '''Stress'''<br>(1 Battle)
+|valuelv5=+50%
+|accuracylv5=160
+|critlv5=9%
+|effectlv5=
+|selflv5=<span class="back">Back</span> 3<br>-25 DODGE<br>-3 SPD<br>+100% '''Stress'''<br>(1 Battle)
+|sound1=[[File:Jester finale.wav]]
+|sound2=[[File:Jester_finale_miss.wav]]
+}}
+{{Heroability
+|name=Solo
+|image=Ability_Solo.png
+|heal=
+|range=ranged
+|rank=34
+|target=1+2+3+4
+|value=-100%
+|accuracy=125
+|crit=
+|effect=
+|Limit=2 Uses per Battle
+|self=<span class="forward">Forward</span> 3<br><span class="mark">Mark</span> Self (3 rds)<br>+20 DODGE (4 rds)<br>''Finale'': +75% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv2=-100%
+|accuracylv2=130
+|critlv2=
+|effectlv2=
+|selflv2=<span class="forward">Forward</span> 3<br><span class="mark">Mark</span> Self (3 rds)<br>+22 DODGE (4 rds)<br>''Finale'': +75% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv3=-100%
+|accuracylv3=135
+|critlv3=
+|effectlv3=
+|selflv3=<span class="forward">Forward</span> 3<br><span class="mark">Mark</span> Self (3 rds)<br>+25 DODGE (4 rds)<br>''Finale'': +75% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv4=-100%
+|accuracylv4=140
+|critlv4=
+|effectlv4=
+|selflv4=<span class="forward">Forward</span> 3<br><span class="mark">Mark</span> Self (3 rds)<br>+27 DODGE (4 rds)<br>''Finale'': +75% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv5=-100%
+|accuracylv5=145
+|critlv5=
+|effectlv5=
+|selflv5=<span class="forward">Forward</span> 3<br><span class="mark">Mark</span> Self (3 rds)<br>+30 DODGE (4 rds)<br>''Finale'': +75% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|sound1=[[File:Jester solo.wav]]
+}}
+{{Heroability
+|name=Slice Off
+|image=Ability_Slice_Off.png
+|heal=
+|range=melee
+|rank=23
+|target=23
+|value=-33%
+|accuracy=95
+|crit=8%
+|effect=<span class="bleed">Bleed</span> (100% base)<br>3 pts/rd for 3 rds
+|self=''Finale'': +30% DMG (8 rds)
+|valuelv2=-33%
+|accuracylv2=100
+|critlv2=9%
+|effectlv2=<span class="bleed">Bleed</span> (110% base)<br>3 pts/rd for 3 rds
+|selflv2=''Finale'': +30% DMG (8 rds)
+|valuelv3=-33%
+|accuracylv3=105
+|critlv3=10%
+|effectlv3=<span class="bleed">Bleed</span> (120% base)<br>4 pts/rd for 3 rds
+|selflv3=''Finale'': +30% DMG (8 rds)
+|valuelv4=-33%
+|accuracylv4=110
+|critlv4=11%
+|effectlv4=<span class="bleed">Bleed</span> (130% base)<br>4 pts/rd for 3 rds
+|selflv4=''Finale'': +30% DMG (8 rds)
+|valuelv5=-33%
+|accuracylv5=115
+|critlv5=12%
+|effectlv5=<span class="bleed">Bleed</span> (140% base)<br>5 pts/rd for 3 rds
+|selflv5=''Finale'': +30% DMG (8 rds)
+|sound1=[[File:Jester sliceoff.wav]]
+|sound2=[[File:Jester sliceoff miss.wav]]
+}}
+{{Heroability
+|name=Battle Ballad
+|image=Ability_Battle_Ballad.png
+|heal=buff
+|range=
+|rank=34
+|target=1+2+3+4
+|value=
+|accuracy=
+|crit=
+|effect=+5 ACC<br>+2% CRIT<br>+2 SPD<br>(4 rds)
+|self=''Finale'': +30% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=+6 ACC<br>+3% CRIT<br>+2 SPD<br>(4 rds)
+|selflv2=''Finale'': +30% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=+7 ACC<br>+4% CRIT<br>+3 SPD<br>(4 rds)
+|selflv3=''Finale'': +30% DMG<br>''Finale'': +8% CRIT<br>(8 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=+8 ACC<br>+5% CRIT<br>+3 SPD<br>(4 rds)
+|selflv4=''Finale'': +30% DMG<br>''Finale'': +8% CRIT<br>(8 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=+10 ACC<br>+6% CRIT<br>+4 SPD<br>(4 rds)
+|selflv5=''Finale'': +30% DMG<br>''Finale'': +8% CRIT<br>(8 rds)
+|sound1=[[File:Jester battleballad.wav]]
+}}
+{{Heroability
+|name=Inspiring Tune
+|image=Ability_Inspiring_Tune.png
+|heal=buff
+|range=
+|rank=34
+|target=1234
+|value=
+|accuracy=
+|crit=
+|effect='''Stress''' -8<br>-10% '''Stress'''
+|self=''Finale'': +30% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2='''Stress''' -9<br>-12.5% '''Stress'''
+|selflv2=''Finale'': +30% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3='''Stress''' -10<br>-15% '''Stress'''
+|selflv3=''Finale'': +30% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4='''Stress''' -11<br>-17.5% '''Stress'''
+|selflv4=''Finale'': +30% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5='''Stress''' -12<br>-20% '''Stress'''
+|selflv5=''Finale'': +30% DMG (8 rds)<br>''Finale'': +8% CRIT (8 rds)
+|sound1=[[File:Jester inspiring tune.wav]]}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* A newly recruited Jester will always have ''[[#Harvest|Harvest]]'' unlocked and equipped.
+* Self-debuffs (from ''[[#Finale|Finale]]'', for example) cannot be removed with [[Medicinal Herbs]].
+* ''[[#Solo|Solo]]'' is the only non-damaging skill in the game that [[Stalling|prevents reinforcements]].
+
+==Camping Skills==
+{{quote|The Jester shines in the flickering light of the campfire, bringing his lute and unerring wit to bear against the fears and stress his companions suffer. He can inspire greater combat prowess, or raise the group's spirits at the cost of singling out a target for his acrimonious scandalizing.|[[Survivalist]]}}
+
+{{CampSkills
+| name1 =Turn Back Time
+| image1 =ability_Turn_Back_Time.png
+| timecost1 =3
+| target1 =One Companion
+| description1 =-30 '''Stress'''<br>-15 '''Stress''' if <span class="afflict">Afflicted</span>
+| name2 =Every Rose Has Its Thorn
+| image2 =ability_Every_Rose_has_its_Thorn.png
+| timecost2 =3
+| target2 =All Companions
+| description2 =-15 '''Stress'''<br>-15% '''Stress''' (4 Battles)
+| name3 =Tiger's Eye
+| image3 =ability_Tiger's_Eye.png
+| timecost3 =3
+| target3 =One Companion
+| description3 =+10 ACC (4 Battles)<br>+8% CRIT (4 Battles)
+| name4 =Mockery
+| image4 =ability_Mockery.png
+| timecost4 =2
+| target4 =One Companion<br>All Companions
+| description4 =One Companion: +20 '''Stress'''<br>All Companions: -20 '''Stress'''
+| info = Jester is all fun and games at camp, singing songs and making jokes to keep everyone's stress levels down. However, sometimes he can go too far with a joke.
+| barkE =(sigh) Your whining bothers me. Just... smile!"''<br>''"(sigh) Shall I do a little dance to amuse you? Yes?"''<br>''"If all else fails... laugh. It blinds the mind.
+| barkW =Nasty ugly thing, this wound. It suits you."''<br>''"There. Now you will die much more slowly."''<br>''"Good. That should delay your death.
+| barkP =If we are going to die, let's at least enjoy it."''<br>''"What's the deal with pinapple<!--typo is found in the game files-->... I am right?"''<br>''"Here's what I think of our enemies: HA HAA HAAAA!
+| bark1 =Pride's like a knife, it can cut deep inside... Words are like weapons, they wound sometimes.
+| bark2 =Listen here - Every night has its dawn...
+| bark3 =Lose not your grip on the dreams of the past, you must fight just to keep them alive!
+| bark4 =Look at this fool, this imbecile! Playing the hero, are you?! Ha-HAA.
+| sound1= [[File:Camp skill turn back time.wav]]
+| sound2= [[File:Camp skill every rose.wav]]
+| sound3= [[File:Camp skill tigers eye.wav]]
+| sound4= [[File:Camp skill mockery.wav]]
+}}
+
+== Equipment ==
+{{quote|Clad only in mildewed cloth, the Jester makes a mockery of battle. Only a fool would underestimate the vicious bloodletting power of his sharpened sickle, or the discordant throng of his lute.|[[Blacksmith]]}}
+
+{{EquipmentInfoBox
+| weapon = Sickle & Lute
+| imagelv1w =[[File:Eqp_weapon_0jes_(1).png]]
+| imagelv2w =[[File:Eqp_weapon_0jes_(2).png]]
+| imagelv3w =[[File:Eqp_weapon_0jes_(3).png]]
+| imagel4vw =[[File:Eqp_weapon_0jes_(4).png]]
+| imagelv5w =[[File:Eqp_weapon_0jes_(5).png]]
+| namelv1w =Worn Sickle, Untuned Lute
+| namelv2w =Reclaimed Sickle and Lute
+| namelv3w =Sharpened Sickle, Restrung Lute
+| namelv4w =Masterwork Sickle, Fine Lute
+| namelv5w ='''''Slash and Solo'''''
+| DMG1 =4-7
+| DMG2 =5-8
+| DMG3 =6-10
+| DMG4 =6-11
+| DMG5 =7-13
+| CRT1 =4.0%
+| CRT2 =5.0%
+| CRT3 =6.0%
+| CRT4 =7.0%
+| CRT5 =8.0%
+| SPD1 =7
+| SPD2 =7
+| SPD3 =8
+| SPD4 =8
+| SPD5 =9
+| armor =Garb
+| imagelv1a =[[File:Eqp_armour_0jes.png]]
+| imagelv2a =[[File:Eqp_armour_1jes.png]]
+| imagelv3a =[[File:Eqp_armour_2jes.png]]
+| imagelv4a =[[File:Eqp_armour_3jes.png]]
+| imagelv5a =[[File:Eqp_armour_4jes.png]]
+| namelv1a =Motley Garb
+| namelv2a =Mocking Garb
+| namelv3a =Padded Garb
+| namelv4a =Armored Garb
+| namelv5a ='''''The Cruelest Crown'''''
+| DODGE1 =15
+| DODGE2 =20
+| DODGE3 =25
+| DODGE4 =30
+| DODGE5 =35
+| HP1 =19
+| HP2 =23
+| HP3 =27
+| HP4 =31
+| HP5 =35
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Jester has seven; 2 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, his lower level trinkets are dice and his high level trinkets are tambourines. The Crimson Court DLC adds a necklace made from a finger bone and poisoned goblet, while the Color of Madness DLC adds a crystal filled lute.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Jester}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Jester}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Jester}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Performance Hall}}
+}}
+
+== Trivia ==
+*The Jester's unique camping skills, ''Tiger's Eye'', ''Turn Back Time'', and ''Every Rose Has Its Thorn'' are references to famous songs of the same names by music artists Survivor, Cher, and Poison respectively. He also quotes a verse from a song when he activates one of them.
+*The Jester's final weapon upgrade, ''Slash and Solo'', is also a reference to Slash, the guitarist of Guns and Roses and his revered solos.
+*The predetermined name of the Jester is Sarmenti (formerly Jingles), a reference to Sarmentus, a jester mentioned in the [[wikipedia:Satires_(Horace)|<i>Satires</i>]] by the Roman poet Horace.
+*The Crimson Court trinkets "Tyrant's Tasting Cup" and "Tyrant's Fingerbone" are references to his [https://www.darkestdungeon.com/darkest-dungeon-presents-the-jester/ lore comic]. The Jester was employed in the court of an abusive tyrant, eventually coming to murder him and his entire court.
+*The Jester's lore may be a reference to the song "Duel of the Jester and the Tyrant" by Chick Corea.
+*The Jester's [[Irrational]] barks consist almost entirely of laughter and random noises, the only exceptions being, ''"Off with his head! Ha-haaa!"'' and ''"HAAAAA! Not for me!"''. 
+*The lick that the Jester plays on his lute in Battle Ballad is similar to a lick from "The Devil Went Down To Georgia" by Charlie Daniels.
+*When the Jester walks, faint jingling can be heard from his outfit's bells, making him the only character to have a unique walking sound.
+
+{{HeroesNav}}

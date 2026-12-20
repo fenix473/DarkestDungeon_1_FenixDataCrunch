@@ -1,0 +1,408 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Musketeer (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Musketeer
+| image = [[File:Musketeer.jpg|300px]]
+| maxhp = 27
+| maxhpperrank = 5
+| dodge = 0
+| dodgeperrank = 5
+| protection = 0
+| speed = 3
+| speed2 = 3
+| speed3 = 4
+| speed4 = 4
+| speed5 = 5
+| accuracy = 0
+| criticalhit = 6
+| criticalhit2 = 7
+| criticalhit3 = 8
+| criticalhit4 = 9
+| criticalhit5 = 10
+| damage = 4-8
+| damage2 = 5-10
+| damage3 = 6-11
+| damage4 = 6-13
+| damage5 = 7-14
+| stun = 40
+| blight = 30
+| disease = 30
+| deathblow = 67
+| mov = 40
+| bleed = 30
+| debuff = 30
+| trap = 10
+| forward = 0
+| backward = 2
+| provisions = Bandage
+| critbonus = +33% DMG vs <span class="mark">Marked</span>
+}}
+</div>
+{{quote|A champion markswoman - keen for a new kind of challenge.|[[The Ancestor]]}}
+The '''Musketeer''' is one of the playable [[Heroes (Darkest Dungeon)|Heroes]] in ''[[Darkest Dungeon]]''. Functionally, she is almost identical to the [[Arbalest]], but has her own visuals, trinkets, and lore. Originally a bonus for Kickstarter backers, she was later released as a [[The Musketeer (DLC)|free DLC]].
+
+__TOC__
+
+== Combat Skills ==
+{{quote|A competitive sharpshooter with little practical experience, the Musketeer excels when enemies remain at a distance. Her unerring eye and practiced reloading makes a dependable damage dealer, and her smokescreen, first aid, and skeet shot provide some supportive utility to the party.|The [[Guild]]}}
+All of the [[Arbalest]]'s combat skills have a new icon and name to fit the reskinned character, while keeping the same values and functionality as the originals.
+
+Note: New Musketeers will always come with Aimed Shot skilled.
+
+(All buffs and debuffs last for 3 rounds unless otherwise specified.)
+
+{{Heroability
+| name=Aimed Shot
+| image=Aimed_Shot.png
+| heal=
+| range=ranged
+| rank=34
+| target=234
+| value=+0%
+| accuracy=95
+| crit=5%
+| effect=+50% DMG vs <span class="mark">Marked</span><br>+9% CRIT vs <span class="mark">Marked</span>
+| self=
+| valuelv2=+0%
+| accuracylv2=100
+| critlv2=6%
+| effectlv2=+60% DMG vs <span class="mark">Marked</span><br>+10% CRIT vs <span class="mark">Marked</span>
+| selflv2=
+| valuelv3=+0%
+| accuracylv3=105
+| critlv3=7%
+| effectlv3=+70% DMG vs <span class="mark">Marked</span><br>+11% CRIT vs <span class="mark">Marked</span>
+| selflv3=
+| valuelv4=+0%
+| accuracylv4=110
+| critlv4=8%
+| effectlv4=+80% DMG vs <span class="mark">Marked</span><br>+12% CRIT vs <span class="mark">Marked</span>
+| selflv4=
+| valuelv5=+0%
+| accuracylv5=115
+| critlv5=9%
+| effectlv5=+100% DMG vs <span class="mark">Marked</span><br>+13% CRIT vs <span class="mark">Marked</span>
+| selflv5=
+|sound1=[[File:Char al musk aimedshot.wav]]|sound2=[[File:Char al musk aimedshot miss.wav]]}}
+{{Heroability
+| name=Smokescreen
+| image=Smokescreen.png
+| heal=
+| range=ranged
+| rank=34
+| target=3+4
+| value=-80%
+| accuracy=95
+| crit=-10%
+| effect=-15 ACC (100% base, 2 rds)<br>-15% CRIT (100% base, 2 rds)
+| self=
+| valuelv2=-80%
+| accuracylv2=100
+| critlv2=-9%
+| effectlv2=-16 ACC (110% base, 2 rds)<br>-16% CRIT (110% base, 2 rds)
+| selflv2=
+| valuelv3=-80%
+| accuracylv3=105
+| critlv3=-8%
+| effectlv3=-17 ACC (120% base, 2 rds)<br>-17% CRIT (120% base, 2 rds)
+| selflv3=
+| valuelv4=-80%
+| accuracylv4=110
+| critlv4=-7%
+| effectlv4=-18 ACC (130% base, 2 rds)<br>-18% CRIT (130% base, 2 rds)
+| selflv4=
+| valuelv5=-80%
+| accuracylv5=115
+| critlv5=-6%
+| effectlv5=-20 ACC (140% base, 2 rds)<br>-19% CRIT (140% base, 2 rds)
+| selflv5=
+|sound1=[[File:Char al musk smokescreen.wav]]|sound2=[[File:Char al musk smokescreen imp.wav]]}}
+{{Heroability
+| name=Call the Shot
+| image=Sniper's_Mark.png
+| heal=
+| range=ranged
+| rank=34
+| target=234
+| value=-100%
+| accuracy=100
+| crit=
+| effect=<span class="mark">Mark</span> Target (3 rds)<br>-20 DODGE (100% base, 2 rds)
+| self=
+| valuelv2=-100%
+| accuracylv2=105
+| critlv2=
+| effectlv2=<span class="mark">Mark</span> Target (3 rds)<br>-22 DODGE (110% base, 2 rds)
+| selflv2=
+| valuelv3=-100%
+| accuracylv3=110
+| critlv3=
+| effectlv3=<span class="mark">Mark</span> Target (3 rds)<br>-25 DODGE (120% base, 2 rds)
+| selflv3=
+| valuelv4=-100%
+| accuracylv4=115
+| critlv4=
+| effectlv4=<span class="mark">Mark</span> Target (3 rds)<br>-27 DODGE (130% base, 2 rds)
+| selflv4=
+| valuelv5=-100%
+| accuracylv5=120
+| critlv5=
+| effectlv5=<span class="mark">Mark</span> Target (3 rds)<br>-30 DODGE (140% base, 2 rds)
+| selflv5=
+|sound1=[[File:Char al arb sniper mark.wav]]}}
+{{Heroability
+| name=Buckshot
+| image=Buckshot.png
+| heal=
+| range=ranged
+| rank=34
+| target=1+2
+| value=-50%
+| accuracy=95
+| crit=2%
+| effect=<span class="knockback">Knockback</span> 1 (75% base)
+| self=
+| valuelv2=-50%
+| accuracylv2=100
+| critlv2=3%
+| effectlv2=<span class="knockback">Knockback</span> 1 (85% base)
+| selflv2=
+| valuelv3=-50%
+| accuracylv3=105
+| critlv3=4%
+| effectlv3=<span class="knockback">Knockback</span> 1 (95% base)
+| selflv3=
+| valuelv4=-50%
+| accuracylv4=110
+| critlv4=5%
+| effectlv4=<span class="knockback">Knockback</span> 1 (105% base)
+| selflv4=
+| valuelv5=-50%
+| accuracylv5=115
+| critlv5=6%
+| effectlv5=<span class="knockback">Knockback</span> 1 (105% base)
+| selflv5=
+|sound1=[[File:Char al musk buckshot.wav]]|sound2=[[File:Char al musk buckshot imp.wav]]|sound3=[[File:Char al musk buckshot miss.wav]]}}
+{{Heroability
+| name=Sidearm
+| image=Sidearm.png
+| heal=
+| range=ranged
+| rank=1234
+| target=1234
+| value=-10%
+| accuracy=75
+| crit=0%
+| effect=Random Target
+| self=+3 SPD
+| valuelv2=-10%
+| accuracylv2=80
+| critlv2=1%
+| effectlv2=Random Target
+| selflv2=+3 SPD
+| valuelv3=-10%
+| accuracylv3=85
+| critlv3=2%
+| effectlv3=Random Target
+| selflv3=+4 SPD
+| valuelv4=-10%
+| accuracylv4=90
+| critlv4=3%
+| effectlv4=Random Target
+| selflv4=+4 SPD
+| valuelv5=-10%
+| accuracylv5=95
+| critlv5=4%
+| effectlv5=Random Target
+| selflv5=+5 SPD
+|sound1=[[File:Char al musk sidearm.wav]]|sound2=[[File:Char al musk sidearm miss.wav]]}}
+{{Heroability
+| name=Patch Up
+| image=Battlefield_Bandage.png
+| heal=yes
+| range=
+| rank=34
+| target=1234
+| value=2-3
+| accuracy=
+| crit=
+| effect=+20% <span class="heal">Healing</span> Received
+| self=
+| valuelv2=3-3
+| accuracylv2=
+| critlv2=
+| effectlv2=+24% <span class="heal">Healing</span> Received
+| selflv2=
+| valuelv3=3-4
+| accuracylv3=
+| critlv3=
+| effectlv3=+28% <span class="heal">Healing</span> Received
+| selflv3=
+| valuelv4=4-4
+| accuracylv4=
+| critlv4=
+| effectlv4=+33% <span class="heal">Healing</span> Received
+| selflv4=
+| valuelv5=4-5
+| accuracylv5=
+| critlv5=
+| effectlv5=+38% <span class="heal">Healing</span> Received
+| selflv5=
+|sound1=[[File:Char al arb bandage.wav]]}}
+{{Heroability
+| name=Skeet Shot
+| image=Skeet_Shot.png
+| heal=
+| range=Ranged
+| rank=1234
+| target=1+2+3+4
+| value=-100%
+| accuracy=95
+| crit=
+| effect=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +3<br>
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -1 (60% chance)
+| self=
+| valuelv2=-100%
+| accuracylv2=100
+| critlv2=
+| effectlv2=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +4<br>
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -2 (60% chance)
+| selflv2=
+| valuelv3=-100%
+| accuracylv3=105
+| critlv3=
+| effectlv3=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +5<br>
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -2 (67% chance)
+| selflv3=
+| valuelv4=-100%
+| accuracylv4=110
+| critlv4=
+| effectlv4=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +6
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -3 (60% chance)
+| selflv4=
+| valuelv5=-100%
+| accuracylv5=115
+| critlv5=
+| effectlv5=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +7<br>
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -3 (67% chance)
+| selflv5=|sound1=[[File:Char al musk skeetshot.wav]]}}
+== Camping Skills ==
+{{quote|The Musketeer understands that hers is a delicate instrument, and must be properly maintained if it to be relied upon in the heat of battle! She is equally adept at providing first aid to her companions, if only to keep them between her and her targets.|[[Survivalist]]}}
+{{CampSkills
+| name1=Field Dressing
+| image1=ability_Field_Dressing.png
+| timecost1=2
+| target1=One Companion
+| description1=<span class="heal">Heal</span> 35% HP (75% chance)<br><span class="heal">Heal</span> 50% HP (25% chance)<br>Remove <span class="bleed">Bleeding</span>
+| name2=Marching Plan
+| image2=ability_Marching_Plan.png
+| timecost2=3
+| target2=All Companions
+| description2=+2 SPD (4 Battles)
+| name3=Clean Musket
+| image3=Clean Musket.png
+| timecost3=3
+| target3=Self
+| description3=+10 ACC <span class="ranged">Ranged</span> Skills (4 Battles)<br>+20% DMG <span class="ranged">Ranged</span> Skills (4 Battles)<br>+8% CRIT <span class="ranged">Ranged</span> Skills (4 Battles)<br>-2 SPD (4 Battles)
+| name4=Triage
+| image4=ability_Triage.png
+| timecost4=3
+| target4=All Companions
+| description4=<span class="heal">Heal</span> 20% HP
+| info = No camping skill has been revised, with the exception of ''Restring Crossbow'', which is renamed to ''Clean Musket'', its icon also being replaced with a reskin of the [[Highwayman]]'s ''Clean Guns''.
+| barkE =Man will always triumph over beasts and their ilk!"''<br>''"The trail ends, the prey is ours!"''<br>''"Savage, unclean - these fiends hold no sway!
+| barkW =This little pot from my kit can heal most anything!"''<br>''"I am quick with the stitch, just hold still..."''<br>''"Father taught me this after one of the hounds bit me.
+| barkP =This is only a bit of excitement, think of the tales they'll tell!"''<br>''"Think of how they'll cheer and toast us back in the Hamlet!"''<br>''"This is the glory we have been hunting!
+| bark1 =Even great wounds are treatable. Get back in this fight.
+| bark2 =If we learn to move in ordered fashion, we will fight better together.
+| bark3 =Honed and polished, you'll fire true now, my love.
+| bark4 =Shut your traps and let me tend to those wounds.
+|sound3=[[File:Camp skill cleanguns.wav]]}}
+
+== Equipment ==
+{{quote|Although outwardly inconspicuous, the Musketeer's regalia is reinforced with hardened leather underarmor, allowing her to sustain a considerable amount of focus fire. Her musket's variable ammunition and trusty sidearm allow her to deal debilitating damage at range.|[[Blacksmith]]}}
+{{EquipmentInfoBox
+| weapon = Musket
+| imagelv1w = [[File:MusketeerWeapon1.png]]
+| imagelv2w = [[File:MusketeerWeapon2.png]]
+| imagelv3w = [[File:MusketeerWeapon3.png]]
+| imagel4vw = [[File:MusketeerWeapon4.png]]
+| imagelv5w = [[File:MusketeerWeapon5.png]]
+| namelv1w = Shoddy Musket
+| namelv2w = Reliable Musket
+| namelv3w = Balanced Musket
+| namelv4w = Marksman's Musket
+| namelv5w = '''''Trueshot'''''
+| DMG1 = 4-8
+| DMG2 = 5-10
+| DMG3 = 6-11
+| DMG4 = 6-13
+| DMG5 = 7-14
+| CRT1 = 6.0%
+| CRT2 = 7.0%
+| CRT3 = 8.0%
+| CRT4 = 9.0%
+| CRT5 = 10.0%
+| SPD1 = 3
+| SPD2 = 3
+| SPD3 = 4
+| SPD4 = 4
+| SPD5 = 5
+| armor = Vest & Cloak
+| imagelv1a = [[File:MusketeerArmor1.png]]
+| imagelv2a = [[File:MusketeerArmor2.png]]
+| imagelv3a = [[File:MusketeerArmor3.png]]
+| imagelv4a = [[File:MusketeerArmor4.png]]
+| imagelv5a = [[File:MusketeerArmor5.png]]
+| namelv1a = Participant's Vest & Cloak
+| namelv2a = Competitor's Vest & Cloak
+| namelv3a = Finalist's Vest & Cloak
+| namelv4a = Medalist's Vest & Cloak
+| namelv5a = '''''The Champion's Regalia'''''
+| DODGE1 = 0
+| DODGE2 = 5
+| DODGE3 = 10
+| DODGE4 = 15
+| DODGE5 = 20
+| HP1 = 27
+| HP2 = 32
+| HP3 = 37
+| HP4 = 42
+| HP5 = 47
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Musketeer has seven; 2 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, her lower level trinkets are boots and her high level trinkets are hats. The Crimson Court DLC adds a musket ball and second place trophy.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Musketeer}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Musketeer}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Musketeer}}
+}}
+
+Notably, her {{CoM-DLC|-}} trinket, the ''Icosahedric Musket Balls'', is the only aspect of the Musketeer that differs functionally from the [[Arbalest]].
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Training Ring}}
+}}
+
+==Trivia==
+*Her original predetermined name, Quiet, was a reference to a character of the 2015 video game 'Metal Gear Solid V: The Phantom Pain'. As of now, her predetermined name is Margaret, which in contrast does not seem to have any sort cultural significance.
+*Although originally a "Lord Tier" Kickstarter exclusive, she isn't a community creation. <!--I'm not sure if she was originally a lord tier tho-->
+**When she was released as free DLC on June 19th, 2018. The backers who originally paid "Adventurer Tier or higher" got Color of Madness DLC for free as compensation.
+*She is the third of three DLC Heroes to be released post-launch, preceded by the [[Flagellant]] and the [[Shieldbreaker]] respectively.
+*Her bark while being targeted by the final boss is a reference to Alexandre Dumas novel 'The Three Musketeers'.
+*Her bark when passing turn while Irrational is a reference to the 1987 film 'Predator'.
+*Her bark when hit by an enemy while Irrational is a reference to the 1987 film 'Hellraiser'.
+
+{{HeroesNav}}
+{{DLCNav}}
+
+[[Category:Heroes]]
+[[Category:Flavour]]
+[[Category:Kickstarter content]]

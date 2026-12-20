@@ -1,0 +1,152 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Scarecrow{{excl|dlc=com|size=large}}
+| image = [[File:Scarecrow Roots.png|400px]]
+| turns = {{turn}}
+| enemyclass = [[Enemy Type|Husk]]
+| size = 1
+| varA = Scarecrow
+| varB = Scarecrow
+| varC = Scarecrow
+| hpA = 12
+| hpB = 17
+| hpC = 22
+| dodgeA = 15
+| dodgeB = 23.75
+| dodgeC = 35
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| stealthA = 2 rds
+| stealthB = 2 rds
+| stealthC = 2 rds
+| speedA = 6
+| speedB = 7
+| speedC = 8
+| stun = 60
+| blight = 25
+| bleed = 200
+| debuff = 40
+| mov = 10
+}}</div>
+
+'''Scarecrows''' are [[Enemy_Type#Husk|Husk]] type enemies found only in the [[Farmstead]].
+
+__TOC__
+== Behavior ==
+Scarecrows are very unique enemies in that they gain new abilities at later difficulties, and their behavior changes accordingly.
+
+On Apprentice/Veteran, their skillset is very limited, with only ''Haunting Revelation'' and ''Flail the Crops''. They are 2x/3x more likely to target [[mark|marked]] heroes with ''Flail the Crops''. It cannot use ''Haunting Revelation'' twice in a row.
+
+In Endless, Scarecrows have access to two new abilities: ''Roots'', a significant SPD and ACC debuff, and ''Shard of Growth'', an AoE [[Restoration]] ability. ''Roots'' and ''Shard of Growth'' have cooldowns of 6 turns and 3 turns respectively. Additionally, it will only use ''Shard of Growth'' when there are at least 3 total enemies on the battlefield.
+
+==Strategy==
+Scarecrows have high dodge and start with two rounds of [[stealth]], making them difficult to attack without first using a destealthing move like the [[Leper|Leper's]] ''Intimidate'' or the [[Shieldbreaker|Shieldbreaker's]] ''Expose''{{excl|dlc=sb|size=small}}. Outside of its evasiveness, it is very weak, with low HP and only mediocre resistances, save for its effective immunity to [[bleed]].
+
+On Apprentice/Veteran, Scarecrows are not that threatening, with only decent [[blight]] and [[health|damage]] from ''Flail the Crops'' and [[Horror]] from ''Haunting Revelation''; their potential damage is still less than the [[Foreman|Foremen]], and so it can often be more efficient to focus on clearing out the other enemies than spending a turn worrying about the Scarecrow's stealth. Unless you have a destealthing move and an opportunity to use it over another skill, it's often a better use of the party's time to wait out the stealth before cutting it down quickly. That said, if your team is heavy on powerful AoE attacks like ''Hew'' or ''Impale'', the party may be able to take out most of the Scarecrow's HP or even kill it outright before the stealth breaks.
+
+In Endless, Scarecrows are much more of a problem as they now have access to ''Roots'' and ''Shard of Growth''. Its additional utility makes it more important to kill quickly; ''Roots'' is very effective at disabling heroes, and even a single ''Shard of Growth'' can make the entire enemy party, including itself, much more difficult to kill, especially as Restoration heals before blight/bleed.
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Haunting Revelation
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=87.5
+|attack1crit=6
+|attack1damage=1-3
+|attack1effect={{EnemyEffect|horror|val=3|dur=3}}
+|attack1self=
+|attack2name=Flail The Crops
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2
+|attack2acc=87.5
+|attack2crit=0
+|attack2damage=3-7
+|attack2effect={{EnemyEffect|blight|p=100|val=2|dur=3}}
+|attack2self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Haunting Revelation
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=93.75
+|attack1crit=12
+|attack1damage=2-4
+|attack1effect={{EnemyEffect|horror|val=4|dur=3}}
+|attack1self=
+|attack2name=Flail The Crops
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2
+|attack2acc=93.75
+|attack2crit=6
+|attack2damage=5-9
+|attack2effect={{EnemyEffect|blight|p=120|val=3|dur=3}}
+|attack2self=
+}}
+|-|
+Endless =
+{{monsterabilities
+|level=4
+|attack1name=Haunting Revelation
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=105
+|attack1crit=14
+|attack1damage=2-5
+|attack1effect={{EnemyEffect|horror|val=4|dur=3}}
+|attack1self=
+|attack2name=Flail The Crops
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2
+|attack2acc=105
+|attack2crit=8
+|attack2damage=6-12
+|attack2effect={{EnemyEffect|blight|p=140|val=4|dur=3}}
+|attack2self=
+|attack3name=Roots
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=2,3,4
+|attack3acc=100
+|attack3crit=7
+|attack3damage=4-6
+|attack3effect={{EnemyEffect|debuff|p=140|val={{BuffEffect|stat|spd|val=-5}}, {{BuffEffect|stat|acc|val=-12}}|dur=2}}
+|attack3self=
+|attack4name=Shard of Growth
+|attack4type=Support
+|attack4req=1,2,3,4
+|attack4tar=1+2+3+4<br>(allies)
+|attack4acc=0
+|attack4crit=0
+|attack4damage=
+|attack4effect={{EnemyEffect|healdot|val=5|dur=2}}
+|attack4self=
+}}
+</tabber></div>
+
+==Gallery==
+<gallery>
+Scarecrow-optmized.gif|Scarecrow's combat animation
+Scarecrow Crystal.png|Scarecrow using ''Haunting Revelation'' 
+Scarecrow Claw.png|Scarecrow using ''Flail The Crops'' 
+Scarecrow Roots.png|Scarecrow using ''Roots'' 
+Scarecrow Heal.png|Scarecrow using ''Shard of Growth''
+Scarecrow.png|Scarecrow defending
+Scarecrow Dead.png|Scarecrow's corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Husk]]

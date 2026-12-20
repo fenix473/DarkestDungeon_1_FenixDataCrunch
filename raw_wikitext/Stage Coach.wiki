@@ -1,0 +1,125 @@
+{{DisambigMsg|the [[Hamlet]] location in ''[[Darkest Dungeon]]''|the vehicle in ''[[Darkest Dungeon II]]''|Stagecoach (Darkest Dungeon II)}}
+{{quote|Women and men; soldiers and outlaws; fools and corpses. All will find their way to us now that the road is clear.|[[The Ancestor]]}}
+
+{{BuildingHeaderBox
+| name = Stage Coach
+| description = The [[Stage Coach]] is the [[Locations|location]] in the [[Town]] where you can recruit new [[Heroes]]. Upgrading the Stage Coach increases the number of heroes available for hire each week, roster size, and the starting level of new recruits.
+| text1 = NPC Image
+| text2 = Building Upgrade Progression
+| image1 = [[File:Stage Coach.png|300x400px]]
+| image2 = [[File:Stage Coach progression.png|500x800px]]
+}}
+
+==Upgrades==
+The Stage Coach has three parts to upgrade: the Stage Coach Network, the Hero Barracks and Experienced Recruits.
+===Stage Coach Network===
+Upgrading the Stage Coach increases the number of heroes available for hire each week. The change will take effect after you return from your next quest. Note that regardless of the upgrade level, there will always be enough recruits to go on an expedition; for example, if you only have a single adventurer in your roster, you'll have 3 recruits available even if this upgrade hasn't been purchased.
+===Hero Barracks===
+Upgrading the Barracks increases the number of the heroes you may keep at a time. In [[Game Modes|Darkest]] and [[Game Modes#Features of Stygian Mode|Stygian]] Mode the highest number you can hire is 28. In [[Game Modes#Features of Radiant Mode|Radiant]] Mode the highest number is 30.
+
+Enabling the {{SB-DLC|[[Shieldbreaker (Darkest Dungeon)|Shieldbreaker]]}}, {{FE-DLC|[[Duelist (Darkest Dungeon)|Duelist]]}}, or {{FE-DLC|[[Runaway (Darkest Dungeon)|Runaway]]}} will increase the roster by 1 each, for a maximum of 31 heroes, or 33 in [[Game Modes#Features of Radiant Mode|Radiant]] Mode.
+
+===Experienced Recruits===
+Upgrading this provides a chance of higher level recruits appearing in the Stage Coach. Recruits at higher levels will have their weapons, armor and skills upgraded to the max. While Heroes at Level 0 can have between 1-2 Negative and Positive Quirk each, for each Resolve Level the hero's minimum and maximum number of Quirks is Increased by 1. For example, a hero at resolve level 2 can have 3-4 Positive Quirks and 3-4 Negative Quirks, and will not have more or less than that.
+
+New heroes will also have additional skills unlocked. Starting at resolve level 1, new recruits will have all their combat skills unlocked and an extra camping skill unlocked.
+
+===Costs===
+In Radiant mode, the Hero Barracks gets two additional heroes to the roster. The differences in Radiant mode will be shown in parentheses. 
+{| class="wikitable"
+! colspan="6"  class="tabletitle"| <b> Stage Coach Upgrades
+|-
+! rowspan="2" class="tablebg"| '''Stage Coach<br>Network
+! class="tablebg"|Level 1
+! class="tablebg"|Level 2
+! class="tablebg"|Level 3
+! class="tablebg"|Level 4
+! class="tablebg"|Level 5
+|-
+| class="accent1tablecell" style="text-align: center;"| Increases number of <br>available heroes to 3.
+| class="accent1tablecell" style="text-align: center;"| Increases number of <br>available heroes to 4.
+| class="accent1tablecell" style="text-align: center;"| Increases number of <br>available heroes to 5.
+| class="accent1tablecell" style="text-align: center;"| Increases number of <br>available heroes to 6.
+| class="accent1tablecell" style="text-align: center;"| Increases number of <br>available heroes to 7.
+|-
+| class="tabletitle" style="text-align: center;"| [[File:Stage_coach.numrecruits.icon.png]]
+| style="text-align: center;" | 3 {{Icon Deed}}   4 {{Icon Crest}} 
+| style="text-align: center;" | 8 {{Icon Deed}}  10 {{Icon Crest}} 
+| style="text-align: center;" | 16 {{Icon Deed}}  15 {{Icon Crest}} 
+| style="text-align: center;"| 20 {{Icon Deed}}  20 {{Icon Crest}} 
+| style="text-align: center;"| 25 {{Icon Deed}}  26 {{Icon Crest}} 
+|-
+! rowspan="2" class="tablebg"| '''Hero Barracks
+! class="tablebg"|Level 1
+! class="tablebg"|Level 2
+! class="tablebg"|Level 3
+! class="tablebg"|Level 4
+! class="tablebg"|Level 5
+|-
+| class="accent1tablecell" style="text-align: center;"| Increases roster <br>size to 12* heroes.
+| class="accent1tablecell" style="text-align: center;"| Increases roster <br>size to 16* heroes.
+| class="accent1tablecell" style="text-align: center;"| Increases roster <br>size to 20* (21) heroes.
+| class="accent1tablecell" style="text-align: center;"| Increases roster <br>size to 24* (25) heroes.
+| class="accent1tablecell" style="text-align: center;"| Increases roster <br>size to 28* (29) heroes.
+|-
+| class="tabletitle" style="text-align: center;"| [[File:Stage coach.rostersize.icon.png]]
+| style="text-align: center;" | 3 {{Icon Deed}}   4 {{Icon Crest}} 
+| style="text-align: center;" | 8 {{Icon Deed}}  10 {{Icon Crest}} 
+| style="text-align: center;" | 16 {{Icon Deed}}  15 {{Icon Crest}} 
+| style="text-align: center;"| 20 {{Icon Deed}}  20 {{Icon Crest}} 
+| style="text-align: center;"| 25 {{Icon Deed}}  26 {{Icon Crest}} 
+|-
+! rowspan="2" class="tablebg"| '''Experienced<br>Recruits
+! class="tablebg"|Level 1
+! class="tablebg"|Level 2
+! class="tablebg"|Level 3
+! class="tablebg"|Level 4*
+! class="tablebg" rowspan="4" |
+|-
+| class="accent1tablecell" style="text-align: center;"| Gives 18.75% chance of<br>level 1 recruits.
+| class="accent1tablecell" style="text-align: center;"| Gives 12.5% chance of<br>level 2 recruits.
+| class="accent1tablecell" style="text-align: center;"| Gives 6.25% chance of<br>level 3 recruits.
+| class="accent1tablecell" style="text-align: center;"| Gives 3.12% <!--Guess, please verify--> chance of<br>level 4 recruits.
+|-
+| class="tabletitle" style="text-align: center;" rowspan="2"| [[File:Stage coach.upgraded recruits.icon.png]]
+| style="text-align: center;" | 9 {{Icon Bust}}   12 {{Icon Crest}} 
+| style="text-align: center;" | 12 {{Icon Bust}}  16 {{Icon Crest}} 
+| style="text-align: center;" | 15 {{Icon Bust}}  20 {{Icon Crest}}
+| style="text-align: center;" | 18 {{Icon Bust}}  24 {{Icon Crest}}
+|-
+|Requires:<br>Instructor Master 2<br>Weaponsmithing 2<br>Armorsmithing 2
+|Requires:<br>Instructor Master 3<br>Weaponsmithing 3<br>Armorsmithing 3
+|Requires:<br>Instructor Master 4<br>Weaponsmithing 4<br>Armorsmithing 4 
+|Requires:<br>Instructor Master 5<br>Weaponsmithing 5<br>Armorsmithing 5 
+|}
+
+*Experienced Heroes Level 4 is exclusive to Radiant Mode.
+<nowiki>*</nowiki> the Shieldbreaker DLC allows for 1 additional roster slot, making the game now range from 13 to 29.
+
+== Shard Mercenaries {{Excl|dlc=com|size=large}} ==
+If you own [[The Color of Madness]] DLC, upon completing the [[The Miller|second quest]] of the [[Farmstead]] and unlocking Endless Mode, the Stage Coach will have a new section for recruits known as Shard Mercenaries. These recruits are all level 6 and as such, they have all their combat skills and equipment maxed, and they don't use a slot in your barracks. However, they come with a unique and impossible-to-remove negative [[Quirk]] called Shard Mercenary, which will prevent them from partaking in any mission other than the Farmstead's Endless Mission and at the end of it, each Mercenary will take 10% of the [[Comet Shard|Comet Shards]] collected. They are useful for players at early stages in which they don't have enough strong heroes to partake in the quest but lose usefulness when the player has better-leveled heroes, since the 10% fee and the inability to be used outside of the Farmstead makes them fall back in comparison to a non-mercenary hero of the same level.
+
+== Achievements ==
+{| class="wikitable sortable" style="text-align: left" cellpadding="10" width="50%" 
+!colspan="3" class="tabletitle" style="font-size:10pt;font-weight:bold;width:800px" | <big>Achievements associated with the Stage Coach</big>
+|-
+!class="accent1tableheader" style="width:20px"| Image
+!class="accent1tableheader" style="width:250px"| Name 
+!class="accent1tableheader"|Description <span style="color: grey">
+|-
+|[[File:Achievement59.jpg]]
+|'''''A veritable crowd... '''''
+|Have one of each class on your roster
+|-
+|[[File:Achievement50.jpg]]
+|'''''Restored to its former glory... '''''
+|Fully upgrade the Town
+|}
+
+==Strategy==
+A crucial part of ''[[Darkest Dungeon]]'' is building up a strong roster of heroes—it is highly recommended to upgrade the Stage Coach Network to level 2 immediately after completing [[The Old Road]]. Not to mention Reynauld, the starting [[Crusader]], has the ''Kleptomaniac'' quirk, and so it is imperative to recruit another front-line hero to replace him as soon as possible.
+
+{{HeroesNav}}
+{{HamletNav}}
+[[Category: Hamlet]]
+[[Category: Heroes]]

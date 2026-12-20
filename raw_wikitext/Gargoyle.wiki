@@ -1,0 +1,128 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Gargoyle
+| image = [[File:Gargoyler.png|200px]]
+| turns = {{turn}}
+| enemyclass = [[Enemy_Type|Stonework]]/[[Enemy_Type|Unholy]]
+| size = 1
+| stealth = No
+| varA = Gargoyle
+| varB = Gargoyle 
+| varC = Menacing<br>Gargoyle
+| hpA = 7
+| hpB = 10
+| hpC = 14
+| dodge = 7.5
+| protectionA = 33%
+| protectionB = 50%
+| protectionC = 50%
+| speedA = 8
+| speedB = 9
+| speedC = 10
+| stun = 10
+| blight = 20
+| bleed = 100
+| debuff = 15
+| mov = 100
+}}
+</div>
+'''Gargoyles''' are animate, malevolent stone statues that can be found commonly in the [[Ruins]] on Veteran and Champion level missions, and as a rare encounter elsewhere. Gargoyles have a huge [[Protection|PROT]] stat and massive bleed resistance. This is counter-balanced by low [[Health Bar|HP]] and a weakness to blight, making them prime targets for the [[Plague Doctor]], [[Shieldbreaker]], and [[Grave Robber]].
+
+__TOC__
+==Behavior==
+The Gargoyle's skillset is very simple, consisting of only two skills. ''Flurry of Claws'' targets the front two heroes, but poses very little direct threat—the damage is very low, and [[move|Shuffle]] chance is minimal. By the time one would encounter Gargoyles on Veteran missions, almost all heroes are immune to it because of their higher resistances. The only real danger is its fairly high [[Critical Hit|crit]] chance, which can, if nothing else, give some significant stress.
+
+''Lash of the Tail'', since it is a [[stun]], is more dangerous for its disruptive ability. The move chance is still fairly low, but the stun chance is average, and the skill can hit any position. Additionally, Gargoyles are more likely to use ''Lash of the Tail'' on [[mark|marked]] targets, with a 2x chance on Veteran and a 3x chance on Champion.
+
+==Strategy==
+Gargoyles are very weak enemies overall, with their only worthwhile features being their 50% [[Protection|PROT]] and high [[bleed]] resistance. Their combat ability is generally non-threatening outside the possibility of a stun, and their 50% PROT means that they may take multiple turns to defeat without using powerful [[blight]] effects like those of the [[Plague Doctor]]. This makes them low priority in battle, so use your turns to focus on other, more important targets, namely the [[Ghoul|Ghouls]] that Gargoyles often show up with. Gargoyles are also very susceptible to stuns, which is another strategy to get them out of the way and avoid the chip damage and possible crits.
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice = 
+{{monsterabilities
+|level=1
+|attack1name=Flurry of Claws
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1+2
+|attack1acc=82.5
+|attack1crit=6
+|attack1damage=1-3
+|attack1effect=
+|attack1self=
+|attack2name=Lash of the Tail
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=82.5
+|attack2crit=6
+|attack2damage=1-1
+|attack2effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]<br/>
+|attack2self=
+}}
+|-|
+Veteran = 
+{{monsterabilities
+|level=2
+|attack1name=Flurry of Claws
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1+2
+|attack1acc=88.75
+|attack1crit=12
+|attack1damage=2-3
+|attack1effect=[[File:Poptext_move.png|20px]] 50% [[Move|Shuffle]] Targets
+|attack1self=
+|attack2name=Lash of the Tail
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=88.75
+|attack2crit=12
+|attack2damage=1-2
+|attack2effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 85% [[Move|Knockback]] 1
+|attack2self=
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Flurry of Claws
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1+2
+|attack1acc=102.5
+|attack1crit=14
+|attack1damage=2-5
+|attack1effect=[[File:Poptext_move.png|20px]] 65% [[Move|Shuffle]] Targets
+|attack1self=
+|attack2name=Lash of the Tail
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=102.5
+|attack2crit=14
+|attack2damage=1-3
+|attack2effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 100% [[Move|Knockback]] 1
+|attack2self=
+}}
+</tabber></div>
+
+==Trivia==
+*Despite being made of stone, Gargoyles are susceptible to blight.
+*Along with the [[Garden Guardian]], the Gargoyle is one of the only enemies with the Stonework classification.
+*Before gaining the Stonework type, Gargoyles were Unholy/Beast types.
+*While not found in normal encounters, Apprentice level Gargoyles can be found when initiating a call for reinforcements during an expedition in the [[Ruins]]. 
+
+==Gallery==
+<gallery>
+Gargoyle.gif|Gargoyle's combat animation
+Gargoyler.png|Gargoyle using Flurry of Claws
+Gargoyle_tail.png|Gargoyle using Lash of the Tail
+Gargoyle_defend.png|Gargoyle defending
+</gallery>
+
+{{EnemyNav}}
+[[Category:Unholy]]
+[[Category:Stonework]]

@@ -1,0 +1,319 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = {{CoM-DLC|Thing from the Stars}}
+| image = [[File:The Thing.png|350px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| turns = {{turn|"Return to the Stars" is used at the beginning of every round, except round 1}}{{turn}}{{turn}}
+| size = 2
+| varA = Thing from<br>the Stars
+| varB = Thing from<br>the Stars
+| varC = Thing from<br>the Stars
+| hpA = 106
+| hpB = 148
+| hpC = 191
+| dodgeA = 5
+| dodgeB = 13.75
+| dodgeC = 25
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 2
+| speedB = 3
+| speedC = 4
+| stun = 85
+| blight = 40
+| bleed = 33
+| debuff = 40
+| mov = 25
+}}
+</div>
+{{Quote|A shard of alien malignity!|[[The Ancestor]]}}
+
+The '''Thing from the Stars''' is a [[Enemy Type#Eldritch|Eldritch]] [[Boss|miniboss]] from {{CoM-DLC|-}} DLC. An extremely dangerous opponent, the Thing has multiple turns per round and is capable of inflicting massive [[Stress]] damage and {{Blight|-}}. The Thing is perhaps most notorious for its second phase—when it reaches low health, it gains a series of buffs that make it highly resistant to direct damage while simultaneously greatly boosting its offensive power.
+
+__TOC__
+
+==Spawn Mechanics==
+The Thing from the Stars will not appear until the first expedition to the [[Farmstead]] has been completed. After that point, the Thing will begin to randomly wander around the map.
+
+[[File:Portrait Thing.png|thumb|left|The icon indicating the Thing may be present in a dungeon.]]
+When embarking, an icon will appear on the minimap indicating the [[Locations (Darkest Dungeon)|location]] where the Thing is patrolling this week. In this location, the Thing has a 50% chance to spawn on any [[Expedition]], including boss expeditions, as an extra hallway battle. If a hallway is scouted which contains two battles then it is highly likely, but not guaranteed, that one of them is the Thing. Furthermore the Thing can only spawn when the map is generated; [[Dungeon_Map#Respawning_Tiles|a newly generated battle that appears when re-entering a hallway]] will not contain the Thing.
+
+The Thing does not patrol the {{CC-DLC|[[Courtyard]]}} or the [[Darkest Dungeon (location)|Darkest Dungeon]]; however, it may (fittingly) appear as a random boss in the {{CoM-DLC|[[Farmstead]]}}.
+
+==Behaviour==
+The encounter with the Thing from the Stars is largely defined by ''Return to the Stars'', an [[Glossary|Auto-Action]] (free action) that it uses at the beginning of every round starting from the second round onwards. ''Return to the Stars'' summons a [[Crystalline Aberration]], inflicts [[Stress]] on the entire party, cures the Thing of {{Bleed|-}} and {{Blight|-}}, deals a small amount of damage to the Thing itself, and applies a number of very powerful {{Buff}} Buffs to the Thing for the remainder of the battle:
+* {{Buff|-}} (1 Battle):
+** If HP below 45%:
+*** +80% PROT
+*** +6 SPD
+*** +40% DMG
+*** +13% CRIT
+Note that ''Return to the Stars'', being a free action, does not trigger {{Bleed|-}} or {{Blight|-}} damage before curing them. The [[Crystalline Aberration]], if left alive, will self-destruct, inflicting heavy [[Stress]] and damage on the party.
+
+After ''Return to the Stars'', the Thing has two regular turns per round. All of the Thing's attacks inflict significant [[Stress]] on the target. ''Vorpal Strike'' and ''Phase Gnaw'' are its primary damaging attacks:
+* ''Vorpal Strike'' can hit any position with high damage and CRIT chance.
+* ''Phase Gnaw'' can only hit the first two ranks and has lower direct damage, but deals a lot of {{Blight|-}} (the single highest amount in the game) and may also infect the hero with ''Sky Taint'', a {{Disease|-}} that further lowers {{Bleed|-}} and {{Blight|-}} resistance and increases [[Stress]] received.
+
+Additionally the Thing has a number of powerful stuns and debuffs—''Paralysing Shard'', ''Weakening Shard'', and ''Transfixing Shard''. Each of these has a 1-turn cooldown, and will never be used twice in the same round.
+
+The Thing has an unforgiving set of targeting biases, prioritizing heroes with the lowest stun resistance with ''Paralysing Shard'' and stressed heroes with ''Phase Gnaw''.
+
+==Abilities==
+<tabber>
+|-|Apprentice=
+{{monsterabilities
+|level=1
+|attack1name=Return to the Stars
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=202.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect={{EnemyEffect|summon|val=1 [[Crystalline Aberration]]}}<br/>{{EnemyEffect|stress|p=60|val=7}}
+|attack1self={{EnemyEffect|dmg|val=5}}<br/>{{EnemyEffect|cure}}
+|attack2name=Phase Gnaw
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2
+|attack2acc=92.5
+|attack2crit=2
+|attack2damage=3-5<br><sup>Armor Piercing</sup>
+|attack2effect={{EnemyEffect|stress|val=14}}<br/>{{EnemyEffect|blight|p=110|val=5}}<br/>{{EnemyEffect|disease|p=20|val=Sky Taint}}
+|attack2self=
+|attack3name=Vorpal Strike
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4
+|attack3acc=97.5
+|attack3crit=10
+|attack3damage=6-9
+|attack3effect={{EnemyEffect|stress|val=9}}
+|attack3self=
+|attack4name=Paralysing Shard
+|attack4type=Ranged
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=97.5
+|attack4crit=6
+|attack4damage=1
+|attack4effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|stun|p=115}}
+|attack4self=
+|attack5name=Weakening Shard
+|attack5type=Ranged
+|attack5req=1,2,3,4
+|attack5tar=1,2,3,4
+|attack5acc=102.5
+|attack5crit=6
+|attack5damage=1
+|attack5effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|debuff|p=115|val=-20% <span style="color:#c99c45">Stun</span>, <span style="color:#bdc241">Blight</span>, <span style="color:#c41c1c">Bleed</span>, <span style="color:#c3630f">Debuff</span> Resist|dur=4}}
+|attack5self=
+|attack6name=Transfixing Shard
+|attack6type=Ranged
+|attack6req=1,2,3,4
+|attack6tar=1,2,3,4
+|attack6acc=97.5
+|attack6crit=6
+|attack6damage=1
+|attack6effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|debuff|p=115|val={{BuffEffect|stat|spd|val=-4}}, {{BuffEffect|stat|dmg|val=-25}}|dur=4}}
+|attack6self=
+}}
+|-|Veteran=
+{{monsterabilities
+|level=2
+|attack1name=Return to the Stars
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=208.75
+|attack1crit=0
+|attack1damage=0
+|attack1effect={{EnemyEffect|summon|val=1 [[Crystalline Aberration]]}}<br/>{{EnemyEffect|stress|p=60|val=7}}
+|attack1self={{EnemyEffect|dmg|val=7}}<br/>{{EnemyEffect|cure}}
+|attack2name=Phase Gnaw
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2
+|attack2acc=98.75
+|attack2crit=6
+|attack2damage=5-6<br><sup>Armor Piercing</sup>
+|attack2effect={{EnemyEffect|stress|val=14}}<br/>{{EnemyEffect|blight|p=130|val=6}}<br/>{{EnemyEffect|disease|p=22|val=Sky Taint}}
+|attack2self=
+|attack3name=Vorpal Strike
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4
+|attack3acc=103.75
+|attack3crit=11
+|attack3damage=9-12
+|attack3effect={{EnemyEffect|stress|val=9}}
+|attack3self=
+|attack4name=Paralysing Shard
+|attack4type=Ranged
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=103.75
+|attack4crit=12
+|attack4damage=2
+|attack4effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|stun|p=135}}
+|attack4self=
+|attack5name=Weakening Shard
+|attack5type=Ranged
+|attack5req=1,2,3,4
+|attack5tar=1,2,3,4
+|attack5acc=108.75
+|attack5crit=12
+|attack5damage=2
+|attack5effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|debuff|p=135|val=-20% <span style="color:#c99c45">Stun</span>, <span style="color:#bdc241">Blight</span>, <span style="color:#c41c1c">Bleed</span>, <span style="color:#c3630f">Debuff</span> Resist|dur=4}}
+|attack5self=
+|attack6name=Transfixing Shard
+|attack6type=Ranged
+|attack6req=1,2,3,4
+|attack6tar=1,2,3,4
+|attack6acc=103.75
+|attack6crit=12
+|attack6damage=2
+|attack6effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|debuff|p=135|val={{BuffEffect|stat|spd|val=-5}}, {{BuffEffect|stat|dmg|val=-25}}|dur=4}}
+|attack6self=
+}}
+|-|Champion=
+{{monsterabilities
+|level=3
+|attack1name=Return to the Stars
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=220
+|attack1crit=0
+|attack1damage=0
+|attack1effect={{EnemyEffect|summon|val=1 [[Crystalline Aberration]]}}<br/>{{EnemyEffect|stress|p=60|val=7}}
+|attack1self={{EnemyEffect|dmg|val=9}}<br/>{{EnemyEffect|cure}}
+|attack2name=Phase Gnaw
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2
+|attack2acc=110
+|attack2crit=9
+|attack2damage=6-8<br><sup>Armor Piercing</sup>
+|attack2effect={{EnemyEffect|stress|val=14}}<br/>{{EnemyEffect|blight|p=150|val=7}}<br/>{{EnemyEffect|disease|p=25|val=Sky Taint}}
+|attack2self=
+|attack3name=Vorpal Strike
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4
+|attack3acc=115
+|attack3crit=12
+|attack3damage=11-16
+|attack3effect={{EnemyEffect|stress|val=9}}
+|attack3self=
+|attack4name=Paralysing Shard
+|attack4type=Ranged
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=115
+|attack4crit=14
+|attack4damage=2
+|attack4effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|stun|p=155}}
+|attack4self=
+|attack5name=Weakening Shard
+|attack5type=Ranged
+|attack5req=1,2,3,4
+|attack5tar=1,2,3,4
+|attack5acc=120
+|attack5crit=14
+|attack5damage=2
+|attack5effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|debuff|p=155|val=-20% <span style="color:#c99c45">Stun</span>, <span style="color:#bdc241">Blight</span>, <span style="color:#c41c1c">Bleed</span>, <span style="color:#c3630f">Debuff</span> Resist|dur=4}}
+|attack5self=
+|attack6name=Transfixing Shard
+|attack6type=Ranged
+|attack6req=1,2,3,4
+|attack6tar=1,2,3,4
+|attack6acc=117.5
+|attack6crit=14
+|attack6damage=2
+|attack6effect={{EnemyEffect|stress|val=11}}<br/>{{EnemyEffect|debuff|p=155|val={{BuffEffect|stat|spd|val=-6}}, {{BuffEffect|stat|dmg|val=-25}}|dur=4}}
+|attack6self=
+}}
+</tabber>
+
+==Loot==
+Defeating the Thing from the Stars will reward 15, 20, or 25 [[Comet Shard]]s and random amount of gold, and one hero in the party will gain a [[#Prismatic Quirks|Prismatic Quirk]] from the list below.
+
+The Thing may additionally drop [[#Trinkets|one of its unique trinkets]] or Ancestor Trinket. The exact chance is 1/7 (~14%) on Veteran missions, and 1/5 (20%) on Champion. There is an equal chance the Thing will drop a [[Items#Heirlooms|Memory]] on death instead, which is otherwise only obtainable by defeating [[The Sleeper]]. Neither will drop in Apprentice missions.
+
+===Trinkets===
+{{TrinketsTable|
+{{Trinkets/Unique/Thing from the Stars}}
+}}
+
+===Prismatic Quirks===
+{{Quirks (Darkest Dungeon)/Prismatic}}
+
+==Strategy==
+===Dealing with the Second Phase===
+The primary challenge when fighting the Thing from the Stars is dealing with its second phase quickly. When at or below 45% health, the Thing gains a ridiculous buff of +80% PROT that, in the worst case, could make the second half of the fight five times as long as the first half. This is an especially difficult prospect given the Thing's high damage and stress output. Generally there are two ways to deal with the second phase—to ignore PROT, or to reduce it.
+
+====Damage over Time====
+Damage-over-time attacks are very effective since they ignore PROT entirely. One challenge is that ''Return to the Stars'' clears all {{Bleed|-}} and {{Blight|-}} at the beginning of each round, limiting DoTs to two turns instead of the usual three. In order to maximise DoTs characters must have enough [[Speed]] and luck to act before the Thing's first turn. Acting after the first turn will cause the DoT to only tick for one turn, and acting after the second turn will cause the DoT to deal no damage at all.
+
+One effective combination is the classic [[Flagellant (Darkest Dungeon)|Flagellant]]-[[Plague Doctor (Darkest Dungeon)|Plague Doctor]] pairing. Both are extremely fast and deal the most {{Bleed|-}} and {{Blight|-}}, respectively, amongst all heroes; they also have ways of dealing with the Thing's high [[Stress]] output, clearing {{Blight|-}}, healing, and removing {{Disease|-}}. This is all in addition to the two heroes' strong innate synergies, which makes completing the rest of the expedition easier.
+
+Another strong hero is the [[Runaway (Darkest Dungeon)|Runaway]]. {{Burn|-}} completely ignores resistances and is not cleared by ''Return to the Stars'', and ''[[Runaway_(Darkest_Dungeon)#Controlled_Burn|Controlled Burn]]'' can be used to stack very high amounts of burn on the Thing.
+
+Another special mention is the [[Bounty Hunter (Darkest Dungeon)|Bounty Hunter]]'s ''[[Bounty_Hunter_(Darkest_Dungeon)#Caltrops|Caltrops]]'', which has strong synergies with damage over time effects. It has:
+* Speed control, making it much more likely for other heroes to get more {{Bleed}}{{Blight}}{{Burn}} DoT ticks on their attacks.
+* Damage amplification, being the only skill in the game that increases {{Bleed}}{{Blight}}{{Burn}} damage over time dealt.
+
+====Ignoring PROT====
+The {{SB-DLC}} [[Shieldbreaker|Shieldbreaker's]] ''Pierce'' and [[Grave Robber|Grave Robber's]] ''Pick to the Face'' both ignore PROT. One problem, however, is that they deal comparatively low damage, especially in the early game. The Apprentice level ''Plague Grenade'', for example, can consistently deal 10 damage per round to the Thing; but ''Pick to the Face'' struggles to get close to that amount. Not to mention, both the [[Shieldbreaker]] and [[Grave Robber]] have low survivability compared to other heroes. Still, solely because of their PROT piercing, they are strong options compared to other damage dealers.
+
+====Reducing PROT====
+Debuffs can also reduce the Thing's PROT to a manageable level. The [[Houndmaster|Houndmaster's]] ''Target Whistle'' stands out as the most useful of these:
+* It has a staggeringly high debuff chance, 130% at base—the highest in the game. This means that the debuff can be applied consistently without any additional trinket investment.
+* The PROT debuff applies for four turns, one turn longer than usual. Even with the Thing's multiple turns per round, it is easy to stack the debuff, doubling its effectiveness.
+* Lastly, it applies a {{Mark|-}}. This works well with the Houndmaster's strong synergy with other {{Mark}}-based damage dealers like the [[Arbalest]] and the [[Bounty Hunter]].
+
+The {{SB-DLC}} [[Shieldbreaker|Shieldbreaker's]] camping skill, ''Snake Eyes'', also grants all the Shieldbreaker's companions a small amount of PROT piercing. The skill is quite efficient in that it stacks with all other sources of PROT reduction and, as a camping buff, does not need to be reapplied every round.
+
+====Dodge====
+Since ''Return to the Stars'' deals a small amount of damage to the Thing every round, it is possible in theory to outlast the Thing until it simply… returns to the stars. In practice, however, this is quite difficult given the Thing's high damage output. One possible approach is to stack [[Dodge]] buffs (e.g. the [[Man-at-Arms|Man-at-Arms]] ''Bolster'' and the [[Antiquarian|Antiquarian's]] ''Invigorating Vapours''), a tactic that trivialises much of the rest of the game. Note however, that ''Return to the Stars'' has extremely high accuracy, making it effectively undodgeable, and so the party is likely to suffer a lot of [[Stress]] in the process.
+
+===Slow Stunning===
+One challenge when fighting the Thing from the Stars is action efficiency—constantly dealing damage while keeping heroes from dying. For example, each round at least one hero turn must be spent destroying the Crystalline Aberration, leaving only three turns for attacking the Thing or sustaining the party.
+
+It is in fact possible, however, to prevent the Thing from using ''Return to the Stars'' entirely: if the Thing is stunned after its second turn, it will begin the next round stunned, thereby skipping both ''Return to the Stars'' and its first normal turn. This is extremely action-efficient:
+* It saves the team from needing to destroy the [[Crystalline Aberration]] that would otherwise be spawned.
+* It prevents the Thing from clearing damage-over-time effects, making {{Bleed|-}} and {{Blight|-}} more effective.
+* It prevents half of the Thing's regular attacks, not to mention the party-wide stress from ''Return to the Stars'', making the battle much less punishing.
+
+The main difficulty with this strategy is having a hero with a sufficiently low SPD and high stun chance. One way to achieve this is to consume [[The Blood]], which debuffs a non-cursed hero by a massive -8 SPD, greatly increasing the chance that they will act last. [[The Blood]] also reduces the hero's HP, allowing them to take advantage of the {{BuffEffect|skill|stun|val=40}} bonus from the ''Crystalline Fang''. Many heroes can reach 200% or higher stun chance with this method, enough to disable the Thing fairly often.
+
+It is in fact possible to completely bypass the Thing's second phase with this method: since the Thing's powerful self-buffs are only applied when ''Return to the Stars'' is used for the first time, if it is stunned at the end of every round, then it will never enter the second phase. This is difficult to execute, requiring the right skills, trinkets, and a little luck, but can make the fight much, much easier.<ref>https://www.youtube.com/watch?v=H5MYRkgFoXk</ref>
+
+===Avoiding the Thing===
+From a strategic perspective, it is often better to avoid the Thing from the Stars entirely, especially during the early weeks when there are few heroes in the roster who can deal with it effectively. Fortunately, this is quite easy to do—one may simply avoid the [[Farmstead]] until the roster is sufficiently developed; or avoid the dungeon where the Thing is patrolling; or, barring that, avoid any suspicious-looking hallways with multiple battles.
+
+==Gallery==
+<gallery>
+Thing-from-the-stars-optimized.gif|Thing from the Stars' combat animation
+Thing idle.png|Idle stance
+The Thing.png| Thing from the Stars using ''Return to the Stars''
+Thing Bite.png| Thing from the Stars using ''Phase Gnaw''
+Thing Emit.png| Thing from the Stars using ''Paralysing Shard'', ''Transfixing Shard'', and ''Weakening Shard''
+Thing Stab.png| Thing from the Stars using ''Vorpal Strike''
+Thing Defend.png| Thing from the Stars defending
+Thing Dead.png| Thing from the Stars' corpse
+</gallery>
+
+==Trivia==
+* The Thing from the Stars may be a reference to H.P. Lovecraft's "The Colour Out of Space." It can be seen to have incorporated the body parts of at least two small humans and a large farm animal, the same as were found in the farmstead well at the end of Lovecraft's story.
+* The move "Vorpal Strike" may be a reference to the Lewis Caroll poem "Jabberwocky" which is a nonsense poem describing a fight against a powerful beast called the Jabberwock. It specifically references the line "He took his vorpal sword in hand", vorpal itself being a portmanteau of the words vortex and portal.
+* In the game files, the Thing's effect for creating a Crystalline Aberration is called "Summon Kyle". This is unique: all other summon attacks have straightforward names, like "Summon Scarecrow" or "Summon Anchor".
+
+{{BossesNav}}
+
+==References==
+<references/>
+
+[[Category:Eldritch]][[Category:Color of Madness Enemies]]

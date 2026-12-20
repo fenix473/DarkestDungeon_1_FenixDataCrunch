@@ -1,0 +1,54 @@
+[[File:Quest map locations.png|thumb|center|700px|<center>'''Explorable locations within the Estate on the [[Expedition]] selection map'''</center>]]
+''[[Darkest Dungeon]]'' is set on the grounds of the ruined '''Estate''' of the player's [[The Ancestor|Ancestor]].
+
+==List of Locations==
+[[File:Loading screen Town.png|right|300px]]
+*'''[[Hamlet]]'''
+**Unlocked: '''Week 1'''
+**A quiet, decayed settlement on the Estate's grounds where a handful of people still cling to a squalid yet relatively civilized existence. It is the game's central hub, where the player returns following every [[Expedition]] and can improve their [[heroes]] or [[Stage Coach|recruit]] new ones. The only way to [[Death|die]] in the Hamlet is by the [[Crimson Curse]].
+{{clr}}
+[[File:First room tutorial.png|right|300px]]
+*'''[[Old Road]]'''
+**Unlocked: '''Week 0'''
+**A poorly-maintained and bandit-plagued road that winds through the Weald and connects the Estate to the outside world. It is a tutorial location, where the player always starts at the beginning of a new game. It is impossible to retreat from the Old Road, and it cannot be accessed again after arriving at the Hamlet for the first time.
+{{clr}}
+[[File:Loading screen Crypts.png|right|300px]]
+*'''[[Ruins]]'''
+**Unlocked: '''Week 1'''
+**A crumbling castle inhabited by cultists, necromancers, and undead. Plenty of [[Gold|treasures]] can be found there.
+{{clr}}
+[[File:Loading screen Warrens.png|right|300px]]
+*'''[[Warrens]]'''
+**Unlocked: '''Week 4'''
+**A maze of aqueducts and cellars inhabited by beasts and man-pigs. Plenty of [[food]] can be found there.
+{{clr}}
+[[File:Loading screen Weald.png|right|300px]]
+*'''[[Weald]]'''
+**Unlocked: '''Week 3'''
+**A stagnant, overgrown forest inhabited by bandits and the victims of parasitic fungus. [[Blight]] is contracted often there.
+{{clr}}
+[[File:Loading screen Cove.png|right|300px]]
+*'''[[Cove]]'''
+**Unlocked: '''Week 4'''
+**Waterlogged caverns inhabited by fishmen, creatures of the sea, and undead. Most [[Curio]]s found here apply [[buff]]s and [[debuff]]s or manipulate [[quirks]].
+{{clr}}
+[[File:Darkest Dungeon Courtyard background.png|right|300px]]
+*'''[[Courtyard]]'''
+**Unlocked: '''Week 3''' [[File:Poptext_vampire_resist.png|20px|link=The Crimson Court|Exclusive to The Crimson Court DLC]]
+**The vast, swamp-ridden ruins of a once splendid garden infested by bloodsucking insect creatures. The Courtyard is the only location with quests of Epic length, which each culminate in slaying a [[Boss]]. The [[light meter]] does not wane and is always <span style="color: #8B0000">Bloodlight</span>, increasing stress received and decreasing [[bleed]] resistance.
+{{clr}}
+[[File:Farmstead loading2.png|right|300px]]
+*'''[[Farmstead]]'''
+**Unlocked: '''Week 2''' [[File:CoM Icon.png|20px|link=The Color of Madness|Exclusive to The Color of Madness DLC]]
+**A barren, exhausted farm ravaged by otherworldly creatures. The Farmstead contains 3 quests in total, lacks corridors, and features endless waves of enemies. The light meter does not wane and changes between five unique states, each with their own set of effects: <span style="color: paleturquoise">Farmstead Miasma</span>, <span style="color: royalBlue">Blazing</span>, <span style="color: palegreen">Haunting</span>, <span style="color: #f92e2e">Gleaming</span>, and <span style="color: khaki">Splendorous</span>.
+{{clr}}
+[[File:Loading screen Darkest Dungeon.png|right|300px]]
+*'''[[Darkest Dungeon (location)|The Darkest Dungeon]]'''
+**Unlocked: '''Week 1'''
+**The ancient, blood-drenched passages beneath the Estate's clifftop mansion, where eldritch evil creeps and the source of the corruption resides. The Darkest Dungeon contains 4 quests in total, all of which are Darkest level and all of which are required to complete the game. Although it is unlocked early, an inexperienced team has little hope for victory there. After successfully completing a quest in The Darkest Dungeon, all heroes in the roster will have their [[stress]] reduced to 0 and all [[affliction|afflictions]] cured.
+{{clr}}
+*'''[[Butcher's Circus]]'''
+**Unlocked: '''Week 2'''
+**Side content that has little impact on your campaign. Fight off other parties and rise through the ranks in the pursuit of prestige and glory!
+
+{{LocationsNav}}

@@ -1,0 +1,119 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Swine Wretch
+| image = [[File:Swine_Wretch.png|150px]]
+| enemyclass = [[Enemy_Type|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Swine<br/>Wretch
+| varB = Swine<br/>Spawn
+| varC = Swine<br/>Heaver
+| hpA = 12
+| hpB = 17
+| hpC = 25
+| hpD = 15
+| hpE = 21
+| hpF = 30
+| dodgeA = 12.5%
+| dodgeB = 21.25%
+| dodgeC = 35%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 8
+| speedB = 9
+| speedC = 10
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 40%
+| blightB = 60%
+| blightC = 85%
+| bleedA = 10%
+| bleedB = 30%
+| bleedC = 55%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 0%
+| movB = 20%
+| movC = 45% 
+}}
+</div>
+
+The '''Swine Wretch''' is a [[Enemy_Type|Beast]] type enemy that appears in the [[Warrens]]. While smaller in size and weaker defensively compared to other Swinefolk, the Swine Wretch is a major threat in the Warrens because of its high chance of spreading [[Diseases]] with every attack.
+
+Like other Swinefolk, the Swine Wretch appears to have both human and animal body parts; however, while most Swinefolk have Beast/Human [[Enemy Type|type]], Swine Wretches only have a single type, Beast.
+ 
+== Behavior ==
+The Swine Wretch appears in either the third or fourth rank. While the Wretch has low health and relatively low resistances, it is very quick and evasive, and will often act before the party does. The Wretch possesses only a single attack, ''Vomit'', which deals stress and may inflict a random [[Diseases|Disease]] upon its target. Because of how debilitating certain diseases can be, not to mention how annoying they are to treat, it is best to deal with the Wretch as quickly as possible.
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Vomit
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=82.5
+|attack1crit=12
+|attack1damage=1
+|attack1effect=[[File:Poptext_disease.png|20px]] 33% [[Disease]] (any)<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Vomit
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=88.75
+|attack1crit=16
+|attack1damage=1-2
+|attack1effect=[[File:Poptext_disease.png|20px]] 33% [[Disease]] (any)<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -7 DODGE
+|attack1self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Vomit
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=102.5
+|attack1crit=17
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_disease.png|20px]] 33% [[Disease]] (any)<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -10 DODGE
+|attack1self=No Effect
+}}
+</tabber>
+
+==Related Enemies==
+===Swinefolk===
+*[[Swine Chopper]]
+*[[Swine Slasher]]
+*[[Swine Drummer]]
+*[[Swinetaur]]
+*[[Swine Skiver]]
+===Bosses===
+*[[Swine Prince]]
+*[[Wilbur]]
+*[[Flesh]]
+
+==Gallery==
+<gallery>
+Swine-wretch.gif|Swine Wretch combat animation
+Swine_Wretch.png|Attacking
+Swine_wretch_defend.png|Defending
+Swine_wretch_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Swine]]
+[[Category:Beast]]

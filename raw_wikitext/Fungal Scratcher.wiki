@@ -1,0 +1,175 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Fungal Scratcher
+| image = [[File:Fungal_Bloat.png|250px]]
+| enemyclass = [[Enemy_Type|Human]]/[[Enemy_Type|Eldritch]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Fungal<br/>Scratcher
+| varB = Fungal<br/>Grabber
+| varC = Fungal<br/>Crawler
+| hpA = 19
+| hpB = 28
+| hpC = 39
+| hpD = 23
+| hpE = 34
+| hpF = 47
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 33%
+| protectionB = 50%
+| protectionC = 50%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 60%
+| blightB = 80%
+| blightC = 105%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 65%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}
+</div>
+
+'''Fungal Scratchers''' are a common enemy found in the [[Weald]]. Likely a lost explorer transformed by the fungal infestation that lingers in the woods, these zombies can take a surprising amount of punishment while they poison anything they scratch. While they are more annoying than dangerous on their own, several of the Weald's inhabitants can cause the Scratchers to focus their attacks, turning them into deadlier fighters. 
+
+__TOC__
+== Behavior ==
+Fungal Scratchers, a [[Enemy_Type|Human]]/[[Enemy_Type|Eldritch]] hybrid that only appears in the [[Weald]], while possessing formidable [[Protection Points|protection]], is not terribly accurate, nor is it a heavy hitter by itself. However, if one of its allies [[Mark]] a [[Heroes|Hero]], it will know exactly where to strike for lethal damage, using Rend the Marked rather than its typical Groping Swipe. Killing it is no easy task either, because of its fungal infection that [[Protection Points|protects]] it. If you encounter these undead fiends it may be wise to destroy any enemies that can [[Mark]] your heroes, and have any [[Heroes]] in the front line retreat to the back if they become [[Marked]]. In veteran and champion areas, the Grabber and Crawler gain the ability to [[Blight]]. Caution should always be taken when fighting these vile zombies, or your heroes may never leave the Weald. 
+{{clear}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Groping Swipe
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=72.5
+|attack1crit=6
+|attack1damage=3-5 
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Rend The Marked
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=83
+|attack2crit=6
+|attack2damage=3-5, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack2effect=No Effect
+|attack2self=No Effect
+|attack3name=Harmless Swipe
+|attack3type=Melee
+|attack3req=3, 4.
+|attack3tar=1, 2.
+|attack3acc=42.5
+|attack3crit=0
+|attack3damage=2-4
+|attack3effect=No Effect
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Groping Swipe
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=78.75
+|attack1crit=11
+|attack1damage=3-7 
+|attack1effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 2
+|attack1self=No Effect
+|attack2name=Rend The Marked
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=88.75
+|attack2crit=11
+|attack2damage=3-7, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack2effect=No Effect
+|attack2self=No Effect
+|attack3name=Harmless Swipe
+|attack3type=Melee
+|attack3req=3, 4.
+|attack3tar=1, 2.
+|attack3acc=48.75
+|attack3crit=0
+|attack3damage=3-5
+|attack3effect=No Effect
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Groping Swipe
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=92.5
+|attack1crit=12
+|attack1damage=5-11
+|attack1effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 3
+|attack1self=No Effect
+|attack2name=Rend The Marked
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=102.5
+|attack2crit=12
+|attack2damage=5-11, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack2effect=No Effect
+|attack2self=No Effect
+|attack3name=Harmless Swipe
+|attack3type=Melee
+|attack3req=3, 4.
+|attack3tar=1, 2.
+|attack3acc=62.5
+|attack3crit=0
+|attack3damage=4-8
+|attack3effect=No Effect
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+</tabber>
+
+== Strategy ==
+At all levels, these enemies can absorb a full party's worth of damage with relative ease, and they often come in pairs. Fighting them with raw damage is a losing proposition. However, they Bleed easily, and their Blight resistance is manageable with trinkets. Both of these forms of damage allow you to bypass their massive Protection, and hopefully finish the fight before reinforcements arrive. Their Move Resistance is also poor and their only option is to harmlessly swipe their way to the front, so any way to send them to the back rows greatly limits their threat. With some luck and a few speed debuffs, you can trap two fungal scratchers into using "Harmless Swipe" for a few turns.
+
+Finally, at veteran and champion level, their "Groping Swipe" can blight your party members, but "Rend the Marked" will not. The blight damage can add up relatively swiftly since fungal grabbers and crawlers can take multiple turns to kill, so one option to mitigate this is to have a party member Mark themselves through some skill that also provides Protection. The extra Protection will offset the increased damage, and you won't have to worry about the stacking blight damage. The Leper's "Withstand" and the Crusader's "Bulwark of Faith" are both well suited to this strategy since these last the entire combat, leaving them free to mete out damage or support their allies.
+
+== Related Enemies ==
+===Weald===
+*[[Fungal Artillery]]
+*[[Crone]]
+*[[Unclean Giant]]
+*[[Hateful Virago]]
+*[[Necrotic Fungus]]
+===Bosses===
+*[[Hag]]
+*[[Cauldron]]
+
+== Gallery ==
+<gallery>
+Fungal-scratcher.gif|Fungal Scratcher's combat animation
+Fungal_Bloat.png|Attacking
+Fungal_bloat_defend.png|Defending
+Fungal_bloat_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Human]][[Category:Eldritch]]

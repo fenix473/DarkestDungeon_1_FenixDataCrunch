@@ -1,0 +1,124 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Drowned Anchorman
+| image = [[File:Drowned_Anchorman.png|200px]]
+| enemyclass = [[Enemy Types|Unholy]]
+| size = [[Size|Small]] (1)
+| turns = [[File:Turnticker.png|20px]]
+| varA = Drowned<br/>Puller
+| varB = Drowned<br/>Ropeman
+| varC = Drowned<br/>Anchorman
+| hpA = 14
+| hpB = 21
+| hpC = 29
+| hpD = 17
+| hpE = 26
+| hpF = 35
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 20%
+| blightB = 40%
+| blightC = 60%
+| bleedA = 60%
+| bleedB = 80%
+| bleedC = 100%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 60%
+| movA = 200%
+| movB = 220%
+| movC = 240% 
+}}
+</div>
+
+== Behaviour ==
+When summoned by the [[Drowned Crew]] it will have a buff that grants +50% to [[Heroes (Darkest Dungeon)#Protection|PROT]], [[Bleed]] Resist and [[Blight]] Resist; and +25% [[Stun]] Resist. After it uses "Heave to!", it will lock a hero in place. The hero will still be able to take their turn normally, but they will be unable to move and will take stress damage during every action. Additionally the Anchorman will transfer its buff to the Drowned Crew, and they will heal every turn as well. The hero will remain immobilized until it hits either 100 or 200 stress, or the Drowned Anchorman is slain. When the Anchorman is defeated, the Crew will lose its buff.
+
+While it has a hero pinned, the Anchorman will not take any turns (much like the [[Hag]]'s [[Cauldron]] or [[Prophet]]'s Defensive Pews) - as such, it is effectively immune to [[blight]] and [[bleed]] (since it never takes actions, damage-over-time effects will never proc). Blight and bleed can still finish the Anchorman off if they are applied before it has a chance to use its "Heave to!" ability.
+
+Be aware that if the Anchorman manages to use "Heave to!", it will restore all of its health - while killing the Anchorman before it can move is a viable strategy at lower levels, at Champion level, the Anchorman's PROT buff makes it harder to pull off.
+
+Virtuous heroes will refuse to be anchored by "Heave to!".
+{{clear}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Heave to! 
+|attack1type=Melee
+|attack1req=1
+|attack1tar=1
+|attack1acc=102.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Immobilize targeted Hero<br/>Transfer [[Buff]]: +50% PROT, +25% Stun Resist, +50% Blight Resist, +50% Bleed Resist to [[Drowned Crew]]
+|attack1self=Heal All Health
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Heave to! 
+|attack1type=Melee
+|attack1req=1
+|attack1tar=1
+|attack1acc=108.75
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Immobilize targeted Hero<br/>Transfer [[Buff]]: +50% PROT, +25% Stun Resist, +50% Blight Resist, +50% Bleed Resist to [[Drowned Crew]]
+|attack1self=Heal All Health
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Heave to! 
+|attack1type=Melee
+|attack1req=1
+|attack1tar=1
+|attack1acc=122.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Immobilize targeted Hero<br/>Transfer [[Buff]]: +50% PROT, +25% Stun Resist, +50% Blight Resist, +50% Bleed Resist to [[Drowned Crew]]
+|attack1self=Heal All Health
+}}
+</tabber>
+
+== Gallery ==
+<gallery>
+Drowned-anchorman.gif|Drowned Anchorman's combat animation
+</gallery>
+
+==Related Enemies==
+
+'''Cove: The Pelagics'''
+*[[Pelagic Grouper]]
+*[[Pelagic Shaman]]
+*[[Pelagic Guardian]]
+*[[Sea Maggot]]
+*[[Deep Stinger]]
+*[[Uca Major]]
+
+'''Cove: The Drowned'''
+*[[Drowned Thrall]]
+*[[Squiffy Ghast]]
+
+'''Bosses'''
+*[[Drowned Crew]]
+*[[Siren]]
+
+[[Category:Enemies]]
+[[Category:Bosses]]
+[[Category:Unholy]]

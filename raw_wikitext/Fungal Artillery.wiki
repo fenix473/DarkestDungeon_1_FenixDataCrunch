@@ -1,0 +1,171 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Fungal Artillery
+| image = [[File:Fungal_Artillery.png|150px]]
+| enemyclass = [[Enemy_Type|Human]]/[[Enemy_Type|Eldritch]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Fungal<br/>Artillery
+| varB = Fungal<br/>Battery
+| varC = Fungal<br/>Bombard
+| hpA = 14
+| hpB = 20
+| hpC = 29
+| hpD = 17
+| hpE = 24
+| hpF = 35
+| dodgeA = 5%
+| dodgeB = 13.75%
+| dodgeC = 27.5%
+| protectionA = 15%
+| protectionB = 25%
+| protectionC = 25%
+| speedA = 2
+| speedB = 3
+| speedC = 4
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 60%
+| blightB = 80%
+| blightC = 105%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 65%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 25%
+| movB = 45%
+| movC = 70%
+}}
+</div>
+
+The [[Weald]]'s corruption does not restrict itself to transforming live subjects. While live humans become [[Fungal Scratcher]]s, infected corpses are twisted into the '''Fungal Artillery'''. Though not as well-armored or resilient as the Scratchers, the Fungal Artillery possesses more potent poisons and carries the ability to mark heroes for its Scratcher companions to attack, while operating from the safety of the enemy back ranks. 
+
+__TOC__
+== Behavior ==
+Its Rain of Blight can inflict [[Blight]] upon those within your back ranks, and it can [[mark]] heroes in the front with Mark Prey, signalling where its allies can find vulnerable prey. If it's ever [[Move|pulled]] into the front ranks, it will use Escape Cloud to move its position backwards by one, and will continue to do so until it has returned to position 3. These enemies will always be accompanied by [[Fungal Scratcher]]s and possibly [[Unclean Giant]]s, and should be eliminated first - their blight damage can add up quickly, and their marks allow the Scratchers to do massive damage.
+{{clear}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Mark Prey
+|attack1type=Ranged
+|attack1req=3, 4.
+|attack1tar=1, 2.
+|attack1acc=92.5
+|attack1crit=6
+|attack1damage=1
+|attack1effect=[[File:Poptext_tagged.png|20px]] [[Mark]]<br/>[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -5 DODGE
+|attack1self=No Effect
+|attack2name=Rain of Blight
+|attack2type=Ranged
+|attack2req=3, 4.
+|attack2tar=3+4.
+|attack2acc=97.5
+|attack2crit=6
+|attack2damage=1
+|attack2effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 2<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack2self=No Effect
+|attack3name=Escape Cloud
+|attack3type=Melee
+|attack3req=1, 2.
+|attack3tar=1+2
+|attack3acc=97.5
+|attack3crit=6
+|attack3damage=1
+|attack3effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 1
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Mark Prey
+|attack1type=Ranged
+|attack1req=3, 4.
+|attack1tar=1, 2.
+|attack1acc=98.75
+|attack1crit=11
+|attack1damage=1-2
+|attack1effect=[[File:Poptext_tagged.png|20px]] [[Mark]]<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -7 DODGE
+|attack1self=No Effect
+|attack2name=Rain of Blight
+|attack2type=Ranged
+|attack2req=3, 4.
+|attack2tar=3+4.
+|attack2acc=103.75
+|attack2crit=11
+|attack2damage=2
+|attack2effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack2self=No Effect
+|attack3name=Escape Cloud
+|attack3type=Melee
+|attack3req=1, 2.
+|attack3tar=1+2
+|attack3acc=103.75
+|attack3crit=11
+|attack3damage=2
+|attack3effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 2
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Mark Prey
+|attack1type=Ranged
+|attack1req=3, 4.
+|attack1tar=1, 2.
+|attack1acc=112.5
+|attack1crit=12
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_tagged.png|20px]] [[Mark]]<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -10 DODGE
+|attack1self=No Effect
+|attack2name=Rain of Blight
+|attack2type=Ranged
+|attack2req=3, 4.
+|attack2tar=3+4.
+|attack2acc=117.5
+|attack2crit=12
+|attack2damage=2
+|attack2effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 4<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack2self=No Effect
+|attack3name=Escape Cloud
+|attack3type=Melee
+|attack3req=1, 2.
+|attack3tar=1+2
+|attack3acc=117.5
+|attack3crit=12
+|attack3damage=2
+|attack3effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 3
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+}}
+</tabber>
+
+== Related Enemies ==
+===Weald===
+*[[Fungal Scratcher]]
+*[[Crone]]
+*[[Unclean Giant]]
+*[[Hateful Virago]]
+*[[Necrotic Fungus]]
+===Bosses===
+*[[Hag]]
+*[[Cauldron]]
+
+== Gallery ==
+<gallery>
+Fungal-artillery.gif|Fungal Artillery's combat animation
+Fungal_artillery_melee.png|Attacking
+Fungal_Artillery.png|Defending
+Fungal artillery dead.png|Corpse
+</gallery>
+
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Human]][[Category:Eldritch]]

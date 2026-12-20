@@ -1,0 +1,78 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Ascended Brawler
+| image = [[File:Ascended Brawler.png|400px]]
+| enemyclass = [[Enemy_Type|Human]]
+| turns = [[File:Turnticker.png|20px]]
+| size = [[Size|Average]]
+| hpA = 32
+| hpB = 39
+| dodgeA = 23.75%
+| protectionA = 0%
+| speedA = 7
+| stunA = 72.5%
+| blightA = 67.5%
+| bleedA = 67.5%
+| debuffA = 62.5%
+| movA = 73%
+}}
+</div>
+
+The Ascended Brawler is a cultist, blessed by his [[Enemy_Type|Eldritch]] god. Like his [[Cultist Brawler|aspiring counterpart]], he will use his ''Rend for the New God'' ability every turn, applying strong [[bleed]], and will use Stumbling Scratch if [[Move|pushed]] to the back. This enemy can be encountered on the first expedition in the [[Darkest Dungeon (location)|Darkest Dungeon]].
+
+__TOC__
+== Strategy ==
+The Ascended Brawler's tactics are identical to those of their standard counterparts - the main difference is in the severity of the bleed they inflict, and their increased base damage (especially against targets who have been marked with the [[Ascended Witch|Ascended Witch's]] ''Fate's Reveal''). Keep in mind that Brawlers are ten times more likely to attack a marked target - kill the witches as quickly as possible, and try to keep the Brawlers stunned.{{clear}}
+== Abilities ==
+{{monsterabilities
+|level=4
+|attack1name=Rend for the New God
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=93.75
+|attack1crit=17
+|attack1damage=4-9, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack1effect=[[File:Poptext_bleed.png|20px]] 150% [[Bleed]] 6<br/>[[File:Poptext_debuff.png|20px]] 150% [[Debuff]]: 20% [[Stress]]
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+|attack2name=Stumbling Scratch
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=1, 2.
+|attack2acc=63.75
+|attack2crit=0
+|attack2damage=4-9
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+
+== Related Enemies ==
+===All Areas===
+<!--*[[Brigand Cutthroat]]-->
+*[[Cultist Brawler]]
+*[[Cultist Acolyte]]
+
+===The Darkest Dungeon===
+*[[Ascended Witch]]
+*[[Rapturous Cultist]]
+*[[Cultist Priest]]
+*[[Templar Impaler]]
+*[[Templar Warlord]]
+*[[Templar Gladiator]]
+*[[Templar Sniper]]
+
+==Gallery==
+<gallery>
+Ascended-brawler.gif|Ascended Brawler's combat animation
+Ascended Brawler.png|Ascended Brawler's attack
+Ascended Brawler Defened.png|Ascended Brawler defending
+Ascended Brawler Dead.png|Ascended Brawler's corpse.
+</gallery>
+
+== Trivia ==
+The gold coloring of the Ascended Brawler's claws and mask was used for all Cultist Brawlers when the game was in Early Access, and is still the color used in the sprite model. After the game was fully released Cultist Brawler's equipment became a dull grey, reserving the gold coloring for the Cultists exclusive to the final levels.
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Human]]
+[[Category:Darkest Dungeon Enemies]]

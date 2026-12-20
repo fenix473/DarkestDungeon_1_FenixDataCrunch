@@ -1,0 +1,68 @@
+{{spoiler|the final boss}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Perfect Reflection
+| image = [[File:Perfect Reflection.png|200px]]
+| enemyclass = [[Enemy Type|Eldritch]]/[[Enemy Type|Human]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 36
+| hpB = 44
+| dodgeA = 17.75%
+| protectionA = 0%
+| speedA = 9
+| stunA = 72.5%
+| blightA = 57.5%
+| bleedA = 67.5%
+| debuffA = 57.5%
+| movA = 73%
+}}
+</div>
+
+{{quote|You still foolishly consider yourself an entity separate from the whole, but I know better. And I. will. show you.|The Ancestor}}
+This is one of two copies that the [[Ancestor]] will summon during the first phase of his fight.
+
+__TOC__
+==Behavior==
+After being summoned by the Ancestor on the first turn, they will serve as the main threat against your party. While the original [[Ancestor]] is immune to all forms of damage, the Perfect Reflections are able to take damage and have lower resistances.
+*'''Reunion''': This ability has a high chance for bleed and does higher damage to heroes that are [[Marked]]. This synchronizes with the [[Imperfect Reflection|Imperfect Reflection's]] ability '''It Chooses'''.
+*'''We Are the Same''': This ability will be used occasionally to stress out your party members.
+{{clear}}
+
+==Abilities==
+{{monsterabilities
+|level=4+
+|attack1name=Reunion
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=113.75
+|attack1crit=8
+|attack1damage=5, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack1effect=[[File:Poptext_bleed.png|20px]] 150% [[Bleed]] 3<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +8 (+12 [[Game Modes#Features of Stygian Mode|Stygian]])
+|attack1self=No Effect
+|attack2name=We Are the Same
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=113.75
+|attack2crit=7
+|attack2damage=2
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +18 (+22 [[Game Modes#Features of Stygian Mode|Stygian]])
+|attack2self=No Effect
+}}
+
+==Gallery==
+<gallery>
+Ancestor-perfect-reflection.gif|Ancestor Perfect Reflection's combat animation
+Ancestor maw.png|Using We Are the Same
+Perfect_Reflection.png|Using Reunion
+Ancestor defend.png|Defending
+</gallery>
+
+== See Also ==
+*[[Ancestor]]
+*[[Imperfect Reflection]]
+
+[[Category:Enemies]]
+[[Category:Bosses]]

@@ -1,0 +1,125 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfoboxBig
+| name = Bone Spearman
+| image = [[File:Bone_Solider.png|150px]]
+| enemyclass = [[Enemy_Type|Unholy]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Bone<br/>Spearman
+| varB = Bone<br/>Spearman
+| varC = Bone<br/>Lancer
+| hpA = 15
+| hpB = 22
+| hpC = 31
+| hpD = 18
+| hpE = 27
+| hpF = 38
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 3
+| speedB = 4
+| speedC = 5
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}
+</div>
+The '''Bone Spearman''' is an enemy found in the [[Ruins]]. Their spears provide them with incredible reach, letting them strike any point from anywhere on the battlefield. More dangerously, this same spear can impale the entire party at once.
+
+__TOC__
+==Behavior==
+The Bone Spearman is an [[Enemy_Type|Unholy]] enemy that appears in the [[Ruins]]. The Bone Spearman aims simply to cause as much damage as possible with his two lethal spear attacks, both of which carry considerable crit rates. Depending on party composition, he should be prioritized before most other enemies, exploiting his weakness to being stunned if possible.
+
+{{clear}}
+==Abilities==
+
+<tabber>
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Spear Thrust
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=78.75
+|attack1crit=11
+|attack1damage=5-11
+|attack1effect=[[File:Poptext_move.png|20px]] 120% [[Move|Knockback]] 1
+|attack1self=No Effect
+|attack2name=Impale
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1+2+3+4.
+|attack2acc=88.75
+|attack2crit=16
+|attack2damage=3-5
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Spear Thrust
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=92.5
+|attack1crit=12
+|attack1damage=8-16
+|attack1effect=[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 1
+|attack1self=No Effect
+|attack2name=Impale
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1+2+3+4.
+|attack2acc=102.5
+|attack2crit=17
+|attack2damage=4-8
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+</tabber>
+
+== Related Enemies ==
+===All Areas===
+*[[Bone Rabble]]
+
+===Ruins===
+*[[Bone Soldier]]
+*[[Bone Courtier]]
+*[[Bone Arbalist]]
+*[[Bone Defender]]
+*[[Bone Captain]]
+*[[Bone Bearer]]
+
+===Boss===
+*[[Necromancer]]
+
+== Gallery ==
+<gallery>
+Bone-spearman.gif|Bone Spearman's combat animation
+Bone_Spearman_attack.png|Bone Spearman attacking
+Bone_Solider.png|Bone Spearman defending
+Bone_Spearman_corpse.png|Bone Spearman's corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]

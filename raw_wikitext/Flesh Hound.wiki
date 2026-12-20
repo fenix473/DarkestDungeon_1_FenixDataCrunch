@@ -1,0 +1,73 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Flesh Hound
+| image = [[File:Flesh_Hound.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 34
+| hpB = 41
+| dodgeA = 28.75%
+| protectionA = 0%
+| speedA = 9
+| stunA = 72.5%
+| blightA = 77.5%
+| bleedA = 67.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+The '''Flesh Hound''', for a limited definition of "hound", is a beast warped by the corruption stemming from beneath the manor. Fast and agile like the wild dogs of the [[Weald]], the Flesh Hound can deliver serious wounds with a bite from its jaws, or fling their targets forward with their elongated tongues. The poison of the [[Polyp]]s also serves as a marker for them, directing their attacks at the unfortunate hero.
+
+__TOC__
+== Behavior ==
+Without the support of marks, the Hound acts at random, targeting the weak but more-or-less indiscriminately using its gnashing bite to rend flesh or, somewhat less likely, biting a leg and dragging a backline hero forward, stunning them meanwhile. However, just as the [[Houndmaster]]'s '''Target Whistle''' empowers his faithful wolfhound, the Flesh Hound becomes a far greater threat when supported by a Polyp's marking phlegm. If a hero is marked, the Hound will more-or-less devote itself to Gnashing the victim, doing significantly more damage than unmarked and forcing the unfortunate further towards [[Death's Door]], where the Polyp's poison can reap its awful due.
+{{clear}}
+
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Gnash
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=103.75
+|attack1crit=15
+|attack1damage=6-13, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack1self=No Effect
+|attack2name=Nibble
+|attack2type=Melee
+|attack2req=4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=83.75
+|attack2crit=0
+|attack2damage=1-3
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 3
+|attack3name=Fetch
+|attack3type=Melee
+|attack3req=1, 2, 3.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=113.75
+|attack3crit=10
+|attack3damage=4-9
+|attack3effect=[[File:Poptext_move.png|20px]] 150% [[Move|Pull]] 2<br/>[[File:Poptext_stun.png|20px]] 130% [[Stun]]
+|attack3self=No Effect
+}}
+
+== Gallery ==
+<gallery>
+Flesh-hound.gif|Flesh Hound's combat animation
+Flesh_Hound.png|Using Fetch
+Errant_flesh_dog_bite.png|Using Gnash
+Errant_flesh_dog_defend.png|Defending
+Errant_flesh_dog_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]
+[[Category:Beast]]
+[[Category:Darkest Dungeon Enemies]]

@@ -1,0 +1,494 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Abomination (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Abomination
+| image = [[File:Abomination_Combo.png|250px]]
+| maxhp = 26
+| maxhpperrank = 5
+| dodge = 7.5
+| dodgeperrank = 5
+| protection = 0
+| speed = 7
+| speed2 = 7
+| speed3 = 8
+| speed4 = 8
+| speed5 = 9
+| accuracy = 0
+| criticalhit = 2
+| criticalhit2 = 3
+| criticalhit3 = 4
+| criticalhit4 = 5
+| criticalhit5 = 6
+| damage = 6-11
+| damage2 = 7-13
+| damage3 = 8-15
+| damage4 = 10-18
+| damage5 = 11-20
+| stun = 40
+| blight = 60
+| bleed = 30
+| disease = 20
+| mov = 40
+| debuff = 20
+| deathblow = 67
+| trap = 10
+| backward = 2
+| critbonus = +20% DMG
+}}
+</div>
+{{quote|Tortured and reclusive... This man is more dangerous than he seems...|[[The Ancestor]]}}
+
+The '''Abomination''' is one of the playable [[Heroes (Darkest Dungeon)|Heroes]] in ''[[Darkest Dungeon]]''.
+
+__TOC__
+
+==Unique Attributes==
+Unlike other heroes, the Abomination has two forms, [[#Human Form|Human Form]] and [[#Beast Form|Beast Form]], each with own set of skills. He starts the battle in human form and can use ''[[#Transform|Transform]]'' to switch between forms. ''Transform'' is a [[Combat_Mechanics_(Darkest_Dungeon)#Free_Actions|free action]], allowing the Abomination to use another skill immediately afterwards. ''Transform'' may be used twice per battle, allowing him to switch once to beast form and back.
+
+Entering beast form inflicts [[Stress]] on all allies. Additionally the Abomination will suffer 6 Stress at the beginning of every turn when he is in beast form.
+
+The Abomination will automatically revert to human form at the end of the battle, or whenever he gets [[Affliction|afflicted]]. Reverting to human form heals a (very) small amount of stress from his allies.
+
+==Combat Skills==
+{{quote|Beaten, branded and imprisoned for untold decades, this furtive vagrant hides a terrible secret.  The Eldritch poison coursing through his veins has given him unspeakable power, at a terrible cost.  As his form changes, so too does his role in combat!|[[Guild]]}}
+
+The Abomination's seven skills are divided between his two forms: each form has three unique skills, with ''[[#Transform|Transform]]'' being shared between them. Though ''Transform'' is a single skill, it has different effects for each form so it is listed as two separate skills in the sections below for better readability.
+
+===Human Form===
+{{heroability
+|name=Transform
+|image=Abomination-transform.png
+|heal=buff
+|range=
+|rank=1234
+|target=self
+|value=
+|accuracy=
+|crit=
+|sound1=[[File:Char al abom trans tobeast.wav]]
+|effect=Other Heroes: 
+'''Stress''' +8
+|self=Change to mode: Beast 
++1 SPD (4 rds)<br>+20% <span class="blight">Blight</span> Resist (4 rds)<br>+10% DMG (3 rds)<br><span class="heal">Heal</span> 5 HP
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=Other Heroes: 
+'''Stress''' +8
+|selflv2=Change to mode: Beast 
++2 SPD (4 rds)<br>+22% <span class="blight">Blight</span> Resist (4 rds)<br>+14% DMG (3 rds)<br><span class="heal">Heal</span> 6 HP
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=Other Heroes: 
+'''Stress''' +8
+|selflv3=Change to mode: Beast 
++3 SPD (4 rds)<br>+25% <span class="blight">Blight</span> Resist (4 rds)<br>+17% DMG (3 rds)<br><span class="heal">Heal</span> 7 HP
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=Other Heroes: 
+'''Stress''' +8
+|selflv4=Change to mode: Beast 
++4 SPD (4 rds)<br>+27% <span class="blight">Blight</span> Resist (4 rds)<br>+21% DMG (3 rds)<br><span class="heal">Heal</span> 8 HP
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=Other Heroes: 
+'''Stress''' +8
+|selflv5=Change to mode: Beast 
++5 SPD (4 rds)<br>+30% <span class="blight">Blight</span> Resist (4 rds)<br>+25% DMG (3 rds)<br><span class="heal">Heal</span> 10 HP
+|Limit=2 Uses per Battle*
+}}
+{{heroability
+|name=Manacles
+|image=Abomination-manacles.png
+|heal=
+|range=ranged
+|rank=23
+|target=123
+|value=-60%
+|accuracy=95
+|crit=1%
+|effect=<span class="stun">Stun</span> (90% base)
+|self=
+|valuelv2=-60%
+|accuracylv2=100
+|critlv2=2%
+|effectlv2=<span class="stun">Stun</span> (100% base)
+|selflv2=
+|valuelv3=-60%
+|accuracylv3=105
+|critlv3=3%
+|effectlv3=<span class="stun">Stun</span> (110% base)
+|selflv3=
+|valuelv4=-60%
+|accuracylv4=110
+|critlv4=4%
+|effectlv4=<span class="stun">Stun</span> (120% base)
+|selflv4=
+|valuelv5=-60%
+|accuracylv5=115
+|critlv5=5%
+|effectlv5=<span class="stun">Stun</span> (130% base)
+|selflv5=
+|sound1=[[File:Char al abom manacles.wav]]
+|sound2=[[File:Char al abom manacles miss.wav]]
+}}
+{{heroability
+|name=Beast's Bile
+|image=Abomination-beastsbile.png
+|heal=
+|range=ranged
+|rank=23
+|target=2+3
+|value=-90%
+|accuracy=95
+|crit=2%
+|effect=<span class="blight">Blight</span> (100% base) 2 pts/rd for 3 rds<br>-20% <span class="blight">Blight</span> Resist (100% base, 3 rds)
+|self=
+|valuelv2=-90%
+|accuracylv2=100
+|critlv2=3%
+|effectlv2=<span class="blight">Blight</span> (110% base) 3 pts/rd for 3 rds<br>-23% <span class="blight">Blight</span> Resist (110% base, 3 rds)
+|selflv2=
+|valuelv3=-90%
+|accuracylv3=105
+|critlv3=4%
+|effectlv3=<span class="blight">Blight</span> (120% base) 3 pts/rd for 3 rds<br>-26% <span class="blight">Blight</span> Resist (120% base, 3 rds)
+|selflv3=
+|valuelv4=-90%
+|accuracylv4=110
+|critlv4=5%
+|effectlv4=<span class="blight">Blight</span> (130% base) 4 pts/rd for 3 rds<br>-30% <span class="blight">Blight</span> Resist (130% base, 3 rds)
+|selflv4=
+|valuelv5=-90%
+|accuracylv5=115
+|critlv5=6%
+|effectlv5=<span class="blight">Blight</span> (140% base) 5 pts/rd for 3 rds<br>-33% <span class="blight">Blight</span> Resist (140% base, 3 rds)
+|selflv5=
+|sound1=[[File:Char al abom vomit.wav]]
+|sound2=[[File:Char al abom vomit miss.wav]]
+}}
+{{heroability
+|name=Absolution
+|image=Abomination-absolution.png
+|heal=yes
+|range=
+|rank=1234
+|target=self
+|value=3
+|accuracy=
+|crit=
+|effect=
+|self='''Stress''' -7
+|valuelv2=3
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2='''Stress''' -8
+|valuelv3=4
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3='''Stress''' -8
+|valuelv4=4
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4='''Stress''' -9
+|valuelv5=5
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5='''Stress''' -10
+|sound1=[[File:Char al abom absolution.wav]]
+}}
+===Beast Form===
+{{heroability
+|name=Transform
+|image=Abomination-transform.png
+|heal=buff
+|range=
+|rank=1234
+|target=self
+|value=
+|accuracy=
+|crit=
+|sound1=[[File:Char al abom trans tohuman.wav]]
+|effect=Other Heroes: 
+'''Stress''' -2
+|self=Change to mode: Human 
+-4 SPD (4 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=Other Heroes: 
+'''Stress''' -2
+|selflv2=Change to mode: Human 
+-3 SPD (4 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=Other Heroes: 
+'''Stress''' -2
+|selflv3=Change to mode: Human 
+-2 SPD (4 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=Other Heroes: 
+'''Stress''' -2
+|selflv4=Change to mode: Human 
+-1 SPD (4 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=Other Heroes: 
+'''Stress''' -2
+|selflv5=Change to mode: Human
+|Limit=2 Uses per Battle*
+}}
+{{heroability
+|name=Rake
+|image=Abomination-rake.png
+|heal=
+|range=
+|rank=12
+|target=1+2
+|value=-50%
+|accuracy=90
+|crit=-3%
+|effect=
+|self=Rake: +15% DMG (4 rds)
+|valuelv2=-50%
+|accuracylv2=95
+|critlv2=-2%
+|effectlv2=
+|selflv2=Rake: +17% DMG (4 rds)
+|valuelv3=-50%
+|accuracylv3=100
+|critlv3=-1%
+|effectlv3=
+|selflv3=Rake: +20% DMG (4 rds)
+|valuelv4=-50%
+|accuracylv4=105
+|critlv4=0%
+|effectlv4=
+|selflv4=Rake: +22% DMG (4 rds)
+|valuelv5=-50%
+|accuracylv5=110
+|critlv5=1%
+|effectlv5=
+|selflv5=Rake: +25% DMG (4 rds)
+|sound1=[[File:Char al abom rake.wav]]
+|sound2=[[File:Char al abom rake miss.wav]]
+}}
+{{heroability
+|name=Rage
+|image=Abomination-rage.png
+|heal=
+|range=
+|rank=12
+|target=123
+|value=+0%
+|accuracy=85
+|crit=7.5%
+|effect=
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=8.5%
+|effectlv2=
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=9.5%
+|effectlv3=
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=10.5%
+|effectlv4=
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=11.5%
+|effectlv5=
+|selflv5=
+|sound1=[[File:Char al abom rage.wav]]
+|sound2=[[File:Char al abom rage miss.wav]]
+}}
+{{heroability
+|name=Slam
+|image=Abomination-slam.png
+|heal=
+|range=
+|rank=123
+|target=12
+|value=-25%
+|accuracy=80
+|crit=1%
+|sound1=[[File:Char al abom slam.wav]]
+|sound2=[[File:Char al abom slam miss.wav]]
+|effect=<span class="knockback">Knockback</span> 2 (100% base)<br>-10 DODGE (100% base, 4 rds)<br>-2 SPD (100% base, 4 rds)
+|self=<span class="forward">Forward</span> 1
+|valuelv2=-25%
+|accuracylv2=85
+|critlv2=2%
+|effectlv2=<span class="knockback">Knockback</span> 2 (110% base)<br>-12 DODGE (110% base, 4 rds)<br>-3 SPD (110% base, 4 rds)
+|selflv2=<span class="forward">Forward</span> 1
+|valuelv3=-25%
+|accuracylv3=90
+|critlv3=3%
+|effectlv3=<span class="knockback">Knockback</span> 2 (120% base)<br>-15 DODGE (120% base, 4 rds)<br>-4 SPD (120% base, 4 rds)
+|selflv3=<span class="forward">Forward</span> 1
+|valuelv4=-25%
+|accuracylv4=95
+|critlv4=4%
+|effectlv4=<span class="knockback">Knockback</span> 2 (130% base)<br>-17 DODGE (130% base, 4 rds)<br>-5 SPD (130% base, 4 rds)
+|selflv4=<span class="forward">Forward</span> 1
+|valuelv5=-25%
+|accuracylv5=100
+|critlv5=5%
+|effectlv5=<span class="knockback">Knockback</span> 2 (140% base)<br>-20 DODGE (140% base, 4 rds)<br>-6 SPD (140% base, 4 rds)
+|selflv5=<span class="forward">Forward</span> 1
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* Unlike most heroes, the Abomination can have all seven skills equipped at the same time, and a newly recruited Abomination will have all his skills unlocked.
+* ''Transform'' is a [[Combat_Mechanics_(Darkest_Dungeon)#Free_Actions|free action]].
+* ''Transform'' can be used twice in a battle, once to transform into Beast form and once to transform back to Human form.
+
+==Camping Skills==
+{{quote|The Abomination spends his restful moments lost in the myriad symptoms of his condition. Pulse-pounding self-buffs provide opportunities for even greater effectiveness in the next melee, while concentrating on suppressing his terrible impulses can alleviate some of the party's apprehension.|[[Survivalist]]}}
+{{Template:CampSkills
+| info = Most of the Abomination's camping skills grant him powerful buffs, but generally at the cost of extra stress for himself and/or his team, only his self speed buff doesn’t follow this rule. He also has a companion stress heal ability similar to the Jester’s Mockery.
+| barkE =We can withstand anything if I can just hold this fiend back!"''<br>''"Forward! We have nothing to lose, for all expires too soon!"''<br>"''Unity is the catalyst for victory!
+| barkW =I know just enough to be dangerous, now be still."''<br>''"These bruises are inconsequential."''<br>''"Thank my torturer who was tasked with keeping me alive.
+| barkP =Will is stronger than hope. Believe me."''<br>''"I can sense the strength within you."''<br>''"Find your core, hold fast to your convictions!
+| name1 =Anger Management
+| image1 =Camp_skill_anger_management.png
+| timecost1 =3
+| target1 =Self<br>All Companions
+| description1 =Self: +20 '''Stress'''<br>
+All Companions: -10 '''Stress'''<br>
+| bark1 = You have nothing to fear, my friends. The beast is not for you.
+| name2 =Psych Up
+| image2 =Camp_skill_psych_up.png
+| timecost2 =3
+| target2 =Self<br>All Companions
+| description2 =Self: +25% DMG (4 Battles)<br>
+All Companions:<br>If not religious: +10 '''Stress'''<br>If religious: +20 '''Stress'''
+| name3 =The Quickening
+| image3 =Camp_skill_the_quickening.png
+| timecost3 =3
+| target3 =Self
+| description3 =+4 SPD (4 Battles)
+| name4 =Eldritch Blood
+| image4 =Camp_skill_eldritch_blood.png
+| timecost4 =3
+| target4 =Self
+| description4 =+40% <span class="blight">Blight</span> Resist (4 Battles)<br>+40% <span class="bleed">Bleed</span> Resist (4 Battles)<br>+40% <span class="disease">Disease</span> Resist (4 Battles)<br>+20% '''Stress''' (4 Battles)
+| bark2 =Flesh. Blood. Raw hearts and sliced livers!
+| bark3 =I can feel it!
+| bark4 =There is no greater poison than what already flows through my veins.
+|sound1=[[File:Camp skill anger.wav]]
+|sound2=[[File:Camp skill psychup.wav]]
+|sound3=[[File:Camp skill quickening.wav]]
+|sound4=[[File:Camp skill eldritchblood.wav]]
+}}
+
+==Armor and Weapons== 
+{{quote|Protected by cursed chains and a thick, leathery hide, the Abomination can withstand the pressures of frontline combat as well as any plated footman.  His terrible claws are each the size of daggers, and his progressive mutation manifests in unspeakable strength, speed, and a profusion of bile.|[[Blacksmith]]}}
+{{Template:EquipmentInfoBox
+| weapon = Mutation
+| imagelv1w = [[File:Eqp_weapon_0abo.png]]
+| imagelv2w = [[File:Eqp_weapon_1.png]]
+| imagelv3w = [[File:Eqp_weapon_2.png]]
+| imagel4vw = [[File:Eqp_weapon_3.png]]
+| imagelv5w = [[File:Eqp_weapon_4.png]]
+| namelv1w = Incubating Mutation
+| namelv2w = Progressive Mutation
+| namelv3w = Aggressive Mutation
+| namelv4w = Malignant Mutation
+| namelv5w = '''''Damnation's Gift'''''
+| DMG1 = 6-11
+| DMG2 = 7-13
+| DMG3 = 8-15
+| DMG4 = 10-18
+| DMG5 = 11-20
+| CRT1 = 2.0%
+| CRT2 = 3.0%
+| CRT3 = 4.0%
+| CRT4 = 5.0%
+| CRT5 = 6.0%
+| SPD1 = 7
+| SPD2 = 7
+| SPD3 = 8
+| SPD4 = 8
+| SPD5 = 9
+| armor = Chains
+| imagelv1a = [[File:Eqp_armour_0abo.png]]
+| imagelv2a = [[File:Eqp_armour_1abo.png]]
+| imagelv3a = [[File:Eqp_armour_2abo.png]]
+| imagelv4a = [[File:Eqp_armour_3abo.png]]
+| imagelv5a = [[File:Eqp_armour_4abo.png]]
+| namelv1a = Rusty Chains
+| namelv2a = Iron Chains
+| namelv3a = Steel Chains
+| namelv4a = Hellforged Chains
+| namelv5a = '''''Inhuman Bondage''''' 
+| DODGE1 = 7.5
+| DODGE2 = 12.5
+| DODGE3 = 17.5
+| DODGE4 = 22.5
+| DODGE5 = 27.5
+| HP1 = 26
+| HP2 = 31
+| HP3 = 36
+| HP4 = 41
+| HP5 = 46
+}}
+
+==Trinkets==
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Abomination has seven; 2 uncommon, 2 Crimson Court and 1 common, rare, and very rare. In the base game, his trinkets are all padlocks. The Crimson Court DLC adds a cloak and chain, while the Colors of Madness DLC adds a broken key.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Abomination}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Abomination}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Abomination}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Outsiders Bonfire}}
+}}
+
+== Trivia ==
+*The predetermined name of the Abomination is Bigby, likely a reference to the character Bigby Wolf, a werewolf from the comic series [[wikipedia:Fables_(comics)|<i>Fables</i>]] and the popular game based on it, <i>[[wikipedia:The_Wolf_Among_Us|The Wolf Among Us]]</i>.
+*The Abomination hero class was designed by Josh Lauer, a Lord-Tier Kickstarter backer. <ref>https://web.archive.org/web/20180618162823/https://www.darkestdungeon.com/q-a-with-the-abomination-class-designer-josh-lauer//</ref>
+**The idea for the Abomination came from werewolves, which Josh Lauer is a fan of.
+*The name of the Abomination's highest level armor, ''Inhuman Bondage'', is also the name of the patch that he was added in.
+*Based on some of his barks, before his mutation, the Abomination spent time as a scientist and in a monastery.
+*If the Abomination transforms into his Beast form, then returns to Human form, and the player exits to menu or the game and returns, the transformation can be used again.
+*In prior versions of the game, the Abomination could not be in the same party as religious characters ([[Crusader]], [[Vestal]], [[Leper]], [[Flagellant]]). This behaviour has been revoked since ''[[The Color of Madness]]'' update. 
+*The Abomination is the only class to have two Virtuous sprites, one each for his Beast and Human forms.
+*The concept of the Abomination being cursed by an eldritch poison in his veins that cause him to transform into a beastly monster is similar to that of the video game Bloodborne, where a city's population is similarly cursed to turn into beasts after using blood from eldritch deities.
+*The Abominations camping skill 'The Quickening', as well as the bark that accompanies it, is a reference to the 1986 film 'Highlander'.
+{{spoilerCollapse|text=
+* If the party is teleported out of combat by a [[White Cell Stalk]] while an Abomination is in beast form, he will not revert to human form. Beast form has no walking animation and the Abomination does not incur stress in beast form when out of combat. Camping does not change the Abomination's form, but his camping sprite will always depict him in human form. 
+}}
+
+== References ==
+<references />
+
+{{HeroesNav}}
+
+[[Category: Heroes]]

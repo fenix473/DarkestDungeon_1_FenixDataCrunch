@@ -1,0 +1,81 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Polyp
+| image = [[File:Polyp.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 25
+| hpB = 30
+| dodgeA = 33.75%
+| protectionA = 0%
+| speedA = 12
+| stunA = 72.5%
+| blightA = 87.5%
+| bleedA = 67.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+The Polyp is a spawn of the [[Enemy_Type|Eldritch]] monstrosity beneath the manor. It can be quite annoying in the back rows with [[Move|pushes]], [[blight|blights]] and [[mark|marking]]. When [[Move|pulled]] to front ranks, however, they are practically harmless. Since they are quite weak by themselves, it may be a good idea to kill other enemies first and stall for a few turns to heal.
+
+__TOC__
+== Behavior ==
+
+'''Venomous Phlegm:''' The Polyp will usually open the fight with this move ('''10''' times more likely at the first turn than at any other one). Otherwise, it has a 1.0 chance of using it.
+
+'''Banish:''' It is twice more likely to attack with this skill from the 2nd turn onward than with "Venomous Phlegm".  However, should you be fighting with less than 3 heroes, this move will not be used (although at this point it would be anyways ill-advised to keep fighting).
+
+'''Cooldowns:''' Between each use of "Venomous Phlegm", the Polyp will wait at least 2 turns before using it again.
+{{clear}}
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Venomous Phlegm
+|attack1type=Ranged
+|attack1req=2, 3, 4.
+|attack1tar=2, 3, 4.
+|attack1acc=103.75
+|attack1crit=12
+|attack1damage=4-9
+|attack1effect=[[File:Poptext_poison.png|20px]] 150% [[Blight]] 6<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=No Effect
+|attack2name=Violent Hack
+|attack2type=Ranged
+|attack2req=1.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=83.75
+|attack2crit=0
+|attack2damage=1-2
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+|attack3name=Banish
+|attack3type=Melee
+|attack3req=2, 3, 4.
+|attack3tar=1, 2.
+|attack3acc=113.75
+|attack3crit=7
+|attack3damage=4-9
+|attack3effect=[[File:Poptext_move.png|20px]] 150% [[Move|Knockback]] 2
+|attack3self=No Effect
+}}
+
+== Trivia ==
+*While in real life a polyp is an abnormal tissue growth found commonly in the colon, in the H.P. Lovecraft story ''"A Shadow Out of Time"'' flying polyps are an elder race of extraterrestrial creatures that can fly despite not having wings and have control over air currents that they use to attack with. It should be noted that the name "Flying Polyp" is for convenience, as Lovecraft never published the name of the race.
+
+== Gallery ==
+<gallery>
+Polyp.gif|Polyp's combat animation
+Errant_flesh_bat_cough.png|Using Violent Hack
+Polyp.png|Using Banish
+Errant_flesh_bat_spit.png|Using Venomous Phlegm
+Errant_flesh_bat_push.png|Defending
+Errant_flesh_bat_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]
+[[Category:Beast]]
+[[Category:Darkest Dungeon Enemies]]

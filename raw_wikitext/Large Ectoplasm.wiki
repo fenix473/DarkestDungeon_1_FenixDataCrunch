@@ -1,0 +1,161 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Large Ectoplasm
+| image = [[File:Ectoplasm-large-optimized.gif|230px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Large]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Large<br/>Ectoplasm
+| varB = Towering<br/>Ectoplasm
+| varC = Giant<br/>Ectoplasm
+| hpA = 35
+| hpB = 51
+| hpC = 72
+| hpD = 42
+| hpE = 62
+| hpF = 87
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 20%
+| protectionB = 33%
+| protectionC = 33%
+| speedA = 1
+| speedB = 2
+| speedC = 3
+| stunA = 75%
+| stunB = 95%
+| stunC = 120%
+| blightA = 60%
+| blightB = 80%
+| blightC = 105%
+| bleedA = 60%
+| bleedB = 80%
+| bleedC = 105%
+| debuffA = 40%
+| debuffB = 60%
+| debuffC = 85%
+| movA = 50%
+| movB = 70%
+| movC = 95% 
+}}
+</div>
+
+'''Large Ectoplasm''' is the bigger and tougher version of its [[Ectoplasm|basic counterpart]], possessing similar replication abilities. With greater mass comes greater resilience and the ability to hit harder - the weight of its attacks alone can daze those who are struck by them.
+
+__TOC__
+== Behavior ==
+
+Large Ectoplasms may be encountered on their own, or may be fought if two regular Ectoplasms merge to create one. Large Ectoplasms can do respectable damage and inflict debuffs on your party - on top of that, they retain the ability to use ''Cytokinesis'' to summon additional Ectoplasms into the fight. [[Bounty Hunter]] and [[Houndmaster|Houndmaster's]] marking abilities can come in handy here, reducing the Ectoplasm's PROT and allowing you to kill it quickly. You'll also want to control the Ectoplasms it summons: if any remain alive when you finish the large one off, they may well just use ''Ectoplasmic Profusion'' to create a replacement and leave you right back where you started.
+
+{{clear}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Big Slime
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=82.5
+|attack1crit=12
+|attack1damage=4-8
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Cytokinesis
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=82.5
+|attack2crit=2
+|attack2damage=2-4
+|attack2effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 Ectoplasm*
+|attack2self=No Effect
+|attack3name=Slime Smack
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2
+|attack3acc=82.5
+|attack3crit=2
+|attack3damage=2-4
+|attack3effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]
+|attack3self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Big Slime
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=88.75
+|attack1crit=16
+|attack1damage=5-11
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -2 SPD
+|attack1self=No Effect
+|attack2name=Cytokinesis
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=88.75
+|attack2crit=6
+|attack2damage=3-5
+|attack2effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 Quivering Ectoplasm*
+|attack2self=No Effect
+|attack3name=Slime Smack
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2
+|attack3acc=88.75
+|attack3crit=6
+|attack3damage=3-5
+|attack3effect=[[File:Poptext_stun.png|20px]] 110% [[Stun]]
+|attack3self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Big Slime
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=102.5
+|attack1crit=17
+|attack1damage=8-16
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -3 SPD
+|attack1self=No Effect
+|attack2name=Cytokinesis
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=102.5
+|attack2crit=7
+|attack2damage=4-8
+|attack2effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 Cohesive Ectoplasm*
+|attack2self=No Effect
+|attack3name=Slime Smack
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2
+|attack3acc=102.5
+|attack3crit=7
+|attack3damage=4-8
+|attack3effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]
+|attack3self=No Effect
+}}
+</tabber>*If the slime attacks and is killed by a Man-at-arms (Retribution) or Highwayman (Duelist's advance) with Riposte active, then a slime will not be summoned.
+
+== Gallery ==
+<gallery>
+Ectoplasm-large-optimized.gif|Large Ectoplasm's combat animation
+Big_Slime.png|Attacking
+Ectoplasm_large_defend.png|Defending
+Ectoplasm_large_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Eldritch]]

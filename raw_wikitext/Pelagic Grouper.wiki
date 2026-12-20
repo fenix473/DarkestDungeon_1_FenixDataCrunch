@@ -1,0 +1,163 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Pelagic Grouper
+| image = [[File:Pelagic-grouper.gif |150px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Pelagic<br/>Grouper
+| varB = Pelagic<br/>Widemouth
+| varC = Pelagic<br/>Piranha 
+| hpA = 14
+| hpB = 20
+| hpC = 27
+| hpD = 17
+| hpE = 24
+| hpF = 35
+| dodgeA = 5%
+| dodgeB = 13.75%
+| dodgeC = 27.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 6
+| speedB = 7
+| speedC = 8
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 50%
+| bleedB = 70%
+| bleedC = 95%
+| debuffA = 10%
+| debuffB = 30%
+| debuffC = 55%
+| movA = 10%
+| movB = 30%
+| movC = 55% 
+}}
+</div>
+'''Pelagic Grouper''' is an [[Enemy_Type|Eldritch]] enemy that appears in the [[Cove]].
+
+__TOC__
+
+== Behavior and Strategy ==
+Unlike most [[Cove]] enemies, which inflict which status effects like [[Stun]]s, {{Disease|-}}, and [[Stress]], Pelagic Grouper focuses almost exclusively on dealing damage—and it deals a lot of it!
+
+Grouper's targeting is determined by its position: in the front two ranks it will use ''Seaward Slash'' on front-rank heroes, and in the back ranks it will use ''Spearfishing'' on back-rank heroes. Both attacks deal considerable damage. ''Spearfishing'' can [[Move|pull]] the hero one rank forward in Veteran and Champion dungeons.
+
+A commonly seen and often problematic formation is four Groupers at once, capable of delivering an extreme amount physical damage across the entire party.
+
+Groupers are fast, but have very low resistances to everything except {{Bleed|-}}.
+
+{{Clear}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Seaward Slash
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=77.5
+|attack1crit=2
+|attack1damage=5-9
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Spearfishing
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=3, 4.
+|attack2acc=77.5
+|attack2crit=6
+|attack2damage=3-7
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Seaward Slash
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=83.75
+|attack1crit=6
+|attack1damage=6-13
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Spearfishing
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=3, 4.
+|attack2acc=83.75
+|attack2crit=12
+|attack2damage=5-9
+|attack2effect=[[File:Poptext_move.png|20px]] 120% [[Move|Pull]] 1
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Seaward Slash
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=97.5
+|attack1crit=9
+|attack1damage=9-17
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Spearfishing
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=3, 4.
+|attack2acc=97.5
+|attack2crit=14
+|attack2damage=6-13
+|attack2effect=[[File:Poptext_move.png|20px]] 140% [[Move|Pull]] 1
+|attack2self=No Effect
+}}
+</tabber>
+
+==Related Enemies==
+
+'''Cove: The Pelagics'''
+*[[Pelagic Shaman]]
+*[[Pelagic Guardian]]
+*[[Sea Maggot]]
+*[[Deep Stinger]]
+*[[Uca Major]]
+
+'''Bosses'''
+*[[Siren]]
+
+'''Cove: The Drowned'''
+*[[Drowned Thrall]]
+*[[Squiffy Ghast]]
+
+'''Bosses'''
+*[[Drowned Crew]]
+*[[Drowned Anchorman]]
+
+== Gallery ==
+<gallery>
+Pelagic-grouper.gif|Pelagic Grouper's combat animation
+Fishman_harpoon_cutlass.png|Using Seaward Slash
+Fishman_harpoon.png|Using Spearfishing
+Pelagic_Grouper.png|Defending
+Fishman_harpoon_dead.png|Corpse
+</gallery>
+
+== Trivia ==
+* Though not demonstrated as an in-game mechanic, it seems that the bites of the Pelagics can also inflict a mind- and body-affecting transformation, gradually turning bitten heroes into their kind and filling out their ranks. The [[Ancestor's_Journal#Blood_Soaked_Pages_Torn_From_A_Journal|Blood Soaked Pages Torn From A Journal]] detail the experiences of an unfortunate adventurer as he succumbs to its effects.
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Eldritch]]

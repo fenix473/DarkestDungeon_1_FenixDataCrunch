@@ -1,0 +1,63 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Barrel O' Bombs
+| image = [[File:Bomb_Barrel.png|200px]]
+| enemyclass = [[Enemy_Type|Carpentry]]
+| size = [[Size|Small]] (1)
+| turns = [[File:Poptext_riposte.png|20px|No turns, but always has Riposte active.]]
+| hpA = 25
+| hpB = 30
+| dodgeA = 0%
+| protectionA = 0%
+| speedA = 0
+| stunA = 200%
+| blightA = 200%
+| bleedA = 200%
+| debuffA = 200%
+| movA = 300%
+}}
+</div>
+
+A barrel filled to the brim with the volatile bombs that [[Brigand Vvulf|Vvulf]] uses in combat. The unstable explosives have been known to detonate prematurely when struck...
+
+==Behavior==
+
+The Barrel O' Bombs is an enemy which is always encountered alongside [[Brigand Vvulf]]. The Barrel O' Bombs itself has no abilities, however while it is out Brigand Vvulf will automatically use two abilities; "Bombs Away" at the beginning of every round to place a bomb on a rank, and "Time's Up!" at the end of a round to deal massive damage to the hero on the same rank as the bomb.
+
+If the Barrel O' Bombs is destroyed before the end of the round, the bomb will be disarmed. However, while the Barrel O' Bombs has very low HP and no PROT or DODGE, it always has a Riposte effect active, causing damage to any hero who deals non-fatal damage to it. 
+
+Additionally, Vvulf's ''Get Them!'' ability will always summon a new Barrel O' Bombs if there isn't one already out.
+
+==Vvulf's Related Abilities==
+As noted before the Barrel O' Bombs has no abilities, but its Riposte is always active.
+
+{{Monsterabilities
+|level=4
+|attack1name=Riposte
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=120
+|attack1crit=12
+|attack1damage=6-8
+|attack1effect=No Effect
+|attack1self=No Effect
+}}
+
+== Related Enemies ==
+===All Areas===
+*[[Brigand Cutthroat]]
+*[[Brigand Fusilier]]
+*[[Brigand Bloodletter]]
+*[[Brigand Raider]]
+*[[Brigand Hunter]]
+===Bosses===
+*[[Brigand Pounder]]
+*[[Brigand Matchman]]
+*[[Brigand Vvulf]]
+
+== Trivia ==
+*The Barrel O' Bombs' riposte, upon missing, fails to play a sound due to not finding a corresponding ID. [https://i.imgur.com/aEeyx0k.png Source].
+
+[[Category:Enemies]]
+[[Category:Bosses]]

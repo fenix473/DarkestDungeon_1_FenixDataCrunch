@@ -1,0 +1,156 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Pelagic Guardian
+| image = [[File:Pelagic_Guardian.png|250px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Pelagic<br/>Guardian
+| varB = Pelagic<br/>Bulwark
+| varC = Pelagic<br/>Champion
+| hpA = 25
+| hpB = 36
+| hpC = 51
+| hpD = 30
+| hpE = 43
+| hpF = 62
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 33%
+| protectionB = 50%
+| protectionC = 50%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 60%
+| bleedB = 80%
+| bleedC = 105%
+| debuffA = 10%
+| debuffB = 30%
+| debuffC = 55%
+| movA = 50%
+| movB = 70%
+| movC = 95% 
+}}
+</div>
+'''Pelagic Guardians''' are enemies that appear in the [[Cove]]. Unlike its [[Pelagic Grouper|seafolk]] [[Pelagic Shaman|brethren]] who resemble pirahnas, the Pelagic Guardian resembles an octopus, standing on several of its tentacles. Like the [[Bone Defender]], the Pelagic Guardian carries a shield that gives it outstanding resilience, and it can use this to its advantage by guarding its allies.
+
+__TOC__
+== Behavior ==
+
+The Pelagic Guardian is an [[Enemy Type|Eldritch]] type that appears in the [[Cove]]. These grueling adversaries will almost always guard an ally before taking any other action, ensuring their pelagic brethren that they may inflict both physical and psychological horrors upon their enemies from behind the safety of their abyssal defender. This, combined with its high protect and health, make it a nuisance that cannot be ignored, and should be dealt with by inflicting [[Blight]] or [[Mark]]ing for increased damage.
+
+Octocestus does not do much damage, but does inflict bleed. The [[Plague Doctor]]'s ability to cure bleed, inflict blight, and stun a guarding Guardian make her invaluable against this type of foe.
+
+The [[Shieldbreaker]] is a great counter for the Guardian as her ''Pierce'' goes through his protections, and her ''Puncture'' breaks his guard (and prevents him from guarding the punctured enemy for two turns). She can also take advantage of his low Blight resist with ''Adder's Kiss'' or ''Captivate.''
+{{clear}}
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Octocestus
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2.
+|attack1acc=77.5
+|attack1crit=6
+|attack1damage=3-5
+|attack1effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2
+|attack1self=No Effect
+|attack2name=Barnacle Barrier
+|attack2type=Support
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack2self=[[File:Poptext_buff.png|20px]] [[Buff]]: +25% PROT
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Octocestus
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2.
+|attack1acc=83.75
+|attack1crit=12
+|attack1damage=3-7
+|attack1effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 2
+|attack1self=No Effect
+|attack2name=Barnacle Barrier
+|attack2type=Support
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack2self=[[File:Poptext_buff.png|20px]] [[Buff]]: +25% PROT
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Octocestus
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2.
+|attack1acc=98
+|attack1crit=14
+|attack1damage=5-11
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 4
+|attack1self=No Effect
+|attack2name=Barnacle Barrier
+|attack2type=Support
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack2self=[[File:Poptext_buff.png|20px]] [[Buff]]: +25% PROT
+}}
+</tabber>
+
+==Gallery==
+<gallery>
+Pelagic-guardian.gif|Pelagic Guardian's combat animation
+Pelagic Guardian Cestus.png|Pelagic Guardian using Octocestus 
+Pelagic Guardian.png|Pelagic Guardian using Barnacle Barrier 
+Pelagic Guardian Defend.png|Pelagic Guardian defending
+Pelagic Guardian Dead.png|Pelagic Guardian's corpse
+</gallery>
+
+==Related Enemies==
+
+'''Cove: The Pelagics'''
+*[[Pelagic Grouper]]
+*[[Pelagic Shaman]]
+*[[Sea Maggot]]
+*[[Deep Stinger]]
+*[[Uca Major]]
+
+'''Bosses'''
+*[[Siren]]
+
+'''Cove: The Drowned'''
+*[[Drowned Thrall]]
+*[[Squiffy Ghast]]
+
+'''Bosses'''
+*[[Drowned Crew]]
+*[[Drowned Anchorman]]
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Eldritch]]

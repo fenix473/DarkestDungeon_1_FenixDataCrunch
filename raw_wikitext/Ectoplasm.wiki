@@ -1,0 +1,170 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Ectoplasm
+| image = [[File:Ectoplasm.gif|150px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Ectoplasm
+| varB = Quivering<br/>Ectoplasm
+| varC = Cohesive<br/>Ectoplasm
+| hpA = 8
+| hpB = 12
+| hpC = 16
+| hpD = 10
+| hpE = 15
+| hpF = 20
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 1
+| speedB = 2
+| speedC = 3
+| stunA = 50%
+| stunB = 70%
+| stunC = 95%
+| blightA = 60%
+| blightB = 80%
+| blightC = 105%
+| bleedA = 60%
+| bleedB = 80%
+| bleedC = 105%
+| debuffA = 40%
+| debuffB = 60%
+| debuffC = 85%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}
+</div>
+
+'''Ectoplasm''' is an [[Eldritch]]-type enemy found in [[Weald]]. While a weak enemy on its own, it is capable of rapid reproduction, potentially overwhelming a party that cannot keep its numbers in check. If left unattended for too long, it can summon a [[Large Ectoplasm|stronger form]], a sure sign of a battle going awry.
+
+__TOC__
+==Behaviour==
+
+Ectoplasms are fairly weak in that they possess low HP and no protection, but it would be a mistake to underestimate them. Their ''Cytokinesis'' ability allows them to continually summon reinforcements, making the battle last longer and causing more potential problems for your party. If there are 2 empty spaces (or partially/fully taken by corpses) then they can use ''Ectoplasmic Profusion'' ability to summon far more dangerous [[Large Ectoplasm]].
+
+Try to take advantage of their slow [[speed]] and relatively low [[Stun]] resist to quickly cull their numbers before they overrun your party.
+
+Ectoplasms never contribute to any post-battle loot on defeat.
+{{clear}}
+
+===Abilities===
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Slime
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=82.5
+|attack1crit=6
+|attack1damage=3-5
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Cytokinesis
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=82.5
+|attack2crit=6
+|attack2damage=1
+|attack2effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 Ectoplasm
+|attack2self=No Effect
+|attack3name=Ectoplasmic Profusion
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=82.5
+|attack3crit=0
+|attack3damage=1
+|attack3effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 [[Large Ectoplasm|Towering Ectoplasm]]*<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Slime
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=88.75
+|attack1crit=11
+|attack1damage=4-6
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -1 SPD
+|attack1self=No Effect
+|attack2name=Cytokinesis
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=88.75
+|attack2crit=11
+|attack2damage=2
+|attack2effect=[[File:Tray_afflicted.png|20px]] Summon 1 Quivering Ectoplasm
+|attack2self=No Effect
+|attack3name=Ectoplasmic Profusion
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=88.75
+|attack3crit=0
+|attack3damage=2
+|attack3effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 [[Large Ectoplasm|Towering Ectoplasm]]*<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Slime
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=102.5
+|attack1crit=12
+|attack1damage=6-10
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -2 SPD
+|attack1self=No Effect
+|attack2name=Cytokinesis
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=102.5
+|attack2crit=12
+|attack2damage=2
+|attack2effect=[[File:Tray_afflicted.png|20px]] Summon 1 Cohesive Ectoplasm
+|attack2self=No Effect
+|attack3name=Ectoplasmic Profusion
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=102.5
+|attack3crit=0
+|attack3damage=2
+|attack3effect=[[File:New_game_plus_save_icon.png|20px]] Summon 1 [[Large Ectoplasm|Towering Ectoplasm]]*<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=No Effect
+}}
+</tabber>
+<nowiki>*</nowiki><sub>Require 2 empty spaces.[[Corpse|Corpses]] of Any monster will also count as free space and allow to use Ectoplasmic Profusion.</sub>
+
+<nowiki>**</nowiki><sub>It isn't true that ectoplasm require other ectoplasm or corpse to use that skill.</sub>
+
+<nowiki>***</nowiki>If the slime attacks and is killed by a Man-at-arms (Retribution) or Highwayman (Duelist's advance) with Riposte active, then a slime will not be summoned.
+
+==Gallery==
+<gallery>
+Ectoplasm.gif|Ectoplasm's combat animation
+Slime.png|Attacking
+Ectoplasm_defend.png|Defending
+Ectoplasm_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]

@@ -1,0 +1,166 @@
+dungeon,enemy_pool,level,resist,enemies,median,mean,min,max,pct_at_or_below_40,pct_at_or_above_100,pct_at_or_above_140
+Ruins,native only,Apprentice,stun,4,17.5,17.5,10,25,100,0,0
+Ruins,native only,Apprentice,blight,4,10,10,10,10,100,0,0
+Ruins,native only,Apprentice,bleed,4,200,200,200,200,0,100,100
+Ruins,native only,Apprentice,debuff,4,15,15,15,15,100,0,0
+Ruins,native only,Apprentice,move,4,22.5,26.2,10,50,75,0,0
+Ruins,native only,Veteran,stun,7,45,72.9,30,245,29,14,14
+Ruins,native only,Veteran,blight,7,30,36.4,30,75,86,0,0
+Ruins,native only,Veteran,bleed,7,220,223.6,220,245,0,100,100
+Ruins,native only,Veteran,debuff,7,35,39.3,35,60,86,0,0
+Ruins,native only,Veteran,move,7,45,55,30,95,29,0,0
+Ruins,native only,Champion,stun,7,70,93.6,55,245,0,14,14
+Ruins,native only,Champion,blight,7,55,57.1,50,75,0,0,0
+Ruins,native only,Champion,bleed,7,245,244.3,240,245,0,100,100
+Ruins,native only,Champion,debuff,7,60,60,60,60,0,0,0
+Ruins,native only,Champion,move,7,70,75.7,55,115,0,14,0
+Ruins,native + wandering,Apprentice,stun,14,25,27.9,10,100,86,7,0
+Ruins,native + wandering,Apprentice,blight,14,20,17.1,10,40,100,0,0
+Ruins,native + wandering,Apprentice,bleed,14,20,85,10,200,64,36,36
+Ruins,native + wandering,Apprentice,debuff,14,15,19.3,10,60,93,0,0
+Ruins,native + wandering,Apprentice,move,14,15,21.8,0,75,86,0,0
+Ruins,native + wandering,Veteran,stun,21,45,60.7,30,245,24,10,5
+Ruins,native + wandering,Veteran,blight,21,40,41.4,30,75,81,0,0
+Ruins,native + wandering,Veteran,bleed,21,67.5,116.7,30,245,43,43,38
+Ruins,native + wandering,Veteran,debuff,21,35,42.1,30,80,76,0,0
+Ruins,native + wandering,Veteran,move,21,45,54,20,120,38,5,0
+Ruins,native + wandering,Champion,stun,21,70,81.9,55,245,0,10,10
+Ruins,native + wandering,Champion,blight,21,65,62.6,50,85,0,0,0
+Ruins,native + wandering,Champion,bleed,21,67.5,137.9,55,245,0,43,43
+Ruins,native + wandering,Champion,debuff,21,60,63.3,55,105,0,5,0
+Ruins,native + wandering,Champion,move,21,70,75.1,45,145,0,19,5
+Weald,native only,Apprentice,stun,5,25,37,10,75,60,0,0
+Weald,native only,Apprentice,blight,5,60,60,60,60,0,0,0
+Weald,native only,Apprentice,bleed,5,20,36,20,60,60,0,0
+Weald,native only,Apprentice,debuff,5,15,24,10,40,100,0,0
+Weald,native only,Apprentice,move,5,25,27,10,50,80,0,0
+Weald,native only,Veteran,stun,9,70,97.2,30,245,22,22,22
+Weald,native only,Veteran,blight,9,80,85.6,60,145,0,11,11
+Weald,native only,Veteran,bleed,9,40,58.9,40,85,56,0,0
+Weald,native only,Veteran,debuff,9,60,66.7,30,145,33,22,11
+Weald,native only,Veteran,move,9,45,61.7,30,120,22,11,0
+Weald,native only,Champion,stun,9,90,116.1,55,245,0,33,22
+Weald,native only,Champion,blight,9,105,104.4,85,145,0,78,11
+Weald,native only,Champion,bleed,9,65,77.8,60,105,0,22,0
+Weald,native only,Champion,debuff,9,85,85.6,55,145,0,22,11
+Weald,native only,Champion,move,9,70,80.6,55,120,0,22,0
+Weald,native + wandering,Apprentice,stun,15,25,33.7,10,100,73,7,0
+Weald,native + wandering,Apprentice,blight,15,20,33.3,10,60,67,0,0
+Weald,native + wandering,Apprentice,bleed,15,20,38,10,200,80,7,7
+Weald,native + wandering,Apprentice,debuff,15,15,22,10,60,93,0,0
+Weald,native + wandering,Apprentice,move,15,25,22.3,0,75,87,0,0
+Weald,native + wandering,Veteran,stun,23,45,71.3,30,245,22,13,9
+Weald,native + wandering,Veteran,blight,23,60,60.2,30,145,48,4,4
+Weald,native + wandering,Veteran,bleed,23,40,61.5,30,220,61,9,4
+Weald,native + wandering,Veteran,debuff,23,35,52.6,30,145,57,9,4
+Weald,native + wandering,Veteran,move,23,45,56.7,20,120,35,9,0
+Weald,native + wandering,Champion,stun,23,70,91.7,55,245,0,17,13
+Weald,native + wandering,Champion,blight,23,67.5,80.7,55,145,0,30,4
+Weald,native + wandering,Champion,bleed,23,65,82,55,245,0,17,9
+Weald,native + wandering,Champion,debuff,23,60,73,55,145,0,13,4
+Weald,native + wandering,Champion,move,23,70,77.1,45,145,0,22,4
+Warrens,native only,Apprentice,stun,5,10,21,10,50,80,0,0
+Warrens,native only,Apprentice,blight,5,40,56,40,100,60,20,0
+Warrens,native only,Apprentice,bleed,5,20,30,10,60,80,0,0
+Warrens,native only,Apprentice,debuff,5,15,20,15,40,100,0,0
+Warrens,native only,Apprentice,move,5,25,30,0,50,60,0,0
+Warrens,native only,Veteran,stun,8,57.5,57.5,30,95,38,0,0
+Warrens,native only,Veteran,blight,8,80,85.6,60,120,0,38,0
+Warrens,native only,Veteran,bleed,8,50,54.4,30,80,50,0,0
+Warrens,native only,Veteran,debuff,8,37.5,46.9,35,75,62,0,0
+Warrens,native only,Veteran,move,8,70,66.9,20,120,12,12,0
+Warrens,native only,Champion,stun,8,77.5,77.5,55,115,0,12,0
+Warrens,native only,Champion,blight,8,100,105.6,85,145,0,62,25
+Warrens,native only,Champion,bleed,8,65,74.4,55,105,0,25,0
+Warrens,native only,Champion,debuff,8,60,66.9,55,85,0,0,0
+Warrens,native only,Champion,move,8,80,86.9,45,140,0,25,12
+Warrens,native + wandering,Apprentice,stun,15,25,28.3,10,100,80,7,0
+Warrens,native + wandering,Apprentice,blight,15,20,32,10,100,87,7,0
+Warrens,native + wandering,Apprentice,bleed,15,20,36,10,200,87,7,7
+Warrens,native + wandering,Apprentice,debuff,15,15,20.7,10,60,93,0,0
+Warrens,native + wandering,Apprentice,move,15,25,23.3,0,75,80,0,0
+Warrens,native + wandering,Veteran,stun,22,45,55.7,30,120,27,5,0
+Warrens,native + wandering,Veteran,blight,22,50,59.1,30,120,50,14,0
+Warrens,native + wandering,Veteran,bleed,22,40,60,30,220,59,9,5
+Warrens,native + wandering,Veteran,debuff,22,35,44.8,30,80,68,0,0
+Warrens,native + wandering,Veteran,move,22,45,58.3,20,120,32,9,0
+Warrens,native + wandering,Champion,stun,22,70,76.6,55,145,0,9,5
+Warrens,native + wandering,Champion,blight,22,66.25,80,55,145,0,23,9
+Warrens,native + wandering,Champion,bleed,22,65,80.9,55,245,0,18,9
+Warrens,native + wandering,Champion,debuff,22,60,65.7,55,105,0,5,0
+Warrens,native + wandering,Champion,move,22,70,79.2,45,145,0,23,9
+Cove,native only,Apprentice,stun,6,37.5,32.5,10,50,50,0,0
+Cove,native only,Apprentice,blight,6,10,11.7,10,20,100,0,0
+Cove,native only,Apprentice,bleed,6,50,45,20,60,33,0,0
+Cove,native only,Apprentice,debuff,6,10,11.7,10,20,100,0,0
+Cove,native only,Apprentice,move,6,10,19.2,10,50,83,0,0
+Cove,native only,Veteran,stun,8,70,62.5,30,115,25,12,0
+Cove,native only,Veteran,blight,8,30,35,30,60,88,0,0
+Cove,native only,Veteran,bleed,8,70,76.9,40,145,12,12,12
+Cove,native only,Veteran,debuff,8,30,36.2,30,60,88,0,0
+Cove,native only,Veteran,move,8,37.5,44.4,30,70,50,0,0
+Cove,native only,Champion,stun,8,92.5,83.8,55,115,0,12,0
+Cove,native only,Champion,blight,8,55,56.2,50,65,0,0,0
+Cove,native only,Champion,bleed,8,95,98.1,65,145,0,38,12
+Cove,native only,Champion,debuff,8,55,57.5,55,65,0,0,0
+Cove,native only,Champion,move,8,55,65.6,50,95,0,0,0
+Cove,native + wandering,Apprentice,stun,16,25,32.2,10,100,69,6,0
+Cove,native + wandering,Apprentice,blight,16,20,16.9,10,40,100,0,0
+Cove,native + wandering,Apprentice,bleed,16,20,41.2,10,200,69,6,6
+Cove,native + wandering,Apprentice,debuff,16,15,17.5,10,60,94,0,0
+Cove,native + wandering,Apprentice,move,16,10,19.7,0,75,88,0,0
+Cove,native + wandering,Veteran,stun,22,45,57.5,30,120,23,9,0
+Cove,native + wandering,Veteran,blight,22,40,40.7,30,67.5,82,0,0
+Cove,native + wandering,Veteran,bleed,22,60,68.2,30,220,45,14,9
+Cove,native + wandering,Veteran,debuff,22,35,40.9,30,80,77,0,0
+Cove,native + wandering,Veteran,move,22,45,50.1,20,120,45,5,0
+Cove,native + wandering,Champion,stun,22,70,78.9,55,145,0,9,5
+Cove,native + wandering,Champion,blight,22,65,62,50,85,0,0,0
+Cove,native + wandering,Champion,bleed,22,67.5,89.5,55,245,0,23,14
+Cove,native + wandering,Champion,debuff,22,60,62.3,55,105,0,5,0
+Cove,native + wandering,Champion,move,22,62.5,71.5,45,145,0,14,5
+Courtyard,native only,Apprentice,stun,7,40,46.4,25,100,57,14,0
+Courtyard,native only,Apprentice,blight,7,40,42.9,20,100,86,14,0
+Courtyard,native only,Apprentice,bleed,7,20,27.9,15,60,86,0,0
+Courtyard,native only,Apprentice,debuff,7,30,27.9,10,60,86,0,0
+Courtyard,native only,Apprentice,move,7,10,20.7,0,50,86,0,0
+Courtyard,native only,Veteran,stun,9,65,67.2,45,120,0,11,0
+Courtyard,native only,Veteran,blight,9,60,66.7,40,120,33,22,0
+Courtyard,native only,Veteran,bleed,9,40,50.6,35,80,67,0,0
+Courtyard,native only,Veteran,debuff,9,50,48.3,30,80,44,0,0
+Courtyard,native only,Veteran,move,9,50,51.3,20,95,44,0,0
+Courtyard,native only,Champion,stun,9,90,91.7,70,145,0,11,11
+Courtyard,native only,Champion,blight,9,85,91.1,65,145,0,22,22
+Courtyard,native only,Champion,bleed,9,65,75,60,105,0,22,0
+Courtyard,native only,Champion,debuff,9,75,72.8,55,105,0,11,0
+Courtyard,native only,Champion,move,9,75,75.8,45,115,0,22,0
+Farmstead,native only,Apprentice,stun,5,50,110,20,400,40,20,20
+Farmstead,native only,Apprentice,blight,5,25,29,0,50,60,0,0
+Farmstead,native only,Apprentice,bleed,5,20,72,20,200,60,40,20
+Farmstead,native only,Apprentice,debuff,5,40,64,20,200,80,20,20
+Farmstead,native only,Apprentice,move,5,10,20,0,60,80,0,0
+Farmstead,native only,Veteran,stun,6,75,125,40,400,33,33,17
+Farmstead,native only,Veteran,blight,6,57.5,57.5,0,120,33,17,0
+Farmstead,native only,Veteran,bleed,6,70,93.3,40,220,50,50,17
+Farmstead,native only,Veteran,debuff,6,60,80,40,200,33,17,17
+Farmstead,native only,Veteran,move,6,35,36.7,0,80,83,0,0
+Farmstead,native only,Champion,stun,6,100,145.8,65,400,0,50,33
+Farmstead,native only,Champion,blight,6,82.5,78.3,0,145,17,17,17
+Farmstead,native only,Champion,bleed,6,82.5,114.2,65,245,0,50,33
+Farmstead,native only,Champion,debuff,6,85,100.8,65,200,0,33,17
+Farmstead,native only,Champion,move,6,60,57.5,0,105,17,17,0
+Darkest Dungeon,native only,Apprentice,stun,11,72.5,79.4,47.5,98,0,0,0
+Darkest Dungeon,native only,Apprentice,blight,11,77.5,74.9,47.5,98,0,0,0
+Darkest Dungeon,native only,Apprentice,bleed,11,67.5,94.9,47.5,197.5,0,27,18
+Darkest Dungeon,native only,Apprentice,debuff,11,67.5,63.5,47.5,87.5,0,0,0
+Darkest Dungeon,native only,Apprentice,move,11,73,80.7,48,148,0,18,18
+Darkest Dungeon,native only,Veteran,stun,11,72.5,79.4,47.5,98,0,0,0
+Darkest Dungeon,native only,Veteran,blight,11,77.5,74.9,47.5,98,0,0,0
+Darkest Dungeon,native only,Veteran,bleed,11,67.5,94.9,47.5,197.5,0,27,18
+Darkest Dungeon,native only,Veteran,debuff,11,67.5,63.5,47.5,87.5,0,0,0
+Darkest Dungeon,native only,Veteran,move,11,73,80.7,48,148,0,18,18
+Darkest Dungeon,native only,Champion,stun,11,72.5,79.4,47.5,98,0,0,0
+Darkest Dungeon,native only,Champion,blight,11,77.5,74.9,47.5,98,0,0,0
+Darkest Dungeon,native only,Champion,bleed,11,67.5,94.9,47.5,197.5,0,27,18
+Darkest Dungeon,native only,Champion,debuff,11,67.5,63.5,47.5,87.5,0,0,0
+Darkest Dungeon,native only,Champion,move,11,73,80.7,48,148,0,18,18

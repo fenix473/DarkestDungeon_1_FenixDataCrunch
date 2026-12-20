@@ -1,0 +1,386 @@
+<div id="infobox" style="float:right; padding: 10px; width: 26em"><tabber>
+|-|Garden Guardian={{DD_EnemyInfobox
+| name = Garden Guardian
+| image = [[File:Garden Guardian.png|250px]]
+| turns = [[File:Ability_move.png|20px]]<ref group="#" name="glare"/>[[File:Ability_move.png|20px]]<ref group="#" name="hatred"/>
+| enemyclass = [[Enemy_Type|Stonework]]/[[Enemy_Type|Eldritch]]
+| size = 2
+| varA = Garden Guardian
+| varB = Garden Guardian
+| varC = Garden Guardian
+| hpC = 120
+| hpB = 
+| hpA = 246
+| hpD =
+| hpE =
+| hpF =
+| NG+ = Bloodmoon
+| dodgeA = 0
+| dodgeB = 0
+| dodgeC = 0
+| protectionA = 50%
+| protectionB = 50%
+| protectionC = 50%
+| speedC = 1
+| speedB = 2
+| speedA = 3
+| stunC = 200%
+| stunB = 220%
+| stunA = 240%
+| blightC = 200%
+| blightB = 220%
+| blightA = 240%
+| bleedC = 200%
+| bleedB = 220%
+| bleedA = 240%
+| debuffC = 200%
+| debuffB = 220%
+| debuffA = 240%
+| movC = 200%
+| movB = 220%
+| movA = 240%
+}}
+|-|Blood Fount={{DD_EnemyInfobox
+| name = Blood Fount
+| image = [[File:Blood Fount.png|170px]]
+| turns = [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy_Type|Stonework]]/[[Enemy_Type|Eldritch]]
+| size = 1
+| varA = Blood Fount
+| varB = Blood Fount
+| varC = Blood Fount
+| hpC = 30
+| hpB = 
+| hpA = 62
+| hpD =
+| hpE =
+| hpF =
+| NG+ = Bloodmoon
+| dodgeA = 0
+| dodgeB = 0
+| dodgeC = 0
+| protectionA = 40%
+| protectionB = 40%
+| protectionC = 40%
+| speedA = 0 
+| speedB = 0
+| speedC = 0
+| stunC = 200%
+| stunB = 220%
+| stunA = 240%
+| blightC = 200%
+| blightB = 220%
+| blightA = 240%
+| bleedC = 200%
+| bleedB = 220%
+| bleedA = 240%
+| debuffC = 200%
+| debuffB = 220%
+| debuffA = 240%
+| movC = 200%
+| movB = 220%
+| movA = 240%
+}}
+|-|Stone Shield={{DD_EnemyInfobox
+| name = Stone Shield
+| image = [[File:Stone Shield.png|310px]]
+| turns = [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy_Type|Stonework]]/[[Enemy_Type|Eldritch]]
+| size = 1
+| varA = Stone Shield
+| varB = Stone Shield
+| varC = Stone shield
+| hpC = 35
+| hpB = 
+| hpA = 72
+| hpD =
+| hpE =
+| hpF =
+| NG+ = Bloodmoon
+| dodgeA = 0
+| dodgeB = 0
+| dodgeC = 0
+| protectionA = 60%
+| protectionB = 60%
+| protectionC = 60%
+| speedA = 0
+| speedB = 0
+| speedC = 0
+| stunC = 200%
+| stunB = 220%
+| stunA = 240%
+| blightC = 200%
+| blightB = 220%
+| blightA = 240%
+| bleedC = 200%
+| bleedB = 220%
+| bleedA = 240%
+| debuffC = 200%
+| debuffB = 220%
+| debuffA = 240%
+| movC = 200%
+| movB = 220%
+| movA = 240%
+}}
+</tabber></div>
+{{Quote
+| The very grounds themselves are animated by a deep-rooted evil, a cosmic hatred for all that thrive beyond its tainted grasp. [[File:Narration_cc_statue_start.wav|200px]]
+| [[The Ancestor]]
+}}
+
+The '''Garden Guardian''' is a [[Bosses (Darkest Dungeon)|boss]] in the {{CC-DLC|[[Courtyard]]}}, unlocked after all the other Courtyard bosses have been defeated.
+
+__toc__
+
+==Behavior==
+An expedition, ''Defeat the Fallen Guardian'', will appear on the expedition map after the [[Countess]] is defeated. Once unlocked, this expedition will always be available and can be completed multiple times. Unlike other Courtyard boss expeditions, the dungeon will be randomly generated.
+
+The boss is a giant statue consisting of the Garden Guardian's main head and body (in {{Rank|enemy|.o-o.}} the middle ranks) and two minions, the Stone Shield (in {{Rank|enemy|o...}} rank 1) and the Blood Fount (a spear, in {{Rank|enemy|...o}} rank 4). All parts have separate health bars and attacks. Once the Garden Guardian is killed, its minions will die automatically.
+
+Notably, all parts are essentially immune to all status effects ({{Stun|-}}, {{Bleed|-}}, {{Blight|-}}, {{Debuff|-}}, {{Move|-}}) and have very high PROT (40% to 60%).
+
+The Stone Shield has two modes, '''on-screen''', and '''off-screen'''. While on screen, it will automatically {{Guard|-}} the Garden Guardian. While off screen, it no longer guards and cannot be targeted. It starts the battle on screen and will alternate between two moves/modes:
+* ''Skyward Shield'' causes it to fly off screen.
+* ''Plummeting Doom'' causes it to return on screen, hitting up to two targets with heavy damage, {{Stun|-}}, and {{Move|knockback|2}}.
+
+The Blood Fount only has a single attack, ''Feed the Soil'', which targets two heroes with moderate damage, {{Bleed|-}}, and stress.
+
+The Garden Guardian itself will not take any actions until the shield is destroyed. If this occurs, it will begin to use two actions every round:
+* ''Annihilating Glare'', used at the beginning of the round, will deal heavy damage and stress to the entire party.
+* ''Hatred Beyond Time'', used at the end of the round, will {{Buff|-}} its DMG, ACC, and CRIT, for the rest of the battle.
+
+==Abilities==
+<tabber>
+|-|Garden Guardian=
+<!--
+{{monsterabilities
+|level=1
+|attack1name= Annihilating Glare<ref group="#" name="glare"/>
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=82.5
+|attack1crit=6
+|attack1damage=5-7
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack1self=
+|attack2name= Hatred Beyond Time<ref group="#" name="hatred"/>
+|attack2type= Support
+|attack2req=1, 2, 3, 4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=
+|attack2self=[[File:Poptext_buff.png|20px]] [[Buff]]: +5 ACC, +10% DMG, +3% CRIT (1 Battle)
+}}
+{{monsterabilities
+|level=2
+|attack1name= Annihilating Glare<ref group="#" name="glare"/>
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=88.75
+|attack1crit=11
+|attack1damage=6-10
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack1self=
+|attack2name= Hatred Beyond Time<ref group="#" name="hatred"/>
+|attack2type= Support
+|attack2req=1, 2, 3, 4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=
+|attack2self=[[File:Poptext_buff.png|20px]] [[Buff]]: +5 ACC, +10% DMG, +3% CRIT
+}}
+-->
+{{monsterabilities
+|level=3
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=102.5
+|attack1crit=14
+|attack1damage=9-13
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack1self=
+|attack2name= Hatred Beyond Time<ref group="#" name="hatred"/>
+|attack2type= Support
+|attack2req=1, 2, 3, 4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=
+|attack2self=[[File:Poptext_buff.png|20px]] [[Buff]]: +10% DMG, +5 ACC, +3% CRIT (1 battle)
+|attack1name= Annihilating Glare<ref group="#" name="glare"/>
+}}
+|-|Blood Fount=
+<!--
+{{monsterabilities
+|level=1
+|attack1name=Feed the Soil
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4, 100% +1 Target
+|attack1acc=82.5
+|attack1crit=2
+|attack1damage=3-3
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 2<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=
+}}
+{{monsterabilities
+|level=2
+|attack1name=Feed the Soil
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4, 100% +1 Target
+|attack1acc=88.75
+|attack1crit=6
+|attack1damage=3-5
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 2<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=
+}}
+-->
+{{monsterabilities
+|level=3
+|attack1name=Feed the Soil
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4, 100% +1 Target
+|attack1acc=102.5
+|attack1crit=9
+|attack1damage=5-6
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 2<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=
+}}
+|-|Stone Shield=
+<!--
+{{monsterabilities
+|level=1
+|attack1name=Skyward Shield
+|attack1type=Support
+|attack1req=1, 2, 3, 4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=0
+|attack1self=Flies off screen, becomes untargettable
+|attack2name=Plummeting Doom
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 40% +1 Target
+|attack2acc=112.5
+|attack2crit=12
+|attack2damage=5-6
+|attack2effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 100% [[Move|Push]] 2
+|attack2self=Returns on screen, becomes targettable
+}}
+{{monsterabilities
+|level=2
+|attack1name=Skyward Shield
+|attack1type=Support
+|attack1req=1, 2, 3, 4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=0
+|attack1self=Flies off screen, becomes untargettable
+|attack2name=Plummeting Doom
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 40% +1 Target
+|attack2acc=118.75
+|attack2crit=16
+|attack2damage=6-8
+|attack2effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 120% [[Move|Push]] 2
+|attack2self=Returns on screen, becomes targettable
+}}
+-->
+{{monsterabilities
+|level=3
+|attack1name=Skyward Shield
+|attack1type=Support
+|attack1req=1, 2, 3, 4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=0
+|attack1self=Flies off screen, becomes untargettable
+|attack2name=Plummeting Doom
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 40% +1 Target
+|attack2acc=132.5
+|attack2crit=19
+|attack2damage=9-11
+|attack2effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 140% [[Move|Push]] 2
+|attack2self=Returns on screen, becomes targettable
+}}
+</tabber>
+
+===Notes===
+<references group="#">
+<ref name="glare">After the Stone Shield is destroyed, the Garden Guardian will use ''Annihilating Glare'' at the beginning of every round.</ref>
+<ref name="hatred">After the Stone Shield is destroyed, the Garden Guardian will use ''Hatred Beyond Time'' at the end of every round.</ref>
+</references>
+
+==Rewards==
+Completing the expedition will reward up to two (non-[[Shieldbreaker (Darkest Dungeon)|Shieldbreaker]]) [[Trinkets (Darkest Dungeon)#Trinket Sets|set trinkets]], one as a quest reward and one for defeating the Guardian itself. Once all set trinkets have been acquired, the rewards will be replaced by a random <span class="veryrare">Very Rare</span> trinket instead.
+
+==Strategy==
+The main consideration during the battle is to not kill the shield. Otherwise the Garden Guardian will begin to deal heavy damage and permanently buff its offensive attributes every round.
+
+Aside from this, the battle is not too difficult, and most reasonably strong parties can defeat it. The main problem is that the battle is extremely tedious due to the enemies' high PROT and immunity to ({{Bleed}}/{{Blight}}/{{Move}}/{{Stun}}/{{Debuff}}) status effects, and {{Guard|-}} preventing the Garden Guardian from being attacked half the time.
+
+When the shield is off-screen, it is recommended to focus on dealing damage to the Garden Guardian. When the shield is on-screen, there are a few efficient actions that make be taken:
+* It is recommended to kill the Blood Fount (spear), since it does not have much health and deals roughly half of the enemies' damage output, along with a good amount of stress.
+* The {{SB-DLC|[[Shieldbreaker (Darkest Dungeon)|Shieldbreaker]]}}'s ''Puncture'' can remove the {{Guard|-}}. Unlike with other enemies, it is not possible to {{Stun|-}} the shield to remove {{Guard}}.
+* Heroes can use setup moves, like the [[Grave Robber (Darkest Dungeon)|Grave Robber]]'s ''Shadow Fade'', [[Man-at-Arms (Darkest Dungeon)|Man-at-Arms]]' ''Command'', or the [[Hellion (Darkest Dungeon)|Hellion]]'s ''Adrenaline Rush''.
+* Heroes can heal and remove stress.
+
+Because ''Plummeting Doom'' will often push heroes back, rank flexibility and mobility are somewhat important.
+
+The [[Trinkets (Darkest Dungeon)#Crimson_Court_Trinkets|Sculptor's Tools]] can be extremely useful and are one of the few ways to significantly increase damage against the boss.
+
+==Team Selection==
+===Preferred Heroes===
+* {{SB-DLC|[[Shieldbreaker (Darkest Dungeon)|Shieldbreaker]]}} - Very strong. High SPD and ''Puncture'' negates {{Guard|-}} early in the round, enabling the rest of the party to attack. ''Pierce'' ignores PROT, and ''Snake Eyes'' (camping skill) can also buff the party to ignore some PROT. Very rank flexible and can use these skills in most ranks.
+* [[Jester (Darkest Dungeon)|Jester]] - ''Dirk Stab'' ignores {{Guard|-}}. Best built as a front-rank DODGE tank, using ''Solo'' on rounds 1 and 4.
+* [[Grave Robber (Darkest Dungeon)|Grave Robber]] - The ''Shadow Fade''/''Lunge'' combo is very strong. ''Pick to the Face'' ignores PROT.
+* [[Crusader (Darkest Dungeon)|Crusader]] - Has both strong attacks (''Smite'', ''Holy Lance'') as well as strong heal (''Battle Heal'') and stress heal (''Rallying Cry''). Essentially ignores {{Move|knockback}}.
+* [[Man-at-Arms (Darkest Dungeon)|Man-at-Arms]] - Many useful support and utility skills. {{Guard|-}} can prevent a hero from being knocked back; highly useful when equipped with {{Stun|-}} and {{Move|-}} resist trinkets (''Wilbur's Flag'', ''Mirror Shield'', ''Heavy Boots''). ''Command'' buffs team offenses and synergises with Guard. ''Bolster'' and ''Tactics'' (camping skill) increase team survivability. Can reposition with ''Rampart'' if he gets moved.
+* [[Arbalest]]/[[Musketeer]] - Strong {{Mark|-}} user. Can alternate between attacking (the body or the spear) and healing.
+* [[Houndmaster]] - Good {{Mark|-}} user, can alternate between attacking and healing stress. Can {{Guard|-}} a front-liner to prevent them from being pushed back.
+* [[Occultist (Darkest Dungeon)|Occultist]] - Generally strong hero for the Courtyard. Can {{Mark|-}} and heal. Somewhat vulnerable to being pushed out of position.
+* [[Highwayman (Darkest Dungeon)|Highwayman]] - Relatively rank-flexible and can reposition with ''Duelist's Advance''. Can alternate between attacking the body and hitting the Blood Fount with ''Pistol Shot''.
+
+===Reasonable Choices===
+* [[Hellion (Darkest Dungeon)|Hellion]], [[Leper (Darkest Dungeon)|Leper]] - Decent damage dealers. Vulnerable to {{Move|-}}, so best paired with a {{Guard|-}}ing hero. Can alternate between attacking and using setup skills (''Adrenaline Rush'') or recovery skills (''Solemnity''). Notably, the Garden Guardian has 0 DODGE, so the Leper's low ACC is less of an issue here.
+* [[Abomination (Darkest Dungeon)|Abomination]], [[Bounty Hunter (Darkest Dungeon)|Bounty Hunter]] - Can be decent damage dealers, but require Shieldbreaker to counter {{Guard|-}}. Lack setup or recovery skills and cannot reach the Blood Fount.
+* [[Vestal (Darkest Dungeon)|Vestal]] - Deals very little damage, but can be a solo healer.
+* [[Antiquarian (Darkest Dungeon)|Antiquarian]] - Deals very little damage, but can work in a pure DODGE party.
+* {{FE-DLC|[[Runaway (Darkest Dungeon)|Runaway]]}} - Nothing resists her [[Burn]] DoT, not even the Guardian. For the moments it is vulnerable, apply ''Controlled Burn'' so that you can continue damaging it even when the Shield is present.
+
+===Discouraged Heroes===
+* [[Plague Doctor]], {{CC-DLC|[[Flagellant]]}} - The boss is immune to {{Bleed|-}} and {{Blight|-}}. These are still decent heroes during the expedition itself, but will only be able to use their support skills during the battle. It is recommended to bring no more than one of these, if at all.
+
+==Gallery==
+<gallery>
+Blood-fount.gif|Blood Fount's combat animation
+Garden-guardian-optimized.gif|Garden Guardian's combat animation
+Stone-shield.gif|Stone Shield's combat animation
+</gallery>
+
+==Trivia== 
+* Apprentice and Veteran versions of the Garden Guardian are defined in the game files; however, these cannot appear in a regular campaign.
+* The Garden Guardian expedition one of the shortest expeditions in the Courtyard.
+* The Garden Guardian is one of the few enemies with the [[Enemy_Type|Stonework]] type, the other being the [[Gargoyle]].
+
+{{BossesNav}}
+[[Category:Eldritch]][[Category:Crimson Court Enemies]][[Category:Stonework]]

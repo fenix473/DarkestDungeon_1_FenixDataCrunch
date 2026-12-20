@@ -1,0 +1,410 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Bounty Hunter (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Bounty Hunter
+| image =  [[File:BountyHunter.png|250px]]
+| maxhp = 25
+| maxhpperrank = 5
+| dodge = 5
+| dodgeperrank = 5
+| protection = 0
+| speed = 5
+| speed2 = 5
+| speed3 = 6
+| speed4 = 6
+| speed5 = 7
+| accuracy = 0
+| criticalhit = 4
+| criticalhit2 = 5
+| criticalhit3 = 6
+| criticalhit4 = 7
+| criticalhit5 = 8
+| damage = 5-10
+| damage2 = 6-12
+| damage3 = 7-13
+| damage4 = 7-15
+| damage5 = 8-16
+| stun = 40
+| blight = 30
+| disease = 20
+| deathblow = 67
+| mov = 40
+| bleed = 30
+| debuff = 30
+| trap = 40
+| forward = 2
+| backward = 2
+| critbonus = +33% DMG vs <span class="mark">Marked</span>}}
+</div>
+{{quote|The thrill of the hunt... The promise of payment...|[[The Ancestor]]}}
+The '''Bounty Hunter''' is a [[Heroes (Darkest Dungeon)|hero]] in ''[[Darkest Dungeon]]''. He is a strong damage dealer and offensive support who is strongest in the {{Rank|ally|.oo.}} middle ranks. Most of his skills are designed around combos with his teammates: as a support, he has arguably the strongest disruption skills amongst all heroes, being able to apply {{Stun|-}}, {{Mark|-}}, {{Move|-}}, and {{Debuff|-}} to weaken or disable threatening enemies; and his damage-dealing skills are greatly boosted by {{Stun|-}} and {{Mark|-}} status effects, allowing the Bounty Hunter to quickly [[#Finish Him|finish off]] enemies that have been disabled by others.
+
+__TOC__
+==Combat Skills==
+{{quote|A brutally efficient single-target executioner and crowd control specialist. For the Bounty Hunter, planning is key - mark targets for bonus damage or look for opportunities to capitalize on a stunned foe. He can also wreak havoc on an enemy party's order using his grappling hook, flashbangs and powerful uppercut.|[[Guild]]}}
+
+Note: New Bounty Hunters will always come with the Collect Bounty skill.
+
+(All buffs and debuffs last for 3 rounds unless otherwise specified.) 
+
+{{heroability
+|name=Collect Bounty
+|image=Ability Collect Bounty.png
+|heal=
+|range=
+|rank=123
+|target=12
+|value=+0%
+|accuracy=85
+|crit=7%
+|effect=+90% DMG vs <span class="mark">Marked</span><br>+15% DMG vs Human
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=8%
+|effectlv2=+90% DMG vs <span class="mark">Marked</span><br>+20% DMG vs Human
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=9%
+|effectlv3=+90% DMG vs <span class="mark">Marked</span><br>+25% DMG vs Human
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=10%
+|effectlv4=+90% DMG vs <span class="mark">Marked</span><br>+30% DMG vs Human
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=11%
+|effectlv5=+90% DMG vs <span class="mark">Marked</span><br>+35% DMG vs Human
+|selflv5=
+|sound1=[[File:Char al bhr collectbounty.wav]]
+|sound2=[[File:Char al bhr collectbounty miss.wav]]
+}}
+{{heroability
+|name=Mark for Death
+|image=Mark for Death.png
+|heal=
+|range=ranged
+|rank=1234
+|target=1234
+|value=-100%
+|accuracy=100
+|crit=
+|effect=<span class="mark">Mark</span> Target (3 rds)<br>-10% PROT (100% base, 3 rds)
+|self=+3&nbsp;SPD&nbsp;(2&nbsp;rds)
+|valuelv2=-100%
+|accuracylv2=105
+|critlv2=
+|effectlv2=<span class="mark">Mark</span> Target (3 rds)<br>-12.5% PROT (110% base, 3 rds)
+|selflv2=+3 SPD (2 rds)
+|valuelv3=-100%
+|accuracylv3=110
+|critlv3=
+|effectlv3=<span class="mark">Mark</span> Target (3 rds)<br>-15% PROT (120% base, 3 rds)
+|selflv3=+4 SPD (2 rds)
+|valuelv4=-100%
+|accuracylv4=115
+|critlv4=
+|effectlv4=<span class="mark">Mark</span> Target (3 rds)<br>-17.5% PROT (130% base, 3 rds)
+|selflv4=+4 SPD (2 rds)
+|valuelv5=-100%
+|accuracylv5=120
+|critlv5=
+|effectlv5=<span class="mark">Mark</span> Target (3 rds)<br>-20% PROT (140% base, 3 rds)
+|selflv5=+5 SPD (2 rds)
+|sound1=[[File:Char al bhr targettag.wav]]
+}}
+{{heroability
+|name=Come Hither
+|image=Come Hither.png
+|heal=
+|range=ranged
+|rank=1234
+|target=34
+|value=-80%
+|accuracy=90
+|crit=0%
+|effect=<span class="mark">Mark</span> Target (2 rds)<br><span class="pull">Pull</span> 2 (100% base)
+|self=
+|valuelv2=-80%
+|accuracylv2=95
+|critlv2=1%
+|effectlv2=<span class="mark">Mark</span> Target (2 rds)<br><span class="pull">Pull</span> 2 (110% base)
+|selflv2=
+|valuelv3=-80%
+|accuracylv3=100
+|critlv3=2%
+|effectlv3=<span class="mark">Mark</span> Target (2 rds)<br><span class="pull">Pull</span> 2 (120% base)
+|selflv3=
+|valuelv4=-80%
+|accuracylv4=105
+|critlv4=3%
+|effectlv4=<span class="mark">Mark</span> Target (2 rds)<br><span class="pull">Pull</span> 2 (130% base)
+|selflv4=
+|valuelv5=-80%
+|accuracylv5=110
+|critlv5=4%
+|effectlv5=<span class="mark">Mark</span> Target (2 rds)<br><span class="pull">Pull</span> 2 (140% base)
+|selflv5=
+|sound1=[[File:Char al bhr comehither.wav]]
+}}
+{{heroability
+|name=Uppercut
+|image=Uppercut.png
+|heal=
+|range=
+|rank=12
+|target=12
+|value=-67%
+|accuracy=90
+|crit=0%
+|effect=<span class="knockback">Knockback</span> 2 (100% base)<br><span class="stun">Stun</span> (100% base)
+|self=
+|valuelv2=-67%
+|accuracylv2=95
+|critlv2=1%
+|effectlv2=<span class="knockback">Knockback</span> 2 (110% base)<br><span class="stun">Stun</span> (110% base)
+|selflv2=
+|valuelv3=-67%
+|accuracylv3=100
+|critlv3=2%
+|effectlv3=<span class="knockback">Knockback</span> 2 (120% base)<br><span class="stun">Stun</span> (120% base)
+|selflv3=
+|valuelv4=-67%
+|accuracylv4=105
+|critlv4=3%
+|effectlv4=<span class="knockback">Knockback</span> 2 (130% base)<br><span class="stun">Stun</span> (130% base)
+|selflv4=
+|valuelv5=-67%
+|accuracylv5=110
+|critlv5=4%
+|effectlv5=<span class="knockback">Knockback</span> 2 (140% base)<br><span class="stun">Stun</span> (140% base)
+|selflv5=
+|sound1=[[File:Char al bhr uppercut.wav]]
+|sound2=[[File:Char share imp general.wav]]
+}}
+{{heroability
+|name=Flashbang
+|image=Ability Flashbang.png
+|heal=
+|range=ranged
+|rank=234
+|target=234
+|value=-100%
+|accuracy=95
+|crit=
+|effect=<span class="stun">Stun</span> (110% base)<br><span class="shuffle">Shuffle</span> Single (100% base)
+|self=
+|valuelv2=-100%
+|accuracylv2=100
+|critlv2=
+|effectlv2=<span class="stun">Stun</span> (120% base)<br><span class="shuffle">Shuffle</span> Single (110% base)
+|selflv2=
+|valuelv3=-100%
+|accuracylv3=105
+|critlv3=
+|effectlv3=<span class="stun">Stun</span> (130% base)<br><span class="shuffle">Shuffle</span> Single (120% base)
+|selflv3=
+|valuelv4=-100%
+|accuracylv4=110
+|critlv4=
+|effectlv4=<span class="stun">Stun</span> (140% base)<br><span class="shuffle">Shuffle</span> Single (130% base)
+|selflv4=
+|valuelv5=-100%
+|accuracylv5=115
+|critlv5=
+|effectlv5=<span class="stun">Stun</span> (150% base)<br><span class="shuffle">Shuffle</span> Single (140% base)
+|selflv5=
+|sound1=[[File:Char al bhr flashbang.wav]]
+|sound2=[[File:Char al bhr flashbang imp.wav]]
+}}
+{{heroability
+|name=Finish Him
+|image=Ability Finish Him.png
+|heal=
+|range=Melee
+|rank=123
+|target=123
+|value=+0%
+|accuracy=85
+|crit=5%
+|effect=+25% DMG vs <span class="stun">Stunned</span>
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=6%
+|effectlv2=+33% DMG vs <span class="stun">Stunned</span>
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=7%
+|effectlv3=+40% DMG vs <span class="stun">Stunned</span>
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=8%
+|effectlv4=+50% DMG vs <span class="stun">Stunned</span>
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=9%
+|effectlv5=+60% DMG vs <span class="stun">Stunned</span>
+|selflv5=
+|sound1=[[File:Char al bhr finishhim.wav]]
+}}
+{{heroability
+|name=Caltrops
+|image=Caltrops.png
+|heal=
+|range=ranged
+|rank=234
+|target=34
+|value=-95% 
+|accuracy=90
+|crit=5%
+|effect=<span class="bleed">Bleed</span> (100% base) 2 pts/rd for 3 rds<br>+10% DMG Taken (100% base)<br>-4 SPD (100% base)<br>(3 rds)
+|self=
+|valuelv2=-95%
+|accuracylv2=95
+|critlv2=6%
+|effectlv2=<span class="bleed">Bleed</span> (110% base) 2 pts/rd for 3 rds<br>+12% DMG Taken (110% base)<br>-5 SPD (110% base)<br>(3 rds)
+|selflv2=
+|valuelv3=-95% 
+|accuracylv3=100
+|critlv3=7%
+|effectlv3=<span class="bleed">Bleed</span> (120% base) 3 pts/rd for 3 rds<br>+15% DMG Taken (120% base)<br>-6 SPD (120% base)<br>(3 rds)
+|selflv3=
+|valuelv4=-95% 
+|accuracylv4=105
+|critlv4=8%
+|effectlv4=<span class="bleed">Bleed</span> (130% base) 3 pts/rd for 3 rds<br>+18% DMG Taken (130% base)<br>-7 SPD (130% base)<br>(3 rds)
+|selflv4=
+|valuelv5=-95%
+|accuracylv5=110
+|critlv5=9%
+|effectlv5=<span class="bleed">Bleed</span> (140% base) 4 pts/rd for 3 rds<br>+20% DMG Taken (140% base)<br>-8 SPD (140% base)<br>(3 rds)
+|selflv5=
+|sound1=[[File:Char al bhr hookslice.wav]]
+}}
+
+==Camping Skills==
+{{quote|At camp, like in combat, the Bounty Hunter is all about preparedness.  He can take time to study his notes, bettering his odds against typical foes or even specifically 'big game'.  Scouting ahead can increase a party's knowledge of lurking threats, while tracking increases the party's chance of maintaining the element of surprise.|[[Survivalist]]}}
+
+{{CampSkills
+| name1 =This Is How We Do It 
+| image1 =ability_This is how we do it.png
+| timecost1 =2
+| target1 =Self
+| description1 =+10 ACC (4 Battles)<Br>+8% CRIT (4 Battles)
+| name2 =Tracking
+| image2 =ability_Tracking.png
+| timecost2 =2
+| target2 =Self
+| description2 =-15% Chance Party <span class="surprise">Surprised</span> (4 Battles)<br>+10% Chance Monsters <span class="surprise">Surprised</span> (4 Battles)
+| name3 =Planned Takedown
+| image3 =ability_Planned Takedown.png
+| timecost3 =4
+| target3 =Self
+| description3 =+25% DMG vs size 2* (4 Battles)<br>+15 ACC vs size 2* (4 Battles)
+| name4 =Scout Ahead
+| image4 =ability_Scout Ahead.png
+| timecost4 =3
+| target4 =Self
+| description4 =+25% <span class="scouting">Scouting</span> Chance (4 Battles)
+| info = During camp, the Bounty Hunter is able to buff his accuracy and crit chance or increase his damage against [[Size|large enemies]]. He can also increase [[scouting]] chance and reduce the chance of the party being [[Surprise|surprised]].
+| barkE =You fight well enough. So quit your moaning."''<br>''"Keep your head down. That's how you survive."''<br>''"Hold your weapon lower. Loosen your grip. ... There.
+| barkW =Here. Put on this bandage."''<br>''"Barely a scratch. Get up."''<br>''"You rolled the dice, friend, but you'll live.
+| barkP =We seem... capable enough."''<br>''"We'll survive. This I know."''<br>''"The odds seem to be in our favour.
+| bark1 =Even towering beasts can be killed with a well-placed blow.
+| bark2 =There is no trail I cannot follow.
+| bark3 =The bigger they are, the harder they fall.
+| bark4 =I will survey our surroundings during the night.
+|sound1=[[File:Camp skill howitsdone.wav]]
+|sound2=[[File:Camp skill tracking.wav]]
+|sound3=[[File:Camp skill plannedtakedown.wav]]
+|sound4=[[File:Camp skill scoutahead.wav]]
+}}<nowiki>*</nowiki> <sub>This bonus also applies for enemies <i>larger than</i> size 2.</sub>
+
+==Equipment==
+{{quote|The Bounty Hunter favors a hand-axe and grappling hook, a pairing that allows him to ensnare and execute his quarry with professional efficiency.  His tough leather and scale armor grants decent protection, without sacrificing mobility.|[[Blacksmith]]}}
+
+{{EquipmentInfoBox
+| weapon = Axe
+| imagelv1w =[[File:Eqp_weapon_0bh_(1).png]]
+| imagelv2w =[[File:Eqp_weapon_0bh_(2).png]]
+| imagelv3w =[[File:Eqp_weapon_0bh_(3).png]]
+| imagel4vw =[[File:Eqp_weapon_0bh_(4).png]]
+| imagelv5w =[[File:Eqp_weapon_0bh_(5).png]]
+| namelv1w =Abandoned Axe 
+| namelv2w =Refurbished Axe
+| namelv3w =Fine Axe
+| namelv4w =Professional's Axe
+| namelv5w ='''''The Widowmaker'''''
+| DMG1 =5-10
+| DMG2 =6-12
+| DMG3 =7-13
+| DMG4 =7-15
+| DMG5 =8-16
+| CRT1 =4.0%
+| CRT2 =5.0%
+| CRT3 =6.0%
+| CRT4 =7.0%
+| CRT5 =8.0%
+| SPD1 =5
+| SPD2 =5
+| SPD3 =6
+| SPD4 =6
+| SPD5 =7
+| armor = Rigid Leather
+| imagelv1a =[[File:Eqp_armour_0bh.png]]
+| imagelv2a =[[File:Eqp_armour_1bh.png]]
+| imagelv3a =[[File:Eqp_armour_2bh.png]]
+| imagelv4a =[[File:Eqp_armour_3bh.png]]
+| imagelv5a =[[File:Eqp_armour_4bh.png]]
+| namelv1a =Rigid Leathers
+| namelv2a =Buckled Leathers
+| namelv3a =Reinforced Leathers
+| namelv4a =Scale and Leathers
+| namelv5a ='''''Death's Head'''''
+| DODGE1 =5
+| DODGE2 =10
+| DODGE3 =15
+| DODGE4 =20
+| DODGE5 =25
+| HP1 =25
+| HP2 =30
+| HP3 =35
+| HP4 =40
+| HP5 =45
+}}
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Bounty Hunter has seven; 2 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, his trinkets are either beast talons or helmets. The Crimson Court DLC adds a bag full of teeth and a list of people he is/was seeking revenge on, while the Color of Madness DLC adds a cursed mask.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Bounty Hunter}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Bounty Hunter}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Bounty Hunter}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/House of the Yellow Hand}}
+}}
+
+== Trivia ==
+* Three of his skills (''Finish Him,'' ''Come Hither'' & ''Uppercut'') are references to the Mortal Kombat series.
+*His blue and green color palettes resemble the armor of Jango and Boba Fett - bounty hunters from "Star Wars" movies.
+* The predetermined name of the Bounty Hunter is Tardif, a reference to Red Hook programmer Pierre Tardif.
+* From the Bounty Hunter's Crimson Court item set (most notably the Vengeful Kill List) it can be inferred that the Bounty Hunter may also fight for revenge, not just money.
+*There are a total of 21 "..." barks for the Bounty Hunter, and 14 others are also completely wordless.
+*His current ''Caltrops'' skill was formerly known as ''Hook and Slice'', which, while functionally identical as a ranged skill that inflicts bleed, had a different range and position restriction. The PS Vita version of the game still retains ''Hook and Slice''.
+* The Bounty Hunter's full face is never truly revealed, but the lower half of his face can be seen in the [[:File:If_It_Bleeds_promo.jpg|promotional art]] for {{CC-DLC|-}} DLC.
+
+{{HeroesNav}}
+[[Category:Heroes]]

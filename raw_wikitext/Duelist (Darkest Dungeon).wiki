@@ -1,0 +1,470 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Duelist (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" class="floatright">
+{{CharacterInfobox
+| name = Duelist
+| image = [[File:duelist_heroic.png|250px]]
+| maxhp = 21
+| maxhpperrank = 4
+| dodge = 5
+| dodgeperrank = 5
+| protection = 0
+| speed = 6
+| speed2 = 6
+| speed3 = 7
+| speed4 = 7
+| speed5 = 8
+| accuracy = 0
+| criticalhit = 5
+| criticalhit2 = 6
+| criticalhit3 = 7
+| criticalhit4 = 8
+| criticalhit5 = 9
+| damage = 5-7
+| damage2 = 6-8
+| damage3 = 7-10
+| damage4 = 7-11
+| damage5 = 8-13
+| stun = 30
+| blight = 30
+| bleed = 30
+| disease = 30
+| mov = 30
+| debuff = 40
+| deathblow = 67
+| trap = 10
+| forward = 3
+| backward = 3
+| critbonus = +10 DODGE
+}}
+</div>
+{{quote|Perfection glints wicked along the rapier's edge.|[[The Ancestor]]}}
+The '''Duelist''' is a hero in ''[[Darkest Dungeon]]'', exclusive to {{FE-DLC|-}} DLC.<ref>Steam store page: https://store.steampowered.com/app/4964110/Darkest_Dungeon_The_Fires_Edge/</ref> She is a fast, unconventional damage dealer who specialises in {{Riposte|-}}. Though she lacks the raw damage of the [[Hellion (Darkest Dungeon)|Hellion]] or [[Leper (Darkest Dungeon)|Leper]], she has a large number of defensive utility skills that increase her survivability or debuff enemy offences. These synergise with skills that draw enemy attacks, causing them to suffer more damage from the Duelist's powerful riposte. She also has extremely high mobility: most of her skills {{Move|-}} her, and she is essentially immune to being forced out of position.
+
+The Duelist's main weakness is her relatively low HP and DODGE. The risk is multiplied by her focus on {{Riposte|-}}, since she needs to be attacked in order for riposte to trigger. She is also more complex than other heroes, with a [[#Unique Attributes|special stance mechanic]] that, like the [[Abomination (Darkest Dungeon)|Abomination]]'s transformation, enables her to use all seven of her skills in a single battle. Using these stances and skills effectively is key to maximising the Duelist's offensive and defensive potential.
+
+Enabling the Duelist will increase the [[Stage_Coach#Hero_Barracks|hero roster size]] by 1.
+
+__TOC__
+
+==Unique Attributes==
+The Duelist has two stances, [[#Defensive Stance|Defensive]] and [[#Aggressive Stance|Aggressive]], each with its own set of skills, and ''[[#Anticipation|Anticipation]]'' can be used to switch between them. ''Anticipation'' is a [[Combat_Mechanics_(Darkest_Dungeon)#Free_Actions|free action]], allowing the Duelist to use another skill immediately afterwards. Additionally, upon starting battle, the Duelist will activate {{Riposte|-}} for 2 rounds, and apply a -50% Riposte DMG debuff to herself for 1 round. This debuff can be removed by [[Medicinal Herbs]].
+
+She will always begin an expedition in Defensive stance. Her current stance persists between battles, unlike the [[Abomination (Darkest Dungeon)|Abomination]] who reverts to human form at the end of battle.
+
+==Combat Skills==
+{{quote|A master of the blade, the Duelist dances between stances with lethal precision. Her Defensive posture turns every enemy attack into an opportunity, while her Aggressive stance delivers flurries of devastating strikes. Proper timing and foresight are her greatest weapons.|[[Guild]]}}
+
+The Duelist's seven skills are divided between her two stances: each stance has three unique skills, with ''[[#Anticipation|Anticipation]]'' being shared between them. Though ''Anticipation'' is a single skill, it has different effects for each stance, so it is listed as two separate skills in the sections below for better readability.
+
+===Defensive Stance===
+{{heroability
+|name=Anticipation
+|image=Duelist-anticipation.png
+|heal=buff
+|range=
+|rank=1234
+|target=self
+|value=
+|accuracy=
+|crit=
+|sound1=
+|effect=
+|self=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Aggressive<br>
++3% CRT while <span class="riposte">Riposte</span> active (4 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Aggressive<br>
++3% CRT while <span class="riposte">Riposte</span> active (4 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Aggressive<br>
++4% CRT while <span class="riposte">Riposte</span> active (4 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Aggressive<br>
++4% CRT while <span class="riposte">Riposte</span> active (4 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Aggressive<br>
++5% CRT while <span class="riposte">Riposte</span> active (4 rds)
+}}
+{{heroability
+|name=Touché
+|image=Duelist-touche.png
+|heal=
+|range=melee
+|rank=1234
+|target=12
+|value=+0%
+|accuracy=90
+|crit=1%
+|effect=
+|self=<span class="back">Back</span> 1<br>+40 DODGE until next Dodge (4 rds)
+|valuelv2=+0%
+|accuracylv2=95
+|critlv2=2%
+|effectlv2=
+|selflv2=<span class="back">Back</span> 1<br>+42 DODGE until next Dodge (4 rds)
+|valuelv3=+0%
+|accuracylv3=100
+|critlv3=3%
+|effectlv3=
+|selflv3=<span class="back">Back</span> 1<br>+45 DODGE until next Dodge (4 rds)
+|valuelv4=+0%
+|accuracylv4=105
+|critlv4=4%
+|effectlv4=
+|selflv4=<span class="back">Back</span> 1<br>+47 DODGE until next Dodge (4 rds)
+|valuelv5=+0%
+|accuracylv5=110
+|critlv5=5%
+|effectlv5=
+|selflv5=<span class="back">Back</span> 1<br>+50 DODGE until next Dodge (4 rds)
+}}
+{{heroability
+|name=Feint
+|image=Duelist-feint.png
+|heal=
+|range=melee
+|rank=123
+|target=12
+|value=-50%
+|accuracy=95
+|crit=8%
+|effect=-10 ACC vs <span class="mark">Marked</span> (110% Base)<br>-20%  PROT (110% Base)
+|self=<span class="mark">Mark</span> Self (2 rds)<br><span class="riposte">Riposte</span>: +25% DMG (4 rds)
+|valuelv2=-50%
+|accuracylv2=100
+|critlv2=9%
+|effectlv2=-10 ACC vs <span class="mark">Marked</span> (120% Base)<br>-22%  PROT (120% Base)
+|selflv2=<span class="mark">Mark</span> Self (2 rds)<br><span class="riposte">Riposte</span>: +27% DMG (4 rds)
+|valuelv3=-50%
+|accuracylv3=105
+|critlv3=10%
+|effectlv3=-10 ACC vs <span class="mark">Marked</span> (130% Base)<br>-25%  PROT (130% Base)
+|selflv3=<span class="mark">Mark</span> Self (2 rds)<br><span class="riposte">Riposte</span>: +30% DMG (4 rds)
+|valuelv4=-50%
+|accuracylv4=110
+|critlv4=11%
+|effectlv4=-10 ACC vs <span class="mark">Marked</span> (140% Base)<br>-27%  PROT (140% Base)
+|selflv4=<span class="mark">Mark</span> Self (2 rds)<br><span class="riposte">Riposte</span>: +32% DMG (4 rds)
+|valuelv5=-50%
+|accuracylv5=115
+|critlv5=12%
+|effectlv5=-10 ACC vs <span class="mark">Marked</span> (150% Base)<br>-30%  PROT (150% Base)
+|selflv5=<span class="mark">Mark</span> Self (2 rds)<br><span class="riposte">Riposte</span>: +35% DMG (4 rds)
+}}
+{{heroability
+|name=Disengage
+|image=Duelist-disengage.png
+|heal=
+|range=melee
+|rank=12
+|target=12
+|value=-50%
+|accuracy=95
+|crit=-1%
+|effect=
+|self=<span class="back">Back</span> 3<br>+6 SPD (4 rds)<br>+10 ACC (4 rds)<br>Attacks usable in any position / Attacks can target any position (2 rds)<br>+30 DODGE if in Position 4 (3 rds)
+|valuelv2=-50%
+|accuracylv2=100
+|critlv2=0%
+|effectlv2=
+|selflv2=<span class="back">Back</span> 3<br>+6 SPD (4 rds)<br>+10 ACC (4 rds)<br>Attacks usable in any position / Attacks can target any position (2 rds)<br>+32 DODGE if in Position 4 (3 rds)
+|valuelv3=-50%
+|accuracylv3=105
+|critlv3=1%
+|effectlv3=
+|selflv3=<span class="back">Back</span> 3<br>+7 SPD (4 rds)<br>+10 ACC (4 rds)<br>Attacks usable in any position / Attacks can target any position (2 rds)<br>+35 DODGE if in Position 4 (3 rds)
+|valuelv4=-50%
+|accuracylv4=110
+|critlv4=2%
+|effectlv4=
+|selflv4=<span class="back">Back</span> 3<br>+7 SPD (4 rds)<br>+10 ACC (4 rds)<br>Attacks usable in any position / Attacks can target any position (2 rds)<br>+37 DODGE if in Position 4 (3 rds)
+|valuelv5=-50%
+|accuracylv5=115
+|critlv5=3%
+|effectlv5=
+|selflv5=<span class="back">Back</span> 3<br>+8 SPD (4 rds)<br>+10 ACC (4 rds)<br>Attacks usable in any position / Attacks can target any position (2 rds)<br>+40 DODGE if in Position 4 (3 rds)
+}}
+
+===Aggressive Stance===
+{{heroability
+|name=Anticipation
+|image=Duelist-anticipation.png
+|heal=buff
+|range=
+|rank=1234
+|target=self
+|value=
+|accuracy=
+|crit=
+|sound1=
+|effect=
+|self=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Defensive<br>
++3 DODGE while <span class="riposte">Riposte</span> active (4 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Defensive<br>
++4 DODGE while <span class="riposte">Riposte</span> active (4 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Defensive<br>
++4 DODGE while <span class="riposte">Riposte</span> active (4 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Defensive<br>
++5 DODGE while <span class="riposte">Riposte</span> active (4 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=Activates <span class="riposte">Riposte</span> (2 rds)
+Change to mode: Defensive<br>
++5 DODGE while <span class="riposte">Riposte</span> active (4 rds)
+}}
+{{heroability
+|name=Flèche
+|image=Duelist-fleche.png
+|heal=
+|range=melee
+|rank=234
+|target=123
+|value=+25%
+|accuracy=90
+|crit=9%
+|effect=
+|self=<span class="forward">Forward</span> 2<br><span class="mark">Mark</span> Self (2 rds)
+|valuelv2=+25%
+|accuracylv2=95
+|critlv2=10%
+|effectlv2=
+|selflv2=<span class="forward">Forward</span> 2<br><span class="mark">Mark</span> Self (2 rds)
+|valuelv3=+25%
+|accuracylv3=100
+|critlv3=11%
+|effectlv3=
+|selflv3=<span class="forward">Forward</span> 2<br><span class="mark">Mark</span> Self (2 rds)
+|valuelv4=+25%
+|accuracylv4=105
+|critlv4=12%
+|effectlv4=
+|selflv4=<span class="forward">Forward</span> 2<br><span class="mark">Mark</span> Self (2 rds)
+|valuelv5=+25%
+|accuracylv5=110
+|critlv5=13%
+|effectlv5=
+|selflv5=<span class="forward">Forward</span> 2<br><span class="mark">Mark</span> Self (2 rds)
+}}
+{{heroability
+|name=Coup de Grâce
+|image=Duelist-coup-de-grace.png
+|heal=
+|range=ranged
+|rank=1234
+|target=1234
+|value=-60%
+|accuracy=95
+|crit=7%
+|effect=Armor Piercing<br>+100% CRT vs <span class="stun">Stunned</span>
+|self=On Kill: +1 Actions
+|valuelv2=-60%
+|accuracylv2=100
+|critlv2=8%
+|effectlv2=Armor Piercing<br>+100% CRT vs <span class="stun">Stunned</span>
+|selflv2=On Kill: +1 Actions
+|valuelv3=-60%
+|accuracylv3=105
+|critlv3=9%
+|effectlv3=Armor Piercing<br>+100% CRT vs <span class="stun">Stunned</span>
+|selflv3=On Kill: +1 Actions
+|valuelv4=-60%
+|accuracylv4=110
+|critlv4=10%
+|effectlv4=Armor Piercing<br>+100% CRT vs <span class="stun">Stunned</span>
+|selflv4=On Kill: +1 Actions
+|valuelv5=-60%
+|accuracylv5=115
+|critlv5=11%
+|effectlv5=Armor Piercing<br>+100% CRT vs <span class="stun">Stunned</span>
+|selflv5=On Kill: +1 Actions
+}}
+{{heroability
+|name=The Boot
+|image=Duelist-the-boot.png
+|heal=
+|range=
+|rank=123
+|target=12
+|value=-40%
+|accuracy=95
+|crit=1%
+|effect=<span class="stun">Stun</span> (100% base)<br><span class="knockback">Knockback</span> 1 (110% base)
+|self=<span class="forward">Forward</span> 1
+|valuelv2=-40%
+|accuracylv2=100
+|critlv2=2%
+|effectlv2=<span class="stun">Stun</span> (110% base)<br><span class="knockback">Knockback</span> 1 (120% base)
+|selflv2=<span class="forward">Forward</span> 1
+|valuelv3=-40%
+|accuracylv3=105
+|critlv3=3%
+|effectlv3=<span class="stun">Stun</span> (120% base)<br><span class="knockback">Knockback</span> 1 (130% base)
+|selflv3=<span class="forward">Forward</span> 1
+|valuelv4=-40%
+|accuracylv4=110
+|critlv4=4%
+|effectlv4=<span class="stun">Stun</span> (130% base)<br><span class="knockback">Knockback</span> 1 (140% base)
+|selflv4=<span class="forward">Forward</span> 1
+|valuelv5=-40%
+|accuracylv5=115
+|critlv5=5%
+|effectlv5=<span class="stun">Stun</span> (140% base)<br><span class="knockback">Knockback</span> 1 (150% base)
+|selflv5=<span class="forward">Forward</span> 1
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* Unlike most heroes, the Duelist can have all seven skills equipped at the same time, and newly recruited Duelists will have all their skills unlocked.
+* The Duelist's {{Riposte|-}} attack has a base accuracy of 100 and 4% base critical chance.
+* ''[[#Anticipation|Anticipation]]'' is a [[Combat_Mechanics_(Darkest_Dungeon)#Free_Actions|free action]]. It also has a one-turn cooldown, so it cannot be used immediately afterwards to return to the previous stance.
+* ''[[#Coup de Grâce|Coup de Grâce]]'''s "On Kill" effect does not trigger when destroying [[corpse]]s. This is consistent with other "On Kill" effects.
+* The extra action from ''Coup de Grâce'' counts as a full turn. Notable interactions include:
+** [[Status Effects (Darkest Dungeon)|Status effects]] like buffs and damage over time will trigger and decrement.
+** Triggering an extra turn will reset ''Anticipation'''s cooldown. In particular, using ''Anticipation'' is the primary way to maintain her {{Riposte|-}} after the extra turn since it would otherwise expire.
+** Killing an enemy with ''Coup de Grâce'', then attacking again, counts as two active attacks for the purposes of [[stalling]].
+
+==Camping Skills==
+{{quote|At rest, the Duelist sharpens her blade and rehearses her forms in silence. With strict, unwavering discipline, she drives her companions hard at every interlude.|[[Survivalist]]}}
+{{CampSkills
+| info = 
+| barkE =Loosen your shoulders, you'll strike faster."''<br>''"Your stance is solid; you move well."''<br>"''You'd have bested your share at the Académie.
+| barkW =Let me tend that for you."''<br>''"Looks worse than it is."''<br>''"There, better already.
+| barkP =Keep your composure when the fighting starts."''<br>''"Do not simply react. Instead, anticipate."''<br>''"Hardship sharpens our edge, that we win any contest.
+| name1 =Meditation
+| image1 =camp_skill_meditation.png
+| timecost1 =3
+| target1 =Self
+| description1 =+15 ACC while <span class="riposte">Riposte</span> active (4 Battles)<br>+15 DODGE while <span class="riposte">Riposte</span> active (4 Battles)
+| bark1 = Focus, clear the mind.
+| name2 =Preparation
+| image2 =camp_skill_preparation.png
+| timecost2 =3
+| target2 =Self
+| description2 =+25% DMG on First Round (4 Battles)<br>+20 DODGE on First Round (4 Battles)<br>+2 SPD on First Round (4 Battles)
+| bark2 = I shall attack with explosive fury!
+| name3 =Ruthless Instruction
+| image3 =camp_skill_ruthless_instruction.png
+| timecost3 =2
+| target3 =One Companion
+| description3 =+7% CRT (4 Battles)<br>+2 SPD (4 Battles)<br>+10 '''Stress'''<br>(50% chance) +5 '''Stress'''
+| bark3 = Look, listen. Do as I do.
+| name4 =Again!
+| image4 =camp_skill_again.png
+| timecost4 =1
+| target4 =One Companion
+| description4 =Refresh Camping Skill Uses<br>+15 '''Stress'''
+| bark4 = Do it again! Do it better!
+}}
+
+==Equipment==
+{{quote|The Duelist wields a slender rapier, elegant and unforgiving. Her fencing attire offers modest protection but grants the freedom of movement essential to her style.|[[Blacksmith]]}}
+{{Template:EquipmentInfoBox
+| weapon = Rapier
+| imagelv1w = [[File:Eqp_weapon_0dul.png]]
+| imagelv2w = [[File:Eqp_weapon_1dul.png]]
+| imagelv3w = [[File:Eqp_weapon_2dul.png]]
+| imagel4vw = [[File:Eqp_weapon_3dul.png]]
+| imagelv5w = [[File:Eqp_weapon_4dul.png]]
+| namelv1w = Practice Rapier
+| namelv2w = Student's Rapier
+| namelv3w = Balanced Rapier
+| namelv4w = Master's Rapier
+| namelv5w = '''''Heartpiercer'''''
+| DMG1 = 5-7
+| DMG2 = 6-8
+| DMG3 = 7-10
+| DMG4 = 7-11
+| DMG5 = 8-13
+| CRT1 = 5.0%
+| CRT2 = 6.0%
+| CRT3 = 7.0%
+| CRT4 = 8.0%
+| CRT5 = 9.0%
+| SPD1 = 6
+| SPD2 = 6
+| SPD3 = 7
+| SPD4 = 7
+| SPD5 = 8
+| armor = Doublet & Cloak
+| imagelv1a = [[File:Eqp_armour_0dul.png]]
+| imagelv2a = [[File:Eqp_armour_1dul.png]]
+| imagelv3a = [[File:Eqp_armour_2dul.png]]
+| imagelv4a = [[File:Eqp_armour_3dul.png]]
+| imagelv5a = [[File:Eqp_armour_4dul.png]]
+| namelv1a = Second-hand Doublet
+| namelv2a = Refurbished Doublet
+| namelv3a = Fine Doublet
+| namelv4a = Master-Crafter Doublet
+| namelv5a = '''''Lover's Embrace''''' 
+| DODGE1 = 5
+| DODGE2 = 10
+| DODGE3 = 15
+| DODGE4 = 20
+| DODGE5 = 25
+| HP1 = 21
+| HP2 = 25
+| HP3 = 29
+| HP4 = 33
+| HP5 = 37
+}}
+
+Each hero has a number of unique [[Trinkets (Darkest Dungeon)|trinkets]]:
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Duelist}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Duelist}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Duelist}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Academie Duello}}
+}}
+
+==Trivia==
+* The Duelist is one of a few heroes that was first released in ''[[Darkest Dungeon II]]'', then ported back to the first game.
+
+{{HeroesNav}}
+{{DLCNav}}
+
+==References==
+<references/>

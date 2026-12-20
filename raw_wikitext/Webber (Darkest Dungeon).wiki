@@ -1,0 +1,120 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Webber
+| image = [[File:Webber.png|150px]]
+| enemyclass = [[Enemy Type|Beast]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]] 
+| varA = Webber
+| varB = Overgrown<br />Webber
+| varC = Ancient<br />Webber
+| hpA = 7
+| hpB = 10
+| hpC = 14
+| dodge = 15
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stun = 25
+| blight = 20
+| bleed = 20
+| debuff = 10
+| mov = 10
+}}
+</div>
+{{DisambigMsg|the enemy in [[Darkest Dungeon]]|its appearance in the sequel|Webber (Darkest Dungeon II)}}
+Oversized pests strengthened by the corruption, [[Webber|Webbers]] are giant spiders that now prey on larger game, including humans. Their main strategy for hunting is to launch bundles of webbing at a target to ensnare them and reduce their ability to move. Once a target has been immobilized, they then launch a barrage of venom that hobbles them further. Once prey has been been sufficiently weakened, they move in and deliver the death blow via a venomous bite.
+
+They are found in every region of the Estate, except for the [[Cove]].
+
+__TOC__
+==Behavior==
+When encountered, they will appear in as a pair in the front ranks with [[Spitter|Spitters]] behind them. At a cursory glance, they appear to be little more than nuisances due to their low health and resistances, lack of [[Protection Points|protection]] and moderately weak attacks. However, they are substantially more threatening than they appear as they are very fast, highly evasive and capable of inflicting a number of debilitating status effects. They will primarily use their ''Web'' ability to [[Stun]] heroes and [[Mark]] them for the Spitters, who deal double damage to Marked targets. Because of this, it is best to squish these pests first. 
+{{clear}}
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Web
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=82.5
+|attack1crit=6
+|attack1damage=1
+|attack1effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]<br/>[[File:Poptext_tagged.png|20px]] [[Mark]] (3 rds)<br/>[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -15% Blight Resist
+|attack1self=
+|attack2name=Bite
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=72.5
+|attack2crit=2
+|attack2damage=1-3<br>[[File:Tagdamage.png|20px]] +100% DMG vs [[Mark]]
+|attack2effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 1
+|attack2self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Web
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=88.75
+|attack1crit=12
+|attack1damage=2
+|attack1effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]<br/>[[File:Poptext_tagged.png|20px]] [[Mark]] (3 rds)<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -20% Blight Resist
+|attack1self=
+|attack2name=Bite
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=78.75
+|attack2crit=6
+|attack2damage=2-3<br>[[File:Tagdamage.png|20px]] +100% DMG vs [[Mark]]
+|attack2effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 2
+|attack2self=
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Web
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=102.5
+|attack1crit=14
+|attack1damage=2
+|attack1effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Poptext_tagged.png|20px]] [[Mark]] (3 rds)<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -25% Blight Resist
+|attack1self=
+|attack2name=Bite
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=92.5
+|attack2crit=9
+|attack2damage=2-5<br>[[File:Tagdamage.png|20px]] +100% DMG vs [[Mark]]
+|attack2effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 3
+|attack2self=
+}}
+</tabber></div>
+
+== Gallery ==
+<gallery>
+Spider-webber.gif|Webber's combat animation
+Webber spit.png|Webber using Web
+Webber bite.png|Webber using Bite
+Webber.png|Webber defending
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Beast]]

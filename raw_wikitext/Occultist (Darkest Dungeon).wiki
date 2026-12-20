@@ -1,0 +1,413 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Occultist (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Occultist
+| image = [[File:Occultist.png|250px]]
+| maxhp = 19
+| maxhpperrank = 4
+| dodge = 10
+| dodgeperrank = 5
+| protection = 0
+| speed = 6
+| speed2 = 6
+| speed3 = 7
+| speed4 = 7
+| speed5 = 8
+| accuracy = 0
+| criticalhit = 6
+| criticalhit2 = 7
+| criticalhit3 = 8
+| criticalhit4 = 9
+| criticalhit5 = 10
+| damage = 4-7
+| damage2 = 5-8
+| damage3 = 6-10
+| damage4 = 6-11
+| damage5 = 7-13
+| stun = 20
+| blight = 30
+| disease = 40
+| deathblow = 67
+| mov = 20
+| bleed = 40
+| debuff = 60
+| trap = 10
+| forward = 2
+| backward = 2
+|critbonus=+25% <span class="heal">Healing</span> Skills}}
+</div>
+{{quote|To fight the abyss, one must know it.|[[The Ancestor]]}}
+
+The '''Occultist''' is a [[Heroes (Darkest Dungeon)|hero]] in ''[[Darkest Dungeon]]''.
+
+__TOC__
+
+==Combat Skills==
+{{quote|A lifetime of scholarly inquest into ancient and forbidden lore has opened the Occultist's mind to the powers of the void. Debilitating curses and maddeningly impossible support skills are his specialty. The void, however, is an unpredictable power, and consequently skills effectiveness can vary dramatically, and usually come at a cost of light, or stress.|[[Guild]]}}
+
+{{heroability
+|name=Sacrifical Stab
+|image=Occultist.ability.one.png
+|heal=
+|range=melee
+|rank=123
+|target=123
+|value=+0%
+|accuracy=80
+|crit=9%
+|effect=+15% DMG vs Eldritch 
+|self=
+|valuelv2=+0%
+|accuracylv2=85
+|critlv2=10%
+|effectlv2=+20% DMG vs Eldritch 
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=90
+|critlv3=11%
+|effectlv3=+25% DMG vs Eldritch 
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=95
+|critlv4=12%
+|effectlv4=+30% DMG vs Eldritch 
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=100
+|critlv5=13%
+|effectlv5=+35% DMG vs Eldritch 
+|selflv5=
+|sound1=[[File:Char al occ bloodlet.wav]]
+}}
+{{heroability
+|name=Abyssal Artillery
+|image=Occultist.ability.two.png
+|heal=
+|range=ranged
+|rank=34
+|target=3+4
+|value=-33%
+|accuracy=85
+|crit=0%
+|effect=+15% DMG vs Eldritch 
+|self=
+|valuelv2=-33%
+|accuracylv2=90
+|critlv2=1%
+|effectlv2=+17% DMG vs Eldritch 
+|selflv2=
+|valuelv3=-33%
+|accuracylv3=95
+|critlv3=2%
+|effectlv3=+20% DMG vs Eldritch 
+|selflv3=
+|valuelv4=-33%
+|accuracylv4=100
+|critlv4=3%
+|effectlv4=+22% DMG vs Eldritch 
+|selflv4=
+|valuelv5=-33%
+|accuracylv5=105
+|critlv5=4%
+|effectlv5=+25% DMG vs Eldritch 
+|selflv5=
+|sound1=[[File:Char al occ abyssalart.wav]]
+|sound2=[[File:Char al occ abyssalart miss.wav]]
+}}
+{{heroability
+|name=Weakening Curse
+|image=Occultist.ability.three.png
+|heal=
+|range=ranged
+|rank=1234
+|target=1234
+|value=-75%
+|accuracy=95
+|crit=5%
+|effect=-10% DMG (100% base)<br>-10% PROT (100% base)<br>(3 rds)
+|self=
+|valuelv2=-75%
+|accuracylv2=100
+|critlv2=6%
+|effectlv2=-12% DMG (110% base)<br>-13% PROT (110% base)<br>(3 rds)
+|selflv2=
+|valuelv3=-75%
+|accuracylv3=105
+|critlv3=7%
+|effectlv3=-15% DMG (120% base)<br>-15% PROT (120% base)<br>(3 rds)
+|selflv3=
+|valuelv4=-75%
+|accuracylv4=110
+|critlv4=8%
+|effectlv4=-17% DMG (130% base)<br>-17% PROT (130% base)<br>(3 rds)
+|selflv4=
+|valuelv5=-75%
+|accuracylv5=115
+|critlv5=9%
+|effectlv5=-20% DMG (140% base)<br>-20% PROT (140% base)<br>(3 rds)
+|selflv5=
+|sound1=[[File:Char al occ weakencurse.wav]]
+}}
+{{heroability
+|name=Wyrd Reconstruction
+|image=Occultist.ability.four.png
+|heal=yes
+|range=
+|rank=1234
+|target=1234
+|value=0-13
+|accuracy=
+|crit=
+|effect=<span class="bleed">Bleed</span> (60% base)<br>1 pt/rd for 3 rds
+|self=
+|valuelv2=0-15
+|accuracylv2=
+|critlv2=
+|effectlv2=<span class="bleed">Bleed</span> (70% base)<br>1 pt/rd for 3 rds
+|selflv2=
+|valuelv3=0-17
+|accuracylv3=
+|critlv3=
+|effectlv3=<span class="bleed">Bleed</span> (70% base)<br>2 pt/rd for 3 rds
+|selflv3= 
+|valuelv4=0-19
+|accuracylv4=
+|critlv4=
+|effectlv4=<span class="bleed">Bleed</span> (80% base)<br>2 pt/rd for 3 rds
+|selflv4=
+|valuelv5=0-22
+|accuracylv5=
+|critlv5=
+|effectlv5=<span class="bleed">Bleed</span> (85% base)<br>3 pt/rd for 3 rds
+|selflv5=
+|sound1=[[File:Char al occ wyrdrecon.wav]]
+}}
+{{heroability
+|name=Vulnerability Hex
+|image=Occultist.ability.five.png
+|heal=
+|range=Ranged
+|rank=1234
+|target=1234
+|value=-90%
+|accuracy=95
+|crit=5%
+|effect=<span class="mark">Mark</span> Target (3 rds)<br>-15 DODGE (100% base, 3 rds)
+|self=
+|valuelv2=-90%
+|accuracylv2=100
+|critlv2=6%
+|effectlv2=<span class="mark">Mark</span> Target (3 rds)<br>-16 DODGE (110% base, 3 rds)
+|selflv2=
+|valuelv3=-90%
+|accuracylv3=105
+|critlv3=7%
+|effectlv3=<span class="mark">Mark</span> Target (3 rds)<br>-17 DODGE (120% base, 3 rds)
+|selflv3=
+|valuelv4=-90%
+|accuracylv4=110
+|critlv4=8%
+|effectlv4=<span class="mark">Mark</span> Target (3 rds)<br>-18 DODGE (130% base, 3 rds)
+|selflv4=
+|valuelv5=-90%
+|accuracylv5=115
+|critlv5=9%
+|effectlv5=<span class="mark">Mark</span> Target (3 rds)<br>-20 DODGE (140% base, 3 rds)
+|selflv5=
+|sound1=[[File:Char al occ disrup.wav]]
+|sound2=[[File:Char al occ disrup miss.wav]]
+}}
+{{heroability
+|name=Hands from the Abyss
+|image=Occultist.ability.six.png
+|heal=
+|range=ranged
+|rank=12
+|target=123
+|value=-50% 
+|accuracy=90
+|crit=9%
+|effect=Torch -5<br><span class="stun">Stun</span> (110% base)
+|self=
+|valuelv2=-50% 
+|accuracylv2=95
+|critlv2=10%
+|effectlv2=Torch -5<br><span class="stun">Stun</span> (120% base)
+|selflv2=
+|valuelv3=-50% 
+|accuracylv3=100
+|critlv3=11%
+|effectlv3=Torch -5<br><span class="stun">Stun</span> (130% base)
+|selflv3=
+|valuelv4=-50% 
+|accuracylv4=105
+|critlv4=12%
+|effectlv4=Torch -5<br><span class="stun">Stun</span> (140% base)
+|selflv4=
+|valuelv5=-50% 
+|accuracylv5=110
+|critlv5=13%
+|effectlv5=Torch -5<br><span class="stun">Stun</span> (150% base)
+|selflv5=
+|sound1=[[File:Char al occ hands.wav]]
+}}
+{{heroability
+|name=Daemon's Pull
+|image=Occultist.ability.seven.png 
+|heal=
+|range=Ranged
+|rank=234
+|target=34
+|value=-50%
+|accuracy=90
+|crit=5%
+|effect=<span class="pull">Pull</span> 2 (100% base)<br>Clear all Corpses
+|self=
+|valuelv2=-50%
+|accuracylv2=95
+|critlv2=6%
+|effectlv2=<span class="pull">Pull</span> 2 (110% base)<br>Clear all Corpses
+|selflv2=
+|valuelv3=-50%
+|accuracylv3=100
+|critlv3=7%
+|effectlv3=<span class="pull">Pull</span> 2 (120% base)<br>Clear all Corpses
+|selflv3=
+|valuelv4=-50%
+|accuracylv4=105
+|critlv4=8%
+|effectlv4=<span class="pull">Pull</span> 2 (130% base)<br>Clear all Corpses
+|selflv4=
+|valuelv5=-50%
+|accuracylv5=110
+|critlv5=9%
+|effectlv5=<span class="pull">Pull</span> 2 (140% base)<br>Clear all Corpses
+|selflv5=
+|sound1=[[File:Char al occ daemons.wav]]
+|sound2=[[File:Char al occ daemons miss.wav]]
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* A newly recruited Occultist will always have ''[[#Wyrd Reconstruction|Wyrd Reconstruction]]'' unlocked and equipped.
+* ''[[#Vulnerability Hex|Vulnerability Hex]]'' is the only damaging skill in the game that [[Stalling|triggers reinforcements]].
+
+==Camping Skills==
+{{Quote|At rest, the Occultist will attempt communion with the dark and impossible forces of the void in an effort to strengthen himself and the party. Such efforts are frequently taxing, however, exacting a toll in [[Light Meter|darkness]] and [[stress]].|[[Survivalist]]}}
+{{Template:CampSkills
+| name1 =Abandon Hope
+| image1 =Camp_skill_abandon_hope.png
+| timecost1 =1
+| target1 =Self<br>All Companions
+| description1 =Self: -25 '''Stress'''<br>
+All Companions:<br>+10 '''Stress''' (50% chance)<br>+5 '''Stress''' (50% chance) <br>
+|sound1=[[File:Camp skill abandon hope.wav]]
+| name2 =Dark Ritual
+| image2 =Camp_skill_dark_ritual.png
+| timecost2 =3
+| target2 = Self<br>One Companion
+| description2 =Self:<br>Reduce torchlight by 100 / +15 '''Stress'''<br>
+One Companion:<br><span class="heal">Heal</span> 50% HP / Remove <span class="debuff">Mortality debuffs</span>
+|sound2=[[File:Camp skill darkritual.wav]]
+| name3 =Dark Strength
+| image3 =Camp_skill_dark_strength.png
+| timecost3 =2
+| target3 =Self<br>One Companion 
+| description3 =Self: +15 '''Stress'''<br>One Companion: +20% DMG (4 Battles)
+| name4 =Unspeakable Commune
+| image4 =Camp_skill_unspeakable_commune.png
+| timecost4 =3
+| target4 = Self<br>All Companions 
+| description4 =Self: Prevents nighttime ambush<br>All Companions: +7 '''Stress'''
+|sound4=[[File:Camp skill unspeakable commune.wav]]
+| info = All of the Occultist's rites and rituals during camp will cause stress — if not to himself, then the others who are unnerved by it. But with effects that buff damage, heal a great amount of his own stress, prevent the [[Night-Time Ambush]], and even remove [[Status effects#Death's Door recovery|mortality debuffs]], they may be worth the risk.
+| barkE =Song is proven to raise morale. So... a one and a two and a..."''<br>''"Two plus two is four. See? Things are not so uncertain."''<br>''"Fear is a mental state; change your mind and you conquer it.
+| barkW =Anatomy is hardly my specialty, I'll admit."''<br>''"I am now glad I attended a liberal arts university."''<br>''"Best complete this procedure. The blood...it riles me.
+| barkP =We must work together, as the tribal-folk do."''<br>''"You must distract your mind. Think of happier times."''<br>''"I know a rite for this. It will calm you.
+| bark1 =Why should we fret? We'll all be worms soon enough.
+| bark2 =G'NATH ELDRATCHANAR F'THGYLL GRY'NDOT!
+| bark3 =Let the eldritch powers course!
+| bark4 =G'NATH ELDARTCHANAR F'THGYLL GRY'NDOT!
+}}
+
+==Equipment==
+{{quote|Scholarly robes, better suited to the library than the harsh realities of adventuring, are all the Occultist has brought with him. His rituals and chants require deft movements of hand and finger, so better he be unencumbered that he may channel the power of his morbid fetish: the polished skull of a dead man.|[[Blacksmith]]}}
+{{Template:EquipmentInfoBox
+| weapon = Skull
+| imagelv1w = [[File:Eqp_weapon_0occ_(1).png]]
+| imagelv2w = [[File:Eqp weapon 0occ_(2).png]]
+| imagelv3w = [[File:Eqp weapon 0occ_(3).png]]
+| imagel4vw = [[File:Eqp weapon 0occ_(4).png]]
+| imagelv5w = [[File:Eqp weapon 0occ_(5).png]]
+| namelv1w = Battered Skull
+| namelv2w = Bleached Skull
+| namelv3w = Fine Skull
+| namelv4w = Scholar's Skull
+| namelv5w = '''''The Mentor's Skull'''''
+| DMG1 = 4-7
+| DMG2 = 5-8
+| DMG3 = 6-10
+| DMG4 = 6-11
+| DMG5 = 7-13
+| CRT1 = 6.0%
+| CRT2 = 7.0%
+| CRT3 = 8.0%
+| CRT4 = 9.0%
+| CRT5 = 10.0%
+| SPD1 = 6
+| SPD2 = 6
+| SPD3 = 7
+| SPD4 = 7
+| SPD5 = 8
+| armor = Robes
+| imagelv1a = [[File:Eqp_armour_0occ.png]]
+| imagelv2a = [[File:Eqp_armour_1occ.png]] 	
+| imagelv3a = [[File:Eqp_armour_2occ.png]]
+| imagelv4a = [[File:Eqp_armour_3occ.png]]
+| imagelv5a = [[File:Eqp_armour_4occ.png]]
+| namelv1a =Tattered Robes
+| namelv2a = Scholar's Robes
+| namelv3a = Academic's Robes
+| namelv4a = Antiquarian Robes
+| namelv5a = '''''Dark Inquisition''''' 
+| DODGE1 = 10
+| DODGE2 = 15
+| DODGE3 = 20
+| DODGE4 = 25
+| DODGE5 = 30
+| HP1 = 19
+| HP2 = 23
+| HP3 = 27
+| HP4 = 31
+| HP5 = 35
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Occultist has seven; 2 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, his lower level trinkets are incense and his high level trinkets are cauldrons. The Crimson Court DLC adds a vial of sand and tentacle idol, likely both symbols of the pact he struck.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Occultist}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Occultist}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Occultist}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Athenaeum}}
+}}
+
+== Trivia ==
+*The "eldritch language" the occultist often speaks during fights is R'lyehian, one of the languages spoken in H.P. Lovecraft's Cthulhu mythos. Some can be translated but most seems to be made up by the devs. There is a partial translation [https://docs.google.com/spreadsheets/d/1e9VBtUO0tY2l58DSUb_JHnULDuAhziqnOCQH1VS4GtY/edit#gid=596555428 here].
+*He is a reference of the Lovecraft's character Abdul Alhazred also known as "the mad arab", phantomatic writer of the Necronomicon. In fact, Alhazred is the Occultist's pregenerated name.
+*He is the only hero to have both a combat skill to clear corpses and a camping skill to prevent nighttime ambushes.
+*Given his bark while performing Wound Care while camping, he attended a liberal arts university.
+*Given his "final" bark and some of the lines he uses when being on Death's Door/Afflicted, it can be assumed he has made a pact with an eldritch entity in order to gain his dark powers, and that this entity is at the same time pleased with the pact and angered by it (it speaks through him and orders his destruction to be free, and at the same time orders that no one touches him because they have a pact).
+** His comic implies that what he sealed within himself has been passed down for a long time to multiple people.
+{{spoilerCollapse|text=* If you take him to the [[Darkest Dungeon (location)#Hell_is_in_the_Heart|final Darkest Dungeon quest]], it becomes clear that the [[Heart of Darkness|final boss]] has been tormenting him directly. However the sequel game clarifies that his pact creature, the black-beast, is not the same entity; he is simply assailed by eldritch forces in general, in addition to the black-beast's presence.}}
+
+{{HeroesNav}}
+[[Category: Heroes]]

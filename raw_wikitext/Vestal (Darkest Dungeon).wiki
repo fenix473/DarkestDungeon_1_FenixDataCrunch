@@ -1,0 +1,409 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Vestal (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Vestal
+| image = [[File:Vestal.png|250px]]
+| maxhp = 24
+| maxhpperrank = 5
+| dodge = 0
+| dodgeperrank = 5
+| protection = 0
+| speed = 4
+| speed2 = 4
+| speed3 = 5
+| speed4 = 5
+| speed5 = 6
+| accuracy = 0
+| criticalhit = 1
+| criticalhit2 = 2
+| criticalhit3 = 3
+| criticalhit4 = 4
+| criticalhit5 = 5
+| damage = 4-8
+| damage2 = 5-10
+| damage3 = 6-11
+| damage4 = 6-13
+| damage5 = 7-14
+| stun = 30
+| blight = 30
+| disease = 30
+| deathblow = 67
+| mov = 30
+| bleed = 40
+| debuff = 30
+| trap = 10
+| religious = Yes
+| critbonus = +25% <span class="heal">Healing</span> Skills
+}}
+</div>
+{{quote|A sister of battle - pious and unrelenting!|[[The Ancestor]]}}
+
+The '''Vestal''' is one of the playable [[Heroes (Darkest Dungeon)|Heroes]] in ''[[Darkest Dungeon]]''.
+
+__TOC__
+==Combat Skills==
+{{quote|The warrior nun channels her zeal for battle into healing abilities, holy judgements and dazzling explosions of light. A strong backbone to any party, the Vestal can also hold her own on the front line with a powerful mace bash and close-quarters condemnations.|[[Guild]]}}
+{{heroability
+|name=Mace Bash
+|image=vestal.ability.two.png
+|heal=
+|range=melee
+|rank=12
+|target=12
+|value=+0%
+|accuracy=85
+|crit=0%
+|effect=+15% DMG vs Unholy
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=1%
+|effectlv2=+20% DMG vs Unholy
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=2%
+|effectlv3=+25% DMG vs Unholy
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=3%
+|effectlv4=+30% DMG vs Unholy
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=4%
+|effectlv5=+35% DMG vs Unholy
+|selflv5=
+|sound1=[[File:Char al vst macebash.wav]]
+}}
+{{heroability
+|name=Judgement
+|image=vestal.ability.one.png
+|heal=
+|range=ranged
+|rank=34
+|target=1234
+|value=-25%
+|accuracy=85
+|crit=5%
+|effect=
+|self=<span class="heal">Heal</span> 3
+|valuelv2=-25%
+|accuracylv2=90
+|critlv2=6%
+|effectlv2=
+|selflv2=<span class="heal">Heal</span> 3
+|valuelv3=-25%
+|accuracylv3=95
+|critlv3=7%
+|effectlv3=
+|selflv3=<span class="heal">Heal</span> 4
+|valuelv4=-25%
+|accuracylv4=100
+|critlv4=8%
+|effectlv4=
+|selflv4=<span class="heal">Heal</span> 4
+|valuelv5=-25%
+|accuracylv5=105
+|critlv5=9%
+|effectlv5=
+|selflv5=<span class="heal">Heal</span> 5
+|sound1=[[File:Char al vst judgement.wav]]
+}}
+{{heroability
+|name=Dazzling Light
+|image=vestal.ability.three.png
+|heal=
+|range=ranged
+|rank=234
+|target=123
+|value=-75%
+|accuracy=90
+|crit=5%
+|effect=Torch +6<br><span class="stun">Stun</span> (100% base)
+|self=
+|valuelv2=-75%
+|accuracylv2=95
+|critlv2=6%
+|effectlv2=Torch +6<br><span class="stun">Stun</span> (110% base)
+|selflv2=
+|valuelv3=-75%
+|accuracylv3=100
+|critlv3=7%
+|effectlv3=Torch +6<br><span class="stun">Stun</span> (120% base)
+|selflv3=
+|valuelv4=-75%
+|accuracylv4=105
+|critlv4=8%
+|effectlv4=Torch +6<br><span class="stun">Stun</span> (130% base)
+|selflv4=
+|valuelv5=-75%
+|accuracylv5=110
+|critlv5=9%
+|effectlv5=Torch +6<br><span class="stun">Stun</span> (140% base)
+|selflv5=
+|sound1=[[File:Char al vst dazzlinglight.wav]]
+}}
+{{heroability
+|name=Divine Grace
+|image=vestal.ability.four.png
+|heal=yes
+|range=
+|rank=34
+|target=1234
+|value=4-5 
+|accuracy
+|crit=
+|effect=
+|self=
+|valuelv2=5-6 
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=
+|valuelv3=6-7
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=
+|valuelv4=7-8
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=
+|valuelv5=8-9
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=
+|sound1=[[File:Char al vst divinegrace.wav]]
+|sound2=[[File:Char al vst divinegrace miss.wav]]
+}}
+{{heroability
+|name=Divine Comfort
+|image=vestal.ability.five.png
+|heal=yes
+|range=
+|rank=234
+|target=1+2+3+4
+|value=1-3
+|accuracy
+|crit=
+|effect=
+|self=
+|valuelv2=2-3
+|accuracylv2=
+|critlv2=
+|effectlv2= 
+|selflv2=
+|valuelv3=3-3
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=
+|valuelv4=3-4
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=
+|valuelv5=4-5
+|accuracylv5=
+|critlv5=
+|effectlv5= 
+|selflv5=
+|sound1=[[File:Char al vst godscom.wav]]
+}}
+{{heroability
+|name=Illumination
+|image=vestal.ability.six.png
+|heal=
+|range=ranged
+|rank=123
+|target=1234
+|value=-75%
+|accuracy=90
+|crit=
+|effect=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +5<br>-20 DODGE (100% base, 4 rds)
+|self=
+|valuelv2=-75%
+|accuracylv2=95
+|critlv2=
+|effectlv2=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +6<br>-23 DODGE (110% base, 4 rds)
+|selflv2=
+|valuelv3=-75%
+|accuracylv3=100
+|critlv3=
+|effectlv3=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +7<br>-25 DODGE (120% base, 4 rds)
+|selflv3=
+|valuelv4=-75%
+|accuracylv4=105
+|critlv4=
+|effectlv4=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +8<br>-27 DODGE (130% base, 4 rds)
+|selflv4=
+|valuelv5=-75%
+|accuracylv5=110
+|critlv5=
+|effectlv5=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +10<br>-30 DODGE (140% base, 4 rds)
+|selflv5=
+|sound1=[[File:Char al vst illum.wav]]
+|sound2=[[File:Char al vst illum imp.wav]]
+}}
+{{heroability
+|name=Hand of Light
+|image=vestal.ability.seven.png
+|heal=
+|range=ranged
+|rank=12
+|target=123
+|value=-50%
+|accuracy=85
+|crit=1%
+|effect=+15% DMG vs Unholy
+|self=+6 ACC<br>+25%&nbsp;DMG<br>(4 rds)
+|valuelv2=-50%
+|accuracylv2=90
+|critlv2=2%
+|effectlv2=+20% DMG vs Unholy
+|selflv2=+7 ACC<br>+27% DMG<br>(4 rds)
+|valuelv3=-50%
+|accuracylv3=95
+|critlv3=3%
+|effectlv3=+25% DMG vs Unholy
+|selflv3=+8 ACC<br>+30% DMG<br>(4 rds)
+|valuelv4=-50%
+|accuracylv4=100
+|critlv4=4%
+|effectlv4=+30% DMG vs Unholy
+|selflv4=+9 ACC<br>+33% DMG<br>(4 rds)
+|valuelv5=-50%
+|accuracylv5=105
+|critlv5=5%
+|effectlv5=+35% DMG vs Unholy
+|selflv5=+10 ACC<br>+35% DMG<br>(4 rds)
+|sound1=[[File:Char al vst godshand.wav]]
+|sound2=[[File:Char al vst godshand miss.wav]]
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* Newly recruited Vestals will always have ''[[#Divine Grace|Divine Grace]]'' equipped.
+* ''[[#Illumination|Illumination]]'' is coded to never result in a [[Critical Hit]], and it is the only damaging skill in the game that is coded this way.
+
+==Camping Skills==
+{{quote|Prayers, chants, and blessings bring peace and solace to the Vestal and her party. She can improve a companion's combat prowess, or instead focus on reducing the group's stress, and making the campsite a safe place for a good night's rest.|[[Survivalist]]}}
+{{Template:CampSkills
+| info = The Vestal is an ecclesiastical and evangelistic woman, spending her camping time comforting her allies with her religion. She sing hymns, chants and prays for her companions by the power of the Light. While effective on all heroes, those who are also religious or who have nearly experienced death will receive the most benefit and comfort from her pious rituals.
+| name1 =Bless
+| image1 =Ability_Bless.png
+| timecost1 =3
+| target1 =One Companion 
+| description1 =+10 ACC (4 Battles)<br>+10 DODGE (4 Battles)
+| name2 =Chant
+| image2 =Ability_Chant.png
+| timecost2 =3
+| target2=One Companion
+| description2=If religious: -20% '''Stress''' (4 Battles)<br>If not religious: -10% '''Stress''' (4 Battles)<br>If religious: -15 '''Stress'''<br>If not religious: -5 '''Stress'''
+| name3 =Pray
+| image3 =Ability_Pray.png
+| timecost3 =3
+| target3 =All Companions 
+| description3 =If religious: -15 '''Stress'''<br>If not religious: -5 '''Stress'''<br>If religious: +15% PROT (4 Battles)<br>If not religious: +5% PROT (4 Battles)
+| name4 =Sanctuary
+| image4 =Ability_Sanctuary.png
+| timecost4 =4
+| target4 =Self<br>All Companions
+| description4 =Self: If religious: Prevents nighttime ambush
+All Companions:<br>If has Mortality debuffs: <span class="heal">Heal</span>  50% HP / -25 '''Stress'''
+| barkE =Breathe from this censer and recite the Verses. Now!"''<br>''"Verse XXXVI: the Light shines brightest in darkness."''<br>''"I anoint you with oil warmed by the holy Flame. All is well.
+| barkW =The ashes of this incense will consecrate the wound."''<br>''"You very nearly entered the Light. Be more careful."''<br>''"I will petition the Light for your quick recovery.
+| barkP =The Light touches us even here."''<br>''"I see victory in your eyes, though you are blind to it."''<br>''"Verse LVI: The Light e'er rises.
+| bark1 =My friend, the Light shines upon you!
+| bark2 =...Divine Light...Purest Grace...be with us now.
+| bark3 =Let us all bow our heads in prayer...
+| bark4 =Let safety be upon us...let us be veiled in holy Light.
+|sound1=[[File:Camp skill bless.wav]]
+|sound2=[[File:Camp skill chant.wav]]
+|sound3=[[File:Camp skill pray.wav]]
+|sound4=[[File:Camp skill sanctuary.wav]]
+}}
+
+==Equipment==
+{{quote|Blessed plate mail encases the Vestal as she delivers terrible violence and healing comfort in equal measure. A mace in one hand, and holy book in the other - a study in contrast and all the more effective for it!|[[Blacksmith]]}}
+{{Template:EquipmentInfoBox
+| weapon = Mace
+| imagelv1w = [[File:Eqp weapon 1ves (5).png]]
+| imagelv2w = [[File:Eqp weapon 1ves (1).png]]
+| imagelv3w = [[File:Eqp weapon 1ves (2).png]]
+| imagel4vw = [[File:Eqp weapon 1ves (3).png]]
+| imagelv5w = [[File:Eqp weapon 1ves (4).png]]
+| namelv1w = Rusted Mace
+| namelv2w = Steady Mace
+| namelv3w = Stalwart Mace
+| namelv4w = Gilded Mace
+| namelv5w = '''''The Hand of Light'''''
+| DMG1 = 4-8
+| DMG2 = 5-10
+| DMG3 = 6-11
+| DMG4 = 6-13
+| DMG5 = 7-14
+| CRT1 = 1.0%
+| CRT2 = 2.0%
+| CRT3 = 3.5%
+| CRT4 = 4.0%
+| CRT5 = 5.0%
+| SPD1 = 4
+| SPD2 = 4
+| SPD3 = 5
+| SPD4 = 5
+| SPD5 = 6
+| armor = Silk and Plate
+| imagelv1a = [[File:Eqp_armour_0ves.png]]
+| imagelv2a = [[File:Eqp_armour_1ves.png]] 	
+| imagelv3a = [[File:Eqp_armour_2ves.png]]
+| imagelv4a = [[File:Eqp_armour_3ves.png]]
+| imagelv5a = [[File:Eqp_armour_4ves.png]]
+| namelv1a = Worn Cloth and Plate
+| namelv2a = Light Cloth and Plate
+| namelv3a = Fine Cloth, Hammered Plate
+| namelv4a = Silk Robes, Hardened Plate
+| namelv5a = '''''The Blessed Bulwark''''' 
+| DODGE1 = 0
+| DODGE2 = 5
+| DODGE3 = 10
+| DODGE4 = 15
+| DODGE5 = 20
+| HP1 = 24
+| HP2 = 29
+| HP3 = 34
+| HP4 = 39
+| HP5 = 44
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Vestal has eight; 2 uncommon, 2 rare, 2 Crimson Court and 1 common and very rare. In the base game, her lower level trinkets are chalices and her high level trinkets are scrolls and a tome. The Crimson Court DLC adds a diary and beads.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Vestal}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Vestal}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Vestal}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Altar of Light}}
+}}
+
+==Trivia==
+*The Vestal's predetermined name is Junia, the name of an apostle mentioned by Paul in the Bible.
+*The Vestal's quote on applying a virtuous buff while Focused, "What grace has given me, let it pass to you, hero", is a reference to a similar quote from Arwen Undómiel of The Lord of the Rings: "What grace is given me, let it pass to him. Let him be spared. Save him." 
+*While most characters have seven trinkets, The [[Crusader]], [[Highwayman]], [[Plague Doctor]] and [[Vestal]] all have the most at eight. The Vestal is also the only character to have two rare trinkets.
+*The fifth level weapon has the same name as one of her attacks - "'''Hand of Light'''".
+*Many of her barks when afflicted, particularly hopeless and irrational, along with her origin comic point toward her not being chaste enough, and other barks imply that she was forced into becoming a nun. 
+*Several barks while irrational imply that she (and other nuns) were whipped daily in the convent.
+
+{{HeroesNav}}

@@ -1,0 +1,400 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Necromancer
+| image = [[File:Necromancer_attack_ranged.png|190px]]
+| enemyclass = [[Enemy_Type|Unholy]]/[[Enemy_Type|Eldritch]]
+| size = 1
+| turns = {{turn}}
+| varA = Necromancer<br/>Apprentice
+| varB = Necromancer
+| varC = Necromancer<br/>Lord
+| hpA = 105
+| hpB = 158
+| hpC = 215
+| dodgeA = 0
+| dodgeB = 8.75
+| dodgeC = 22.5
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 8
+| speedB = 9
+| speedC = 10
+| stun = 75
+| blight = 20
+| bleed = 20
+| debuff = 40
+| mov = 25 
+}}
+</div>
+
+The '''Necromancer''' is an [[Enemy_Type|Unholy]]/[[Enemy_Type|Eldritch]] [[boss]] that appears in the [[Ruins]].
+
+The Necromancer was once a member of a delegation of scholars who collaborated with [[The Ancestor]]—only for the Ancestor to murder them in their sleep and reanimate them afterwards. Now the Necromancer resides in the [[Ruins]], reviving the dead there forever.
+
+==Ancestor's Memoirs: The Necromancer==
+{{quote|
+''Mastery over life and death was chief among my early pursuits. I began in humility, but my ambition was limitless. Who could have divined the prophetic import of something as unremarkable... as a twitch in the leg of a dead rat?''
+
+''I entertained a delegation of experts from overseas, eager to plumb the depths of their knowledge and share with them certain techniques and alchemical processes I had found to yield wondrous and terrifying results. Having learned all I could from my visiting guests, I murdered them as they slept.''
+
+''I brought my colleagues back with much of their intellect intact - a remarkable triumph for even the most experienced necromancer. Freed from the trappings of their humanity, they plied their terrible trade anew: the dead reviving the dead, on and on, down the years. Forever.''
+
+[[File:Narration_load_crypts_01.ogg|60px]][[File:Narration_load_crypts_02.ogg|60px]][[File:Narration_load_crypts_03.ogg|60px]]|[[The Ancestor]]}}
+
+==Behavior==
+The Necromancer will always start in position 1. Each time he uses an attack, he will create a skeleton enemy in rank 1 and move himself back 1 rank. Corpses do not block his summoning; they will simply be replaced by newly summoned skeletons. The only cases in which he will not summon a new skeleton is if he is stunned, or if there are already 3 skeletons in the enemy ranks.
+
+The Necromancer notably has no weighted skill selection or targeting, making his series of attacks effectively random.
+
+On higher difficulties, the Bone Soldiers summoned by the Necromancer have Stealth for 2 rounds. All of the Necromancer's summoned minions are life-linked to him and will die when he is killed.
+
+==Strategy==
+The Necromancer, being the first [[boss]] that most players unlock, is relatively weak, and many strategies can work against him. The most accessible strategies involve heavily concentrating damage on the back rank—a good strategy in ''[[Darkest Dungeon]]'' in general, and the Necromancer can be seen as a DPS check of the party's backline damage.
+
+The Necromancer's resistances are all relatively low, aside from his fairly high resistance to [[Stun]]. While the Necromancer is weak to both [[Bleed]] and [[Blight]], it is not advised to bring a [[Bleed]]-reliant party into the [[Ruins]]. His infrequent actions make {{Mark|-}} and debuffs effective, and his area-of-effect attacks make him vulnerable to {{Riposte|-}}. While his low resistance to Movement makes him vulnerable to being pulled forward, he will continue to move back every turn regardless, even if the ranks are full. Thus he must be constantly pulled forward if this approach is to be used.
+
+His skeletons can usually be completely ignored, as with sufficient firepower hitting the back ranks, the Necromancer should die before the skeletons deal much damage to the party. This is comparably much easier than chopping through his ever-respawning army of skeletons.
+
+At higher levels the Necromancer may summon other skeleton types like [[Bone Captain]]s. Notably, [[Bone Defender]]s on higher levels can {{Guard|-}} the Necromancer—stuns or the [[Shieldbreaker]]'s ''[[Shieldbreaker#Puncture|Puncture]]'' are required to remove the {{Guard}}.
+
+==Team Selection==
+===Preferred Heroes===
+*[[Arbalest]]/[[Musketeer]] - Incredible damage against backline targets, especially in combination with {{Mark|-}}.
+*[[Crusader]] - Able to hit both the front and back ranks with bonus damage to Unholy enemies. Note that repeated uses of ''[[Crusader#Holy Lance|Holy Lance]]'' requires dance-capable partners to be effective.
+*[[Grave Robber]] - Able to deal heavy damage to every rank.
+*[[Hellion]] - Able to deal heavy damage to every rank.
+*[[Highwayman]] - Another hero that can deal good damage to every rank. The Necromancer tends to use AoE attacks that hit both frontliners or both backliners, so his {{Riposte|-}} is also easier to trigger.
+*[[Houndmaster]] - He can attack any rank with ''Hound's Rush'' with a strong {{Mark|-}} synergy.
+*[[Occultist]] - ''Vulnerability Hex'' is a great {{Mark|-}}. ''Hands from the Abyss'' is also one of the few stuns that has a good chance of breaking through the Necromancer's high stun resistance.
+*[[Plague Doctor]] - Can hit every rank with heavy [[Blight]]s, very quickly melting down the Necromancer.
+*[[Shieldbreaker]] - Yet another hero who can attack any rank for good damage. She also has Puncture, which can pull the Necromancer while breaking and preventing {{Guard|-}}.
+
+===Reasonable Choices===
+*[[Abomination]] - While he lacks back line damage, the transformed version of the Abomination is one of the few heroes who deals enough damage to reliably clear away the summoned skeletons.
+*[[Antiquarian]] - Can contribute some damage via ''Festering Vapours''. Can also be run as part of a full-DODGE party with ''Invigorating Vapours'', completely breaking the fight.
+*[[Bounty Hunter]] - When stacked, ''Caltrops'' can deal a significant amount of damage. He can also reliably pull the Necromancer or {{Mark|-}} him for other characters.
+*[[Jester]] - Battle Ballad is always useful, and the Jester can use Finale to finish off the Necromancer.
+*[[Leper]] - Not ideal because he can't hit the back ranks. However, he has enough damage to clear skeletons and is a generally strong support character.
+*[[Man-at-Arms]] - A strong support. Can also contribute damage via {{Riposte|-}}.
+*[[Vestal]] - Doesn't contribute much in the way of offense. Nevertheless, her strong healing can sustain the party if the fight drags on for a while.
+
+===Discouraged Heroes===
+*[[Flagellant]] - While the Necromancer does have low [[Bleed]] resistance, Bleed is generally not effective against enemies in the Ruins.
+
+==Trophy==
+After the Necromancer's Champion-level quest is completed, he will drop his collar as a [[Trinkets#Trophies|Trophy]].
+{{TrinketsTable|
+{{Trinkets/Unique/Necromancer}}
+}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=The Flesh Is Willing
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1+2
+|attack1acc=102.5
+|attack1crit=6
+|attack1damage=4-8
+|attack1effect={{EnemyEffect|summon|val=1 Skeleton}}
+|attack1self={{EnemyEffect|back|val=1}}
+|attack2name=The Clawing Dead
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=3+4
+|attack2acc=102.5
+|attack2crit=6
+|attack2damage=3-5
+|attack2effect={{EnemyEffect|summon|val=1 Skeleton}}
+|attack2self={{EnemyEffect|back|val=1}}
+|attack3name=Six Feet Under
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1+2+3+4
+|attack3acc=102.5
+|attack3crit=0
+|attack3damage=0
+|attack3effect={{EnemyEffect|summon|val=1 Skeleton}}<br>{{EnemyEffect|stress|val=15}}
+|attack3self={{EnemyEffect|back|val=1}}
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=The Flesh Is Willing
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1+2
+|attack1acc=108.75
+|attack1crit=12
+|attack1damage=5-11
+|attack1effect={{EnemyEffect|summon|val=1 Skeleton}}
+|attack1self={{EnemyEffect|back|val=1}}
+|attack2name=The Clawing Dead
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=3+4
+|attack2acc=108.75
+|attack2crit=12
+|attack2damage=4-7
+|attack2effect={{EnemyEffect|summon|val=1 Skeleton}}
+|attack2self={{EnemyEffect|back|val=1}}
+|attack3name=Six Feet Under
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1+2+3+4
+|attack3acc=108.75
+|attack3crit=0
+|attack3damage=0
+|attack3effect={{EnemyEffect|summon|val=1 Skeleton}}<br>{{EnemyEffect|stress|val=15}}
+|attack3self={{EnemyEffect|back|val=1}}
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=The Flesh Is Willing
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1+2
+|attack1acc=122.5
+|attack1crit=14
+|attack1damage=7-15
+|attack1effect={{EnemyEffect|summon|val=1 Skeleton}}
+|attack1self={{EnemyEffect|back|val=1}}
+|attack2name=The Clawing Dead
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=3+4
+|attack2acc=122.5
+|attack2crit=14
+|attack2damage=5-10
+|attack2effect={{EnemyEffect|summon|val=1 Skeleton}}
+|attack2self={{EnemyEffect|back|val=1}}
+|attack3name=Six Feet Under
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1+2+3+4
+|attack3acc=122.5
+|attack3crit=0
+|attack3damage=0
+|attack3effect={{EnemyEffect|summon|val=1 Skeleton}}<br>{{EnemyEffect|stress|val=15}}
+|attack3self={{EnemyEffect|back|val=1}}
+}}
+</tabber>
+
+The Necromancer's summoning will occur regardless of whether the attack hits a hero or not. The exact enemies summoned vary depending on the boss's difficulty:
+{| class="wikitable"
+|-
+! class="tabletitle"| Difficulty
+! class="tabletitle"| [[Bone Rabble|Bone<br>Rabble]]
+! class="tabletitle"| [[Bone Soldier|Bone<br>Soldier]]
+! class="tabletitle"| [[Bone Defender|Bone<br>Defender]]
+! class="tabletitle"| [[Bone Captain|Bone<br>Captain]]
+|-
+! class="tablebg"| Apprentice
+| style="text-align: center;"| 33.3%
+| style="text-align: center;"| 66.7% ||  || 
+|-
+! class="tablebg"| Veteran
+| style="text-align: center;"| 20%
+| style="text-align: center;"| 60%
+| style="text-align: center;"| 20% || 
+|-
+! class="tablebg"| Champion
+|
+| style="text-align: center;"| 57%
+| style="text-align: center;"| 29%
+| style="text-align: center;"| 14%
+|}
+
+==Barks==
+Every base game [[Heroes|hero]] (and the [[Musketeer]]) has a unique [[bark]] as a reaction to each of the Necromancer's attacks. The two DLC heroes—the [[Flagellant]]{{excl|dlc=cc|size=small}} and the [[Shieldbreaker]]{{excl|dlc=sb|size=small}}—don't have unique reactions and can only use generic barks. Some heroes share their unique and generic barks.
+
+<tabber>
+The Flesh Is Willing =
+{| class="wikitable sortable" float:left; width="90%"; height:450px"
+! class="tabletitle"| Class
+! class="tabletitle"| Bark
+|-
+| class="tablebg" style="text-align: center;"|(All)
+| style="text-align: left;" |''"...unearthly cold!"''<br>''"What can one do against such reckless hate?"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|abom}}
+| style="text-align: left;" |''"My mind's pillars crumble beneath the weight of my fate!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|antiq}}
+| style="text-align: left;" |''"I feel his evil pouring forth from the censer!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|arb}}
+| style="text-align: left;" |''"My heart burns with regret!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|bh}}
+| style="text-align: left;" |''"Unearthly cold!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|crus}}
+| style="text-align: left;" |''"It wields evil like fire!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|gr}}
+| style="text-align: left;" |''"Agh! How dare you touch me!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hel}}
+| style="text-align: left;" |''"It grasps at my soul!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hwm}}
+| style="text-align: left;" |''"Reanimated bones...how can such a thing exist!?"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hm}}
+| style="text-align: left;" |''"We are alone in our empty pursuit of justice!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|jest}}
+| style="text-align: left;" |''"It reflects our hatred back at us!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|lep}}
+| style="text-align: left;" |''"I can hear its soul! Screaming out in pain!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|maa}}
+| style="text-align: left;" |''"Its evil nature defies my tactics!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|musk}}
+| style="text-align: left;" |''"There is no courage inside me! None!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|occ}}
+| style="text-align: left;" |''"It conjures a fell energy!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|pd}}
+| style="text-align: left;" |''"Aah! It raises blisters with a touch!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|vest}}
+| style="text-align: left;" |''"(gasp) It steals my breath!"''
+|}
+|-|
+The Crawling Dead =
+{| class="wikitable sortable" float:left; width="90%"; height:450px"
+! class="tabletitle"| Class
+! class="tabletitle"| Bark
+|-
+| class="tablebg" style="text-align: center;"|(All)
+| style="text-align: left;" |''"Anchor me, friends! Don't let them pull me down!"''<br>''"Fiends from the Pit, you shall not have me!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|abom}}
+| style="text-align: left;" |''"For all of my other's sins, I am beyond forgiveness!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|antiq}}
+| style="text-align: left;" |''"I am still corrupted by the will of my long-dead master!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|arb}}
+| style="text-align: left;" |''"All of my regrets! My misdeeds!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|bh}}
+| style="text-align: left;" |''"Brace yourselves! Stand your ground!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|crus}}
+| style="text-align: left;" |''"Fiends from the Pit, you shall not have me!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|gr}}
+| style="text-align: left;" |''"Anchor me, friends! Don't let them pull me down!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hel}}
+| style="text-align: left;" |''"It has enslaved the spirits of dead warriors!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hwm}}
+| style="text-align: left;" |''"Gods! The earth crawls with these bastards!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hm}}
+| style="text-align: left;" |''"No comrade would see to our backs!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|jest}}
+| style="text-align: left;" |''"You think you know evil. And then..."''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|lep}}
+| style="text-align: left;" |''"Helpless souls! It binds them to its will!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|maa}}
+| style="text-align: left;" |''"I can hear the screams of my brothers!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|musk}}
+| style="text-align: left;" |''"It is a mirror showing me my infinite flaws!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|occ}}
+| style="text-align: left;" |''"These black arts... Fascinating and terrifying..."''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|pd}}
+| style="text-align: left;" |''"Even putting bones in the ground is no defense!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|vest}}
+| style="text-align: left;" |''"Fiends from the Pit, you shall not have me!"''
+|}
+|-|
+Six Feet Under =
+{| class="wikitable sortable" float:left; width="90%"; height:450px"
+! class="tabletitle"| Class
+! class="tabletitle"| Bark
+|-
+| class="tablebg" style="text-align: center;"|(All)
+| style="text-align: left;" |''"I see my doom!"''<br>''"Must it all end in such blackness?!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|abom}}
+| style="text-align: left;" |''"I fear I am merely a figment of its unholy imagination!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|antiq}}
+| style="text-align: left;" |''"I killed him... please let him stay dead!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|arb}}
+| style="text-align: left;" |''"Why did I run away?!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|bh}}
+| style="text-align: left;" |''"Grim visions... But they are mere tricks."''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|crus}}
+| style="text-align: left;" |''"I see... I see an old man, alone on his death bed!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|gr}}
+| style="text-align: left;" |''"One tomb too far... My final resting place?"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hel}}
+| style="text-align: left;" |''"It speaks of my death. And I am unafraid!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hwm}}
+| style="text-align: left;" |''"I... I see my death! Stabbed in the back by an ally!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|hm}}
+| style="text-align: left;" |''"This world is for the cold and hard, not the idealist!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|jest}}
+| style="text-align: left;" |''"It shows me my death! Pain... such horrible pain!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|lep}}
+| style="text-align: left;" |''"It whispers of my death. But I know it well."''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|maa}}
+| style="text-align: left;" |''"Is it to be my death? At long last?"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|musk}}
+| style="text-align: left;" |''"Why did I feel I had to prove myself to the club?!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|occ}}
+| style="text-align: left;" |''"What is this vision? Torn apart from the inside??!"''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|pd}}
+| style="text-align: left;" |''"It whispers my doom. We are all but dust."''
+|-
+| class="tablebg" style="text-align: center;"|{{HeroPortrait|vest}}
+| style="text-align: left;" |''"Must it all end in such blackness?!"''
+|}
+</tabber>
+
+==Gallery==
+<gallery>
+Necromancer.gif|Necromancer's combat animation
+Bone Necromancer.png|The Necromancer using ''The Flesh is Willing''
+Necromancer attack ranged.png|The Necromancer using ''The Crawling Dead'' and ''Six Feet Under''
+Necromancer defend.png|The Necromancer defending
+</gallery>
+
+{{BossesNav}}
+[[Category:Unholy]]

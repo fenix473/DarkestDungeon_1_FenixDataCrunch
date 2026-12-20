@@ -1,0 +1,296 @@
+{{CourtyardTabs/BewitchingPredator}}
+{{spoiler|the story of the Crimson Court}}
+<div id="infobox" style="float:right; padding: 10px; width:300px">
+<tabber>
+|-|
+Thirsty =
+{{DD EnemyInfobox
+| name = Countess
+| image = [[File:Countess.png|247px]]
+| turns = [[File:Turnticker.png]] [[File:Turnticker.png]] [[File:Turnticker.png]] 
+| enemyclass = [[Enemy Types|Bloodsucker]]
+| size = 4
+| hpA = 400
+| hpB = 480
+| NG+ = Bloodmoon
+| dodgeA = 25
+| protectionA = 30%
+| speedA = 4
+| stunA = 140%
+| blightA = 110%
+| bleedA = 90%
+| debuffA = 120%
+| movA = 220%
+}}
+|-|
+Flushed =
+{{DD EnemyInfobox
+| name = Countess
+| image = [[File:Countess_flushed.png|273px]]
+| turns = [[File:Turnticker.png]]
+| enemyclass = [[Enemy Types|Bloodsucker]]
+| size = 4
+| hpA = 400
+| hpB = 480
+| NG+ = Bloodmoon
+| dodgeA = 0
+| protectionA = 10%
+| speedA = 1
+| stunA = 145%
+| blightA = 110%
+| bleedA = 90%
+| debuffA = 120%
+| movA = 220%
+}}
+|-|
+Bloodlust = 
+{{DD EnemyInfobox
+| name = Countess
+| image = [[File:Countess Monster.png|284px]]
+| turns = [[File:Turnticker.png]] [[File:Turnticker.png]] [[File:Turnticker.png]] [[File:Turnticker.png]]
+| enemyclass = [[Enemy Types|Bloodsucker]]
+| size = 4
+| hpA = 400
+| hpB = 480
+| NG+ = Bloodmoon
+| dodgeA = 30
+| protectionA = 40%
+| speedA = 8
+| stunA = 165%
+| blightA = 120%
+| bleedA = 80%
+| debuffA = 140%
+| movA = 220%
+}}
+</tabber>
+</div>
+
+{{quote|<p>In those younger years my home was a hive of unbridled hedonism, a roiling apiary where instinct and impulse were indulged with wild abandon. A bewitching predator slipped in amidst the swarm of tittering sycophants. Though outwardly urbane, I could sense in her a mocking thirst. Driven half-mad by cloying vulgarity, I plotted to rid myself of this lurking threat, in a grand display of sadistic sport. But as the moment of murder drew nigh, the gibbous moon revealed her inhuman desires in all their stultifying hideousness.</p>
+[[File:Narration_cc_part1.mp3|60px]]<p>''Mercifully, the morbid encounter resolved itself in my favor, and I set to work pursuing degeneracy in its most decadent forms. The air pulsed with anticipation as I revealed the unnatural terroir of the house vintage. But my exultation was cut short, as the attending gentry turned upon themselves in an orgy of indescribable frenzy. A single drop of that forbidden tannin gifted me with a dizzying glimpse of the hibernating horror beneath my feet and in that moment, I understood the terrible truth of the world. I stood reborn, molted by newfound knowledge. My head throbbing to the growing whine of winged vermin come to drink the tainted blood... of the Darkest Dungeon.''</p>
+[[File:Narration_cc_part2.mp3|60px]]|[[The Ancestor]]}}
+
+The '''Countess''' is the third and the final [[boss]] of [[The Courtyard]] fought during the "Bewitching Predator" (LVL 6 Epic) quest. An insectoid vampiress, she is the source of the [[Crimson Curse]], as her corrupting [[The Blood|blood]] was spread around the Courtyard's guests by the [[Ancestor]]'s machinations, following her murder by his hands. Her coming back to life triggers the events of the {{CC-DLC|-}}.
+
+__TOC__
+
+==Fighting The Countess==
+She has three forms, each with unique attacks, stats, and resistances.
+
+She starts in a Thirsty form, with 3 actions per round. In this form, she injects a Parasite Egg to a hero, dealing damage over time until it rips off, dealing massive damage. She can also apply Stumble, which could be seen as a Shuffle DOT, i.e. every turn the hero affected will be shuffled, making party compositions that rely on a stable position bad for this boss fight. The abilities ''Sway with Me'' and ''Love Letter'' can no longer be riposted as of [[The Color of Madness]] update. After that, she will change form to Flushed.
+
+In her Flushed Form, she has only one action per round, and it's her weakest form because she has no way to deal HP damage. When transforming to Bloodlust Form, she applies [[Horror]] and cures status effects such as Bleed and Blight. However, the transformation ability, ''Metamorphosis'' has 0% accuracy and hits very rarely.
+
+Bloodlust Form is her most dangerous form, having 4 actions per round, plus increased stats and resistances. She has many attacks that deal massive damage, can stun two heroes at the same time, and can reach 75% PROT thanks to the Parasite Egg when it rips off from the hero.
+
+As the Countess has 3-4 rounds and a large amount of protection, bleed damage or direct armor piercing proves to be effective against her. Certain heroes such as [[Flagellant]] and [[Hellion]] can deal large amount of bleed, but can be easily disrupted by the Shuffle status effect, so it should be taken into account if you use these heroes. It can be useful to have abilities that reposition the heroes affected by shuffles, such as [[Crusader]]'s Holy Lance or [[Shieldbreaker]]'s Pierce; abilities normally used in suboptimal positions, such as [[Vestal]]'s Mace Bash; or bringing move resist trinkets such as Heavy Boots. Flagellant's massive heals can help a lot to deal with amount of damage the Countess has, but as they have limited uses, it's recommended to bring a Vestal to keep your party alive.
+
+When the Countess enters the Flushed form, she cures all DoTs, but loses a bunch of resistances, including [[Stun]] resist. You can try to keep her stunned in this form to delay the big damage output from Bloodlust form and stack a lot of DoT. In the Bloodlust form, the Countess gets access to a backline stun, so it can be useful to boost stun resist on your backliners with trinkets (Stun Amulet or Wilbur's Flag).
+
+Another strategy is to stack a lot of dodge buffs: [[Antiquarian]], [[Houndmaster]] and [[Man-at-Arms]] are the key heroes here. If you have the luxury to camp, stacking the Man-at-Arms's Tactics buff with his own Bolster ability is a long-lasting defensive asset, especially since Bolster will help weather the Stress damage happening throughout the fight. If you have [[The Color of Madness]] DLC, you can purchase the [[Shard Dust]] to refresh MAA's Bolster ability and use it multiple times during the battle. Accuracy debuffs, however, aren't that effective since the Countess has multiple actions.
+
+Parasite Egg will deal damage to a hero every time they attack and has a chance to hatch for higher amount of damage and a large debuff for ACC and SPD (chances and effects listed below). Healing, buffing or moving doesn't trigger the egg gestating/hatching. Be aware of possible hatching when you are going to attack with a hero that has an egg on themselves, and remember that the damage caused by the egg can kill a hero on [[Death's Door]]. If you caught an egg with your Vestal, you can ignore it and only heal with her, so the egg will never hatch. If you have the [[Shieldbreaker]] DLC, you can use [[Aegis Scale]]s to block the damage from the egg - it will not prevent the debuff, but can save a hero from a certain death.
+
+One viable party composition for Bloodmoon Countess is [[Vestal]] / [[Man-at-Arms]] / [[Hellion]] / [[Flagellant]]. The MVP here is the [[Man-at-Arms]], who will need to first use Bolster and then Guard the Vestal. Remember to equip him with something like Dazzling Mirror. When the Countess is in her Flushed form, land the stun and the fight will be much easier.
+
+==Parasite Egg==
+The Parasite Egg is injected into a hero when the Countess uses Love Letter. Every turn that the hero attacks, this Parasite does damage to them at the end of their turn, and each turn has an increasing chance to hatch, removing the egg but dealing massive damage and buffing the Countess for +3 SPD and +15% PROT. As only attacking will progress the egg's growth, buffing or healing won't trigger the hatch or gestation.
+
+{| class="wikitable"
+! colspan="5" class="tabletitle" |<b> Parasite Egg Effects
+|-
+| class="accent1tableheader" style="text-align: center;" |Turn:
+! class="accent1tableheader" |First Turn
+! class="accent1tableheader" |Second Turn
+! class="accent1tableheader" |Third Turn
+! class="accent1tableheader" |Fourth Turn
+|-
+| class="tabletitle"style="text-align: center;" |Hatching<br>Chance
+| class="accent1tablecell" style="text-align: left;" |25% Chance
+| class="accent1tablecell" style="text-align: left;" |50% Chance
+| class="accent1tablecell" style="text-align: left;" |95% Chance
+| class="accent1tablecell" style="text-align: left;" |100% Chance
+|-
+| class="tabletitle"style="text-align: center;" |Gestation<br>Effect
+| class="accent1tablecell" style="text-align: left;" |4 Hp Damage
+| class="accent1tablecell" style="text-align: left;" |6 Hp Damage
+| class="accent1tablecell" style="text-align: left;" |8 Hp Damage
+| class="accent1tablecell" style="text-align: center;background:#171010" | -
+|-
+| class="tabletitle"style="text-align: center;" |Hatching<br>Effects
+| class="accent1tablecell" style="text-align: left;" |15 Hp Damage<br> [[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -2 SPD, -10 ACC
+| class="accent1tablecell" style="text-align: left;" |18 Hp Damage<br> [[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -3 SPD, -20 ACC
+| class="accent1tablecell" style="text-align: left;" |24 Hp Damage<br> [[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -3 SPD, -20 ACC
+| class="accent1tablecell" style="text-align: left;" |24 Hp Damage<br> [[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -4 SPD, -40 ACC
+|}
+
+==Abilities==
+<tabber>
+Thirsty =
+{{monsterabilities
+|level=4
+|attack1name=Flushed
+|attack1type=Support
+|attack1req=1, 2, 3, 4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=
+|attack1self=[[File:Panel_monster_newmove.png|20px]] Change form to Flushed<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -40% [[Stun]] resist, -40% [[Blight]] resist, -40% [[Bleed]] resist, -40% [[Debuff]] resist<br/>Cure [[File:Poptext_poison.png|20px]] [[Blight]] and [[File:Poptext_bleed.png|20px]][[Bleed]]
+|attack2name=Disrobe
+|attack2type=Melee
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 3, 4
+|attack2acc=115
+|attack2crit=10
+|attack2damage=8-16
+|attack2effect=
+|attack2self=
+|attack3name=Sway With Me
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4
+|attack3tar=1+2+3+4
+|attack3acc=115
+|attack3crit=0
+|attack3damage=4-4
+|attack3effect=[[File:Poptext shuffle dot.png|20px]] 155% [[Move|Stumble]]<br/>[[File:Poptext_poison.png|20px]] 140% [[Blight]] 6<br/>[[File:Tray afflicted.png|20px]] [[Stress]] +25
+|attack3self=
+|attack4name=Love Letter
+|attack4type=Melee
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4
+|attack4acc=120
+|attack4crit=15
+|attack4damage=6-10
+|attack4effect=Injects a [[Parasite Egg]]
+|attack4self=Lose 10 HP
+}}
+|-|
+Flushed =
+{{monsterabilities
+|level=4
+|attack1name=Momentary Overexertion
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=
+|attack1self=[[File:Poptext_buff.png|20px]] [[Buff]]: +10% [[Stun]] resist, +10% [[Blight]] resist, +10% [[Bleed]] resist, +10% [[Debuff]] resist (2 rds)
+|attack2name=Metamorphosis
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1+2+3+4
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Poptext_horror.png|20px]] [[Horror]] 5
+|attack2self=[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust
+Cure [[File:Poptext_poison.png|20px]] [[Blight]] and [[File:Poptext_bleed.png|20px]][[Bleed]]
+}}
+|-|
+Bloodlust =
+{{monsterabilities
+|level=4
+|attack1name=Indecent Proposal
+|attack1type=
+|attack1req=1, 2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=115
+|attack1crit=3
+|attack1damage=3-13, (-45% DMG vs Rank 4, -30% DMG vs Rank 3, -15% DMG vs Rank 2)
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 3
+|attack1self=
+|attack2name=Courtship Renewed
+|attack2type=Support
+|attack2req=1, 2, 3, 4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=
+|attack2self=[[File:Panel_monster_newmove.png|20px]] Change form to Thirsty
+|attack3name=Disrobe
+|attack3type=
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4
+|attack3acc=110
+|attack3crit=15
+|attack3damage=10-14
+|attack3effect=
+|attack3self=
+|attack4name=The Thirst
+|attack4type=
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4
+|attack4acc=110
+|attack4crit=2
+|attack4damage=7-17
+|attack4effect=
+|attack4self=[[File:Skill_attribute_heal.png|20px]] Heal 20
+|attack5name=Throes of Ecstasy
+|attack5type=Ranged
+|attack5req=1, 2, 3, 4
+|attack5tar=3, 4, 33% +1 Target
+|attack5acc=118
+|attack5crit=5
+|attack5damage=2-4
+|attack5effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]
+|attack5self=
+}}
+</tabber>
+
+==Trophy==
+{{TrinketsTable|
+{{Trinkets/Unique/Countess}}
+}}
+
+== Team Selection ==
+=== Preferred Heroes ===
+* [[Vestal]] - Reliable healing to keep up with the boss's heavily damaging attacks. Be careful if she gets shuffled to the forefront.
+* [[Shieldbreaker]] - Counters Stumble with her attacks, and bypasses the high PROT on both Thirsty and Bloodlust forms. Use Snake Eyes when camping to let the party gain some armor piercing too.
+* [[Man-at-Arms]] - Open with ''Bolster'' to raise DODGE and reduce Stress. Can Stun the Countess with a good use of ''Rampart''. Be careful if he's shuffled to the rear as he can't attack from there. If you can camp before the fight, he can buff your team's dodge by 10 with ''Tactics''.
+* [[Flagellant]] - Massive healing and self-heal works great for the long fight. Since the Countess takes up all four positions, you can do without ''Rain of Sorrows'' to have space for both ''Exsanguinate'' and ''Redeem''. Can easily recover from being shuffled to the back.
+* [[Plague Doctor]] - Access to a lot of DoTs to wear down the Countess, and can cure the strong Bleeds and Blights abound. If the opportunity arises, land a good Stun while the Countess is Flushed. Be careful if she's shuffled out of position.
+* [[Hellion]] - ''Adrenaline Rush'' can purge off whatever DoTs that stick on her, and she can put out good Bleeds with ''Bleed Out'' or ''If It Bleeds''. She gets hindered severely by Stumble if you plan to use ''Bleed Out,'' though.
+* [[Antiquarian]] - ''Invigorating Vapours'' are a really good source of dodge for this fight, since dodging attacks means you won't have to deal with the eggs. She isn't very good at offense, but you can still let her be a support and make someone else deal damage.
+
+=== Reasonable Choices ===
+* [[Jester]] - ''Battle Ballad'' can help on the offensive side, and ''Dirk Stab'' counters unfortunate shuffles. Struggles a little with raw damage or survival.
+* [[Highwayman]] - ''Duelist's Advance'' can offset being Stumbled, but bear in mind that a lot of the Countess's attacks will not provoke Riposte.
+* [[Occultist]] - ''Wyrd Reconstruction'' can still be used regardless of where he's been shuffled to, although it can be unreliable if it rolls poorly. ''Hands of the Abyss'' is a powerful Stun for the Flushed form. Mind that debuffs wear off her very quickly.
+* [[Grave Robber]] - ''Pick to the Face!'' can penetrate her PROT, and ''Lunge'' or ''Shadow Fade'' can reposition her when Stumbling.
+* [[Houndmaster]] - While his bleeds are weak, he can raise his high DODGE while Guarding. ''Blackjack'' can get a good Stun for the Flushed form, ''Cry Havoc'' can keep the party sane if he's shuffled to the back and ''Target Whistle'' is a pretty strong mark that can help out marked teams.
+* [[Bounty Hunter]] - Unless he's pushed to the very back, a lot of his attacks are unaffected by Stumble. Use Planned Takedown to increase his damage output, and have ''Uppercut'' or ''Flashbang'' to Stun. Do be aware that marks and debuffs will run out quickly, so make sure to have a consistent marker.
+
+=== Discouraged Heroes ===
+* [[Leper]], [[Arbalest]], [[Musketeer]] - If they get shuffled into a bad position they have no choice but to move. It's not recommended to bring them against this boss unless you have Heavy Boots, a trinket that increases move resist and grants 20% prot at the cost of 2 speed.
+
+== Gallery ==
+<gallery>
+Countess.gif|Countess's combat animation (Thirsty)
+Countess-weak.gif|Countess's combat animation (Flushed)
+Countess-edited.gif|Countess's combat animation (Bloodlust)
+Countess.png|Idle stance as Thirsty or Flushed
+Countess claw.png|Using Disrobe
+Countess injection.png|Using Love Letter
+Countess pheromones.png|Using Sway With Me
+Countess_Monster.png|Idle stance in Bloodlust
+Countess forelegs.png|Using Disrobe in Bloodlust
+Countess.sprite.attack feed.png|Using The Thirst
+Countess scream.png|Using Throes of Ecstasy
+Countess tongue.png|Using Indecent Proposal
+Countess_flushed.png|Using Flushed/Momentary Overexertion/Defending as Thirsty or Flushed
+Countess defend.png|Defending in Bloodlust
+Countess blood.jpg|The Countess in her human form, with a vial of [[the Blood]] around her neck
+</gallery>
+
+==Trivia==
+
+*The Countess may have been inspired by Elizabeth Báthory, also known as the Blood Countess and Countess Dracula. She was allegedly history's most prolific female serial killer who, depending on the exact interpretation of her trial and the wild speculation surrounding it, might have killed up to 650 women and was rumoured to bathe in the blood of her victims.
+*Previous versions of her boss room were bugged such that the chest containing the green key did not appear.
+
+{{BossesNav}}
+[[Category:Bloodsucker]]
+[[Category:Crimson Court Enemies]]

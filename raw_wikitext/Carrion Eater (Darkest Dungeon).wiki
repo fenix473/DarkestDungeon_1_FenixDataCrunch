@@ -1,0 +1,109 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Carrion Eater
+| image = [[File:Carrion_Eater.png|200px]]
+| enemyclass = [[Enemy_Type|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Carrion<br/>Eater
+| varB = Corpse<br/>Eater
+| varC = Flesh<br/>Eater
+| hpA = 9
+| hpB = 13
+| hpC = 18
+| hpD = 11
+| hpE = 16
+| hpF = 22
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 4
+| speedB = 5
+| speedC = 6
+| stunA = 50%
+| stunB = 70%
+| stunC = 95%
+| blightA = 100%
+| blightB = 120%
+| blightC = 145%
+| bleedA = 60%
+| bleedB = 80%
+| bleedC = 105%
+| debuffA = 40%
+| debuffB = 60%
+| debuffC = 85%
+| movA = 50%
+| movB = 70%
+| movC = 95% 
+}}
+</div>
+{{DisambigMsg|the enemy in ''[[Darkest Dungeon]]''|its appearance in the sequel|Carrion Eater (Darkest Dungeon II)}}
+The '''Carrion Eater''' is a Beast enemy most commonly found in the [[Warrens]]. A larger, mutated version, the [[Large Carrion Eater]], also appears in the Warrens on higher difficulties. Both versions of the Carrion Eater may also appear the {{CC-DLC|[[Courtyard]]}}.
+
+__TOC__
+
+==Appearance==
+The Carrion Eater resembles a large worm with two concentric rings of spiked teeth around its mouth. It has no visible eyes or eye sockets.
+
+==Behavior==
+The Carrion Eater's only move, ''Munch'', is relatively inaccurate and weak, dealing {{Blight|-}} and with small chance to cause {{Disease|-}}. However, it has above average CRIT chance, and its damage is doubled against a target with {{Mark|-}}.
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Munch
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=72.5
+|attack1crit=12
+|attack1damage=2-4, [[File:tagdamage.png|20px]] +100% DMG vs [[Mark]]
+|attack1effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 1
+|attack1self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Munch
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=78.75
+|attack1crit=16
+|attack1damage=3-5, [[File:tagdamage.png|20px]] +100% DMG vs [[Mark]]
+|attack1effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 2<br/>[[File:Poptext_disease.png|20px]] 7% [[Disease]] (any)
+|attack1self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Munch
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=92.5
+|attack1crit=17
+|attack1damage=4-8, [[File:tagdamage.png|20px]] +100% DMG vs [[Mark]]
+|attack1effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 3<br/>[[File:Poptext_disease.png|20px]] 9% [[Disease]] (any)
+|attack1self=No Effect
+}}
+</tabber>
+
+==Gallery==
+<gallery>
+Carrion-eater.gif|Carrion Eater's combat animation
+Carrion_eater_bite.png|Using Munch
+Carrion_Eater.png|Defending
+Carrion_eater_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Beast]]
+[[Category:Enemies]]

@@ -1,0 +1,47 @@
+[[File:Loading_screen_Cove.png|thumbnail|500px|right|Loading screen of Cove]]
+<!--[[File:TheCove.jpg|thumbnail|450px|right]]-->
+
+{{Quote|These salt-soaked caverns are teeming with pelagic nightmares - they must be flushed out!
+[[File:Narration_cove_cleanse.wav|60px]]|[[The Ancestor]]|entering a Skirmish expedition in the Cove}}
+
+The '''[[Cove]]''' is the second to last [[Locations|dungeon]] that can be explored. It is a water-logged nightmare filled with pelagic horrors, once used by the Ancestor for unsavory deliveries - and unspeakable pacts.
+
+The Ancestor once used the Cove as a means to deliver some of his more controversial artifacts, as well as a location to perform his pacts with the ancient beings in the water when money was scarce. The ancient fishmen that lived there were roused by the activity around their home, making it a habit to sink and kill any sailors that come near their domain, making them a threat to the marine shipments of provisions that the Hamlet relies on.
+
+== Cove Music ==
+The music that plays during combat in the [[Cove]] is [[Soundtrack|The Cove Battle]].
+
+== Cove Strategy ==
+Order of target elimination varies depending on the party's [[Health Bar|health]] and [[Stress Bar|stress]] level. If the party is low on health, consider finishing [[Pelagic Grouper|Groupers]] first. If the party is reaching high stress, target back-row shamans. It is recommended to kill the [[Drowned Thrall|Thrall]] as soon as possible no matter the circumstances, however. Leave maggots, stingers, and heavily armored enemies for last, as they are the least dangerous. 
+
+=== Provisions ===
+* [[Medicinal Herbs|Medicinal herbs]] are extremely useful to debuff traps and attacks, as well as curios, like [[Eerie coral|Eerie Coral]] (to heal negative quirks) and the Fish Carcass (which gives you food).
+* Bring a few extra [[shovel]]s for chests and oysters.
+* [[Bandage]]s are useful for occasional bleed attacks, specifically from [[Uca Crusher|Uca Crushers]], who have "arterial pinch".
+* [[Holy Water]] may be useful for Fish Idols.
+* [[Antivenom]] may be useful for [[Brackish Tide Pool]]s.
+* [[Skeleton Key]] is occasionally needed for locked chests.
+* If you have a [[Houndmaster]] in your team, [[Dog Treats]] can be used on oysters for a dodge buff.
+
+=== Party Composition ===
+Bleed is less effective due to fish scales. Conversely, blight damage is extremely useful due to low resistances and the presence of high PROT enemies with the ability to guard weaker foes. Stun resistance is useful as many Cove enemies use stun attacks. Increasing the [[Heroes#Protection|PROT]] value of frontline heroes can be invaluable here, due to high damage enemies and lack of DOT attacks. It's also worth noting that the [[Occultist]] does increased damage against eldritch enemies, which can be very useful here.
+
+===Things to watch out for===
+* [[Drowned Thrall|Thrall]] explosions
+* [[Pelagic Grouper|Grouper]] damage
+* [[Uca Crusher|Uca]] bleeds
+* [[Trap|Trap]] debuffs
+
+==List of [[Cove]] Monsters==
+{{#lst:Enemies (Darkest Dungeon)|cove}}
+{{#lst:Enemies (Darkest Dungeon)|shared}}
+==Curios==
+{{Curios/Table|all cove}}
+
+== Trivia ==
+*The Cove was the only one of the main four areas not initially released in Early Access
+*While every other area gets two extra monsters at Veteran level, the Cove only gets one: the Uca Crusher.
+*The pelagic monsters may be based on the fish-human hybrid monsters from H. P. Lovecraft's novella ''The Shadow over Innsmouth''.
+* Unlike most in-game characters, many pelagic enemies have visible eyes.
+
+{{LocationsNav}}

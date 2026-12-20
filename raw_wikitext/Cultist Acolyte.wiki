@@ -1,0 +1,152 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Cultist Acolyte
+| image = [[File:Cultist Acolyte.png|200px]]
+| turns = {{turn}}
+| enemyclass = [[Enemy Type|Human]]
+| size = 1
+| varA = Cultist<br />Acolyte
+| varB = Cultist<br />Enchantress
+| varC = Cultist<br />Witch
+| hpA = 13
+| hpB = 18
+| hpC = 25
+| dodge = 12.5
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 7
+| speedB = 8
+| speedC = 9
+| stun = 25
+| blight = 20
+| bleed = 20
+| debuff = 40
+| mov = 10
+}}
+</div>
+The Cultist Acolyte is a [[Enemy Type|Human]] enemy that can be encountered in any area, usually with [[Cultist Brawler|Cultist Brawlers]] and always in the third and fourth ranks. While unable to inflict the same [[health|physical]] damage as their counterparts, the Acolyte assaults the mind instead, dealing high [[stress]] damage with their unholy incantations, which also [[mark]] targets from Veteran Level onward to enhance the damage of the Brawler's ''Rend for the Old Gods''. They can also sow confusion by [[move|altering]] the party's formation with ''Eldritch Push'' and ''Eldritch Pull''.
+
+__TOC__
+== Behavior ==
+Cultist Acolytes have 3 abilities, ''Stressful Incantation'', ''Eldritch Pull'', and ''Eldritch Push''. All of their abilities deal stress on Veteran level onward, and ''Stressful Incantation'' [[mark|marks]] heroes to synergize with the [[Cultist Brawler|Cultist Brawlers']] ''Rend for the Old Gods''. Overall it has a 2x chance to use ''Stressful Incantation'' over ''Eldritch Pull'' and ''Push'', except on the Acolyte's first turn, where it has a '''7x''' chance. Interestingly, Acolytes will '''never''' use ''Stressful Incantation'' if all 4 heroes have a [[Virtue]]. 
+
+In terms of target priority, it will tend to use ''Stressful Incantation'' to focus heroes who are already stressed, with an effective 2x/3x/4x chance depending on difficulty.
+
+==Strategy==
+Cultist Acolytes are the prototypical stress dealer—fast, high dodge, but otherwise weak in survivability. Like most stress dealers, they should be focused as a priority target, especially with fast [[heroes]] who can take them out before they deal stress damage, as stress typically is harder to deal with than health damage. However, their abilities are not influenced at all by position, and they have no frontline attack like the [[Bone Courtier|Bone Courtier's]] ''Knife in the Dark'', so the only reason to move them is to get them into range of damage dealers.
+{{clear}}
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Stressful Incantation
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=82.5
+|attack1crit=0
+|attack1damage=1
+|attack1effect={{EnemyEffect|stress|val=15}}<br/>{{EnemyEffect|torch|val=10}}
+|attack1self=
+|attack2name=Eldritch Pull
+|attack2type=Ranged
+|attack2req=2,3,4
+|attack2tar=3,4
+|attack2acc=82.5
+|attack2crit=6
+|attack2damage=1
+|attack2effect={{EnemyEffect|pull|p=100|val=2}}
+|attack2self=
+|attack3name=Eldritch Push
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1,2
+|attack3acc=82.5
+|attack3crit=6
+|attack3damage=1
+|attack3effect={{EnemyEffect|push|p=100|val=2}}
+|attack3self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Stressful Incantation
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=92.5
+|attack1crit=0
+|attack1damage=1-2
+|attack1effect={{EnemyEffect|stress|val=17}}<br/>{{EnemyEffect|torch|val=10}}<br/>{{EnemyEffect|mark|dur=3}}
+|attack1self=
+|attack2name=Eldritch Pull
+|attack2type=Ranged
+|attack2req=2,3,4
+|attack2tar=3,4
+|attack2acc=88.75
+|attack2crit=12
+|attack2damage=1-2
+|attack2effect={{EnemyEffect|pull|p=120|val=2}}<br/>{{EnemyEffect|stress|val=5}}
+|attack2self=
+|attack2notes=Has a cooldown of 2 turns after use.
+|attack3name=Eldritch Push
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1,2
+|attack3acc=88.75
+|attack3crit=12
+|attack3damage=1-2
+|attack3effect={{EnemyEffect|push|p=120|val=2}}<br/>{{EnemyEffect|stress|val=5}}
+|attack3self=
+|attack3notes=Has a cooldown of 2 turns after use.
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Stressful Incantation
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=100
+|attack1crit=0
+|attack1damage=1-3
+|attack1effect={{EnemyEffect|stress|val=20}}<br/>{{EnemyEffect|torch|val=10}}<br/>{{EnemyEffect|mark|dur=3}}
+|attack1self=
+|attack2name=Eldritch Pull
+|attack2type=Ranged
+|attack2req=2,3,4
+|attack2tar=3,4
+|attack2acc=102.5
+|attack2crit=14
+|attack2damage=1-3
+|attack2effect={{EnemyEffect|pull|p=140|val=2}}<br/>{{EnemyEffect|stress|val=8}}
+|attack2self=
+|attack2notes=Has a cooldown of 2 turns after use.
+|attack3name=Eldritch Push
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1,2
+|attack3acc=102.5
+|attack3crit=14
+|attack3damage=1-3
+|attack3effect={{EnemyEffect|push|p=140|val=2}}<br/>{{EnemyEffect|stress|val=8}}
+|attack3self=
+|attack3notes=Has a cooldown of 2 turns after use.
+}}
+</tabber></div>
+
+==Gallery==
+<gallery>
+Cultist-acolyte.gif|Cultist Acolyte's combat animation
+Cultist Acolyte.png|Cultist Acolyte's attack
+Cultist Acolyte Defend.png|Cultist Acolyte defending
+Cultist Acolyte Dead.png|Cultist Acolyte's corpse.
+</gallery>
+
+{{EnemyNav}}
+[[Category:Human]]

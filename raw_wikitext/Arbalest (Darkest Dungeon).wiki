@@ -1,0 +1,436 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Arbalest (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Arbalest
+| image = [[File:Arbalest.png|250px]]
+| maxhp = 27
+| maxhpperrank = 5
+| dodge = 0
+| dodgeperrank = 5
+| protection = 0
+| speed = 3
+| speed2 = 3
+| speed3 = 4
+| speed4 = 4
+| speed5 = 5
+| accuracy = 0
+| criticalhit = 6
+| criticalhit2 = 7
+| criticalhit3 = 8
+| criticalhit4 = 9
+| criticalhit5 = 10
+| damage = 4-8
+| damage2 = 5-10
+| damage3 = 6-11
+| damage4 = 6-13
+| damage5 = 7-14
+| stun = 40
+| blight = 30
+| disease = 30
+| deathblow = 67
+| mov = 40
+| bleed = 30
+| debuff = 30
+| trap = 10
+| forward = 0
+| backward = 2
+| provisions = Bandage
+| critbonus = +33% DMG vs <span class="mark">Marked</span>
+}}
+</div>
+{{quote|Shoot, bandage, and pillage­­ - the dancing steps of war!|[[The Ancestor]]}}
+
+The [[Arbalest]] is one of the playable [[Heroes (Darkest Dungeon)|Heroes]] in [[Darkest Dungeon]].
+
+Her strengths include:
+* Very high ACC on most of her attacks.
+* Decent DMG boosted by extremely strong {{Mark|-}} synergy.
+* Very high HP, especially for a back-rank hero.
+* A great assortment of support skills, from healing the party to debuffing the enemy team's damage.
+
+Her weaknesses are:
+* Many of her skills are weak in the early game, but scale very well with levels and [[Trinkets]].
+* Her low SPD. Though this is not too bad because it enables SPD control, notably allowing another hero to {{Mark|-}} before her.
+
+The vast majority of her abilities can only be used in ranks 3 and 4, so she is almost always placed in the back ranks. Some builds place her in rank 2 with the expectation that a fast dancer teammate (e.g. [[Jester]], [[Grave Robber]], [[Highwayman]]) will move forward on the first turn.
+
+__TOC__
+
+==The Musketeer==
+The {{MK-DLC|[[Musketeer]]}} is a re-skinned version of the Arbalest, originally only available to Kickstarter backers, but now available to all players as a free DLC.
+
+==Combat Skills==
+<!-- PLEASE NOTE, when changing any of these abilities, remember to update the Musketeer page also. All Musketeer abilities have the same values as the Arbalest's. -->
+{{quote|A runaway turned soldier, the Arbalest is the definitive backline fighter.  Able to rain suppressing fire down on the enemy, snipe high profile targets and apply powerfully effective first-aid, she is a rallying point, a turret, a beacon in the dark.|[[Guild]]}}
+
+Note: New Arbalests will always come with the Sniper Shot skill.
+
+(All buffs and debuffs last for 3 rounds unless otherwise specified.) 
+
+{|
+|-valign="top"
+{{Heroability
+| name=Sniper Shot
+| image=Sniper_Shot.png
+| heal=
+| range=ranged
+| rank=34
+| target=234
+| value=+0%
+| accuracy=95
+| crit=5%
+| effect=+50% DMG vs <span class="mark">Marked</span><br>+9% CRIT vs <span class="mark">Marked</span>
+| self=
+| valuelv2=+0%
+| accuracylv2=100
+| critlv2=6%
+| effectlv2=+60% DMG vs <span class="mark">Marked</span><br>+10% CRIT vs <span class="mark">Marked</span>
+| selflv2=
+| valuelv3=+0%
+| accuracylv3=105
+| critlv3=7%
+| effectlv3=+70% DMG vs <span class="mark">Marked</span><br>+11% CRIT vs <span class="mark">Marked</span>
+| selflv3=
+| valuelv4=+0%
+| accuracylv4=110
+| critlv4=8%
+| effectlv4=+80% DMG vs <span class="mark">Marked</span><br>+12% CRIT vs <span class="mark">Marked</span>
+| selflv4=
+| valuelv5=+0%
+| accuracylv5=115
+| critlv5=9%
+| effectlv5=+100% DMG vs <span class="mark">Marked</span><br>+13% CRIT vs <span class="mark">Marked</span>
+| selflv5=
+|sound1=[[File:Char al arb sniper.wav]]
+|sound2=[[File:Char al arb sniper imp.wav]]
+|sound3=[[File:Char al arb sniper miss.wav]]
+}}
+{{Heroability
+| name=Suppressing Fire
+| image=Suppressing_Fire.png
+| heal=
+| range=ranged
+| rank=34
+| target=3+4
+| value=-80%
+| accuracy=95
+| crit=-10%
+| effect=-15 ACC (100% base)<br>-15% CRIT (100% base)<br>(2 rds)
+| self=
+| valuelv2=-80%
+| accuracylv2=100
+| critlv2=-9%
+| effectlv2=-16 ACC (110% base)<br>-16% CRIT (110% base)<br>(2 rds)
+| selflv2=
+| valuelv3=-80%
+| accuracylv3=105
+| critlv3=-8%
+| effectlv3=-17 ACC (120% base)<br>-17% CRIT (120% base)<br>(2 rds)
+| selflv3=
+| valuelv4=-80%
+| accuracylv4=110
+| critlv4=-7%
+| effectlv4=-18 ACC (130% base)<br>-18% CRIT (130% base)<br>(2 rds)
+| selflv4=
+| valuelv5=-80%
+| accuracylv5=115
+| critlv5=-6%
+| effectlv5=-20 ACC (140% base)<br>-19% CRIT (140% base)<br>(2 rds)
+| selflv5=
+|sound1=[[File:Char al arb suppress.wav]]
+|sound2=[[File:Char al arb suppress imp.wav]]
+|sound3=[[File:Char al arb suppress miss.wav]]
+}}
+{{Heroability
+| name=Sniper's Mark
+| image=Sniper's_Mark.png
+| heal=
+| range=ranged
+| rank=34
+| target=234
+| value=-100%
+| accuracy=100
+| crit=
+| effect=<span class="mark">Mark</span> Target (3 rds)<br>-20 DODGE (100% base, 2 rds)
+| self=
+| valuelv2=-100%
+| accuracylv2=105
+| critlv2=
+| effectlv2=<span class="mark">Mark</span> Target (3 rds)<br>-22 DODGE (110% base, 2 rds)
+| selflv2=
+| valuelv3=-100%
+| accuracylv3=110
+| critlv3=
+| effectlv3=<span class="mark">Mark</span> Target (3 rds)<br>-25 DODGE (120% base, 2 rds)
+| selflv3=
+| valuelv4=-100%
+| accuracylv4=115
+| critlv4=
+| effectlv4=<span class="mark">Mark</span> Target (3 rds)<br>-27 DODGE (130% base, 2 rds)
+| selflv4=
+| valuelv5=-100%
+| accuracylv5=120
+| critlv5=
+| effectlv5=<span class="mark">Mark</span> Target (3 rds)<br>-30 DODGE (140% base, 2 rds)
+| selflv5=
+|sound1=[[File:Char al arb sniper mark.wav]]
+}}
+{{Heroability
+| name=Bola
+| image=Bola.png
+| heal=
+| range=ranged
+| rank=34
+| target=1+2
+| value=-50%
+| accuracy=95
+| crit=2%
+| effect=<span class="knockback">Knockback</span> 1 (75% base)
+| self=
+| valuelv2=-50%
+| accuracylv2=100
+| critlv2=3%
+| effectlv2=<span class="knockback">Knockback</span> 1 (85% base)
+| selflv2=
+| valuelv3=-50%
+| accuracylv3=105
+| critlv3=4%
+| effectlv3=<span class="knockback">Knockback</span> 1 (95% base)
+| selflv3=
+| valuelv4=-50%
+| accuracylv4=110
+| critlv4=5%
+| effectlv4=<span class="knockback">Knockback</span> 1 (105% base)
+| selflv4=
+| valuelv5=-50%
+| accuracylv5=115
+| critlv5=6%
+| effectlv5=<span class="knockback">Knockback</span> 1 (105% base)
+| selflv5=
+|sound1=[[File:Char al arb bola.wav]]
+|sound2=[[File:Char al arb bola imp.wav]]
+|sound3=[[File:Char al arb bola miss.wav]]
+}}
+{{Heroability
+| name=Blindfire
+| image=Blindfire.png
+| heal=
+| range=ranged
+| rank=1234
+| target=1234
+| value=-10%
+| accuracy=75
+| crit=0%
+| effect=Random Target
+| self=+3 SPD (4 rds)
+| valuelv2=-10%
+| accuracylv2=80
+| critlv2=1%
+| effectlv2=Random Target
+| selflv2=+3 SPD (4 rds)
+| valuelv3=-10%
+| accuracylv3=85
+| critlv3=2%
+| effectlv3=Random Target
+| selflv3=+4 SPD (4 rds)
+| valuelv4=-10%
+| accuracylv4=90
+| critlv4=3%
+| effectlv4=Random Target
+| selflv4=+4 SPD (4 rds)
+| valuelv5=-10%
+| accuracylv5=95
+| critlv5=4%
+| effectlv5=Random Target
+| selflv5=+5 SPD (4 rds)
+|sound1=[[File:Char al arb blindfire.wav]]
+|sound2=[[File:Char al arb blindfire miss.wav]]
+}}
+{{Heroability
+| name=Battlefield Bandage
+| image=Battlefield_Bandage.png
+| heal=yes
+| range=
+| rank=34
+| target=1234
+| value=2-3
+| accuracy=
+| crit=
+| effect=+20% <span class="heal">Healing</span> Received (3 rds)
+| self=
+| valuelv2=3-3
+| accuracylv2=
+| critlv2=
+| effectlv2=+24% <span class="heal">Healing</span> Received (3 rds)
+| selflv2=
+| valuelv3=3-4
+| accuracylv3=
+| critlv3=
+| effectlv3=+28% <span class="heal">Healing</span> Received (3 rds)
+| selflv3=
+| valuelv4=4-4
+| accuracylv4=
+| critlv4=
+| effectlv4=+33% <span class="heal">Healing</span> Received (3 rds)
+| selflv4=
+| valuelv5=4-5
+| accuracylv5=
+| critlv5=
+| effectlv5=+38% <span class="heal">Healing</span> Received (3 rds)
+| selflv5=
+|sound1=[[File:Char al arb bandage.wav]]
+}}
+{{Heroability
+| name=Rallying Flare
+| image=Rallying_Flare.png
+| heal=
+| range=Ranged
+| rank=1234
+| target=1+2+3+4
+| value=-100%
+| accuracy=95
+| crit=
+| effect=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +3<br>
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -1 (60% chance)
+| self=
+| valuelv2=-100%
+| accuracylv2=100
+| critlv2=
+| effectlv2=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +4<br>
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -2 (60% chance)
+| selflv2=
+| valuelv3=-100%
+| accuracylv3=105
+| critlv3=
+| effectlv3=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +5<br>
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -2 (67% chance)
+| selflv3=
+| valuelv4=-100%
+| accuracylv4=110
+| critlv4=
+| effectlv4=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +6
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -3 (60% chance)
+| selflv4=
+| valuelv5=-100%
+| accuracylv5=115
+| critlv5=
+| effectlv5=Bypass/Remove <span class="stealth">Stealth</span><br>Torch +7<br>
+''Other Heroes:''<br>Clear <span class="stun">Stun</span><br>Clear <span class="mark">Marked</span> Target<br>'''Stress''' -3 (67% chance)
+| selflv5=
+|sound1=[[File:Char al arb flare.wav]]
+}}
+
+==Camping Skills==
+{{quote|As on the battlefield, so too at camp.  The Arbalest splits her time at rest, providing expert first aid care, and preparing for the next leg of the journey with optimized marching plans and a fresh, taut bowstring.|[[Survivalist]]}}
+{{CampSkills
+| name1=Field Dressing
+| image1=ability_Field_Dressing.png
+| timecost1=2
+| target1=One Companion
+| description1=<span class="heal">Heal</span> 35% HP (75% chance)<br><span class="heal">Heal</span> 50% HP (25% chance)<br>Remove <span class="bleed">Bleeding</span>
+| name2=Marching Plan
+| image2=ability_Marching_Plan.png
+| timecost2=3
+| target2=All Companions
+| description2=+2 SPD (4 Battles)
+| name3=Restring Crossbow
+| image3=ability_Restring_Crossbow.png
+| timecost3=3
+| target3=Self
+| description3=+10 ACC <span class="ranged">Ranged</span> Skills (4 Battles)<br>+20% DMG <span class="ranged">Ranged</span> Skills (4 Battles)<br>+8% CRIT <span class="ranged">Ranged</span> Skills (4 Battles)<br>-2 SPD (4 Battles)
+| name4=Triage
+| image4=ability_Triage.png
+| timecost4=3
+| target4=All Companions
+| description4=<span class="heal">Heal</span> 20% HP
+| info = The Arbalest is a proficient medic at camp, able to heal all her companions or one ally greatly. She can also increase everyone else's speed or power-up her bow at the cost of her own speed.
+| barkE =Focus on victory!"''<br>''"Think of the songs they will sing for us!"''<br>''"Stories will be told of our battles!
+| barkW =I learned how to stitch from battle nuns in the desert kingdoms."''<br>''"This poultice has saved many worse off than you."''<br>''"Drink this and you will live, I hope.
+| barkP =I will show you a trick of the will I learned in my travels."''<br>''"Be calm, my arbalest will slay those who threaten."''<br>''"If it bleeds, we can slay it.
+| bark1 =Even great wounds are treatable. Get back in this fight.
+| bark2 =If we learn to move in ordered fashion, we will fight better together.
+| bark3 =A tad taut, my sweet, but I'll look after you.
+| bark4 =Shut your traps and let me tend to those wounds.
+| sound3=[[File:Camp skills restringcross.wav]]
+}}
+
+==Equipment==
+{{quote|The Arbalest takes her name from the massive crossbow she carries into the battle.  Able to decimate enemies at range with a dizzying array of ammunition, she wears medium plate for increased protection against the volleys she knows are coming...|[[Blacksmith]]}}
+
+{{EquipmentInfoBox
+| weapon = Arbalest
+| imagelv1w = [[File:Eqp_weapon_0arb_(1).png]]
+| imagelv2w = [[File:Eqp_weapon_0arb_(2).png]]
+| imagelv3w = [[File:Eqp_weapon_0arb_(3).png]]
+| imagel4vw = [[File:Eqp_weapon_0arb_(4).png]]
+| imagelv5w = [[File:Eqp_weapon_0arb_(5).png]]
+| namelv1w = Crude Crossbow
+| namelv2w = Reinforced Crossbow
+| namelv3w = Heavy Crossbow
+| namelv4w = Veteran's Crossbow
+| namelv5w = '''''Millicent'''''
+| DMG1 = 4-8
+| DMG2 = 5-10
+| DMG3 = 6-11
+| DMG4 = 6-13
+| DMG5 = 7-14
+| CRT1 = 6.0%
+| CRT2 = 7.0%
+| CRT3 = 8.0%
+| CRT4 = 9.0%
+| CRT5 = 10.0%
+| SPD1 = 3
+| SPD2 = 3
+| SPD3 = 4
+| SPD4 = 4
+| SPD5 = 5
+| armor = Plate Armor
+| imagelv1a = [[File:Eqp_armour_0.png]]
+| imagelv2a = [[File:Eqp_armour_1.png]]
+| imagelv3a = [[File:Eqp_armour_2.png]]
+| imagelv4a = [[File:Eqp_armour_3.png]]
+| imagelv5a = [[File:Eqp_armour_4.png]]
+| namelv1a = Second-Hand Plate
+| namelv2a = Pawned Plate
+| namelv3a = Reliable Plate
+| namelv4a = Refined Plate
+| namelv5a = '''''Survivor'''''
+| DODGE1 = 0
+| DODGE2 = 5
+| DODGE3 = 10
+| DODGE4 = 15
+| DODGE5 = 20
+| HP1 = 27
+| HP2 = 32
+| HP3 = 37
+| HP4 = 42
+| HP5 = 47
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Arbalest has seven; 2 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, her lower level trinkets are greaves and her high level trinkets are bandanas. The Crimson Court DLC adds a stuffed animal and crossbow bolt, while The Color of Madness DLC added crystal bolts
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Arbalest}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Arbalest}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Arbalest}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Training Ring}}
+}}
+
+==Trivia==
+*"Millicent", the name of her highest level weapon, is a female medieval name whose Germanic roots are the words for "work" and "strength".
+*"Arbalest" actually refers to a type of crossbow, not to the wielders themselves as noted by the blacksmith. However this may just be the Blacksmith refering to the Arbalest in the general sense like "The Crusader" meaning it's the reverse case and not incorrect. 
+*Her predetermined name, Missandei, is a reference to a character found in George R.R. Martin's ''A Song of Ice and Fire'' series.
+*One of her camping skill barks, "If it bleeds, we can slay it," is a reference to the 1987 movie ''Predator''.
+*One of her Irrational barks, "Have you ever seen a colour out of space?," is a reference to the title of H.P. Lovecraft's short story ''The Colour Out of Space''. [[The Color of Madness]] DLC is also based on this short story.
+
+{{HeroesNav}}
+[[Category: Heroes]]

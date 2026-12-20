@@ -1,0 +1,118 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Swine Slasher
+| image = [[File:Swine_Slasher.png|150px]]
+| enemyclass = [[Enemy_Type|Human]]/[[Enemy_Type|Beast]]
+| size = [[Size|Average]]
+| stealthB = Yes
+| stealthC = Yes
+| turns = [[File:Turnticker.png|20px]]
+| varA = Swine<br/>Slasher
+| varB = Swine<br/>Gorer
+| varC = Swine<br/>Meathooker
+| hpA = 8
+| hpB = 12
+| hpC = 16
+| hpD = 10
+| hpE = 15
+| hpF = 20
+| dodgeA = 7.5%
+| dodgeB = 16.25%
+| dodgeC = 30%
+| protectionA = 25%
+| protectionB = 40%
+| protectionC = 40%
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 40%
+| blightB = 60%
+| blightC = 85%
+| bleedA = 40%
+| bleedB = 60%
+| bleedC = 85%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}
+</div>
+The Swine Slasher is [[Enemy Type#Human|Human]]/[[Enemy Type#Beast|Beast]] enemy that appears in the [[Warrens]]. While they have very little in the way of health and status resistances, they possess a rather high [[Protection Points|protection]] stat and are capable of inflicting heavy damage to any rank from anywhere with their sole attack; ''Hook Where It Hurts''. In addition to a high [[Critical Chance|crit chance]], this attack also moves the Swine Slasher back one rank, making it harder for your front line heroes to deal damage to it. On Veteran and Champion levels, this attack can also inflict a [[Debuff]] that will make your heroes more likely to contract a [[Disease]] or succumb to [[Bleed|Bleeding]] (keep this in mind when healing with the [[Occultist]]). With these attributes, this enemy should be considered a high priority in battle.
+
+__TOC__
+{{clear}}
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Hook Where It Hurts
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=82.5
+|attack1crit=16
+|attack1damage=3-7
+|attack1effect=No Effect
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Hook Where It Hurts
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=88.75
+|attack1crit=21
+|attack1damage=4-9
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -20% Bleed Resist, -10% Disease Resist
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Hook Where It Hurts
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=102.5
+|attack1crit=22
+|attack1damage=7-13
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -30% Bleed Resist, -15% Disease Resist
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+</tabber>
+
+==Related Enemies==
+===Swinefolk===
+*[[Swine Chopper]]
+*[[Swine Wretch]]
+*[[Swine Drummer]]
+*[[Swinetaur]]
+*[[Swine Skiver]]
+===Bosses===
+*[[Swine Prince]]
+*[[Wilbur]]
+*[[Flesh]]
+
+==Gallery==
+<gallery>
+Swine-slasher.gif|Swine Slasher's combat animation
+Swine_slasher_hook.png|Attacking
+Swine_Slasher.png|Defending
+Swine_slasher_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Swine]]
+[[Category:Human]]
+[[Category:Beast]]

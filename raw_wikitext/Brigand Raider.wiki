@@ -1,0 +1,95 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Brigand Raider
+| image = [[File:Brigand Raider.png|150px]]
+| turns = [[File:Turnticker.png|20px]] 
+| enemyclass = [[Enemy_Type|Human]]
+| size = [[Size|Average]]
+| hpA = 25
+| dodge = 26.25
+| protectionA = 25%
+| speedA = 5
+| stun = 72.5
+| blight = 67.5
+| bleed = 67.5
+| debuff = 62.5
+| mov = 73
+}}
+</div>
+Elite [[Brigand Cutthroat|Brigand Cutthroats]] are equipped with improved armor and weapons, Brigand Raiders are most often seen accompanying [[Brigand Vvulf|Brigand Vvulf's]] personal group of enforcers.
+
+__TOC__
+==Behavior==
+The Brigand Raider is a stronger variant of the [[Brigand Cutthroat]] which appears during [[Wolves at the Door]], and within Champion-level dungeons. They will also be summoned by [[Brigand Vvulf]] during his boss fight. Raiders do more damage than Cutthroats, and unlike their lower-level counterparts, their ''Shank'' ability will also apply marks to its target - which can be a real problem when they're fought alongside [[Rabid Gnasher|Rabid Gnashers]]. 
+
+The tactics used to defeat them are more or less identical to those used to defeat Cutthroats - just try not to let them get in too many hits.
+
+{{clear}}
+==Abilities==
+{{monsterabilities
+|level=4
+|attack1name=Slice And Dice
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1+2
+|attack1acc=93.75
+|attack1crit=20
+|attack1damage=6-11
+|attack1effect=[[File:Poptext_debuff.png|20px]] 160% [[Debuff]]: -35% Bleed Resist
+|attack1self=
+|attack2name=Uppercut Slice
+|attack2type=Melee
+|attack2req=1,2
+|attack2tar=1,2,3
+|attack2acc=93.75
+|attack2crit=15
+|attack2damage=4-9
+|attack2effect=[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 1
+|attack2self=
+|attack3name=Shank
+|attack3type=Melee
+|attack3req=1,2,3
+|attack3tar=1,2,3,4
+|attack3acc=92.5
+|attack3crit=11
+|attack3damage=7-15
+|attack3effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 3<br/>[[File:Poptext_tagged.png|20px]] [[Mark]] (3 rds)
+|attack3self=
+|attack4name=Harmless Poke
+|attack4type=Melee
+|attack4req=4
+|attack4tar=1,2,3,4
+|attack4acc=62.5
+|attack4crit=0
+|attack4damage=4-9
+|attack4effect=
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: SPD +2
+}}
+== Related Enemies ==
+===All Areas===
+*[[Brigand Cutthroat]]
+*[[Brigand Fusilier]]
+*[[Brigand Bloodletter]]
+*[[Brigand Hunter]]
+===Bosses===
+*[[Brigand Pounder]]
+*[[Brigand Matchman]]
+*[[Brigand Vvulf]]
+*[[Barrel O' Bombs]]
+
+==Gallery==
+<gallery>
+Brigand-raider.gif|Brigand Raider's combat animation
+Raider Lunge.png|Brigand Raider using Slice And Dice
+Raider Uppercut.png|Sprite for all other attacks
+Brigand Raider.png|Brigand Raider defending
+Raider Dead.png|Brigand Raider's corpse.
+</gallery>
+
+== Trivia ==
+* The Brigand Raider was added in the [[17 May 2016 Patch|''Everything Burns'']] update, along with the [[Brigand Hunter]] and the boss [[Brigand Vvulf]].
+* Originally the Brigand Raider could only be found in the quest [[Wolves at the Door]], but a later update added the possibility of encountering them in every normal champion level quest
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category: Human]]

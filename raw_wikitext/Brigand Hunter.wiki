@@ -1,0 +1,77 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Brigand Hunter
+| image = [[File:Brigand Hunter.png|150px]]
+| turns = [[File:Turnticker.png|20px]] 
+| enemyclass = [[Enemy_Type|Human]]
+| size = [[Size|Average]]
+| stealthA = 2 rds
+| hpA = 25
+| dodge = 31.25
+| protectionA = 0
+| speedA = 8
+| stun = 72.5
+| blight = 67.5
+| bleed = 67.5
+| debuff = 62.5
+| mov = 73
+}}
+</div>
+Elite [[Brigand Fusilier|Brigand Fusiliers]] are equipped improved armor and weapons, Brigand Hunters are most often seen accompanying [[Brigand Vvulf|Brigand Vvulf's]] personal group of enforcers.
+
+__TOC__
+==Behavior==
+The Brigand Hunter is a stronger variant of the [[Brigand Fusilier]] which can be seen during [[Wolves at the Door]], and within Champion-level dungeons. Just like the Brigand Fusilier, Hunters have high speed and will often be the first or the second to attack each round. However, they are much more dangerous: unlike Fusiliers, their version of ''Blanket Fire'' does more than scratch damage, and inflicts stress on your party along with the usual debuff. This can be particularly nasty during Wolves at the Door, when they may be accompanied by a [[Madman]]. 
+
+As with the Fusiliers, they will be forced to use a much weaker attack if pulled to the front. Also like the Fusiliers, you should take them out first.
+{{clear}}
+
+==Abilities==
+{{monsterabilities
+|level=4
+|attack1name=Blanket Fire
+|attack1type=Ranged
+|attack1req=2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=93.75
+|attack1crit=7
+|attack1damage=2-6
+|attack1effect=[[File:Poptext_debuff.png|20px]] 160% [[Debuff]]: -6 DODGE<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +4
+|attack1self=
+|attack2name=Rushed Shot
+|attack2type=Melee
+|attack2req=1
+|attack2tar=1,2,3
+|attack2acc=83.75
+|attack2crit=15
+|attack2damage=4-9
+|attack2effect=
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+== Related Enemies ==
+===All Areas===
+*[[Brigand Cutthroat]]
+*[[Brigand Fusilier]]
+*[[Brigand Bloodletter]]
+*[[Brigand Raider]]
+===Bosses===
+*[[Brigand Pounder]]
+*[[Brigand Matchman]]
+*[[Brigand Vvulf]]
+*[[Barrel O' Bombs]]
+
+==Gallery==
+<gallery>
+Brigand-hunter.gif|Brigand Hunter's combat animation
+Brigand Hunter.png|Hunter Fusilier attacking
+Hunter Defend.png|Hunter Fusilier defending
+Hunter Dead.png|Hunter Fusilier's corpse.
+</gallery>
+
+== Trivia ==
+* The Brigand Hunter was added in the [[17 May 2016 Patch|''Everything Burns'']] update, along with the [[Brigand Raider]] and the boss [[Brigand Vvulf]].
+* Originally the Brigand Hunter could only be found in the quest [[Wolves at the Door]], but a later update added the possibility of encountering them in every normal champion level quest.
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category: Human]]

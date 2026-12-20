@@ -1,0 +1,96 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Swine Skiver
+| image = [[File:Swine_Skiver.png|170px]]
+| enemyclass = [[Enemy_Type#Human|Human]]/[[Enemy_Type#Beast|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 49
+| dodgeA = 31.25
+| protectionA = 15
+| speedA = 9
+| stun = 85
+| blight = 100
+| bleed = 60
+| debuff = 70
+| mov = 65
+}}
+</div>
+{{quote|The porcine horrors of the [[Warrens]] delight in the manic cruelty of the hunt.
+
+''There is no finer sport to the Pig-Men than the pursuit of screaming victims through the labyrinthine squalor of the [[Warrens]]. Although their blood lust is insatiable, they are not overly fond of drawn out chases. Thus Skivers have been bred and trained as expert javelineers. Even the swiftest runner cannot outpace a hurled missile! Then, slow, potent, paralytic toxins do the rest of the work, reducing the pursued prey to a crawling, twitching wretch – screaming for mercy that will never come!|[https://www.darkestdungeon.com/radiant-update-community-survey-and-the-swine-skiver/ Radiant Update Teasers]}}
+
+The [[Swine Skiver]] is a [[Enemy_Type#Human|Human]]/[[Enemy_Type#Beast|Beast]] type enemy that only appears in [[Resolve Level|Champion]] level dungeons in the [[Warrens]]. It is a hard-hitting and evasive fighter, capable of [[blight|blighting]] and [[debuff|debuffing]] multiple heroes in a single move, and delivering a powerful {{Stun|-}} that also [[move|disrupts]] party formation.
+
+__TOC__
+== Behavior ==
+The Swine Skiver will always spawn in either position 3 or 4, usually the latter. It has an equal chance to use either ''Spit to Roast'', a single-target stun and knockback which will move the Skiver forward, or ''Cripple Them'', striking heroes in the 3 back ranks with blight and a nasty debuff. It is 6x more likely to target [[mark|marked]] heroes with ''Spit to Roast'', so be especially careful with self-marking skills like the [[Crusader|Crusader's]] ''Bulwark of Faith''.
+
+If you bring the Skiver to position 2 while other enemies are alive, it will use ''Goring Flight'', a weak attack that moves itself back to position 4 where it will keep using ''Spit to Roast'' or ''Cripple Them''. In position 1, it can only use ''Goring Flight''.
+
+==Abilities==
+{{monsterabilities
+|level=3
+|attack1name=Spit to Roast
+|attack1type=Ranged
+|attack1req=2,3,4
+|attack1tar=1,2,3
+|attack1acc=107.5
+|attack1crit=21
+|attack1damage=12-18
+|attack1effect=[[File:Poptext_stun.png|20px]] 130% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 120% [[Move|Knockback]] 3
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+|attack2name=Cripple Them
+|attack2type=Ranged
+|attack2req=2,3,4
+|attack2tar=2+3+4
+|attack2acc=97.5
+|attack2crit=9
+|attack2damage=6-13
+|attack2effect=[[File:Poptext_debuff.png|20px]] 130% [[Debuff]]: -8 DODGE, -6 SPD<br/>[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3
+|attack2self=
+|attack3name=Goring Flight
+|attack3type=Melee
+|attack3req=1,2
+|attack3tar=1,2
+|attack3acc=92.5
+|attack3crit=7
+|attack3damage=4-7
+|attack3effect=
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Back]] 4
+}}
+
+== Strategy ==
+It is advised to take any Skivers out as fast as possible, as it will do a lot of damage in rapid succession, especially to the heroes in the back-line ranks. A single [[Critical Hit|crit]] with either ''Cripple Them'' or ''Spit to Roast'' can be devastating for the party. The most effective way to prevent Skivers from doing much lasting harm is to pull them to the front, so they use ''Goring Flight'' instead of the other powerful attacks, using skills like a [[Bounty Hunter|Bounty Hunter's]] ''Come Hither''. That said, ''Goring Flight'' will send it back to position 4, so there is only a brief opportunity to kill the Skiver before it escapes again, and one must be vigilant in keeping it up front to prevent javelins raining down on your team.
+
+==Gallery==
+<gallery>
+Swine-skiver.gif|Swine Skiver's combat animation
+Skiver Throw.png|Swine Skiver using Spit to Roast
+Skiver Gore.png|Swine Skiver using Goring Flight
+Skiver Spears.png|Swine Skiver using Cripple Them
+Skiver Defend.png|Swine Skiver defending
+Skiver Dead.png|Swine Skiver's corpse.
+</gallery>
+
+==Related Enemies==
+===Swinefolk===
+*[[Swine Chopper]]
+*[[Swine Slasher]]
+*[[Swine Wretch]]
+*[[Swine Drummer]]
+*[[Swinetaur]]
+===Bosses===
+*[[Swine Prince]]
+*[[Wilbur]]
+*[[Flesh]]
+
+==See also==
+* [[Swine Skiver (Darkest Dungeon II)]]
+
+{{EnemyNav}}
+[[Category:Beast]]
+[[Category:Human]]
+[[Category:Enemies]]
+[[Category:Swine]]
+[[Category:Champion Enemy]]

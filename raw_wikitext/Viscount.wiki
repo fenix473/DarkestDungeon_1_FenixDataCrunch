@@ -1,0 +1,334 @@
+{{CourtyardTabs/ServedCold}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Viscount
+| image = [[File:Viscount.png|300px]]
+| turns = [[File:Turnticker.png|20px]] [[File:Turnticker.png|20px]] [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy_Type|Bloodsucker]]
+| size = [[Size|Average]] (1)
+| hpA = 127
+| hpB = 153
+| NG+ = Bloodmoon 
+| dodgeA = 23
+| protectionA = 0%
+| speedA = 5
+| stunA = 50%
+| blightA = 90%
+| bleedA = 65%
+| debuffA = 65%
+| movA = 90%
+}}
+</div>
+{{Quote| The feasting and revelry would last for weeks at a time. Great stone tables were set with such an abundance of rare delicacies that we would stuff ourselves until the exotic became mundane. When the lavish spread began to spoil, a ravenous gourmand gleefully proposed that we sample from the fetid pile of composting refuse ! The notion was dismissed as decidedly unhealthy. But days later, he was found cackling madly atop a heap of rancid comestibles, licking his fingers in delight.
+|[[The Ancestor]]}}
+The '''Viscount''' is the [[Enemy_Type#Bloodsucker|Bloodsucker]] [[boss]] fought in the [[Courtyard]] during the ''Served Cold'' (LVL 5 Epic) quest.
+
+__TOC__
+
+==Behaviour==
+<!-- should separate behaviour and strategy (move to the strategy section below) -->
+The fight consists of the Viscount himself plus three bodies which occupy the other ranks. 
+
+The Viscount as his first action will always eat one of the bodies, healing, buffing, and/or debuffing himself. Eating the biggest body will use 2 of his actions, and has a 3-turn cooldown, while eating the smallest body will use 1 of his actions. 
+
+Viscount is generally not a huge threat to pretty much any team with good damage output, since he has miserable HP and generally bad defenses. Very often a team that can beat the dungeon can easily take him out. (For reference: Champion Hag, who can easily be bursted down, has more HP (135/162) than Viscount (127/153) while being much safer from most damage due to her position in the backline) This often means that a team that can easily beat the dungeon will also beat the boss relatively easily.
+
+Because of this, it's often wise to completely ignore the Bodies and simply hit Viscount really hard. His low [[Stun]] resist is also something to take note of, as pretty much any hero with just '''Dazzling Mirror''' can get a guaranteed Stun. His Damage over Time resists are also very low across the board for a boss, often allowing [[Bleed|Bleeds]] and [[Blight|Blights]] to chew through his HP due to his 3 actions. He can move into the backline at times using '''Hungry Eyes''', which makes having good reach a good idea. He can also push heroes backwards using '''Served Rare''', making position flexibility useful.
+
+[[Crimson Curse]] is extremely useful, as drinking another Vial of Blood can almost double a hero's damage while in Bloodlust, allowing the party to rush down the boss very quickly.
+
+In return, Viscount does very little. His Body Eating rarely matters, as he barely gets any actions in when the party cycles Stuns, since a single one denies pretty much the entire buff. This is due to the buff only lasting 3 turns, which means if he is stunned for one action, he only gets one more action with the buff up, since his third action will be used in the next round to eat another body. 
+
+His damage is utterly unimpressive, as his strongest attack damage-wise, '''Refined Pairing''' has a 40% chance to simply be weaker than Chevalier's '''Subterranean Skewer'''. His other skills are extremely unreliable, with all of them needing to rely on chances to deal Stress or target multiple enemies. Combined with his very low Stun resist, the party can often lower his damage to make him barely deal more damage than a Chevalier on a good roll. His Riposte is somewhat dangerous, but his low Stun resist allows the party to simply stop it completely.
+
+The buffs from eating a body also barely help this:
+* '''Miserly Morsel''' pretty much removes all threat from the fight, since the -25% dmg debuff cuts into his already miserable damage. The 5% extra crit can be somewhat threatening, but the -dmg also massively cuts into his crit damage. 
+* '''Square Meal''' is probably the most dangerous, since the higher Dodge can throw off parties with ACC struggles. He only ends up at 48 Dodge, which is not super high, with other enemies like [[Hateful Virago]] getting similar Dodge from the start. The ACC buff can be fairly dangerous as well, but his attacks still lack stopping power, dealing generally poor damage. The extra SPD barely matters, since it doesn't affect him until next turn, where his first action will always be used to eat a body, meaning outspeeding him is still not very difficult.
+*'''Ravenous Feast''' has a massive +50% dmg buff, but basically halves his damage output by taking away one of his actions. Immediately, it becomes very easy to kill him, as he basically cannot dodge anything for the rest of the turn, giving even [[Leper#Chop|Chop's]] 95 base ACC only a 3% chance to miss. The -SPD also makes it very easy to simply outspeed him the next turn, which can often lead to a chainstun if the hero has a high Stun chance, such as Occultist utilizing '''Hands from the Abyss''' with '''Demon's Cauldron''', which completely denies the entire buff. The -20 ACC also makes every attack extremely unreliable, giving a level 5 Flagellant, who has the lowest base Dodge of any level 5 hero, a 40% to dodge his attacks with no investment. The only time this really becomes dangerous if the party can't Stun him and he manages to get a '''Square Meal''' on the next turn, giving Viscount a single attack with his normal ACC and +50% damage. This is extraordinarily rare though, as killing Viscount quickly is extremely easy. 
+
+== Abilities ==
+{{monsterabilities
+|level=3
+|attack1name=Miserly Morsel
+|attack1type=support
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=
+|attack1self=Cure[[File:Poptext_poison.png|20px]] [[Blight]] and [[File:Poptext_bleed.png|20px]] [[Bleed]]<br/> Gain [[File:Poptext_poison.png|20px]] [[Blight]] and/or [[File:Poptext_bleed.png|20px]] [[Bleed]] equal to inflicted rate on the Emaciated Body <br/>
+[[File:Skill_attribute_heal.png|20px]] Heal 10<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +5% CRIT<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -25% DMG
+[[File:Turnticker.png|20px]]Consumes 1 extra turn
+|attack2name=Square Meal
+|attack2type=support
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=
+|attack2self=Cure[[File:Poptext_poison.png|20px]] [[Blight]] and [[File:Poptext_bleed.png|20px]] [[Bleed]]<br/> Gain [[File:Poptext_poison.png|20px]] [[Blight]] and/or [[File:Poptext_bleed.png|20px]] [[Bleed]] equal to inflicted rate on the Body <br/>[[File:Skill_attribute_heal.png|20px]] Heal 35<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +25 DODGE, +20 ACC, +6 SPD
+|attack3name=Ravenous Feast
+|attack3type=support
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4 (allies).
+|attack3acc=0
+|attack3crit=9
+|attack3damage=9
+|attack3effect=
+|attack3self=Cure[[File:Poptext_poison.png|20px]] [[Blight]] and [[File:Poptext_bleed.png|20px]] [[Bleed]]<br/> Gain [[File:Poptext_poison.png|20px]] [[Blight]] and/or [[File:Poptext_bleed.png|20px]] [[Bleed]] equal to inflicted rate on the Bloodstuffed Body <br/>[[File:Skill_attribute_heal.png|20px]] Heal 50<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +50% DMG<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -25 DODGE, -20 ACC, -4 SPD<br>[[File:Turnticker.png|20px]][[File:Turnticker.png|20px]]Consumes 2 extra turns
+|attack4name=Hungry Eyes
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4, 40% +2 Targets
+|attack4acc=97.5
+|attack4crit=5
+|attack4damage=2-5
+|attack4effect=[[File:Tray afflicted.png|20px]] 95% [[Stress]] +15
+|attack4self=[[File:Poptext_riposte.png|20px]] Riposte: -15% DMG, +2% CRIT<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +20 ACC<br/>[[File:Poptext move.png|20px]] [[Move|Shuffle]] 
+|attack5name=Riposte attack
+|attack5type=
+|attack5req=1, 2, 3, 4
+|attack5tar=1, 2, 3, 4
+|attack5acc=102.5
+|attack5crit=9
+|attack5damage=6-13
+|attack5effect=[[File:Tray afflicted.png|20px]] 90% [[Stress]] +5
+|attack5self=
+|attack6name=Refined Pairing
+|attack6type=
+|attack6req=1, 2, 3, 4
+|attack6tar=1, 2, 3, 4, 60% +1 Target
+|attack6acc=97.5
+|attack6crit=19
+|attack6damage=5-14
+|attack6effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 3<br/>[[File:Tray afflicted.png|20px]] 90% [[Stress]] +8
+|attack6self=
+|attack7name=Served Rare
+|attack7type=
+|attack7req=1, 2, 3, 4
+|attack7tar=1, 2
+|attack7acc=102.5
+|attack7crit=3
+|attack7damage=7-12
+|attack7effect=[[File:Poptext move.png|20px]] 140% [[Move|Push]] 3<br/>[[File:Tray afflicted.png|20px]] 90% [[Stress]] +10
+|attack7self=
+}}
+
+== Bloodbags ==
+Bloodbags are fleshy cocoon-like sacks that hang from the ceiling of the Viscount’s Banquet Hall, and within them are the still living and half-eaten "guests" that were invited by the Viscount to join him for dinner.
+{|
+|- valing = "top"
+|
+{| class="wikitable charactertable" float:right;"
+! colspan="2" class="tabletitle" style="width:300px;font-size:10pt;font-weight:bold" | Emaciated Body
+|-
+| colspan="2" class="accent3tablecell" style="text-align:center;font-size:9pt; width:300px;" | [[File:Bodybag1.png|79px]]
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Enemy Class
+|class="accent3tablecell" style="width:150px;"|[[Enemy Type|Bloodbag]]
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Size
+| class="accent3tablecell" style="width:150px;"|[[Size|Average]] (1)
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Actions per round
+| class="accent3tablecell" style="width:150px;"|None
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Viscount Skill
+| class="accent3tablecell" style="width:150px;"|Miserly Morsel
+|-
+! colspan="2" class="tabletitle" |Base Stats
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px "|HP
+|class="accent1tablecell"|31
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px "|HP (Bloodmoon mode)
+|class="accent1tablecell"|
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Dodge
+|class="accent1tablecell"|0
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Protection
+|class="accent1tablecell"|0%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Speed
+|class="accent1tablecell"|2
+|- 
+! colspan="2" class="tabletitle"|Resistances 
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_stun.png|20px]] Stun
+|class="accent1tablecell"|90%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_poison.png|20px]] Blight
+|class="accent1tablecell"|50%
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_bleed.png|20px]] Bleed
+|class="accent1tablecell"|110%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_debuff.png|20px]] Debuff
+|class="accent1tablecell"|245%
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_move.png|20px]] Move 
+|class="accent1tablecell"|50%
+|}
+|
+{| class="wikitable charactertable" float:right;"
+! colspan="2" class="tabletitle" style="width:300px;font-size:10pt;font-weight:bold" | Body
+|-
+| colspan="2" class="accent3tablecell" style="text-align:center;font-size:9pt; width:300px;" | [[File:Bodybag2.png|80px]]
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Enemy Class
+|class="accent3tablecell" style="width:150px;"|[[Enemy Type|Bloodbag]]
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Size
+| class="accent3tablecell" style="width:150px;"|[[Size|Average]] (1)
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Actions per round
+| class="accent3tablecell" style="width:150px;"|None
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Viscount Skill
+| class="accent3tablecell" style="width:150px;"|Square Meal 
+|-
+! colspan="2" class="tabletitle" |Base Stats
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px "|HP
+|class="accent1tablecell"|55
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px "|HP (Bloodmoon mode)
+|class="accent1tablecell"|
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Dodge
+|class="accent1tablecell"|0
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Protection
+|class="accent1tablecell"|0%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Speed
+|class="accent1tablecell"|2
+|- 
+! colspan="2" class="tabletitle"|Resistances 
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_stun.png|20px]] Stun
+|class="accent1tablecell"|90%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_poison.png|20px]] Blight
+|class="accent1tablecell"|70%
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_bleed.png|20px]] Bleed
+|class="accent1tablecell"|80%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_debuff.png|20px]] Debuff
+|class="accent1tablecell"|245%
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_move.png|20px]] Move 
+|class="accent1tablecell"|80%
+|}
+|
+{| class="wikitable charactertable" float:right;"
+! colspan="2" class="tabletitle" style="width:300px;font-size:10pt;font-weight:bold" | Bloodstuffed Body
+|-
+| colspan="2" class="accent3tablecell" style="text-align:center;font-size:9pt; width:300px;" | [[File:Bodybag3.png|117px]]
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Enemy Class
+|class="accent3tablecell" style="width:150px;"|[[Enemy Type|Bloodbag]]
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Size
+| class="accent3tablecell" style="width:150px;"|[[Size|Average]] (1)
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Actions per round
+| class="accent3tablecell" style="width:150px;"|None
+|-
+|class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Viscount Skill
+| class="accent3tablecell" style="width:150px;"|Ravenous Feast 
+|-
+! colspan="2" class="tabletitle" |Base Stats
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px "|HP
+|class="accent1tablecell"|72
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px "|HP (Bloodmoon mode)
+|class="accent1tablecell"|
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Dodge
+|class="accent1tablecell"|0
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Protection
+|class="accent1tablecell"|0%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Speed
+|class="accent1tablecell"|2
+|- 
+! colspan="2" class="tabletitle"|Resistances 
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_stun.png|20px]] Stun
+|class="accent1tablecell"|90%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_poison.png|20px]] Blight
+|class="accent1tablecell"|90%
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_bleed.png|20px]] Bleed
+|class="accent1tablecell"|60%
+|- 
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_debuff.png|20px]] Debuff
+|class="accent1tablecell"|245%
+|-
+| class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_move.png|20px]] Move 
+|class="accent1tablecell"|120%
+|}
+|}
+
+==Trophy==
+{{TrinketsTable|
+{{Trinkets/Unique/Viscount}}
+}}
+
+==Strategy==
+===Team selection===
+====Preferred Heroes====
+* [[Antiquarian]] - Can completely shut down the Boss using a Dodge-stacking team. 
+* [[Highwayman]] - Deals great damage to any Rank from any Rank. '''Riposte''' can be very unreliable, since it's 85 base ACC needs a lot of buffs to be good damage, but it can counter Viscount's multitargets. A Ranged build can get around this, but has a lower potential damage output. 
+* [[Houndmaster]] - Good damage to any Rank and hard to disrupt when he starts in the back. His Bleeds tick fully very fast, giving him incredible damage output. Dog Treats can increase his damage even further, with Mark also being an option even though it ticks through decently quickly. His Guard can also be used to prevent a position-reliant hero from getting pushed back. Since he's often on the team that takes on the dungeon, it's easy to bring him into the Bossfight after doing the dungeon. 
+* [[Jester]] - Can buff up the team to take out Viscount extremely quickly, with Finale being able to oneshot Viscount when fully buffed up or getting the final push of damage even after just a single buff due to his miserably HP. He can be disrupted relatively easily when someone else gets pushed behind him, moving him up front.
+* [[Occultist]] - Can easily Stun Viscount even when he has the +50% Stun resist buff. His utility isn't super useful, since they wear off quickly. His damage also isn't super good, but since he is guaranteed trading his action for Viscount's that alone is more than enough. His Heal is extremely flexible, allowing him to ignore being pushed back. He's usually on most teams for the dungeon, causing him to be on most Viscount teams.
+* [[Plague Doctor]] - Extremely high damage output since her DoT effects tick through immediately. She can clear Viscount's Bleeds and she can both reposition and Stun Viscount without triggering his Riposte using '''Disorienting Blast'''. Extremely common to bring due to her insane usefulness in the dungeon. 
+* [[Shieldbreaker]] - Good damage from almost every Rank into every Rank. She is commonly on dungeon teams, making her a common pick for the bossfight as well. 
+
+====Reasonable Choices====
+* [[Abomination]] - '''Rage''' hits insanely hard, but can't reach Viscount if he ever moves into Rank 4. Getting pushed backwards can also hurt Abom quite a bit, since '''Slam''' has very limited reach. His Stun can be very strong, especially when combined with '''Broken Key''' and '''Dazzling Mirror'''.
+* [[Arbalest]]/[[Musketeer]] - Can deal good damage if Viscount doesn't move into Rank 1. Her Mark bonus is rather useless, as Viscount's 3 actions often means it has to be reapplied each turn, unless Viscount used '''Ravenous Feast'''.
+* [[Bounty Hunter]] - Can deal good damage, but his Mark bonus often doesn't come into play due to Viscount's 3 actions. 
+* [[Crusader]] - '''Holy Lance''' can deal great damage, but can't target Viscount in Rank 1. Similarly, '''Smite''' can't target Viscount in Rank 3/4, but deals great damage when he is in Rank 1/2.
+* [[Flagellant]] - Can inflict Bleed on the Viscount to chew through him very quickly. '''Reclaim''' can heal, but Viscount rarely deals enough damage before dying. While hitting Viscount isn't a problem, getting pushed back can take away his action.
+* [[Grave Robber]] - '''Lunge''' can deal incredible damage, but can't hit Viscount when he moves into Rank 4. 
+* [[Hellion]] - She can deal incredible damage to each Rank, but can get disrupted by getting pushed back, since '''If it Bleeds''' can't reach Rank 1/4. 
+* [[Leper]] - Deals fantastic damage when Viscount is up front, but can't reach him when he moves back or Leper gets pushed. 
+* [[Man-at-Arms]] - Doesn't deal great damage and getting pushed back can disrupt him a bit. His buffs are very useful and he can Stun Viscount easily with '''Rampart Shield'''. His Guard can also prevent more position-reliant heroes from getting pushed. 
+* [[Vestal]] - Deals very poor damage to Viscount and her healing is often unneeded since he dies so quickly. Her Stun is decently useful, but other heroes have much more consistent options.
+
+==Gallery==
+<gallery>
+Viscount.gif|Viscount's combat animation
+Viscount-average.gif|Viscount's combat animation (average)
+Viscount-bloated.gif|Viscount's combat animation (bloated)
+Viscount-emaciated.gif|Viscount's combat animation (emaciated)
+Viscount Feed.png|Viscount using Miserly Morsel, Square Meal or Ravenous Feast.
+Viscount Eyes.png|Viscount using Hungry Eyes
+Viscount.png|Viscount using Refined Pairing or his Riposte
+Viscount Legs.png|Viscount using Served Rare 
+Viscount Defend.png|Viscount defending
+Body-emaciated.gif|Emaciated Body's combat animation
+Body.gif|Body's combat animation
+Body-bloodstuffed-optmized.gif|Bloodstuffed Body's combat animation
+Bloodbag1 defend.png|Emaciated Body defending
+Bloodbag2 defend.png|Body defending
+Bloodbag3 defend.png|Bloodstuffed Body defending
+</gallery>
+
+== Trivia ==
+* Unlike the [[Baron]] and the [[Countess]], the Viscount is the only central boss that lacks a "the thirst" attack, preferring to feed from his hanging bodies than from heroes.
+*In contrast to the Emaciated Body and Body, which appear to be normal humans, the Bloodstuffed Body appears to be one of the Viscount's fellow Bloodsuckers (an Esquire, judging by the wig and general placement of the limbs along with his shoes).
+* The Viscount is voiced by Youtuber/Streamer Baertaffy, who is also the voice of the Fanatic and the Baron.
+
+{{BossesNav}}
+[[Category:Bloodsucker]][[Category:Crimson Court Enemies]]

@@ -1,0 +1,346 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfoboxBig
+| name = Courtesan
+| image = 
+<tabber>
+Thirsty =
+[[File:Courtesan.png|150px]]
+|-|
+Bloodlust =
+[[File:Courtesan Monster.png|219px]]
+</tabber>
+| turns = [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy Type|Bloodsucker]]
+| size = [[Size|Average]]
+| varA = Courtesan
+| varB = Courtesan
+| varC = Courtesan
+| hpA = 13
+| hpB = 19
+| hpC = 27
+| hpD = 
+| hpE = 
+| hpF = 
+| NG+ = Bloodmoon
+| dodgeA = 6
+| dodgeB = 15
+| dodgeC = 29
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stunA = 45%
+| stunB = 65%
+| stunC = 90%
+| blightA = 40%
+| blightB = 60%
+| blightC = 85%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 65%
+| debuffA = 35%
+| debuffB = 55%
+| debuffC = 80%
+| movA = 30%
+| movB = 50%
+| movC = 75%
+}}
+</div>
+'''Courtesan '''is a [[enemy type#Bloodsucker|Bloodsucker]]-type enemy found in the Courtyard.
+
+__TOC__
+==Behavior==
+The Courtesan typically allows her allies to do the hard work of dispatching intruders, but that is not to say she is entirely helpless. She supports her allies quite effectively by applying {{Mark|-|name=Marks}} and granting large bonuses to PROT and damage with her skills. Once she reveals her true form, she becomes a fierce combatant all on her own, capable of taking full advantage of the groundwork she laid under her guise of humanity.
+
+Because the Courtesan has five different abilities to choose from in Thirsty form, she can act somewhat unpredictably. Sometimes she uses relatively unimpactful skills like Damsel in Distress or Mind Your Manners, but she cannot be ignored because of her potential to use her more dangerous abilities. The Thirst and Careless Whispers both deal heavy {{Stress}} [[Stress]] damage, and thus she should be prioritized if there are not more threatening enemies.
+{{clear}}
+
+== Abilities ==
+This enemy does not appear in Apprentice-level [[Courtyard]].
+===Thirsty Form===
+<!--
+{{monsterabilities
+|level=1
+|attack1name=Careless Whispers
+|attack1type=Ranged
+|attack1req=2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=92.5
+|attack1crit=0
+|attack1damage=2-2
+|attack1effect=[[File:Poptext_horror.png|20px]] [[Horror]] 4<br/>[[File:Poptext_debuff.png|20px]] 80% [[Debuff]]: -5 ACC
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack2name=Midnight Minuet
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1+2+3+4 (allies)
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Poptext_move.png|20px]] [[Move|Shuffle]] allies<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -20 ACC<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +3 SPD, +20% DMG
+|attack2self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -20 ACC<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +3 SPD, +20% DMG
+|attack3name=Mind Your Manners
+|attack3type=Melee
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4
+|attack3acc=87.5
+|attack3crit=4
+|attack3damage=3-4
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack3self=
+|attack4name=Damsel In Distress
+|attack4type=Support
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4 (allies)
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Poptext_buff.png|20px]] [[Buff]]: +25% PROT<br/>[[File:Poptext_guard.png|20px]] [[Guard]]<br>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack4self=[[File:Poptext_guard.png|20px]] Guarded
+|attack5name=The Thirst
+|attack5type=Melee
+|attack5req=1, 2, 3, 4
+|attack5tar=1, 2, 3, 4
+|attack5acc=92.5
+|attack5crit=0
+|attack5damage=2-4
+|attack5effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br/>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +8
+|attack5self=Switch form to Bloodlust<br/>[[File:Skill_attribute_heal.png|20px]] Heal 6<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +15 DODGE<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+}}
+-->
+<tabber>
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Careless Whispers
+|attack1type=Ranged
+|attack1req=2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=98.75
+|attack1crit=3
+|attack1damage=2-3
+|attack1effect=[[File:Poptext_horror.png|20px]] [[Horror]] 4<br/>[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -5 ACC
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack2name=Midnight Minuet
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1+2+3+4 (allies)
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Poptext_move.png|20px]] [[Move|Shuffle]] allies<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -16 ACC<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +4 SPD, +25% DMG
+|attack2self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -16 ACC<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +4 SPD, +25% DMG
+|attack3name=Mind Your Manners
+|attack3type=Melee
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4
+|attack3acc=93.75
+|attack3crit=9
+|attack3damage=3-6
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack3self=
+|attack4name=Damsel In Distress
+|attack4type=Support
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4 (allies)
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Poptext_buff.png|20px]] [[Buff]]: +35% PROT<br/>[[File:Poptext_guard.png|20px]] [[Guard]]<br> [[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack4self=[[File:Poptext_guard.png|20px]] Guarded
+|attack5name=The Thirst
+|attack5type=Melee
+|attack5req=1, 2, 3, 4
+|attack5tar=1, 2, 3, 4
+|attack5acc=98.75
+|attack5crit=5
+|attack5damage=3-5
+|attack5effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br/>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +8
+|attack5self=Switch form to Bloodlust<br/>[[File:Skill_attribute_heal.png|20px]] Heal 8<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +18 DODGE<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4<br/>[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust*<br>
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Careless Whispers
+|attack1type=Ranged
+|attack1req=2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=112.5
+|attack1crit=4
+|attack1damage=3-5
+|attack1effect=[[File:Poptext_horror.png|20px]] [[Horror]] 4<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -5 ACC
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack2name=Midnight Minuet
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1+2+3+4 (allies)
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Poptext_move.png|20px]] [[Move|Shuffle]] allies<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -12 ACC<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +5 SPD, +30% DMG
+|attack2self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -12 ACC<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +5 SPD, +30% DMG
+|attack3name=Mind Your Manners
+|attack3type=Melee
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4
+|attack3acc=107.5
+|attack3crit=10
+|attack3damage=5-9
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack3self=
+|attack4name=Damsel In Distress
+|attack4type=Support
+|attack4req=1, 2, 3, 4
+|attack4tar=1, 2, 3, 4 (allies)
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Poptext_buff.png|20px]] [[Buff]]: +45% PROT<br/>[[File:Poptext_guard.png|20px]] [[Guard]]<br> [[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack4self=[[File:Poptext_guard.png|20px]] Guarded
+|attack5name=The Thirst
+|attack5type=Melee
+|attack5req=1, 2, 3, 4
+|attack5tar=1, 2, 3, 4
+|attack5acc=112.5
+|attack5crit=6
+|attack5damage=4-8
+|attack5effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br/>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +8
+|attack5self=Switch form to Bloodlust<br/>[[File:Skill_attribute_heal.png|20px]] Heal 10<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +20 DODGE<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4<br/>[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust*<br>
+}}
+</tabber>
+<sub>*Unlike other self effects, the transformation requires a successful hit.</sub>
+===Bloodlust Form===
+<!--
+{{monsterabilities
+|level=1
+|attack1name=The Thirst
+|attack1type=
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=82.5
+|attack1crit=2
+|attack1damage=2-8
+|attack1effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br/>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack1self=[[File:Skill_attribute_heal.png|20px]] Heal 6<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -20 ACC, -4 SPD<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Renewed Appetite
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 3, 4
+|attack2acc=82.5
+|attack2crit=2
+|attack2damage=2-5
+|attack2effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 2<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +6
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack3name=Expose the Vein
+|attack3type=
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4
+|attack3acc=87.5
+|attack3crit=8
+|attack3damage=1-3
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]<br/>[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -20% Bleed resist, -5% PROT
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+}}
+-->
+<tabber>
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=The Thirst
+|attack1type=
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=88.75
+|attack1crit=6
+|attack1damage=3-10
+|attack1effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br/>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack1self=[[File:Skill_attribute_heal.png|20px]] Heal 8<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -18 ACC, -3 SPD<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Renewed Appetite
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 3, 4
+|attack2acc=88.75
+|attack2crit=6
+|attack2damage=3-6
+|attack2effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +8
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack3name=Expose the Vein
+|attack3type=
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4
+|attack3acc=93.75
+|attack3crit=12
+|attack3damage=2-3
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -23% Bleed resist, -7% PROT
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=The Thirst
+|attack1type=
+|attack1req=1, 2, 3, 4
+|attack1tar=1, 2, 3, 4
+|attack1acc=102.5
+|attack1crit=7
+|attack1damage=5-15
+|attack1effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br/>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack1self=[[File:Skill_attribute_heal.png|20px]] Heal 10<br/>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -15 ACC, -2 SPD<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Renewed Appetite
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4
+|attack2tar=1, 2, 3, 4
+|attack2acc=102.5
+|attack2crit=7
+|attack2damage=4-10
+|attack2effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 4<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack3name=Expose the Vein
+|attack3type=
+|attack3req=1, 2, 3, 4
+|attack3tar=1, 2, 3, 4
+|attack3acc=107.5
+|attack3crit=13
+|attack3damage=3-5
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -26% Bleed resist, -9% PROT
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+}}
+</tabber>
+==Related Enemies==
+===All Areas===
+* [[Supplicant]]
+* [[Sycophant]]
+* [[Gatekeeper]]
+* [[Chevalier]]
+===The Courtyard===
+* [[Manservant]]
+* [[Esquire]]
+<!--* [[Courtesan]]-->
+===Bosses===
+* [[Crocodilian]]
+* [[Baron]]
+* [[Viscount]]
+* [[Countess]]
+* [[Garden Guardian]]
+==Gallery==
+<gallery>
+Courtesan.gif|Courtesan's combat animation
+Courtesan Whispers.png|Courtesan using ''Careless Whispers''
+Courtesan.png|Courtesan using ''Midnight Minuet''
+Courtesan Slap.png|Courtesan using ''Mind Your Manners''
+Courtesan Defend.png|Courtesan using ''Damsel In Distress'' or defending in Thirsty form
+Courtesan Feed.png|Courtesan using ''The Thirst'' in Thirsty form
+Courtesan-edited.gif|Courtesan Bloodlust form's combat animation
+Courtesan Monster.png|Courtesan using ''The Thirst'' in Bloodlust form or ''Renewed Appetite''
+Courtesan Claw.png|Courtesan using ''Expose the Vein''
+Courtesan Monster Defend.png|Courtesan defending in Bloodlust form
+Courtesan Dead.png|Courtesan's corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Bloodsucker]]

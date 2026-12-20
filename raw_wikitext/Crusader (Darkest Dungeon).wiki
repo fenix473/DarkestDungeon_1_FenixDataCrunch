@@ -1,0 +1,415 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Crusader (disambiguation)}}
+{{HeroTabs}}
+<div class="floatright">
+{{CharacterInfobox
+| name = Crusader
+| image = [[File:Crusader.png|250px]]
+| maxhp = 33
+| maxhpperrank = 7
+| dodge = 5
+| dodgeperrank = 5
+| protection = 0
+| speed = 1
+| speed2 = 1
+| speed3 = 2
+| speed4 = 2
+| speed5 = 3
+| accuracy = 0
+| criticalhit = 3
+| criticalhit2 = 4
+| criticalhit3 = 5
+| criticalhit4 = 6
+| criticalhit5 = 7
+| damage = 6-12
+| damage2 = 7-14
+| damage3 = 8-16
+| damage4 = 9-17
+| damage5 = 10-19
+| stun = 40
+| blight = 30
+| disease = 30
+| deathblow = 67
+| mov = 40
+| bleed = 30
+| debuff = 30
+| trap = 10
+| religious = Yes
+| provisions = Holy Water
+| critbonus = +15% PROT
+}}
+</div>
+{{quote|A mighty sword arm anchored by holy purpose - a zealous warrior!|[[The Ancestor]]}}
+The '''Crusader''' is one of the playable [[Heroes (Darkest Dungeon)|Heroes]] in ''[[Darkest Dungeon]]''. He is a very strong and flexible generalist: he can attack any rank with high damage, and he also has a variety of support skills that can heal the party's health and stress, and increase the [[Light Meter]]. He also has excellent survivability, with the second highest maximum HP of all heroes, and the ability to increase his own [[PROT]].
+
+His main weakness is his extremely low [[SPD]], the lowest of all heroes, so other party members should be chosen with this in mind. He is quite effective when paired with fast {{Stun|-|name=stunners}} or dancers, for example, who can negate his weakness or even turn it into a strength.
+
+Outside of combat, the Crusader also has very useful [[#Camping Skills|camping skills]] that enable him to prevent [[Night-Time Ambush]] and significantly heal his own stress and his teammates'.
+
+__TOC__
+
+==Combat Skills==
+{{quote|Battle-hardened and stalwart, the Crusader has held the front lines in a hundred holy wars. He either attacks foes head-on with righteous fury, or embraces a melee support role by leveraging his powerful defensive buffs & off-heals.|[[Guild]]}}
+
+{{Heroability
+|name=Smite
+|image=Smite.png
+|heal=
+|range=
+|rank=12
+|target=12
+|value=+0%
+|accuracy=85
+|crit=0%
+|effect=+15% DMG vs Unholy
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=1%
+|effectlv2=+20% DMG vs Unholy
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=2%
+|effectlv3=+25% DMG vs Unholy
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=3%
+|effectlv4=+30% DMG vs Unholy
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=4%
+|effectlv5=+35% DMG vs Unholy
+|selflv5=
+|sound1= [[File:Char al cru smite.wav]]
+|sound2= [[File:Char al cru smite miss.wav]]
+}}
+{{Heroability
+|name=Zealous Accusation
+|image=Zealous_Accusation.png
+|heal=
+|range=ranged
+|rank=12
+|target=1+2
+|value=-40%
+|accuracy=85
+|crit=-4%
+|effect=
+|self=
+|valuelv2=-40%
+|accuracylv2=90
+|critlv2=-3%
+|effectlv2=
+|selflv2=
+|valuelv3=-40%
+|accuracylv3=95
+|critlv3=-2%
+|effectlv3=
+|selflv3=
+|valuelv4=-40%
+|accuracylv4=100
+|critlv4=-1%
+|effectlv4=
+|selflv4=
+|valuelv5=-40%
+|accuracylv5=105
+|critlv5=0%
+|effectlv5=
+|selflv5=
+|sound1= [[File:Char al cru zealousacc.wav]]
+}}
+{{Heroability
+|name=Stunning Blow
+|image=Stunning_Blow.png
+|heal=
+|range=melee
+|rank=12
+|target=12
+|value=-50%
+|accuracy=90
+|crit=0%
+|effect=<span class="stun">Stun</span> (100% base)
+|self=
+|valuelv2=-50%
+|accuracylv2=95
+|critlv2=1%
+|effectlv2=<span class="stun">Stun</span> (110% base)
+|selflv2=
+|valuelv3=-50%
+|accuracylv3=100
+|critlv3=2%
+|effectlv3=<span class="stun">Stun</span> (120% base)
+|selflv3=
+|valuelv4=-50%
+|accuracylv4=105
+|critlv4=3%
+|effectlv4=<span class="stun">Stun</span> (130% base)
+|selflv4=
+|valuelv5=-50%
+|accuracylv5=110
+|critlv5=4%
+|effectlv5=<span class="stun">Stun</span> (140% base)
+|selflv5=
+|sound1=[[File:Char al cru stunningblow.wav]]
+}}
+{{Heroability
+|name=Bulwark of Faith
+|image=Bulwark_of_Faith.png
+|heal=buff
+|range=
+|rank=12
+|target=self
+|value=
+|accuracy=
+|crit=
+|Limit=1 Use per Battle
+|effect=Torch +24
+|self=+20% PROT (1 Battle)<br><span class="mark">Mark</span> Self (1 Battle)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=Torch +24
+|selflv2=+22% PROT (1 Battle)<br><span class="mark">Mark</span> Self (1 Battle)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=Torch +24
+|selflv3=+25% PROT (1 Battle)<br><span class="mark">Mark</span> Self (1 Battle)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=Torch +24
+|selflv4=+28% PROT (1 Battle)<br><span class="mark">Mark</span> Self (1 Battle)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=Torch +24
+|selflv5=+30% PROT (1 Battle)<br><span class="mark">Mark</span> Self (1 Battle)
+|sound1=[[File:Char al cru bulwarkfaith.wav]]
+}}
+{{Heroability
+|name=Battle Heal
+|image=Battle_Heal.png
+|heal=yes
+|range=
+|rank=1234
+|target=1234
+|value=2-3
+|accuracy=
+|crit=
+|effect=
+|self=
+|valuelv2=3-3
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=
+|valuelv3=3-4
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=
+|valuelv4=4-5
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=
+|valuelv5=5-6
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=
+|sound1=[[File:Char al cru battleheal.wav]]
+}}
+{{Heroability
+|name=Holy Lance
+|image=Holy_Lance.png
+|heal=
+|range=melee
+|rank=34
+|target=234
+|value=+0%
+|accuracy=85
+|crit=6.5%
+|effect=+15% DMG vs Unholy
+|self=<span class="forward">Forward</span> 1
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=7.5%
+|effectlv2=+20% DMG vs Unholy
+|selflv2=<span class="forward">Forward</span> 1
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=8.5%
+|effectlv3=+25% DMG vs Unholy
+|selflv3=<span class="forward">Forward</span> 1
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=9.5%
+|effectlv4=+30% DMG vs Unholy
+|selflv4=<span class="forward">Forward</span> 1
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=10.5%
+|effectlv5=+35% DMG vs Unholy
+|selflv5=<span class="forward">Forward</span> 1
+|sound1=[[File:Char al cry holylance.wav]]
+}}
+{{Heroability
+|name=Inspiring Cry
+|image=Inspiring_Cry.png
+|heal=yes
+|range=
+|rank=1234
+|target=1234
+|value=1-1
+|accuracy=
+|crit=
+|effect='''Stress''' -5<br>Torch +5
+|self=
+|valuelv2=1-1
+|accuracylv2=
+|critlv2=
+|effectlv2='''Stress''' -5<br>Torch +6
+|selflv2=
+|valuelv3=1-2
+|accuracylv3=
+|critlv3=
+|effectlv3='''Stress''' -6<br>Torch +7
+|selflv3=
+|valuelv4=1-2
+|accuracylv4=
+|critlv4=
+|effectlv4='''Stress''' -7<br>Torch +8
+|selflv4=
+|valuelv5=2-2
+|accuracylv5=
+|critlv5=
+|effectlv5='''Stress''' -8<br>Torch +10
+|selflv5=
+|sound1=[[File:Char al cru inspiringcry.wav]]
+}}
+
+===Notes===
+* A newly recruited Crusader will always have ''[[#Smite|Smite]]'' unlocked and equipped.
+
+==Camping Skills==
+{{quote|Righteousness and conviction inspire compelling speeches around the campfire! In the face of mounting stress, the Crusader is a leader, standing tall and refusing to break. His unshakable belief can assuage companions' fear, reassuring them that despite the hardships they will most certainly endure, all will be well in the end.|[[Survivalist]]}}
+{{CampSkills
+| name1 =Unshakable Leader
+| image1 =ability_unshakeable_leader.png
+| timecost1 =2
+| target1 =Self
+| description1 =-25% '''Stress''' (4 Battles)
+| name2 =Stand Tall
+| image2 =ability_stand_tall.png
+| timecost2 =3
+| target2 =One Companion
+| description2 =-15 '''Stress'''<br>Remove <span class="debuff">Mortality debuffs</span>
+| name3 =Zealous Speech
+| image3 =ability_zealous_speech.png
+| timecost3 =5
+| target3 =Party<br>All Companions
+| description3 =Party: -15 '''Stress'''
+All Companions: -15% '''Stress''' (4 Battles)
+| name4 =Zealous Vigil
+| image4 =ability_zealous_vigil.png
+| timecost4 =4
+| target4 =Self
+| description4 =-25 '''Stress'''<br>-15 '''Stress''' if <span class="afflict">Afflicted</span><br>Prevents nighttime ambush<br>
+| info = At camp the Crusader focuses on keeping his party's stress levels in check. All his skills involve reducing and resisting stress of himself or his party. He can also pray for The Light to keep them safe [[Night-Time Ambush|during the night]].
+| barkE =Your strength honors the Light."''<br>''"Sit straight! Dignity is thy greatest weapon!"''<br>''"You would have made a good soldier... in another life.
+| barkW =Of course I know what I'm doing! I'm a soldier!"''<br>''"Incidentally, if ye perish, I can perform last rites."''<br>''"You heal quickly. Praise the Light.
+| barkP =I've led more difficult charges than this."''<br>''"Justice is on my side. No evil can stand against that."''<br>''"One need merely avoid the shadows to stand in the Light.
+| bark1 =My friends, we can pass any test. Do not despair!
+| bark2 =Remain vigilant, my friend!
+| bark3 =Forget not that our errand is holy and just! Light will prevail!
+| bark4 =Light, grant me the strength to overcome whatever appears on our path.
+| sound1= [[File:Camp skill unshakeable leader.wav]]
+| sound2= [[File:Camp skill stand tall.wav]]
+| sound3= [[File:Camp skill zealousspeech.wav]]
+| sound4= [[File:Camp skill zealousvigil.wav]]
+}}
+
+== Equipment ==
+{{quote|The Crusader wears heavy plate mail and wields a longsword. While affording him excellent protection and damage, his armor restricts movement, and his sword cannot be swung effectively in the back ranks.|[[Blacksmith]]}}
+
+{{EquipmentInfoBox
+| weapon = Great Sword
+| imagelv1w =[[File:Eqp_weapon_0cru_(1).png]]
+| imagelv2w =[[File:Eqp_weapon_0cru_(2).png]]
+| imagelv3w =[[File:Eqp_weapon_0cru_(3).png]]
+| imagel4vw =[[File:Eqp_weapon_0cru_(4).png]]
+| imagelv5w =[[File:Eqp_weapon_0cru_(5).png]]
+| namelv1w =Battered Longsword
+| namelv2w =Longsword
+| namelv3w =Questing Longsword
+| namelv4w =Greatsword
+| namelv5w ='''''The Long Crusade'''''
+| DMG1 =6-12
+| DMG2 =7-14
+| DMG3 =8-16
+| DMG4 =9-17
+| DMG5 =10-19
+| CRT1 =3.0%
+| CRT2 =4.0%
+| CRT3 =5.0%
+| CRT4 =6.0%
+| CRT5 =7.0%
+| SPD1 =1
+| SPD2 =1
+| SPD3 =2
+| SPD4 =2
+| SPD5 =3
+| armor =Chain and Plate
+| imagelv1a =[[File:Eqp_armour_0cru.png]]
+| imagelv2a =[[File:Eqp_armour_1cru.png]]
+| imagelv3a =[[File:Eqp_armour_2cru.png]]
+| imagelv4a =[[File:Eqp_armour_3cru.png]]
+| imagelv5a =[[File:Eqp_armour_4cru.png]]
+| namelv1a =Rusty Hauberk
+| namelv2a =Chainmail
+| namelv3a =Chain and Plate
+| namelv4a =Plate
+| namelv5a ='''''Zealous Conviction'''''
+| DODGE1 =5
+| DODGE2 =10
+| DODGE3 =15
+| DODGE4 =20
+| DODGE5 =25
+| HP1 =33
+| HP2 =40
+| HP3 =47
+| HP4 =54
+| HP5 =61
+}}
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Crusader has eight; 3 common, 2 Crimson Court, and 1 uncommon, rare, and very rare. In the base game, his lower level trinkets are crests (likely war decorations) and his high level trinkets are scrolls, likely what he uses in his Zealous Accusation attack. The Crimson Court DLC adds a pauldron and conscription letter, while the Color of Madness DLC adds a crystalline sword hilt.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Crusader}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Crusader}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Crusader}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Altar of Light}}
+}}
+
+==Trivia==
+*The predetermined name of the Crusader is Reynauld, named after Raynald of Châtillon, a crusader who participated in the Second Crusade and died during The Battle of Hattin. The reason for Reynauld having the Kleptomaniac quirk is because Raynald was known to "always be in need of funds", resulting in the torture of Aimery of Limoges after the denial to fund his revenge against Manuel I Komnenos, since Komnenos refused to pay Raynald for his military services.
+*In early builds of the game, the name 'Lincoln' was used.
+*The Crusader has the most [[Backer Heroes]] with a staggering 64, with the runner up (the [[Man-at-Arms (Darkest Dungeon)|Man-at-Arms]]) only having half as many.
+*The design of the Crusader is based on the pop culture vision of the armors and weapons used by crusader knights during the Crusades (a series of wars sanctioned by the Roman Catholic Church between the XI and the XV century against Muslims, pagans, and heretics). Since the time period covered is so large, a wide variety of of weapons and armour can be considered thematically appropriate; from early Medieval chain-based kit, emblematic of the First Crusade; to the full-body Milanese plate used for the later Reconquista, the crusades against the Hussites and the Ottomans.
+*A previous iteration of the Crusader during development featured [[/Gallery#Concept Art|an open-helmet chain mail design with the Crusader's face visible]]. This design has a wallpaper on Red Hook Studio's main website and it was shown off in the game's [https://www.youtube.com/watch?v=AQLxdHfMPF8 "Terror and Madness"] trailer in 2013. The Crusader's backstory in ''Darkest Dungeon II'' uses [[Crusader (Darkest Dungeon II)/Shrine of Reflection|a similar appearance]].
+*According to his Hopeless barks, the Crusader used to love somebody and was even married once. This was confirmed in his origin comic where he leaves his wife and child to embark on the crusade, but was changed so much by the war that he chose to remain on the crusade rather than return to his family.
+*Another one of his afflicted barks, this time while being Irrational, shows that he might have been mistreated by his father or a priest during childhood. The capitalization, "Father", implies the latter.
+*His Irrational bark, "Buff the pommel, boy! When it strikes, it must impress!" is possibly a reference to the meme "end him rightly" made popular by historical European martial arts YouTuber Skallagrim, whereby unscrewing one's pommel and throwing it is proclaimed to be a deadly and effective combat technique. However, it may also simply refer to striking with the pommel without removing it from the sword (as the Crusader does in-game).
+*While most characters have seven trinkets, the [[Crusader]] is one of four heroes to have eight (the others being the [[Highwayman]], [[Plague Doctor]], and [[Vestal]]).
+
+{{HeroesNav}}

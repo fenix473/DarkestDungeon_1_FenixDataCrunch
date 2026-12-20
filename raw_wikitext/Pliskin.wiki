@@ -1,0 +1,131 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Pliskin
+| image = [[File:Cobra.png|220px]]
+| enemyclass = [[Enemy Type|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]] 
+| varA = Pliskin
+| varB = Greater<br>Pliskin
+| varC = Terrible<br>Pliskin
+| hpA = 12
+| hpB = 17
+| hpC = 23
+| dodge = 12
+| protectionA = 10
+| protectionB = 10
+| protectionC = 10
+| speedA = 6
+| speedB = 7
+| speedC = 8
+| stealthA = 2 rds
+| stealthB = 2 rds
+| stealthC = 2 rds
+| stun = 25
+| blight = 80
+| bleed = 10
+| debuff = 20
+| mov = 25
+}}
+</div>
+{{Quote|Moans and cries, lost in the darkness...}}
+The '''Pliskin''' is a [[Enemy Type|Beast]] type enemy that appears during the [[Shieldbreaker|Shieldbreaker's]] [[Shieldbreaker#Nightmare_Made_Material|nightmares]], or in very rare encounters after all the nightmares have been completed. It appears as a giant cobra, and can devastate the team with powerful [[blight]] attacks and extremely high [[Critical Hit|crit]] chances while [[stealth|stealthed]].
+
+__TOC__
+== Behavior ==
+Pliskins act similarly to the [[Spitter]] spiders, since it either bites (''Infuse'') in the front rows or spits (''Venomous Gleek'') in the back, and both attacks apply powerful blight damage. For both attacks, it will prioritize targets with lower blight resistance (1.5x) and marked targets (2x).
+
+The Pliskin will always spawn stealthed, and with a buff for a massive '''+15% CRIT'''. Breaking its stealth, either by waiting or using moves such as the [[Shieldbreaker|Shieldbreaker's]] ''Expose'', will remove the buff.
+
+==Strategy==
+With stealth, massive crit chances, and a decent amount of [[dodge]] and [[protection]], Pliskins are potentially devastating foes. The most important thing is to remove their stealth as soon as possible: equipping the Shieldbreaker's ''Expose'' ability before camping will lessen the danger.
+
+Their most dangerous ability, ''Infuse'', can only be used when in the front ranks. Pushing Pliskins to the back with skills like the [[Bounty Hunter|Bounty Hunter's]] ''Uppercut'', or pulling other enemies forward, will reduce their effectiveness dramatically by forcing them to use ''Venomous Gleek'' with no way to move themselves forward.
+
+Defeating the group of snakes brings great rewards, as they drop [[Aegis Scale|Aegis Scales]] when they die, as well as a Shieldbreaker-specific [[Trinkets|trinket]] and [[Journal Pages|journal pages]] for the Shieldbreaker's story. The entire party also receives a quest buff for -15% Stress, except for the Shieldbreaker, who receives -33% Stress and +3% CRIT. However, the battle will end if the Shieldbreaker falls on [[Death's Door]], and failing will cause a terrible quest-long debuff on the party instead, granting +33% Stress and -5 ACC for the Shieldbreaker and +15% Stress for all other party members.
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Venomous Gleek
+|attack1type=Ranged
+|attack1req=3,4
+|attack1tar=1,2,3,4
+|attack1acc=92.5
+|attack1crit=2
+|attack1damage=1
+|attack1effect={{EnemyEffect|blight|p=100|val=2|dur=3}}
+|attack1self=
+|attack2name=Infuse
+|attack2type=Melee
+|attack2req=1,2
+|attack2tar=1,2
+|attack2acc=92.5
+|attack2crit=6
+|attack2damage=3-5
+|attack2effect={{EnemyEffect|blight|p=100|val=3|dur=3}}
+|attack2self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Venomous Gleek
+|attack1type=Ranged
+|attack1req=3,4
+|attack1tar=1,2,3,4
+|attack1acc=98.75
+|attack1crit=8
+|attack1damage=2
+|attack1effect={{EnemyEffect|blight|p=120|val=3|dur=3}}
+|attack1self=
+|attack2name=Infuse
+|attack2type=Melee
+|attack2req=1,2
+|attack2tar=1,2
+|attack2acc=98.75
+|attack2crit=12
+|attack2damage=4-7
+|attack2effect={{EnemyEffect|blight|p=120|val=4|dur=3}}
+|attack2self=
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Venomous Gleek
+|attack1type=Ranged
+|attack1req=3,4
+|attack1tar=1,2,3,4
+|attack1acc=112.5
+|attack1crit=10
+|attack1damage=2
+|attack1effect={{EnemyEffect|blight|p=140|val=4|dur=3}}
+|attack1self=
+|attack2name=Infuse
+|attack2type=Melee
+|attack2req=1,2
+|attack2tar=1,2
+|attack2acc=112.5
+|attack2crit=14
+|attack2damage=5-10
+|attack2effect={{EnemyEffect|blight|p=140|val=4|dur=3}}
+|attack2self=
+}}
+</tabber></div>
+
+==Gallery==
+<gallery>
+Snake-pliskin.gif|Pliskin's combat animation
+Cobra.png|Pliskin using ''Venomous Gleek''
+Cobra_bite.png|Pliskin using ''Infuse''
+Cobra_defend.png|Pliskin defending
+Cobra_dead.png|Pliskin's corpse
+</gallery>
+
+== Trivia ==
+* The name of this enemy is a reference to Iroquois Pliskin, an alias used by Solid Snake in ''Metal Gear Solid 2'', which in turn is a reference to Snake Plissken, the protagonist of the movie ''Escape from New York''.
+
+{{EnemyNav}}
+[[Category:Beast]]

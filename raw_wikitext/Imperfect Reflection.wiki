@@ -1,0 +1,70 @@
+{{spoiler|the final boss}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Imperfect Reflection
+| image = [[File:Imperfect Reflection.png|200px]]
+| enemyclass = [[Enemy Type|Eldritch]]/[[Enemy Type|Human]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 29
+| hpB = 35
+| dodgeA = 16.75%
+| protectionA = 0%
+| speedA = 4
+| stunA = 72.5%
+| blightA = 57.5%
+| bleedA = 57.5%
+| debuffA = 57.5%
+| movA = 58%
+}}
+</div>
+
+{{quote|You still foolishly consider yourself an entity separate from the whole, I know better. And I. will. show you.|The Ancestor}}
+This is one of two copies that the [[Ancestor]] will summon during the first phase of his fight.
+
+__TOC__
+==Behavior==
+The Imperfect Reflection will usually be summoned by the [[Ancestor]] via his '''Imperfect Reproduction''' skill after dealing deathblows to a few [[Perfect Reflection|Perfect Reflections]]. These have lower hit points compared to the Perfect Reflections and serve a supportive role in the fight.
+*'''It Chooses''': This ability will [[Stun]] and [[Mark]] your heroes which synchronizes with the [[Perfect Reflection|Perfect Reflection's]] ability '''Reunion'''.
+*'''We Are the Same''': This ability will be used occasionally to stress out your party members.
+
+In addition, the Imperfect Reflections are the only way to damage the Ancestor himself, who is otherwise immune to all damage during this phase of the fight -- each Imperfect Reflection you kill deals one point of damage to the Ancestor upon death.
+{{clear}}
+
+==Abilities==
+{{monsterabilities
+|level=4+
+|attack1name=It Chooses
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=113.75
+|attack1crit=0
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_tagged.png|20px]] [[Mark]]<br/>[[File:Poptext_stun.png|20px]] 150% [[Stun]]
+|attack1self=No Effect
+|attack2name=We Are the Same
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=113.75
+|attack2crit=0
+|attack2damage=2
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +8 (+12 [[Game Modes#Features of Stygian Mode|Stygian]])
+|attack2self=No Effect
+}}
+
+== Gallery ==
+<gallery>
+Ancestor-imperfect-reflection.gif|Ancestor Imperfect Reflection's combat animation
+Ancestor tentacle.png|Using It Chooses
+Ancestor maw.png|Using We Are the Same
+Imperfect_Reflection.png|Defending
+</gallery>
+
+== See Also ==
+*[[Ancestor]]
+*[[Perfect Reflection]]
+
+[[Category:Enemies]]
+[[Category:Bosses]]

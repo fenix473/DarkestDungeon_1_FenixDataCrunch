@@ -1,0 +1,129 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Sleeper's Herald
+| image = [[File:Sleeper_Herald.png|120px]]
+| turns = {{turn}}
+| enemyclass = [[Enemy Type|Husk]]
+| size = 0
+| varA = Sleeper's Herald
+| varB = Sleeper's Herald
+| varC = Sleeper's Herald
+| hpA = 7
+| hpB = 8
+| hpC = 11
+| dodgeA = 0
+| dodgeB = 8.75
+| dodgeC = 20
+| protectionA = 45
+| protectionB = 45
+| protectionC = 45
+| speedA = 1
+| speedB = 2
+| speedC = 3
+| stun = 100
+| blight = 100
+| bleed = 100
+| debuff = 60
+| mov = 20
+}}</div>
+The '''Sleeper's Herald''' is a [[Enemy_Type#Husk|Husk]] type enemy found only in the [[Farmstead]].
+
+__TOC__
+==Behavior==
+The Sleeper's Herald only has one ability, ''Reality Bend'', which it will use every turn. It has the standard [[mark]] bias of 2x/3x/4x. ''Reality Bend'' inflicts minor stress, [[debuff|debuffs]] to the hero's Healing Received and ACC, as well as a chance to cause a hero to attack a random enemy instead of their intended target.
+
+It will also spawn with a permanent [[Riposte]] that cannot be disabled; it will deal only minor damage (though still more than ''Reality Bend''), but may inflict a debuff for an increase in received stress.
+
+==Strategy==
+The Sleeper's Herald has powerful defenses, with massive resistances and 45% [[Protection|PROT]]. It has a permanent [[Riposte]], which, while weak, will give a debuff for increased stress. However, its base health is minuscule, and any armor piercing attacks like the [[Shieldbreaker|Shieldbreaker's]] ''Pierce'' or the [[Grave Robber|Grave Robber's]] ''Pick to the Face'', or even just a very high-damage attack like the [[Leper|Leper's]] ''Chop'', will certainly be enough to destroy it in one hit; otherwise, expect a Riposte and possible debuff.
+
+The debuff on ''Reality Bend'' can be incredibly disruptive, as it not only significantly decreases a hero's ACC but can cause their offensive abilities to target a random enemy instead of whatever was selected. It's recommended to use [[Medicinal Herbs]] to clear the debuff, or, if none are available, use AoE or heal/buff moves, which cannot be affected by Random Target Chance.
+{{clear}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Reality Bend
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>20% +1 target
+|attack1acc=92.5
+|attack1crit=0
+|attack1damage=1-2
+|attack1effect={{EnemyEffect|stress|val=8}}<br>{{EnemyEffect|debuff|p=100|val={{BuffEffect|rec|heal|val=-25}}, {{BuffEffect|stat|acc|val=-10}}, {{BuffEffect|random|val=35}}|dur=2}}
+|attack1self=
+|attack2name={{EnemyEffect|riposte}}*
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=87.5
+|attack2crit=2
+|attack2damage=3-5<br>(2-3)*
+|attack2effect={{EnemyEffect|debuff|p=85|val={{BuffEffect|rec|stress|val=20}}|dur=3}}
+|attack2self=
+}}
+
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Reality Bend
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>20% +1 target
+|attack1acc=98.75
+|attack1crit=4
+|attack1damage=1-2
+|attack1effect={{EnemyEffect|stress|val=8}}<br>{{EnemyEffect|debuff|p=120|val={{BuffEffect|rec|heal|val=-25}} (3 rds), {{BuffEffect|stat|acc|val=-11}}, {{BuffEffect|random|val=35}}|dur=2}}
+|attack1self=
+|attack2name={{EnemyEffect|riposte}}*
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=93.75
+|attack2crit=8
+|attack2damage=4-7<br>(3-5)*
+|attack2effect={{EnemyEffect|debuff|p=105|val={{BuffEffect|rec|stress|val=20}}|dur=3}}
+|attack2self=
+}}
+|-|
+Endless =
+{{monsterabilities
+|level=4
+|attack1name=Reality Bend
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>20% +1 target
+|attack1acc=110
+|attack1crit=9
+|attack1damage=1-3
+|attack1effect={{EnemyEffect|stress|val=8}}<br>{{EnemyEffect|debuff|p=140|val={{BuffEffect|rec|heal|val=-25}} (4 rds), {{BuffEffect|stat|acc|val=-12}}, {{BuffEffect|random|val=35}}|dur=2}}
+|attack1self=
+|attack2name={{EnemyEffect|riposte}}*
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=105
+|attack2crit=13
+|attack2damage=6-8<br>(4-5)*
+|attack2effect={{EnemyEffect|debuff|p=125|val={{BuffEffect|rec|stress|val=20}}|dur=3}}
+|attack2self=
+}}
+</tabber>
+
+<nowiki>*</nowiki> <sub>The Sleeper's Herald always spawns with a permanent [[Riposte]] without using a skill to activate it. The Riposte also has a permanent DMG debuff of -40%; since this will always be in effect, actual expected damage values are shown in parentheses. The CRIT buff from the Riposte effect (+0%/+2%/+4%) is added directly to the base CRIT chance due to the way this table displays.</sub>
+
+== Gallery ==
+<gallery>
+Sleeper's-herald.gif|Sleeper's Herald's combat animation
+Sleeper's-herald-attack.gif|Sleeper's Herald riposting
+</gallery>
+
+==Trivia==
+*The Sleeper's Herald has the lowest HP out of all standard enemies, being one point below even the [[Maggot]] if in Endless.
+*The Sleeper's Herald is the only standard Farmstead enemy that leaves no corpse, meaning it will not be replaced by a [[Crystalline Aberration]].
+
+{{EnemyNav}}
+[[Category:Husk]]

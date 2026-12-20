@@ -1,0 +1,148 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Swine Drummer
+| image = [[File:Swine_Drummer.png|150px]]
+| enemyclass = [[Enemy_Type|Human]]/[[Enemy_Type|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Swine<br/>Drummer
+| varB = Swine<br/>Marcher
+| varC = Swine<br/>Thunderer
+| hpA = 15
+| hpB = 22
+| hpC = 31
+| hpD = 18
+| hpE = 27
+| hpF = 38
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 7
+| speedB = 8
+| speedC = 9
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 40%
+| blightB = 60%
+| blightC = 85%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 65%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}
+</div>
+'''Swine Drummers''' are the primary [[Stress]]-dealing enemies found within the [[Warrens]]. Carrying around a drum made from the flayed skin of its victims, the Drummers act by pounding on their drums as loudly as possible. The Drummer coordinates their allies by marking a hero to attack, but sometimes the sound of the drum alone, echoing in the enclosed spaces of the Warrens, can be a stressful thing to hear.
+
+__TOC__
+== Behavior ==
+The Swine Drummer is a [[Enemy_Type|Human]]/[[Enemy_Type|Beast]] type enemy that is only encountered in the [[Warrens]]. It usually spawns in the back ranks of a Swine Party and serves as a support unit. The Swine Drummer is a dangerous enemy in that its attacks can inflict debuffs and stress damage to the party. It also has the ability to [[Mark]] party members to increase the damage of other enemies. The Swine Drummer should be dealt with quickly to limit the effects of its attacks.
+
+On its own, the Drummer has a decent amount of health and speed, but has no protection and fairly low resistances to status effects. 
+{{clear}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Drum of Doom
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=82.5
+|attack1crit=2
+|attack1damage=1
+|attack1effect=[[File:Tray_afflicted.png|20px]] 70% [[Stress]] +5
+|attack1self=No Effect
+|attack2name=Drum of Debilitation
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=82.5
+|attack2crit=6
+|attack2damage=1
+|attack2effect=[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -10 DODGE<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack2self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Drum of Doom
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=88.75
+|attack1crit=6
+|attack1damage=2
+|attack1effect=[[File:Tray_afflicted.png|20px]] 70% [[Stress]] +5
+|attack1self=No Effect
+|attack2name=Drum of Debilitation
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=88.75
+|attack2crit=11
+|attack2damage=2
+|attack2effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -15 DODGE<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Drum of Doom
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=102.5
+|attack1crit=7
+|attack1damage=2
+|attack1effect=[[File:Tray_afflicted.png|20px]] 70% [[Stress]] +5
+|attack1self=No Effect
+|attack2name=Drum of Debilitation
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=102.5
+|attack2crit=12
+|attack2damage=2
+|attack2effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -20 DODGE<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack2self=No Effect
+}}
+</tabber>
+==Related Enemies==
+===Swinefolk===
+*[[Swine Chopper]]
+*[[Swine Slasher]]
+*[[Swine Wretch]]
+*[[Swinetaur]]
+*[[Swine Skiver]]
+===Bosses===
+*[[Swine Prince]]
+*[[Wilbur]]
+*[[Flesh]]
+
+==Gallery==
+<gallery>
+Swine-drummer.gif|Swine Drummer's combat animation
+Swine-drummer-drumming.gif|Swine Drummer's drumming animation
+Swine_Drummer.png|Attacking
+Swine_drummer_defend.png|Defending
+Swine_drummer_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Swine]]
+[[Category:Human]]
+[[Category:Beast]]

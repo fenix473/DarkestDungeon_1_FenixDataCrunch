@@ -1,0 +1,360 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = The Shrieker
+| image = [[File:The Shrieker.png|400px]]
+| enemyclass = [[Enemy_Type#Eldritch|Eldritch]]/[[Enemy_Type#Beast|Beast]]
+| size = [[Size|Large]] (2)
+| turns = [[File:Turnticker.png|20px]][[File:Turnticker.png|20px]][[File:Turnticker.png|20px]]
+| varA = Callous<br/>Shrieker
+| varB = Cretinous<br/>Shrieker
+| varC = Horrid<br/>Shrieker
+| hpA = 75
+| hpB = 113
+| hpC = 154
+| hpD = 90
+| hpE = 136
+| hpF = 185
+| dodgeA = 40%
+| dodgeB = 48.75%
+| dodgeC = 62.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 7
+| speedB = 8
+| speedC = 9
+| stunA = 55%
+| stunB = 75%
+| stunC = 95%
+| blightA = 200%
+| blightB = 220%
+| blightC = 240%
+| bleedA = 55%
+| bleedB = 75%
+| bleedC = 95%
+| debuffA = 30%
+| debuffB = 50%
+| debuffC = 70%
+| movA = 55%
+| movB = 75%
+| movC = 95%
+}}
+</div>
+The '''Shrieker''' is an [[Enemy_Type#Eldritch|Eldritch]]/[[Enemy_Type#Beast|Beast]] [[Town Events|Event]] [[Boss]] found in the [[Weald]]. The Shrieker typically appears when a certain number of [[Trinkets]] have been lost due to a party wipe. It may also steal trinkets from inventory in the [[Hamlet]] as well.
+
+__TOC__
+
+==Description==
+The Shrieker is a giant bird-like monster resembling a crow or raven, but with various mutations, including a cluster of eyes atop its head and various growths protruding from its back.
+
+==Encountering the Shrieker==
+The Shrieker may be encountered in a few different ways. An [[#Expedition|expedition]] to hunt the Shrieker will appear on the quest map once one of the following conditions have been met:
+* After at least 8 trinkets have been lost (due to a party wipe, or lost in town activities), a new expedition will appear. Each time this expedition is completed, 8 lost trinkets will be recovered to the inventory; the expedition will remain on the quest map while there remain at least 8 lost but not yet recovered trinkets. (The trinkets must meet certain conditions, as explained below.)
+* During the [[Town Event]] ''[[Town_Events#Special_Events|A Thief in the Night]]'', the Shrieker will steal 8 random trinkets from the inventory. This can only occur after week 42 and will occur at most once per campaign. The event will unlock a new expedition to kill the Shrieker, and will remain on the map until completed. As above, completing the expedition will restore 8 lost trinkets.
+* The [[Town Event]] ''[[Town_Events#Special_Events|Shrieker's Prize]]'' will unlocks a new expedition that, when completed, will reward a unique [[#Shrieker Trinkets|Shrieker Trinket]]. This event can only occur after week 15. The expedition will disappear if it is not completed on the same week it appears; however, it can re-occur multiple times during a campaign, even after all the Shrieker trinkets have been acquired (in which case the quest reward panel will be empty).
+
+Aside from these, the Shrieker may also randomly appear as a boss in the [[Endless Harvest]].
+
+===Expedition===
+The Shrieker expedition is located in the [[Weald]]. The expedition consists of a single room with a single combat encounter, which will begin as soon as the party embarks. There are no other rooms or hallways on the map.
+
+Notably, the Shrieker does not actually need to be killed in order to be defeated: it will always flee after four rounds of combat, at which point combat will automatically end and the expedition will be marked as having been successfully completed. The party can then return to the [[Hamlet]], earning all quest rewards, including lost trinkets and rare [[#Corvid Quirks|Corvid Quirks]]. Killing the [[Shrieker's Nest]], however, will reward a number of [[Items#Loot|trapezohedrons]].
+
+''The Shrieker's Prize'' will always be a Champion expedition. The other expeditions may be Apprentice, Veteran, or Champion level, depending on the highest rarity of trinket that was lost or stolen:
+* If a <span class="veryrare">Very Rare</span> trinket was lost, then the champion Shrieker will spawn.
+* If a <span class="rare">Rare</span> trinket was lost, then the veteran Shrieker will spawn.
+* If an <span class="uncommon">Uncommon</span> trinket was lost, then the apprentice Shrieker will spawn.
+* If only <span class="common">Common</span> trinkets have been lost, they will get added to the pool of lost trinkets but may not cause the Shrieker to spawn.
+
+Note that certain trinkets cannot be lost at all (trophies and {{SB-DLC|[[Shieldbreaker]]}} trinkets, for example) and will not get added to the Shrieker pool.
+
+==Behavior==
+The Shrieker spawns along with [[Shrieker's Nest|its nest]], both of which take up two slots. Many of the Shrieker's attacks will move it, causing it to swap positions with the nest.
+
+The Shrieker has extremely high DODGE, and its multiple actions per round enable it to deal a large amount of [[Stress]] and damage to the party.
+
+The Shrieker is essentially immune to [[blight]], and fairly resistant to [[bleed]]. Its nest is immune to both.
+
+On the Shrieker's last turn during Round 4, it will use ''Shrieking Flight'', dealing 40/45/50 [[Stress]] to all heroes before flying away, ending the battle.
+
+A special version of the Shrieker appears in the [[Endless Harvest]]. This version has fairly similar stats to the Champion Shrieker, with the main difference being that ''Shrieking Flight'' only deals 15 [[Stress]], presumably to make it easier for the party to recover.
+
+==Abilities==
+<tabber>
+|-|Apprentice=
+{{monsterabilities
+|level=1
+|attack1name=Peck
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=87.5
+|attack1crit=16
+|attack1damage=6-10
+|attack1effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Caw
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=87.5
+|attack2crit=2
+|attack2damage=1
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +20
+|attack2self= No Effect
+|attack3name=Call the Murder
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=87.5
+|attack3crit=2
+|attack3damage=1
+|attack3effect=[[File:Tray_afflicted.png|20px]] 70% [[Stress]] +12
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +6 SPD<br/>[[File:Poptext_move.png|20px]] [[Move|Back]] 4
+|attack4name=Regurgitate
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4, 25% +1 Target.
+|attack4acc=87.5
+|attack4crit=2
+|attack4damage=1
+|attack4effect=[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -15 ACC<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack4self=No Effect
+|attack5name=Shrieking Flight*
+|attack5type=Ranged
+|attack5req=1, 2, 3, 4.
+|attack5tar=1+2+3+4.
+|attack5acc=135.5
+|attack5crit=2
+|attack5damage=1
+|attack5effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +40
+|attack5self=Escapes from battle
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Peck
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=93.75
+|attack1crit=22
+|attack1damage=9-13
+|attack1effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 3
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Caw
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=93.75
+|attack2crit=6
+|attack2damage=2
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +23
+|attack2self= No Effect
+|attack3name=Call the Murder
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=93.75
+|attack3crit=6
+|attack3damage=2
+|attack3effect=[[File:Tray_afflicted.png|20px]] 70% [[Stress]] +14
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +7 SPD<br/>[[File:Poptext_move.png|20px]] [[Move|Back]] 4
+|attack4name=Regurgitate
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4, 33% +1 Target.
+|attack4acc=93.75
+|attack4crit=6
+|attack4damage=2
+|attack4effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -15 ACC<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack4self=No Effect
+|attack5name=Shrieking Flight*
+|attack5type=Ranged
+|attack5req=1, 2, 3, 4.
+|attack5tar=1+2+3+4.
+|attack5acc=141.75
+|attack5crit=6
+|attack5damage=2
+|attack5effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +45
+|attack5self=Escapes from battle
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Peck
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=107.5
+|attack1crit=24
+|attack1damage=12-18
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 4
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Caw
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=107.5
+|attack2crit=9
+|attack2damage=2
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +25
+|attack2self=No Effect
+|attack3name=Call the Murder
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=107.5
+|attack3crit=9
+|attack3damage=2
+|attack3effect=[[File:Tray_afflicted.png|20px]] 70% [[Stress]] +16
+|attack3self=[[File:Poptext_buff.png|20px]] [[Buff]]: +8 SPD<br/>[[File:Poptext_move.png|20px]] [[Move|Back]] 4
+|attack4name=Regurgitate
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4, 40% +1 Target.
+|attack4acc=107.5
+|attack4crit=9
+|attack4damage=2
+|attack4effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -15 ACC<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack4self=No Effect
+|attack5name=Shrieking Flight*
+|attack5type=Ranged
+|attack5req=1, 2, 3, 4.
+|attack5tar=1+2+3+4.
+|attack5acc=155.5
+|attack5crit=9
+|attack5damage=2
+|attack5effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +50
+|attack5self=Escapes from battle
+}}
+</tabber>
+
+===Notes===
+* ''Shrieking Flight'' is only used as the last action during round 4. Notably, it does not trigger {{Riposte|-}}, so the party cannot kill the Shrieker this way.
+
+==Shrieker's Nest==
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Shrieker's Nest
+| image = [[File:Nest.png|300px]]
+| enemyclass = [[Enemy_Types#Other types|Thatchery]]
+| turns = None
+| size = [[Size|Large]] (2)
+| varA = Shrieker's<br/>Nest
+| varB = Shrieker's<br/>Nest
+| varC = Shrieker's<br/>Nest
+| hpA = 60
+| hpB = 90
+| hpC = 123
+| hpD = 72
+| hpE = 108
+| hpF = 148
+| dodgeA = 0%
+| dodgeB = 0%
+| dodgeC = 0%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 0
+| speedB = 0
+| speedC = 0
+| stunA = 200%
+| stunB = 220%
+| stunC = 245%
+| blightA = 200%
+| blightB = 220%
+| blightC = 245%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 200%
+| debuffB = 220%
+| debuffC = 245%
+| movA = 20%
+| movB = 40%
+| movC = 65%
+}}
+</div>
+The '''Shrieker’s Nest''' appears to be a twisted heap of branches, twigs, and half-rotten corpses. It has no abilities; rather, its only purpose is to protect the Shrieker by keeping it out of range. When destroyed, it will drop 1 [[Items#Loot|trapezohedron]] at Apprentice difficulty, 1-3 at Veteran, and 3-5 at Champion.
+
+{{clear}}
+
+==Strategy==
+By far the easiest way to deal with the Shrieker is to simply survive for four rounds. Many parties can accomplish this. Perhaps the simplest example is a party consisting of a single [[Leper]], who can survive four rounds by himself by stacking PROT trinkets. DODGE parties are also effective, though ''Shrieking Flight'' has very high accuracy and will still likely hit. {{Guard|-}} is great for saving heroes that get hit repeatedly.
+
+It is useful to bring [[Bandage|Bandages]], [[Holy Water]] and [[Medicinal Herbs]] (especially so if the {{CoM-DLC|[[Districts|Miasmal Orchard]]}} has been built) to counter the Shrieker's [[bleed]]/[[disease]]-causing attacks and undo his debuffs. Other [[provisions]] are not needed.
+
+Optionally, one may kill the [[Shrieker's Nest]] in order to earn a good amount of gold. This is not terribly difficult since (aside from its immunity to [[bleed]] and [[blight]]) the nest has few defences. Note that this must be done while the Shrieker is still present, however, since the nest will automatically de-spawn when the Shrieker flees or dies.
+
+Killing the Shrieker is more difficult and grants no additional rewards aside from negating the high [[Stress]] from ''Shrieking Flight''. When attempting to kill it, the party must overcome a few challenges:
+
+* The Shrieker has extremely high DODGE.
+
+* It also has three actions per round, meaning that debuffs must be applied every round to have effect. It is generally easier to buff the party's own accuracy than try to debuff the Shrieker's DODGE.
+
+* The party must also have good reach, as the Shrieker's attacks often move it forwards and backwards.
+
+Because of the Shrieker's party-wide attacks and multiple actions per round, {{Riposte|-}} is very effective against it.
+
+It is possible, though difficult, to kill both the Shrieker and its nest. This requires certain trinket investments and is not generally recommended until the very late game.
+
+==Team Selection==
+===Preferred Heroes===
+*[[Abomination]] - High DMG in Beast form and high ACC with {{CoM-DLC|[[Trinkets|Broken Key]]}}. [[Stress]] may accumulate quickly, however, causing him to revert to Human form.
+*[[Antiquarian]] - Stacking DODGE is one of the easier ways to complete the quest.
+*[[Arbalest]]/[[Musketeer]] - Very high base ACC and can do tremendous damage with {{Mark|-}}. Relatively tanky for a back-line hero.
+*[[Highwayman]] - The Shrieker's many attacks will frequently trigger {{Riposte|-}}.
+*[[Houndmaster]] - Strong DODGE tank and can {{Guard|-}} his allies. If attempting to kill the Shrieker, also has great {{Mark|-}} synergy, bonus DMG versus Beasts, and [[Dog Treats]] to boost his ACC and DMG.
+*[[Hellion]] - Great reach and damage, and great ACC-boosting trinkets.
+*[[Jester]] - Can heal [[Stress]] and buff the party's ACC. ''[[Jester#Finale|Finale]]'' has extremely high ACC and DMG, making it a great finisher on round 4. Somewhat squishy, however, requiring {{Guard|-}} or DODGE to increase his survivability.
+*[[Leper]] - Extremely tanky. Can solo the battle by stacking PROT trinkets like Heavy Boots or Barristan's Head, then using ''[[Leper#Withstand|Withstand]]'' and  ''[[Leper#Solemnity|Solemnity]]''.
+*[[Man-at-Arms (Darkest Dungeon)|Man-at-Arms]] - Excellent buffs to ACC, DODGE, and [[Stress]] reduction. Can {{Riposte|-}} the Shrieker and {{Guard|-}} heroes at low health.
+*[[Occultist]] - With trinkets to boost his ACC and debuff skill chance, ''[[Occultist#Vulnerability Hex|Vulnerability Hex]]'' becomes a strong {{Mark|-}} that debuffs the Shrieker's DODGE. However, the Occultist is a bit squishy, so it is advised to bring a hero who can {{Guard|-}} him.
+
+===Reasonable Choices===
+*[[Bounty Hunter]] - Great {{Mark|-}} synergy, though his range is limited.
+*[[Grave Robber]] - High DODGE boosts her survivability.
+*[[Shieldbreaker]] - Can tank attacks with block tokens. However, her low DMG values makes her less effective at killing the Shrieker.
+
+===Discouraged Heroes===
+*[[Plague Doctor]] - Both targets are essentially immune to [[Blight]].
+
+==Shrieker Trinkets==
+During the ''Shrieker's Prize'' event, completing the expedition will award a [[Trinkets|Shrieker Trinket]].
+{{TrinketsTable|
+{{Trinkets/Unique/Shrieker}}
+}}
+
+==Corvid Quirks==
+{{Quirks_(Darkest_Dungeon)/Corvid}}
+
+===Farming Corvid Quirks===
+It is possible to force the Shrieker to appear by sending four heroes equipped with throwaway trinkets to "die" in the {{CoM-DLC|[[Endless Harvest]]}}. Since heroes cannot truly die in endless mode but merely become "Lost in Time and Space", this is a way to safely farm for Corvid quirks without incrementing the death count in [[Game Modes|Stygian or Bloodmoon]].
+
+==Gallery==
+<gallery>
+Shrieker.gif|Shrieker's combat animation
+Shrieker.png| The Shrieker using Regurgitate/Caw
+Shrieker peck.png| Using Peck
+Shrieker escape.png| Using Shrieking Flight
+Shrieker defend.png| Defending
+</gallery>
+
+==Trivia==
+*The Shrieker expedition is unique in several ways: it is only expedition that consists of a single room and the only expedition that begins immediately with combat without any prior rooms or hallways. And uniquely amongst bosses, the Shrieker does not need to be killed in order to be considered defeated.
+*In the game files, ''Shrieking Flight'' is coded to kill the Shrieker itself.
+*The background music changes depending on the current quest. If the quest is Shrieker's Prize, it is the Mournweald Encounter, the normal battle music for the Weald. If the quest is A Thief in the Night or recovering lost trinkets from fallen heroes, the music is Town in Chaos, the battle music from [[Wolves at the Door]].
+*The game files list separate quirk rewards, <code>party_quirks_to_apply_on_completion</code> and <code>party_quirks_to_apply_on_failure</code>, for success and failure, respectively, leading some to think that killing the Shrieker increases the chances of getting a positive Corvid quirk.<ref>https://steamcommunity.com/sharedfiles/filedetails/?id=819597757</ref> However, since merely surviving the quest marks it as completed, not to mention the only way to fail the quest is for all heroes to die, the second option never actually fires.
+*The term "Corvid" refers to the bird family of Corvidae, defined as ''"a large and widely distributed family of typical passerine ("perching") birds having a stout moderately long cultrate ("sharp and pointed") bill and including the ravens, crows, choughs, magpies, and jays"'' ([https://www.merriam-webster.com/dictionary/Corvidae ref])
+*The Shrieker's attacks are programmed to move it forward and back 4 positions. This is despite only requiring to move 3 positions to always end up in the first and fourth positions after executing each move respectively.
+*Previously a single [[Grave Robber]] could trivialise the entire fight by using ''[[Grave Robber#Shadow Fade|Shadow Fade]]'' to remain in {{Stealth|-}} until the Shrieker flies off. However, this no longer works, as in [[6 December 2018 patch|December 2018]] the Shrieker was given the ability to ignore {{Stealth}} with all its attacks.
+*The spawn condition for the Shrieker only counts trinkets that are equipped at the time of the party wipe. Unequipped trinkets—that is, trinkets in the inventory at the time of the party wipe—are lost forever.
+
+==References==
+<references/>
+
+{{BossesNav}}
+[[Category:Beast]][[Category:Eldritch]]

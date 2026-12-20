@@ -1,0 +1,184 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Farmhand{{excl|dlc=com|size=large}}
+| image = [[File:Farmhand.png|150px]]
+| turns = {{turn}}
+| enemyclass = [[Enemy Type#Husk|Husk]]/[[Enemy Type#Human|Human]]
+| size = 1
+| varA = Farmhand
+| varB = Farmhand
+| varC = Farmhand
+| hpA = 12
+| hpB = 17
+| hpC = 22
+| dodgeA = 8
+| dodgeB = 16.75
+| dodgeC = 28
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 2
+| speedB = 3
+| speedC = 4
+| stun = 20
+| blight = 50
+| bleed = 20
+| debuff = 20
+| mov = 10
+}}</div>
+The '''Farmhand''' is an [[Enemy Type#Husk|Husk]]/[[Enemy Type#Human|Human]] enemy found only in the [[Farmstead]]. They are very weak in terms of direct damage, but can inflict {{blight|-}} and [[stress]].
+
+__TOC__
+== Behaviour ==
+Farmhands can only use ''Sow the Seeds'' and ''Ceaseless Labor'' by default, with a slight bias toward ''Ceaseless Labor''. They will use the skill ''Pause From Labor'' only when at below 50% (or 60% on Endless) [[health]].
+
+They are somewhat more likely (2x/3x/4x) to target [[Mark|marked]] targets with ''Ceaseless Labor'' if they are present.
+
+Notably, it does not have any biases towards stressed targets with ''Sow the Seeds'', unlike many other enemies with stress-dealing attacks.
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Sow the Seeds
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=85.5
+|attack1crit=0
+|attack1damage=1
+|attack1effect={{EnemyEffect|blight|p=100|val=2|dur=3}}<br/>{{EnemyEffect|stress|val=10}}
+|attack1self=
+|attack2name=Pause from Labor
+|attack2type=Support
+|attack2req=1,2,3,4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=
+|attack2effect=
+|attack2self={{EnemyEffect|heal|val=4}}<br>{{EnemyEffect|buff|val=+3 SPD|dur=2}}
+|attack3name=Ceaseless Labor
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2
+|attack3acc=77.5
+|attack3crit=2
+|attack3damage=3-5
+|attack3effect=
+|attack3self=
+|attack4name={{EnemyEffect|riposte}}*
+|attack4type=Melee
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=92.5
+|attack4crit=0
+|attack4damage=2-4<br>(2-3)*
+|attack4effect=
+|attack4self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Sow the Seeds
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=91.75
+|attack1crit=0
+|attack1damage=1-2
+|attack1effect={{EnemyEffect|blight|p=120|val=3|dur=3}}<br/>{{EnemyEffect|stress|val=10}}
+|attack1self=
+|attack2name=Pause from Labor
+|attack2type=Support
+|attack2req=1,2,3,4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=
+|attack2effect=
+|attack2self={{EnemyEffect|heal|val=5}}<br>{{EnemyEffect|buff|val=+4 SPD|dur=2}}
+|attack3name=Ceaseless Labor
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2
+|attack3acc=83.75
+|attack3crit=6
+|attack3damage=4-7
+|attack3effect=
+|attack3self=
+|attack4name={{EnemyEffect|riposte}}*
+|attack4type=Melee
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=98.75
+|attack4crit=4
+|attack4damage=3-5<br>(2-3)*
+|attack4effect=
+|attack4self=
+}}
+|-|
+Endless =
+{{monsterabilities
+|level=4
+|attack1name=Sow the Seeds
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=103
+|attack1crit=0
+|attack1damage=2-3
+|attack1effect={{EnemyEffect|blight|p=140|val=4|dur=3}}<br/>{{EnemyEffect|stress|val=15}}
+|attack1self=
+|attack2name=Pause from Labor
+|attack2type=Support
+|attack2req=1,2,3,4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=
+|attack2effect=
+|attack2self={{EnemyEffect|heal|val=7}}<br>{{EnemyEffect|buff|val=+5 SPD|dur=2}}
+|attack3name=Ceaseless Labor
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2
+|attack3acc=95
+|attack3crit=9
+|attack3damage=5-9
+|attack3effect=
+|attack3self=
+|attack4name={{EnemyEffect|riposte}}*
+|attack4type=Melee
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=110
+|attack4crit=6
+|attack4damage=4-7<br>(3-5)*
+|attack4effect=
+|attack4self=
+}}
+</tabber>
+<nowiki>*</nowiki> <sub>Farmhands cannot activate [[Riposte]] on their own, but the [[Foreman|Foreman's]] ability ''Stir the Rabble'' will activate it for them. The effect also has a -40% DMG debuff, so actual expected damage values are noted in parentheses.</sub>
+
+==Strategy==
+Farmhands are very weak enemies on their own, with low health, resistances, and no protection. Powerful AoE abilities like the [[Shieldbreaker (Darkest Dungeon)|Shieldbreaker's]] ''Impale''{{excl|dlc=sb|size=small}} can defeat an entire group of them at once.
+
+The Farmhand's most worrying skill is ''Sow The Seeds'', which causes stress and decent blight to a selected party member. If Farmhands end up focusing a particular party member, it can add up to some serious health and stress damage very quickly.
+
+Watch out for Farmhands when a [[Foreman]] is on the battlefield; his ''Stir the Rabble'', which he uses automatically at the beginning of every turn without using his action, gives a single Farmhand a weak [[Riposte]], along with a buff for extra SPD, Blight Chance, and Blight Duration, making the blight from ''Sow the Seeds'' last two extra turns. Given that the Riposte does insignificant damage relative to the increased threat posed by the buffed ''Sow the Seeds'', it's often wise to prioritize killing that Farmhand before he can leave your character stressed and with an extended blight.
+
+==Gallery==
+<gallery>
+Farmhand.gif|Farmhand's combat animation
+Farmhand Seed.png|Farmhand using ''Sow the Seeds''
+Farmhand Rest.png|Farmhand using ''Pause from Labor''
+Farmhand Hoe.png|Farmhand using ''Ceaseless Labor''
+Farmhand Defend.png|Farmhand defending <!-- dab on em -->
+Farmhand Dead.png|Farmhand's corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Husk]]

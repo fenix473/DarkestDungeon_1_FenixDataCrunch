@@ -1,0 +1,148 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Swine Chopper
+| image = [[File:Swine_Chopper.png|300px]]
+| enemyclass = [[Enemy_Type|Human]]/[[Enemy_Type|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Swine<br/>Chopper
+| varB = Swine<br/>Reaver
+| varC = Swine<br/>Slayer
+| hpA = 21
+| hpB = 29
+| hpC = 41
+| hpD = 26
+| hpE = 35
+| hpF = 50
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 21.25%
+| protectionA = 15%
+| protectionB = 33%
+| protectionC = 33%
+| speedA = 3
+| speedB = 4
+| speedC = 5
+| stunA = 25%
+| stunB = 45%
+| stunC = 65%
+| blightA = 60%
+| blightB = 80%
+| blightC = 100%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 60%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 55%
+| movA = 50%
+| movB = 70%
+| movC = 90% 
+}}
+</div>
+{{BadLore|Replace with cleaner description}}
+This large, brutish hybrid of man and pig is one of the healthier specimens of Swinefolk faced in the [[Warrens]]. When not ferociously butchering the cold and mangled flesh of his soon-to-be dinner, the '''Swine Chopper''' will happily test its bloody, serrated cleaver upon the bodies of naive adventurers who might happen upon its squalid home. Slow and hulking, the Chopper also wields a heavy ball and chain to extend its range with head-ringing efficiency.
+
+__TOC__
+== Behavior ==
+The Swine Chopper - a [[Enemy_Type|Human]]/[[Enemy_Type|Beast]] enemy that appears in the [[Warrens]] and is the bulky front line troops of the Swine, Choppers are as adept at walling damage as they are at dishing it out. They can cause bleed with ''Butcher Cut'', and can stun any hero with their ''Ball and Chain''. They should generally be prioritized behind the more fragile Swine support units; their fairly low resistances to bleed and stun make these good strategies against them. They also have essentially no debuff resistance and low accuracy, so any accuracy-reducing moves are likely to neuter their attacks. Keep in mind, however, that on Veteran and Champion level, he is able to impair the healing of your heroes.
+{{clear}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Butcher Cut 
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2, 3.
+|attack1acc=82.5
+|attack1crit=12
+|attack1damage=3-7
+|attack1effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2 
+|attack1self=No Effect
+|attack2name=Ball And Chain 
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=3, 4.
+|attack2acc=82.5
+|attack2crit=12
+|attack2damage=2-4
+|attack2effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 100% [[Move|Knockback]] 1
+|attack2self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Butcher Cut 
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2, 3.
+|attack1acc=88.75
+|attack1crit=16
+|attack1damage=4-9
+|attack1effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 3<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -33% Heals Received
+|attack1self=No Effect
+|attack2name=Ball And Chain 
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=3, 4.
+|attack2acc=88.75
+|attack2crit=16
+|attack2damage=3-5
+|attack2effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 120% [[Move|Knockback]] 1
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Butcher Cut 
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2, 3.
+|attack1acc=102.5
+|attack1crit=17
+|attack1damage=7-13
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 4<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -50% Heals Received
+|attack1self=No Effect
+|attack2name=Ball And Chain 
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=3, 4.
+|attack2acc=102.5
+|attack2crit=17
+|attack2damage=4-8
+|attack2effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 1
+|attack2self=No Effect
+}}
+</tabber>
+
+==Related Enemies==
+===Swinefolk===
+*[[Swine Slasher]]
+*[[Swine Wretch]]
+*[[Swine Drummer]]
+*[[Swinetaur]]
+*[[Swine Skiver]]
+===Bosses===
+*[[Swine Prince]]
+*[[Wilbur]]
+*[[Flesh]]
+
+==Gallery==
+<gallery>
+Swine-chopper.gif|Swine Chopper's combat animation
+Swine_Chopper.png|Using Butcher Cut
+Swine_reaver_ranged.png|Using Ball and Chain
+Swine_reaver_defend.png|Defending
+Swine_reaver_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Swine]]
+[[Category:Human]]
+[[Category:Beast]]

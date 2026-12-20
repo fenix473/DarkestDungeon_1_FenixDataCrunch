@@ -1,0 +1,2645 @@
+{{EnemiesTabs}}
+Enemies are hostile monsters and creatures that must be overcome by the [[Heroes (Darkest Dungeon)|heroes]] in order to progress within a dungeon. Different areas of [[Locations (Darkest Dungeon)|the Estate]] feature different enemies.
+
+==Legend==
+Enemy abilities are listed below. For more information, consult the [[Glossary]].
+
+{| class="wikitable" style="width:65%;"
+!Affects Light
+!Auto-Action
+![[Bleed]]
+![[Blight]]
+![[Buff]]
+!Buff Passive
+![[Crimson Curse]]
+![[Debuff]]
+!Debuff Passive
+![[Disease]]
+!Extra Damage vs Marked
+|-
+|[[File:Campfire_flame_invert.png|20px|center|Affects Light]]
+|[[File:Ability_move.png|18px|center|Auto-Action]]
+|[[File:Poptext_bleed.png|20px|center|Bleed]]
+|[[File:Poptext_poison.png|20px|center|Blight]]
+|[[File:Poptext_buff.png|20px|center|Buff]]
+|[[File:Passive_buff.png|20px|center|Buff Passive]]
+|[[File:Vampire_passive.png|20px|center|Crimson Curse]]
+|[[File:Poptext_debuff.png|20px|center|Debuff]]
+|[[File:Passive_debuff.png|20px|center|Debuff Passive]]
+|[[File:Poptext_disease.png|20px|center|Disease]]
+|[[File:Tagdamage.png|20px|center|Extra Damage vs Marked]]
+|}
+{| class="wikitable" style="width:65%;"
+![[Guard]]
+!Heal
+![[Horror]]
+![[Mark]]
+![[Move]]
+![[Riposte]]
+!Special Note
+![[Stress]]
+!Stress Heal
+![[Stun]]
+!Summons Enemy
+|-
+|[[File:Poptext_guard.png|20px|center|Guard]]
+|[[File:Skill_attribute_heal.png|20px|center|Heal]]
+|[[File:Poptext_horror.png|20px|center|Horror]]
+|[[File:Poptext_tagged.png|20px|center|Mark]]
+|[[File:Poptext_move.png|20px|center|Move]]
+|[[File:Poptext_riposte.png|20px|center|Riposte]]
+|[[File:Panel_monster_newmove.png|20px|center|Special Note]]
+|[[File:Tray_afflicted.png|20px|center|Stress]]
+|[[File:Tray_virtued.png|20px|center|Stress Heal]]
+|[[File:Poptext_stun.png|20px|center|Stun]]
+|[[File:New_game_plus_save_icon.png|25px|center|Summons Enemy]]
+|}
+Be mindful that, while some skills have additional effects in higher levels, only effects of the lowest level of the monster's ability are listed below. Also, self effects will not be listed unless they have critical information (such as the self-buff from "Clapperclaw" used by [[Shambler Tentacle|Shambler Tentacles]]). This is to keep the page easy to read. For detailed information on a specific enemy's skills, check the monster's page.
+
+Monsters that only appear in Veteran or Champion levels will have their names in ''italic'' text. [[Boss]] names are in '''bold''' text.
+
+Any creature that is DLC-exclusive will have the corresponding icon(s):
+{| class="wikitable" style="width:40%;"
+!Icons
+!DLC
+|-
+|[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]
+|[[The Crimson Court]]
+|-
+|[[File:Poptext health damage block.png|20px|center|Shieldbreaker DLC]]
+|[[Shieldbreaker|The Shieldbreaker]]
+|-
+|[[File:CoM_Icon.png|24px|center|Color of Madness]]
+|[[The Color of Madness]]
+|}
+
+==List of Enemies==
+===Common===
+These foes don't stick to one dungeon, instead preferring to wander around the Estate, and as such, can be encountered in all four main dungeons. Bandits, Cultists, giant bugs, the undead, and other nightmarish abominations lurking in the shadows, can all be found stalling your progress.
+<!--
+Do not reorder Shared Monsters. The order is taken from the game files and will be used to check changes made in the future. "NecroSanct"
+Currently they are not in the same order as the game files, unless it's not alphabetical? or not using "cultist-witch" for "Cultist Acolyte" as an example. If this is the case, then I'd be happy to go and rearrange them so they are once again in alphabetical order. As the brigands should be before  the cultists, for example. "T1nyTim"
+--><section begin="shared"/>
+{|class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="8" class="majortableheader" style="font-weight:bold;" |Enemies found within all dungeons
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" width="23%" | Resistances
+! class="unsortable" width="23%" | Abilities
+|-
+| style="text-align: center;" | [[File:Cultist_Brawler.png|75px|link=Cultist_Brawler]]<br>[[Cultist Brawler]]<!--cultist_brawler-->
+| style="text-align: center;" | 15
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Rend For The Old Gods [[File:Poptext_bleed.png|20px|Bleed 1]][[File:Tagdamage.png|20px|+50% DMG vs Mark]][[File:Poptext_debuff.png|20px|Debuff: Stress Damage +10%]]<br>
+Stumbling Scratch 
+|-
+| style="text-align: center;" | [[File:Cultist_Acolyte.png|link=Cultist_Acolyte|100px]]<br>[[Cultist Acolyte]]<!--cultist_witch-->
+| style="text-align: center;" | 13
+| style="text-align: center;" | 12.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Eldritch Pull [[File:Poptext_move.png|20px|Pull 2]]<br>
+Eldritch Push [[File:Poptext_move.png|20px|Knockback 2]]<br>
+Stressful Incantation [[File:Tray_afflicted.png|20px|Stress +15]][[File:Campfire_flame_invert.png|20px|Torch -10]]
+|-
+| style="text-align: center;" | [[File:Brigand_Cutthroat.png|link=Brigand_Cutthroat|75px]]<br>[[Brigand Cutthroat]]<!--brigand_cutthroat-->
+| style="text-align: center;" | 12
+| style="text-align: center;" | 2.5%
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 3
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Slice and Dice [[File:Poptext_debuff.png|20px|Debuff: Bleed Resist -15%]]<br>
+Uppercut Slice [[File:Poptext_move.png|20px|Knockback 1]]<br>
+Shank [[File:Poptext_bleed.png|20px|Bleed 1]]<br>
+Harmless Poke [[File:Poptext_buff.png|20px|Self Buff: SPD +2]]
+|-
+| style="text-align: center;" | [[File:Brigand_Fusilier.png|link=Brigand_Fusilier|75px]]<br>[[Brigand Fusilier]]<!--brigand_fusilier-->
+| style="text-align: center;" | 12
+| style="text-align: center;" | 7.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 6
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Blanket Fire [[File:Poptext_debuff.png|20px|Debuff: DODGE -2]]<br>
+Rushed Shot 
+|-
+| style="text-align: center;" | [[File:Brigand_Bloodletter.png|170px|link=Brigand_Bloodletter]]<br>[[Brigand Bloodletter]]<!--brigand_blood-->
+| style="text-align: center;" | 35
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 75%
+| style="text-align: left;" |
+Rain of Whips [[File:Poptext_bleed.png|20px|Bleed 1]][[File:Tray_afflicted.png|20px|Stress +5]]<br>
+Punishment [[File:Poptext_bleed.png|20px|Bleed 2]][[File:Tray_afflicted.png|20px|Stress +5]]<br>
+Point Blank Shot [[File:Poptext_move.png|20px|Knockback 1]][[File:Poptext_debuff.png|20px|Self Debuff: SPD -2]]
+|-
+| style="text-align: center;" | [[File:Brigand_Raider.png|100px|link=Brigand_Raider]]<br>''[[Brigand Raider]]<!--brigand_raider-->''
+| style="text-align: center;" | 25
+| style="text-align: center;" | 26.25%
+| style="text-align: center;" | 25%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 67.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 62.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Slice and Dice [[File:Poptext_debuff.png|20px|Debuff: Bleed Resist -35%]]<br>
+Uppercut Slice [[File:Poptext_move.png|20px|Knockback 1]]<br>
+Shank [[File:Poptext_bleed.png|20px|Bleed 3]][[File:Poptext_tagged.png|20px|Mark]]<br>
+Harmless Poke [[File:Poptext_buff.png|20px|Self Buff: SPD +2]]
+|-
+| style="text-align: center;" | [[File:Brigand_Hunter.png|100px|link=Brigand_Hunter]]<br>''[[Brigand Hunter]]<!--brigand_hunter-->''
+| style="text-align: center;" | 25
+| style="text-align: center;" | 31.25%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 8
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 67.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 62.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Blanket Fire [[File:Poptext_debuff.png|20px|Debuff: DODGE -6]][[File:Tray_afflicted.png|20px|Stress +4]]<br>
+Rushed Shot 
+|-
+| style="text-align: center;" | [[File:Madman.png|100px|link=Madman]]<br>[[Madman]]<!--madman-->
+| style="text-align: center;" | 14
+| style="text-align: center;" | 20%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 10%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Accusation [[File:Poptext_horror.png|20px|Horror 3]][[File:Poptext_debuff.png|20px|Debuff: Stress Damage +10%]]<br>
+Doomsay [[File:Tray_afflicted.png|20px|Stress +7]]
+|-
+| style="text-align: center;" | [[File:Maggot.png|75px|link=Maggot]]<br>[[Maggot]]<!--maggot-->
+| style="text-align: center;" | 6
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 3
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 100%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 60%
+<br> [[File:Poptext move.png|20px]] Move - 0%
+| style="text-align: left;" |
+Grave Nibble [[File:Tray_afflicted.png|20px|Stress +5]][[File:Poptext_stun.png|20px|Stun]][[File:Poptext_disease.png|20px|Disease: Any]]
+|-
+| style="text-align: center;" | [[File:Webber.png|100px|link=Webber]]<br>[[Webber]]<!--spider_webber-->
+| style="text-align: center;" | 7
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Web [[File:Poptext_stun.png|20px|Stun]][[File:Poptext_tagged.png|20px|Mark]][[File:Poptext_debuff.png|20px|Debuff: Blight Resist -15%]]<br>
+Bite [[File:Poptext_poison.png|20px|Blight 1]][[File:Tagdamage.png|20px|+100% DMG vs Mark]]
+|-
+| style="text-align: center;" | [[File:Spitter.png|100px|link=Spitter]]<br>[[Spitter]]<!--spider_spitter-->
+| style="text-align: center;" | 7
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 4
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Spit [[File:Tagdamage.png|20px|+100% DMG vs Mark]][[File:Poptext_poison.png|20px|Blight 1]][[File:Poptext_debuff.png|20px|Debuff: ACC -5]]<br>
+Bite [[File:Poptext_poison.png|20px|Blight 1]][[File:Tagdamage.png|20px|+100% DMG vs Mark]]
+|-
+| style="text-align: center;" | [[File:Bone Rabble.png|125px|link=Bone_Rabble]]<br>[[Bone Rabble]]<!--skeleton_common-->
+| style="text-align: center;" | 8
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Bump In The Night <br>
+Tic-Toc 
+|-
+| style="text-align: center;" | [[File:Ghoul.png|170px|link=Ghoul]]<br>''[[Ghoul]]<!--ghoul-->''
+| style="text-align: center;" | 42
+| style="text-align: center;" | 13.75%
+| style="text-align: center;" | 40%
+| style="text-align: center;" | 6
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 70%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 82%
+| style="text-align: left;" |
+Rend [[File:Poptext_bleed.png|20px|Bleed 3]][[File:Poptext_debuff.png|20px|Debuff: Stress +15%]]<br>
+Skull Toss [[File:Tray_afflicted.png|20px|Stress +15]][[File:Poptext_stun.png|20px|Stun]]<br>
+Howl [[File:Poptext_horror.png|20px|Horror 3]][[File:Campfire_flame_invert.png|20px|Torch -10]][[File:Poptext_disease.png|20px|Disease: The Worries]]
+|-
+| style="text-align: center;" | [[File:Gargoyler.png|150px|link=Gargoyle]]<br>''[[Gargoyle]]<!--gargoyle-->''
+| style="text-align: center;" | 12
+| style="text-align: center;" | 16.25%
+| style="text-align: center;" | 50%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]<br>[[Enemy Type|Stonework]]
+|
+[[File:Poptext stun.png|20px]] Stun - 30%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 120%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 35%
+<br> [[File:Poptext move.png|20px]] Move - 30%
+| style="text-align: left;" |
+Flurry of Claws [[File:Poptext_move.png|20px|Shuffle]]<br>
+Lash of the Tail [[File:Poptext_stun.png|20px|Stun]][[File:Poptext_move.png|20px|Knockback 1]]
+|-
+| style="text-align: center;" | [[File:Supplicant.png|115px|link=Supplicant]]<br>[[Supplicant]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]<!--tick_zombie-->
+| style="text-align: center;" | 12
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 20%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|Bloodsucker]]
+|
+[[File:Poptext stun.png|20px]] Stun - 150%
+<br> [[File:Poptext poison.png|20px]] Blight - 50%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 15%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Gather The Blood [[File:vampire_passive.png|20px|Disease: Crimson Curse]]<br>
+Predigestion [[File:Poptext_poison.png|20px|Blight 2]][[File:Poptext_debuff.png|20px|Debuff: -25 Bleed Resist]]
+|-
+| rowspan="2" style="text-align: center;" | [[File:Sycophant.png|85px|link=Sycophant]]<br>[[Sycophant]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]<!--sycophant-->
+| rowspan="2" style="text-align: center;" | 12
+| rowspan="2" style="text-align: center;" | 10
+| rowspan="2" style="text-align: center;" | 0%
+| rowspan="2" style="text-align: center;" | 10
+| rowspan="2" style="text-align: center;" | [[Enemy Type#Bloodsucker|Bloodsucker]]
+| rowspan="2" |
+[[File:Poptext stun.png|20px]] Stun - 15%
+<br> [[File:Poptext poison.png|20px]] Blight - 80%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 15%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 5%
+| style="text-align: left;" |
+''Thirsty Form''<br>
+Maddening Whine [[File:Tray_afflicted.png|20px|Stress +9]]<br>
+The Thirst [[File:vampire_passive.png|20px|Disease: Crimson Curse]][[File:Panel_monster_newmove.png|20px|Transform to Full Form]][[File:Tray_afflicted.png|20px|Stress +8]][[File:Poptext_buff.png|20px|+20 Stun Skill Chance]][[File:Skill_attribute_heal.png|20px|Heal 4]]
+|-
+| style="text-align: left;" |
+''Bloodlust Form''<br>
+Deafening Whine [[File:Poptext_stun.png|20px|Stun]][[File:Tray_afflicted.png|20px|Stress +4]]<br>
+Bombing Run [[File:Poptext_bleed.png|20px|Bleed 2]]<br>
+The Thirst [[File:vampire_passive.png|20px|Disease: Crimson Curse]][[File:Tray_afflicted.png|20px|Stress +12]][[File:Skill_attribute_heal.png|20px|Heal 4]]
+|-
+| style="text-align: center;" | [[File:Castellan.png|85px|link=Gatekeeper]]<br>[[Gatekeeper]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]<!--castellan-->
+| style="text-align: center;" | 12
+| style="text-align: center;" | 21
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|Bloodsucker]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 25%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 50%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+Enraging Slight  [[File:Poptext_tagged.png|20px|Mark]][[File:Poptext move.png|20px|Pull 2]]<br>
+Elusive Escape [[File:Panel_monster_newmove.png|20px|Flees Battle]][[File:Poptext_horror.png|20px|Horror 3]][[File:New_game_plus_save_icon.png|25px|Summons 4 Sycophants]]
+|-
+| style="text-align: center;" | [[File:Chevalier.png|85px|link=Chevalier]]<br>''[[Chevalier]]''<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]
+| style="text-align: center;" | 21
+| style="text-align: center;" | 9%
+| style="text-align: center;" | 30%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|Bloodsucker]]
+|
+[[File:Poptext stun.png|20px]] Stun - 20%
+<br> [[File:Poptext poison.png|20px]] Blight - 50%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 30%
+<br> [[File:Poptext move.png|20px]] Move - 250%
+| style="text-align: left;" |Buried Blast [[File:Poptext_stun.png|20px|Stun]] [[File:Poptext debuff.png|20px]]
+Subterranean Skewer [[File:Poptext bleed.png|20px]] [[File:Poptext debuff.png|20px]]
+|-
+| style="text-align: center;" | [[File:Cobra.png|100px|link=Pliskin]]<br>[[Pliskin]]<!--Cobra--><br>[[File:Poptext health damage block.png|20px|center|Shieldbreaker DLC]]
+| style="text-align: center;" | 12
+| style="text-align: center;" | 12
+| style="text-align: center;" | 10%
+| style="text-align: center;" | 6
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 80%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 10%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" | Infuse  [[File:Poptext poison.png|20px|Blight 3]]<br>
+Venomous Gleek  [[File:Poptext poison.png|20px|Blight 2]]<br><br>
+Passive: [[file:Tray_stealth.png|20px]][[File:Poptext_buff.png|20px|+15% CRIT while Stealthed]]
+|-
+| style="text-align: center;" | [[File:Rattler.png|100px|link=Rattler]]<br>[[Rattler]]<br>[[File:Poptext health damage block.png|20px|center|Shieldbreaker DLC]]
+| style="text-align: center;" | 24
+| style="text-align: center;" | 7
+| style="text-align: center;" | 25%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" | Warning Rattle [[File:Poptext_guard.png|20px|Guards Ally]][[File:Poptext_buff.png|20px|Self Buff: PROT +10%]][[File:Poptext_riposte.png|20px|Activates Riposte]]<br>
+Snakebite [[File:Poptext bleed.png|20px|Bleed 2]]<br>
+Slither Forward [[File:Poptext_move.png|20px|Forward 2]]
+|-
+| style="text-align: center;" | [[File:Big Adder.png|100px|link=Adder]]<br>[[Adder]]<!--Big Adder--><br>[[File:Poptext health damage block.png|20px|center|Shieldbreaker DLC]]
+| style="text-align: center;" | 45
+| style="text-align: center;" | 5
+| style="text-align: center;" | 20%
+| style="text-align: center;" | 4
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 75%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 80%
+| style="text-align: left;" | Adder's Fang [[File:Poptext poison.png|20px|Blight 3]]<br>
+Paralyzing Quills [[File:Poptext_stun.png|20px|Stun]]<br>
+Molt [[File:Skill_attribute_heal.png|20px|Heal 8, cure Bleed, Blight and Debuff]][[File:Poptext_buff.png|20px|Self Buff: +10% Blight Skill Chance, +10% DMG]]
+<section begin="farmsteadboss2" />
+|-
+| style="text-align: center;" | [[File:Shambler.png|170px|link=Shambler]]<br>'''[[Shambler]]<!--shambler-->'''
+| style="text-align: center;" | 77
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 33%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 100%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+Obdurous Advancement [[File:Poptext_bleed.png|20px|Bleed 2]][[File:New_game_plus_save_icon.png|25px|Summons 2 Shambler Tentacles]]<br>
+Undulating Withdrawal [[File:Poptext_poison.png|20px|Blight 2]][[File:New_game_plus_save_icon.png|25px|Summons 2 Shambler Tentacles]]<br>
+Stentorious Lament [[File:Tray_afflicted.png|20px|Stress +10]][[File:Poptext_move.png|20px|Shuffle]]
+|-
+| style="text-align: center;" | [[File:Shambler_Tentacle.png|link=Shambler_Tentacle|100px]]<br>'''[[Shambler Tentacle]]<!--shambler_tentacle-->'''
+| style="text-align: center;" | 8
+| style="text-align: center;" | 17.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 10
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 40%
+| style="text-align: left;" |
+Clapperclaw [[File:Tray_afflicted.png|20px|Stress +10]][[File:Poptext_buff.png|20px|Self Buff: ACC +20, CRT +3%, DMG +50%, SPD +3, PROT +25%]]
+|-
+| style="text-align: center;" | [[File:The_Collector.png|100px|link=The_Collector]]<br>'''[[The Collector]]<!--collector-->'''
+| style="text-align: center;" | 70
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Human|Human]]<br>[[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Show Collection [[File:Tray_afflicted.png|20px|Stress +10]]<br>
+Collect Call [[File:New_game_plus_save_icon.png|25px|Summons 3 Collected]]<br>
+Life Steal [[File:Poptext_bleed.png|20px|Bleed 2]][[File:Skill_attribute_heal.png|20px|Self: Heal 10]][[File:Poptext_tagged.png|20px|Mark]]
+|-
+| style="text-align: center;" | [[File:Collected Highwayman.png|50px|link=The_Collector#Highwayman_]]<br>'''[[Collected Highwayman]]<!--collector_battle-->'''
+| style="text-align: center;" | 16
+| style="text-align: center;" | 7.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 3
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Headhunt [[File:Poptext_bleed.png|20px|Bleed 2]]
+|-
+| style="text-align: center;" | [[File:Collected Man-at-Arms.png|50px|link=The_Collector#Man-at-Arms_]]<br>'''[[Collected Man-at-Arms]]<!--collector_protect-->'''
+| style="text-align: center;" | 16
+| style="text-align: center;" | 7.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Head Games [[File:Poptext_guard.png|20px|Guards Ally]][[File:Poptext_buff.png|20px|Self Buff: PROT +25%]]<br>
+Head Knocker [[File:Poptext_stun.png|20px|Stun]]
+|-
+| style="text-align: center;" | [[File:Collected Vestal.png|50px|link=The_Collector#Vestal_]]<br>'''[[Collected Vestal]]<!--collector_shaman-->'''
+| style="text-align: center;" | 16
+| style="text-align: center;" | 7.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Headstrong [[File:Skill_attribute_heal.png|20px|Target: Heal 6-12]]<br>
+Headache [[File:Poptext_buff.png|20px|Buff: DMG +50%, ACC +10, CRT +10%]]<br>
+Head Rush [[File:Tray_afflicted.png|20px|Stress +10]]
+<section end="farmsteadboss2" />
+|-
+| style="text-align: center;" | [[File:Fanatic.png|160px|link=The_Fanatic]]<br>'''[[The Fanatic]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 99
+| style="text-align: center;" | 3
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 45%
+<br> [[File:Poptext poison.png|20px]] Blight - 80%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 45%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 35%
+<br> [[File:Poptext move.png|20px]] Move - 55%
+| style="text-align: left;" |
+Sentence Rendered [[File:Panel monster newmove.png|20px|Places hero on the Pyre, inflicting 6% of HP each turn.]]<br>
+Righteous Condemnation [[File:Tray_afflicted.png|20px|Stress]][[File:Poptext_buff.png|20px|Buff: +25% PROT]]<br>
+Holy Stake [[File:Poptext_bleed.png|20px|Bleed]][[File:Poptext_buff.png|20px|Buff]][[File:Poptext_debuff.png|20px|Debuff: -SPD]][[File:Tagdamage.png|20px|Bonus damage vs Mark]]<br>
+Brand the Tainted [[File:Poptext_horror.png|20px|Horror 4]][[File:Poptext_tagged.png|20px|Mark]]<br>
+Strike the Heretic [[File:Poptext_stun.png|20px|Stun]][[File:Tray_afflicted.png|20px|Stress]][[File:Poptext_move.png|20px|Knockback 2]]
+|-
+| style="text-align: center;" | [[File:Pyre_(empty).png|link=The_Fanatic|130px]]<br>'''[[Pyre]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 70
+| style="text-align: center;" | 0
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique types|Unholy Wood]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 200%
+| style="text-align: left;" | None.
+<section begin="farmsteadboss1" />
+|-
+| style="text-align: center;" | [[File:The Thing.png|175px|link=Thing_From_The_Stars]]<br>'''[[Thing From The Stars]]'''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" |106
+| style="text-align: center;" |5
+| style="text-align: center;" |0%
+| style="text-align: center;" |2
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 85%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%  
+<br> [[File:Poptext bleed.png|20px]] Bleed - 33%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Phase Gnaw [[File:Tray_afflicted.png|20px|Stress +14]][[File:Poptext poison.png|20px|Blight 5]][[File:Poptext_disease.png|20px|Disease: Sky Taint]]<br>
+Return to the Stars [[File:Tray_afflicted.png|20px|Stress +7 (60% chance)]][[File:New_game_plus_save_icon.png|25px|Summons 1 Crystalline Aberration]]<br>
+Vorpal Strike [[File:Tray_afflicted.png|20px|Stress +9]]<br>
+Paralysing<!--that's how it's spelled--> Shard [[File:Tray_afflicted.png|20px|Stress +11]][[File:Poptext stun.png|20px]]<br>
+Weakening Shard [[File:Tray_afflicted.png|20px|Stress +11]][[File:Poptext_debuff.png|20px|Debuff: -20% Stun, Blight, Bleed, and Debuff resist]]<br>
+Transfixing Shard [[File:Tray_afflicted.png|20px|Stress +11]][[File:Poptext_debuff.png|20px|Debuff: -4 SPD, -25% DMG]]
+<section end="farmsteadboss1" />
+|}<section end="shared"/>
+===[[Ruins]]===
+After the [[Ancestor]]'s short-sighted revival of the powerful Necromancer and his Apprentices he had just killed, they moved into the Ruins that once housed your family’s lineage. There they desecrated the graves of the soldiers and nobles that once served there, and brought them back as a mindless skeletal horde to serve as their undead army. Now, rumbling halls of the Ruins are overrun by Undead and a group of Cultists have also stake a claim on the Ruins as they listen to the gibbering ravings and terrible predictions of their Blind Prophet.
+<section begin="ruins"/>
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="8" class="majortableheader" style="font-weight:bold;" |Enemies found within the Ruins
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" width="23%" | Resistances
+! class="unsortable" width="23%" | Abilities
+|-
+| style="text-align: center;" | [[File:Bone Militia.png|125px|link=Bone_Soldier]]<br>[[Bone Soldier]]<!--skeleton_militia-->
+| style="text-align: center;" | 10
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 20%
+| style="text-align: left;" |
+Graveyard Slash <br>
+Graveyard Stumble 
+|-
+| style="text-align: center;" | [[File:Bone Courtier.png|100px|link=Bone_Courtier]]<br>[[Bone Courtier]]<!--skeleton_courtier-->
+| style="text-align: center;" | 10
+| style="text-align: center;" | 12.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 8
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Tempting Goblet [[File:Tray_afflicted.png|20px|Stress +15]]<br>
+Knife in the Dark 
+|-
+| style="text-align: center;" | [[File:Bone Arbalist.png|105px|link=Bone_Arbalist]]<br>[[Bone Arbalist|Bone Arbalest]]<!--skeleton_arbalist-->
+| style="text-align: center;" | 15
+| style="text-align: center;" | 5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Quarrel [[File:Tagdamage.png|20px|+25% damage vs Mark]]<br>
+Bayonet Jab 
+|-
+| style="text-align: center;" | [[File:Bone_Defender.png|145px|link=Bone_Defender]]<br>[[Bone Defender]]<!--skeleton_defender-->
+| style="text-align: center;" | 15
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 25%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+Axeblade <br>
+Dead Weight [[File:Poptext_stun.png|20px|Stun]][[File:Poptext_move.png|20px|Knockback 1]]<br>
+Clumsy Axeblade 
+|-
+| style="text-align: center;" | [[File:Bone Solider.png|100px|link=Bone_Spearman]]<br>''[[Bone Spearman]]<!--skeleton_spear-->''
+| style="text-align: center;" | 22
+| style="text-align: center;" | 8.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 4
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 45%
+<br> [[File:Poptext poison.png|20px]] Blight - 30%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 220%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 35%
+<br> [[File:Poptext move.png|20px]] Move - 45%
+| style="text-align: left;" |
+Spear Thrust [[File:Poptext_move.png|20px|Knockback 1]]<br>
+Impale 
+|-
+| style="text-align: center;" | [[File:BoneCaptainAttack1.png|200px|link=Bone_Captain]]<br>''[[Bone Captain]]<!--skeleton_captain-->''
+| style="text-align: center;" | 51
+| style="text-align: center;" | 8.75%
+| style="text-align: center;" | 33%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 70%
+<br> [[File:Poptext poison.png|20px]] Blight - 30%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 220%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 95%
+| style="text-align: left;" |
+Crushing Blow [[File:Poptext_debuff.png|20px|Debuff: Stun Resist -30%]]<br>
+Ground Pound [[File:Poptext_stun.png|20px|Stun]]
+|-
+| style="text-align: center;" | [[File:Bone_Bearer.png|100px|link=Bone_Bearer]]<br>''[[Bone Bearer]]<!--skeleton_bearer-->''
+| style="text-align: center;" | 45
+| style="text-align: center;" | 35.5%
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 245%
+<br> [[File:Poptext poison.png|20px]] Blight - 75%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 245%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 60%
+<br> [[File:Poptext move.png|20px]] Move - 60%
+| style="text-align: left;" |
+Defend the Icon <br>
+Wicked Surge [[File:Poptext_buff.png|20px|Buff: +10 ACC, +20% DMG]]<br>
+Unholy Rally  [[File:Ability_move.png|18px|Used at the end of every round]][[File:New_game_plus_save_icon.png|25px|Revives a dead ally]]<br><br>
+Passive:
+[[File:Passive_buff.png|While the Bone Bearer is alive, all enemies except itself receive +25% DMG]]
+|-
+| style="text-align: center;" | [[File:Bone Necromancer.png|200px|link=Necromancer]]<br>'''[[Necromancer]]<!--necromancer-->'''
+| style="text-align: center;" | 105
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 8
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]<br>[[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 75%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+The Flesh is Willing [[File:New_game_plus_save_icon.png|25px|Summons 1 "Bone" monster]]<br>
+The Crawling Dead [[File:New_game_plus_save_icon.png|25px|Summons 1 "Bone" monster]]<br>
+Six Feet Under [[File:Tray_afflicted.png|20px|Stress +15]][[File:New_game_plus_save_icon.png|25px|Summons 1 "Bone" monster]]
+<section begin="farmsteadboss3" />
+|-
+| style="text-align: center;" | [[File:Prophet_Sprite.png|150px|link=Prophet]]<br>'''[[Prophet]]<!--prophet-->'''
+| style="text-align: center;" | 105
+| style="text-align: center;" | 5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unholy|Unholy]]
+|
+[[File:Poptext stun.png|20px]] Stun - 100%
+<br> [[File:Poptext poison.png|20px]] Blight - 0%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 0%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 300%
+| style="text-align: left;" |
+Calamitous Prognostication  [[File:Ability_move.png|18px|Used at the start of every round]][[File:Poptext_tagged.png|20px|Rank Mark]]<br>
+Rubble of Ruin  [[File:Ability_move.png|18px|Used at the end of every round]]<br>
+Eye on You [[File:Poptext_stun.png|20px|Stun]][[File:Tray_afflicted.png|20px|Stress +11]]<br>
+Fulminate [[File:Poptext_poison.png|20px|Blight 1]]<br>
+|-
+| style="text-align: center;" | [[File:Pew_Small.png|80px|link=Prophet#The_Pews]]<br>[[Prophet|'''Small Pew''']]<!--pew_small-->
+| style="text-align: center;" | 25
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique types|Carpentry]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 300%
+| style="text-align: left;" | None
+|-
+| style="text-align: center;" | [[File:Pew_Medium.png|90px|link=Prophet#The_Pews]]<br>[[Prophet|'''Medium Pew''']]<!--pew_medium-->
+| style="text-align: center;" | 40
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique types|Carpentry]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 300%
+| style="text-align: left;" | None
+|-
+| style="text-align: center;" | [[File:Pew_Large.png|60px|link=Prophet#The_Pews]]<br>[[Prophet|'''Large Pew''']]<!--pew_large-->
+| style="text-align: center;" | 55
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique types|Carpentry]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 300%
+| style="text-align: left;" | None
+<section end="farmsteadboss3" />
+|}<section end="ruins"/>
+===[[Warrens]]===
+While the Ancestor was trying his hand at blood rituals, he used the ancient Warrens as a dumping grounds for his failures and underwhelming results. The Warrens are now home to the descendants of those experiments called The Swine, a primitive warrior race of pig men whose only desire is to butcher and feed on any human they can get their hooved claws on.
+<section begin="warrens"/>
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="8" class=".majortableheader" style="font-weight:bold;" |Enemies found within the Warrens
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" width="23%" | Resistances
+! class="unsortable" width="23%" | Abilities
+|-
+| style="text-align: center;" | [[File:Swine_Chopper.png|150px|link=Swine Chopper]]<br>[[Swine Chopper]]<!--swine_reaver-->
+| style="text-align: center;" | 21
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 3
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]<br>[[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+Butcher Cut [[File:Poptext_bleed.png|20px|Bleed 2]]<br>
+Ball and Chain [[File:Poptext_stun.png|20px|Stun]][[File:Poptext_move.png|20px|Knockback 1]]
+|-
+| style="text-align: center;" | [[File:Swine_Slasher.png|75px|link=Swine Slasher]]<br>[[Swine Slasher]]<!--swine_slasher-->
+| style="text-align: center;" | 8
+| style="text-align: center;" | 7.5%
+| style="text-align: center;" | 25%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]<br>[[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Hook Where It Hurts 
+|-
+| style="text-align: center;" | [[File:Swine_Wretch.png|75px|link=Swine Wretch]]<br>[[Swine Wretch]]<!--swine_wretch-->
+| style="text-align: center;" | 12
+| style="text-align: center;" | 12.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 8
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 10%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 0%
+| style="text-align: left;" |
+Vomit [[File:Poptext_disease.png|20px|Disease: Any]][[File:Tray_afflicted.png|20px|Stress +10]]
+|-
+| style="text-align: center;" | [[File:Swine_Drummer.png|75px|link=Swine Drummer]]<br>[[Swine Drummer]]<!--swine_drummer-->
+| style="text-align: center;" | 15
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]<br>[[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Drums of Debilitation [[File:Tray_afflicted.png|20px|Stress +5]]<br>
+Drums of Doom [[File:Poptext_debuff.png|20px|Debuff: -10 DODGE]][[File:Poptext_tagged.png|20px|Mark]]
+|-
+| style="text-align: center;" | [[File:Carrion_Eater.png|75px|link=Carrion Eater]]<br>[[Carrion Eater]]<!--carrion_eater-->
+| style="text-align: center;" | 9
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 4
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 100%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 60%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+Munch [[File:Poptext_poison.png|20px|Blight 1]][[File:Tagdamage.png|20px|+100% DMG vs Mark]]
+|-
+| style="text-align: center;" | [[File:Carrion_Big.png|150px|link=Large Carrion Eater]]<br>''[[Large Carrion Eater]]<!--carrion_eater_big-->''
+| style="text-align: center;" | 48
+| style="text-align: center;" | 8.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 70%
+<br> [[File:Poptext poison.png|20px]] Blight - 120%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 80%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 60%
+<br> [[File:Poptext move.png|20px]] Move - 95%
+| style="text-align: left;" |
+Weaken Prey [[File:Poptext_debuff.png|20px|Debuff: -10 ACC, -25% DMG]][[File:Poptext_tagged.png|20px|Mark]][[File:Poptext_debuff.png|20px|Debuff: -15% DMG]]<br>
+Tentacle Devour [[File:Tagdamage.png|20px|+100% DMG vs Mark]][[File:Poptext_debuff.png|20px|Debuff: -5% CRT]]
+|-
+| style="text-align: center;" | [[File:Swinetaur.png|150px|link=Swinetaur]]<br>''[[Swinetaur]]<!--swinetaur-->''
+| style="text-align: center;" | 65
+| style="text-align: center;" | 8.75%
+| style="text-align: center;" | 40%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]<br>[[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 95%
+<br> [[File:Poptext poison.png|20px]] Blight - 80%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 120%
+| style="text-align: left;" |
+Pig Spear <br>
+Boar Rush [[File:Poptext_move.png|20px|Knockback 3]][[File:Poptext_stun.png|20px|Stun]]<br>
+Trot Retreat <br>
+Crunching Backhand [[File:Poptext_stun.png|20px|Stun]]
+|-
+| style="text-align: center;" | [[File:Swine_Skiver.png|100px|link=Swine Skiver]]<br>''[[Swine Skiver]]<!--swine_skiver-->''
+| style="text-align: center;" | 51
+| style="text-align: center;" | 32.5%
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]<br>[[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 90%
+<br> [[File:Poptext poison.png|20px]] Blight - 105%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 65%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 75%
+<br> [[File:Poptext move.png|20px]] Move - 70%
+| style="text-align: left;" |
+Spit to Roast [[File:Poptext_stun.png|20px|Stun]][[File:Poptext_move.png|20px|Knockback 3]]<br>
+Cripple Them! [[File:Poptext_debuff.png|20px|Debuff: -8% DODGE, -6 SPD]][[File:Poptext_poison.png|20px|Blight 3]]<br>
+Goring Flight 
+<section begin="farmsteadboss4" />
+|-
+| style="text-align: center;" | [[File:Swine_Prince_Sprite.png|205px|link=Swine Prince]]<br>'''[[Swine Prince]]<!--swine_prince-->'''
+| style="text-align: center;" | 132
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 100%
+<br> [[File:Poptext poison.png|20px]] Blight - 0%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 0%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 100%
+| style="text-align: left;" |
+Obliterate Body [[File:Tagdamage.png|20px|+100% DMG vs Mark]]<br>
+Obliterate Masses [[File:Tagdamage.png|20px|+100% DMG vs Mark]]<br>
+Enraged Destruction [[File:Ability_move.png|18px|Used if Wilbur is hurt]][[File:Poptext_stun.png|20px|Stun]]<br>
+Wild Flailing 
+|-
+| style="text-align: center;" | [[File:Piglet.png|75px|link=Wilbur]]<br>'''[[Wilbur]]<!--swine_piglet-->'''
+| style="text-align: center;" | 17
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 20
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 0%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 0%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 0%
+<br> [[File:Poptext move.png|20px]] Move - 0%
+| style="text-align: left;" |
+Bit 'o Squeal [[File:Poptext_stun.png|20px|Stun]]<br>
+End This One [[File:Poptext_tagged.png|20px|Mark]]<br>
+End These Two [[File:Poptext_tagged.png|20px|Mark]]<br>
+Squeal [[File:Poptext_stun.png|20px|Stun]]
+<section end="farmsteadboss4" />
+|-
+| style="text-align: center;" | [[File:Flesh_Butt.png|55px|link=Flesh]][[File:Flesh_Bone.png|link=Flesh|55px]]<br>[[File:Flesh_Heart.png|55px|link=Flesh]][[File:Flesh_Head.png|55px|link=Flesh]]<br>'''[[Flesh]]<!--formless_guard = Bone, formless_melee = Head, formless_ranged = Butt, formless_weak = Heart-->'''
+| style="text-align: center;" | 100
+| style="text-align: center;" | 0%
+| style="text-align: center;" | Various
+| style="text-align: center;" | Various
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - Various
+<br> [[File:Poptext poison.png|20px]] Blight - Various
+<br> [[File:Poptext bleed.png|20px]] Bleed - Various
+<br> [[File:Poptext debuff.png|20px]] Debuff - Various
+<br> [[File:Poptext move.png|20px]] Move - Various
+| style="text-align: left;" |
+Bone Zephyr [[File:Poptext_stun.png|20px|Stun]]<br>
+Maws of Life [[File:Poptext_bleed.png|20px|Bleed 2]]<br>
+Undulating Invasion [[File:Poptext_poison.png|20px|Blight 2]]<br>
+Sanguine Stroke [[File:Skill_attribute_heal.png|20px|Target: Heal 4-8]]
+|}<section end="warrens"/>
+===[[Weald]]===
+When the Ancestor banished The Hag to the Weald after being disgusted by her appearance, she began to use her discovery of an odd, parasitic fungus to transform the woodland into something more sinister. Now, the road leading to the town is blighted with a fungal infestation that has taken over the ecosystem, hiding the hordes of zombified victims under the control of the fungus being spread by the witches that serve under The Hag.
+<section begin="weald"/>
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="8" class="majortableheader" style="font-weight:bold;" |Enemies found within the Weald
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" width="23%" | Resistances
+! class="unsortable" width="23%" | Abilities
+|-
+| style="text-align: center;" | [[File:Slime.png|100px|link=Ectoplasm]]<br>[[Ectoplasm]]<!--ectoplasm-->
+| style="text-align: center;" | 8
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 60%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Slime <br>
+Cytokinesis [[File:New_game_plus_save_icon.png|25px|Summon 1 Ectoplasm]]<br>
+Ectoplasmic Profusion [[File:New_game_plus_save_icon.png|25px|Merge 2 Ectoplasms into 1 Large Ectoplasm]][[File:Tray_afflicted.png|20px|Stress +10]]
+|-
+| style="text-align: center;" | [[File:Big_Slime.png|150px|link=Large Ectoplasm]]<br>[[Large Ectoplasm]]<!--ectoplasm_large-->
+| style="text-align: center;" | 35
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 20%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 75%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 60%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+Big Slime <br>
+Slimesmack [[File:Poptext_stun.png|20px|Stun]]<br>
+Cytokinesis [[File:New_game_plus_save_icon.png|25px|Summon 1 Ectoplasm]]
+|-
+| style="text-align: center;" | [[File:Rabid_Gnasher.png|100px|link=Rabid Gnasher]]<br>[[Rabid Gnasher]]<!--rabbid_dog-->
+| style="text-align: center;" | 10
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 8
+| style="text-align: center;" | [[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Rabid Rush [[file:Poptext_disease.png|20px|Disease: Rabies]][[File:Poptext_bleed.png|20px|Bleed 1]]
+|-
+| style="text-align: center;" | [[File:Fungal_Bloat.png|100px|link=Fungal Scratcher]]<br>[[Fungal Scratcher]]<!--fungal_bloat-->
+| style="text-align: center;" | 19
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 33%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Human|Human]]<br>[[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Groping Swipe [[File:Poptext_poison.png|20px|Blight 1]]<br>
+Rend the Marked [[File:Tagdamage.png|20px|+50% DMG vs Mark]]<br>
+Harmless Swipe 
+|-
+| style="text-align: center;" | [[File:Fungal_Artillery.png|100px|link=Fungal Artillery]]<br>[[Fungal Artillery]]<!--fungal_artillery-->
+| style="text-align: center;" | 14
+| style="text-align: center;" | 5%
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Human|Human]]<br>[[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Mark Prey [[File:Poptext_tagged.png|20px]][[File:Poptext_debuff.png|20px|Debuff: -5 DODGE]]<br>
+Rain of Blight [[File:Poptext_poison.png|20px|Blight 2]][[file:Poptext_disease.png|20px|Disease: Any]]<br>
+Escape Cloud [[File:Poptext_poison.png|20px|Blight 1]]
+|-
+| style="text-align: center;" | [[File:Crone.png|100px|link=Crone]]<br>''[[Crone]]<!--crone-->''
+| style="text-align: center;" | 19
+| style="text-align: center;" | 28.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 30%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 60%
+<br> [[File:Poptext move.png|20px]] Move - 30%
+| style="text-align: left;" |
+Curse of Vulnerability [[File:Poptext_debuff.png|20px|Debuff: -7 ACC, -15 DODGE]][[File:Poptext_tagged.png|20px|Mark]]<br>
+Fetid Censer [[File:Tray_afflicted.png|20px|Stress +10]][[File:Poptext_poison.png|20px|Blight 3]][[file:Poptext_disease.png|20px|Disease: Any]]<br>
+Embrace the Dark [[File:Tray_afflicted.png|20px|Stress +10]][[File:Campfire_flame_invert.png|20px|Torch -10]]
+|-
+| style="text-align: center;" | [[File:Unclean_Giant.png|150px|link=Unclean Giant]]<br>''[[Unclean Giant]]<!--unclean giant-->''
+| style="text-align: center;" | 102
+| style="text-align: center;" | 8.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Human|Human]]<br>[[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 70%
+<br> [[File:Poptext poison.png|20px]] Blight - 80%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 60%
+<br> [[File:Poptext move.png|20px]] Move - 95%
+| style="text-align: left;" |
+Treebranch Smackdown [[File:Poptext_move.png|20px|Knockback 1]]<br>
+Confusion Spores [[File:Poptext_move.png|20px|Shuffle]][[File:Poptext_debuff.png|20px|Debuff: -7 ACC]]<br>
+Poison Spores [[File:Poptext_poison.png|20px|Blight 3]]
+|-
+| style="text-align: center;" | [[File:Hateful_Virago.png|100px|link=Hateful Virago]]<br>''[[Hateful Virago]]<!--virago_hateful-->''
+| style="text-align: center;" | 57
+| style="text-align: center;" | 48%
+| style="text-align: center;" | 7%
+| style="text-align: center;" | 10
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 245%
+<br> [[File:Poptext poison.png|20px]] Blight - 145%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 85%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 115%
+<br> [[File:Poptext move.png|20px]] Move - 75%
+| style="text-align: left;" |
+Ruinous Hex [[File:Poptext_debuff.png|20px|Debuff: -10 ACC, -20 DODGE]][[File:Poptext_tagged.png|20px|Mark]]<br>
+Putrid Breath [[File:Poptext_poison.png|20px|Blight 3]][[File:Poptext_move.png|20px|Knockback 1]]<br>
+From Death Comes Life  [[File:Ability_move.png|18px|Used at the end of the round if there is a corpse]][[File:New_game_plus_save_icon.png|25px|Consumes a corpse to summon 1 "Necrotic Fungus"]]
+|-
+| style="text-align: center;" | [[File:Necrotic Fungus.png|80px|link=Necrotic Fungus]]<br>''[[Necrotic Fungus]]<!--virago_shroom-->''
+| style="text-align: center;" | 33
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 3
+| style="text-align: center;" | [[Enemy Type#Eldritch|Eldritch]]
+|
+[[File:Poptext stun.png|20px]] Stun - 245%
+<br> [[File:Poptext poison.png|20px]] Blight - 85%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 85%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 145%
+<br> [[File:Poptext move.png|20px]] Move - 120%
+| style="text-align: left;" |
+None<br><br>Passive: [[File:Passive_debuff.png|While the Necrotic Fungus is alive, heroes cannot use healing skills.]]
+|-
+| style="text-align: center;" | [[File:Hag_Sprite.png|180px|link=Hag]]<br>'''[[Hag]]<!--hag-->'''
+| style="text-align: center;" | 66
+| style="text-align: center;" | 5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 100%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 200%
+| style="text-align: left;" |
+Into The Pot [[File:Panel monster newmove.png|20px|Throws hero into the cauldron.]]<br>
+Meat Tenderizer <br>
+Season to Perfection [[File:Poptext_debuff.png|20px|Debuff: -10 ACC, -25% DMG]][[File:Tray_afflicted.png|20px|Stress +10]]<br>
+Taste The Stew [[File:Tray_afflicted.png|20px|Stress +10]][[File:Skill_attribute_heal.png|20px|Self: Heal 6]]
+|-
+| style="text-align: center;" | [[File:Cauldron_Full.png|150px|link=Cauldron]]<br>'''[[Cauldron]]<!--cauldron_empty = Empty, cauldron_full = Full-->'''
+| style="text-align: center;" | 100 (Empty)<br><br>14 (Full)
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 100% (Empty)<br><br>0% (Full)
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique types|Crockery]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 200%
+| style="text-align: left;" |
+None.
+Passive (while full): [[File:Panel monster newmove.png|20px|Hero in Cauldron takes damage every turn.]]
+|-
+| style="text-align: center;" | [[File:Brigand_Pounder_SP.png|180px|link=Brigand Pounder]]<br>'''[[Brigand Pounder]]<!--brigand_cannon-->'''
+| style="text-align: center;" | 76
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 20%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique types|Ironwork]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 100%
+| style="text-align: left;" |
+BOOOOOOOM! [[File:Tray_afflicted.png|20px|Stress +15]]<br>
+MISFIRE! [[File:Tray_virtued.png|20px|Stress -10]]<br>
+Reinforcements  [[File:Ability_move.png|18px|Used at the start of every round if there is an empty spot for an new monster]][[File:New_game_plus_save_icon.png|25px|Summon 1 Brigand Matchman]][[File:New_game_plus_save_icon.png|25px|Summon 1 "Brigand"]]<br>
+[[File:Panel_monster_newmove.png|20px|Initiates Brigand Matchman's Fire In The Hole]]
+|-
+| style="text-align: center;" | [[File:Brigand_Fuseman.png|75px|link=Brigand Matchman]]<br>'''[[Brigand Matchman]]<!--brigand_fuseman-->'''
+| style="text-align: center;" | 8
+| style="text-align: center;" | 12.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | -20
+| style="text-align: center;" | [[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 10%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 15%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Fire In The Hole [[File:Panel monster newmove.png|20px|Gives the Brigand Pounder a turn]]<br>
+Hot Shot 
+|}<section end="weald"/>
+===[[Cove]]===
+The Ancestor once used the Cove as a means to deliver some of his more controversial artifacts, as well as a location to perform his pacts with the ancient beings in the water when money was scarce. The ancient fishmen that lived there were roused by the activity around their home, making it a habit to sink and kill any sailors that comes near their domain. They have become a threat to the marine shipments of provisions that the Hamlet relies on.
+<section begin="cove"/>
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="8" class="majortableheader" style="font-weight:bold;" |Enemies found within the Cove
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" | Resistances
+! width="240" | Abilities
+|-
+| style="text-align: center;" | [[File:Pelagic_Grouper.png|100px|link=Pelagic Grouper]]<br>[[Pelagic Grouper]]<!--fishman_harpoon-->
+| style="text-align: center;" | 14
+| style="text-align: center;" | 5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 6
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 50%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Seaward Slash <br>
+Spearfishing 
+|-
+| style="text-align: center;" | [[File:Pelagic_Shaman.png|100px|link=Pelagic Shaman]]<br>[[Pelagic Shaman]]<!--fishman_shaman-->
+| style="text-align: center;" | 12
+| style="text-align: center;" | 7.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 10
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 10%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 50%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Stress Wave [[File:Tray_afflicted.png|20px|Stress +15]]<br>
+Call of the Deep [[File:Poptext_buff.png|20px|Buff: +5 ACC, +3% CRT, +25% DMG]]<br>
+Ceremonial Cut <br>
+Sea Breeze [[File:Skill_attribute_heal.png|20px|Target: Heal 6-12]]
+|-
+| style="text-align: center;" | [[File:Pelagic_Guardian.png|100px|link=Pelagic Guardian]]<br>[[Pelagic Guardian]]<!--octotank-->
+| style="text-align: center;" | 25
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 33%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 60%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+Octocestus [[File:Poptext_bleed.png|20px|Bleed 2]]<br>
+Barnacle Barrier [[File:Poptext_guard.png|20px|Guard Ally]][[File:Poptext_buff.png|20px|Self Buff: +25% PROT]]
+|-
+| style="text-align: center;" | [[File:Sea_Maggot.png|100px|link=Sea Maggot]]<br>[[Sea Maggot]]<!--snail_urchin-->
+| style="text-align: center;" | 5
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 75%
+| style="text-align: center;" | -5
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 40%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Brine [[File:Poptext_disease.png|20px|Disease: Any]][[File:Poptext_debuff.png|20px|Debuff: -20 DODGE, -3 SPD]]
+|-
+| style="text-align: center;" | [[File:Deep_Stinger.png|70px|link=Deep Stinger]]<br>[[Deep Stinger]]<!--jellyfish-->
+| style="text-align: center;" | 10
+| style="text-align: center;" | 12.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 50%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Shocker [[File:Poptext_stun.png|20px|Stun]][[File:Poptext_disease.png|20px|Disease: Any]][[File:Poptext_debuff.png|20px|Debuff: -20% Bleed Resist]]<br>
+Salty Gouge [[File:Poptext_bleed.png|20px|Bleed 2]][[File:Poptext_disease.png|20px|Disease: Any]][[File:Poptext_debuff.png|20px|Debuff: -5 DODGE]]
+|-
+| style="text-align: center;" | [[File:Drowned_Thrall.png|100px|link=Drowned Thrall]]<br>[[Drowned Thrall]]<!--bloated_corpse-->
+| style="text-align: center;" | 14
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unholy|UNHOLY]]<br>[[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 10%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Gargling Grab [[File:Tray_afflicted.png|20px|Stress +10]]<br>
+The Revenge [[File:Tray_afflicted.png|20px|Stress +5]]
+|-
+| style="text-align: center;" | [[File:Uca_Crusher.png|130px|link=Uca Major]]<br>''[[Uca Crusher|Uca Major]]<!--fishman_crabby-->''
+| style="text-align: center;" | 61
+| style="text-align: center;" | 8.75%
+| style="text-align: center;" | 50%
+| style="text-align: center;" | 1
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 70%
+<br> [[File:Poptext poison.png|20px]] Blight - 30%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 80%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 70%
+| style="text-align: left;" |
+Arterial Pinch [[File:Poptext_bleed.png|20px|Bleed 8]][[File:Poptext_debuff.png|20px|Debuff: -33% Heals Received]]<br>
+Tidal Slam [[File:Poptext_stun.png|20px|Stun]][[File:Poptext_move.png|20px|Knockback 3]]
+|-
+| style="text-align: center;" | [[File:Squiffy_Ghast.png|120px|link=Squiffy Ghast]]<br>''[[Squiffy Ghast]]<!--drowned_pirate-->''
+| style="text-align: center;" | 55
+| style="text-align: center;" | 33.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 8
+| style="text-align: center;" | [[Enemy Type#Unholy|UNHOLY]]
+|
+[[File:Poptext stun.png|20px]] Stun - 115%
+<br> [[File:Poptext poison.png|20px]] Blight - 60%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 145%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 60%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+Maddening Shanty [[File:Tray_afflicted.png|20px|Stress +8)]][[File:Poptext_debuff.png|20px|Debuff: +10% Stress]]<br>
+Offkilter Jig [[File:Tray_afflicted.png|20px|Stress +9]][[File:Poptext_horror.png|20px|Horror 5]]
+|-
+| style="text-align: center;" | [[File:Siren.png|150px|link=Siren]]<br>'''[[Siren]]<!--siren-->'''
+| style="text-align: center;" | 119
+| style="text-align: center;" | 12.5%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 60%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 25%
+| style="text-align: left;" |
+Siren's Song [[File:Poptext debuff.png|20px|Take control of target]]<br>
+High Tide [[File:New_game_plus_save_icon.png|25px|Summons 1 "Aquatic" monster]]<br>
+Pressure Crash [[File:Tray_afflicted.png|20px|Stress +10]]<br>
+Devour [[File:Poptext_bleed.png|20px|Bleed 1]]
+|-
+| style="text-align: center;" | [[File:Drowned_Crew.png|160px|link=Drowned Crew]]<br>'''[[Drowned Crew]]<!--drowned_captain-->'''
+| style="text-align: center;" | 100
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 3
+| style="text-align: center;" | [[Enemy Type#Unholy|UNHOLY]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 60%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 100%
+| style="text-align: left;" |
+All Hands on Deck!  [[File:Ability_move.png|18px|Used at start of round if no Drowned Anchorman]][[File:New_game_plus_save_icon.png|25px|Summons 1 Drowned Anchorman]][[File:Poptext_move.png|20px|Pull 3]]<br>
+Boarding Clutch [[File:Poptext_bleed.png|20px|Bleed 2]]<br>
+Drink with the Dead [[File:Tray_afflicted.png|20px|Stress +10]]<br>
+Mutiny [[File:Poptext_debuff.png|20px|Debuff: -5% CRT, -33% DMG]]
+|-
+| style="text-align: center;" | [[File:Drowned_Anchorman.png|120px|link=Drowned Anchorman]]<br>'''[[Drowned Anchorman]]<!--drowned_anchor & drowned_anchored-->'''
+| style="text-align: center;" | 14
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unholy|UNHOLY]]
+|
+[[File:Poptext stun.png|20px]] Stun - 25%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 60%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 200%
+| style="text-align: left;" |
+Heave To! [[File:Poptext debuff.png|20px|Immobilizes Target]][[File:Poptext_buff.png|20px|Buffs Drowned Crew: +50% PROT, +25% Stun Resist, +50% Blight Resist, +50% Bleed Resist]][[File:Panel_monster_newmove.png|20px|Removes buff on self]][[File:Skill_attribute_heal.png|20px|Self:Heal all health]]
+|}<section end="cove"/>
+=== [[Town Events|Event]] [[Boss|Bosses]]  ===
+There are many nightmarish creatures that are willing to stray from their dark pits, waiting for any foolish adventurer to arrive. A rare few have turn their sights upon our [[Hamlet]]. While most fiends would be smart enough to realize that assaulting our small but fortified hamlet with an army of heavily armed, well-trained and experienced [[Heroes|soldiers, mercenaries, and outlaws]] would be suicidal, there are two whose wanton greed and lust for gold and glittering trinkets overrides all of their common senses.  
+
+These are bosses that can only be fought when certain [[Town Events]] occur. Vvulf is fought during [[Wolves at the Door]] and the Shrieker can be fought when either Shrieker's Prize or A Thief in the Night occurs.
+
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="8" class="majortableheader" style="font-weight:bold;" |Special Bosses
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" | Resistances
+! width="240" | Abilities
+<section begin="farmsteadboss5" />
+|-
+| style="text-align: center;" | [[File:Vvulf.png|160px|link=Brigand Vvulf]]<br>'''[[Brigand Vvulf]]<!--brigand_sapper-->'''
+| style="text-align: center;" | 160
+| style="text-align: center;" | 25%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 4
+| style="text-align: center;" | [[Enemy Type#Human|HUMAN]]
+|
+[[File:Poptext stun.png|20px]] Stun - 100%
+<br> [[File:Poptext poison.png|20px]] Blight - 75%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 75%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 60%
+<br> [[File:Poptext move.png|20px]] Move - 300%
+| style="text-align: left;" |
+Bombs Away  [[File:Ability_move.png|18px|Used at the start of a round if the Barrel is alive]][[File:Poptext_tagged.png|20px|Rank Mark]]<br>
+Time's Up!  [[File:Ability_move.png|18px|Used at the end of a round if the Barrel is alive]][[File:Panel_monster_newmove.png|20px|Removes Mark, and can only target heroes in the marked rank]]<br>
+Get Them! [[File:Poptext_stun.png|20px|Stun]][[File:New_game_plus_save_icon.png|25px|Summon 1 Barrel O' Bombs]][[File:New_game_plus_save_icon.png|25px|Summon 1 Brigand Raider]][[File:New_game_plus_save_icon.png|25px|Summon 2nd Brigand Raider]]<br>
+Tower Shield [[File:Poptext_guard.png|20px|Guard Ally]][[File:New_game_plus_save_icon.png|25px|Summon 1 Brigand Raider]]<br>
+Warcry [[File:Tray_afflicted.png|20px|Stress +8]]
+|-
+| style="text-align: center;" | [[File:Bomb_Barrel.png|100px|link=Barrel O' Bombs]]<br>'''[[Barrel O' Bombs]]<!--brigand_barrel-->'''
+| style="text-align: center;" | 25
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique types|CARPENTRY]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 300%
+| style="text-align: left;" |
+None, but always has [[Riposte]][[File:Poptext_riposte.png|20px]] active.
+|-
+| style="text-align: center;" | [[File:Shrieker.png|200px|link=The Shrieker]]<br>'''[[The Shrieker|Shrieker]]<!--crow-->'''
+| style="text-align: center;" | 75
+| style="text-align: center;" | 40%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 55%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 55%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 30%
+<br> [[File:Poptext move.png|20px]] Move - 55%
+| style="text-align: left;" |
+Peck [[File:Poptext_bleed.png|20px|Bleed 2]]<br>
+Caw [[File:Tray_afflicted.png|20px|Stress +20]]<br>
+Call the Murder [[File:Tray_afflicted.png|20px|Stress +12]][[File:Poptext_buff.png|20px|Self Buff: +6 SPD]]<br>
+Regurgitate [[File:Poptext_debuff.png|20px|Debuff: -15 ACC]][[File:Poptext_disease.png|20px|Disease: Any]]<br>
+Shrieking Flight [[File:Tray_afflicted.png|20px|+40 Stress]][[File:Panel monster newmove.png|20px|Ends the battle]]
+|-
+| style="text-align: center;" | [[File:Nest.png|160px|link=Shrieker's Nest]]<br>'''[[Shrieker's Nest]]<!--nest-->'''
+| style="text-align: center;" | 60
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique Types|THATCHERY]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 20%
+| style="text-align: left;" |
+None
+<section end="farmsteadboss5" />
+|}
+
+=== [[Courtyard]] ===
+The infected creatures and bloodthirsty parodies of nobility that find their home here carry a creeping sickness that threatens to overwhelm even the corrupted lands of the rest of the estate.
+<section begin="courtyard"/>
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="9" class="tabletitle" style="font-weight:bold;" |Enemies found within the Courtyard from the base game
+|-
+!Enemy
+!Monster
+!HP
+!DODGE
+!PROT
+! SPD
+!Type
+! class="unsortable" |Resistances
+! width="240" |Abilities
+|-
+| style="text-align: center;" |[[Webber]]<!--spider_webber-->
+| style="text-align: center;" |[[File:Webber.png|100px]]
+| style="text-align: center;" |7
+| style="text-align: center;" |15%
+| style="text-align: center;" |0%
+| style="text-align: center;" |5
+| style="text-align: center;" |[[Enemy Type#Beast|BEAST]]
+|[[File:Poptext stun.png|20px]] Stun - 25% 
+
+[[File:Poptext poison.png|20px]] Blight - 20% 
+
+[[File:Poptext bleed.png|20px]] Bleed - 20% 
+
+[[File:Poptext debuff.png|20px]] Debuff - 10% 
+
+[[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |Web [[File:Poptext_stun.png|20px|Stun]][[File:Poptext_tagged.png|20px|Mark]][[File:Poptext_debuff.png|20px|Debuff: Blight Resist -15%]]
+
+Bite [[File:Poptext_poison.png|20px|Blight 1]][[File:Tagdamage.png|20px|+100% DMG vs Mark]]
+|-
+| style="text-align: center;" |[[Spitter]]<!--spider_spitter-->
+| style="text-align: center;" |[[File:Spitter.png|100px]]
+| style="text-align: center;" |7
+| style="text-align: center;" |15%
+| style="text-align: center;" |0%
+| style="text-align: center;" |4
+| style="text-align: center;" | [[Enemy Type#Beast|BEAST]]
+|[[File:Poptext stun.png|20px]] Stun - 25% 
+
+[[File:Poptext poison.png|20px]] Blight - 20% 
+
+[[File:Poptext bleed.png|20px]] Bleed - 20% 
+
+[[File:Poptext debuff.png|20px]] Debuff - 10% 
+
+[[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |Spit [[File:Tagdamage.png|20px|+100% DMG vs Mark]][[File:Poptext_poison.png|20px|Blight 1]][[File:Poptext_debuff.png|20px|Debuff: ACC -5]]
+
+Bite [[File:Poptext_poison.png|20px|Blight 1]][[File:Tagdamage.png|20px|+100% DMG vs Mark]]
+|-
+| style="text-align: center;" |''[[Ghoul]]<!--ghoul-->''
+| style="text-align: center;" |[[File:Ghoul.png|170px]]
+| style="text-align: center;" |42
+| style="text-align: center;" |13.75%
+| style="text-align: center;" |40%
+| style="text-align: center;" |6
+| style="text-align: center;" |[[Enemy Type#Unholy|UNHOLY]]
+|[[File:Poptext stun.png|20px]] Stun - 70% 
+
+[[File:Poptext poison.png|20px]] Blight - 40% 
+
+[[File:Poptext bleed.png|20px]] Bleed - 40% 
+
+[[File:Poptext debuff.png|20px]] Debuff - 40% 
+
+[[File:Poptext move.png|20px]] Move - 82%
+| style="text-align: left;" |Rend[[File:Poptext_bleed.png|20px|Bleed 3]][[File:Poptext_debuff.png|20px|Debuff: Stress +15%]]
+
+Skull Toss [[File:Tray_afflicted.png|20px|Stress +15]][[File:Poptext_stun.png|20px|Stun]]
+
+Howl [[File:Poptext_horror.png|20px|Horror 3]][[File:Campfire_flame_invert.png|20px|Torch -10]][[File:Poptext_disease.png|20px|Disease: The Worries]]
+|-
+| style="text-align: center;" |[[Maggot]]<!--maggot-->
+| style="text-align: center;" |[[File:Maggot.png|75px]]
+| style="text-align: center;" | 6
+| style="text-align: center;" |0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 3
+| style="text-align: center;" |[[Enemy Type#Beast|BEAST]]
+|[[File:Poptext stun.png|20px]] Stun - 100% 
+
+[[File:Poptext poison.png|20px]] Blight - 40% 
+
+[[File:Poptext bleed.png|20px]] Bleed - 40% 
+
+[[File:Poptext debuff.png|20px]] Debuff - 60% 
+
+[[File:Poptext move.png|20px]] Move - 0%
+| style="text-align: left;" |Grave Nibble [[File:Tray_afflicted.png|20px|Stress +5]][[File:Poptext_stun.png|20px|Stun]][[File:Poptext_disease.png|20px|Disease: Any]]
+|-
+| style="text-align: center;" |[[Carrion Eater]]<!--carrion_eater-->
+| style="text-align: center;" |[[File:Carrion_Eater.png|75px]]
+| style="text-align: center;" |9
+| style="text-align: center;" |0%
+| style="text-align: center;" |0%
+| style="text-align: center;" |4
+| style="text-align: center;" |[[Enemy Type#Beast|BEAST]]
+|[[File:Poptext stun.png|20px]] Stun - 50% 
+
+[[File:Poptext poison.png|20px]] Blight - 100% 
+
+[[File:Poptext bleed.png|20px]] Bleed - 60% 
+
+[[File:Poptext debuff.png|20px]] Debuff - 40% 
+
+[[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |Munch [[File:Poptext_poison.png|20px|Blight 1]][[File:Tagdamage.png|20px|+100% DMG vs Mark]]
+|-
+| style="text-align: center;" |''[[Large Carrion Eater]]<!--carrion_eater_big-->''
+| style="text-align: center;" |[[File:Carrion_Big.png|150px]]
+| style="text-align: center;" |48
+| style="text-align: center;" |8.75%
+| style="text-align: center;" |15%
+| style="text-align: center;" |2
+| style="text-align: center;" |[[Enemy Type#Beast|BEAST]]
+|[[File:Poptext stun.png|20px]] Stun - 70% 
+
+[[File:Poptext poison.png|20px]] Blight - 120% 
+
+[[File:Poptext bleed.png|20px]] Bleed - 80% 
+
+[[File:Poptext debuff.png|20px]] Debuff - 60% 
+
+[[File:Poptext move.png|20px]] Move - 95%
+| style="text-align: left;" |Weaken Prey [[File:Poptext_debuff.png|20px|Debuff: -10 ACC, -25% DMG]][[File:Poptext_tagged.png|20px|Mark]][[File:Poptext_debuff.png|20px|Debuff: -15% DMG]]
+
+Tentacle Devour [[File:Tagdamage.png|20px|+100% DMG vs Mark]][[File:Poptext_debuff.png|20px|Debuff: -5% CRT]]
+|}
+{| class="wikitable mw-collapsible mw-expanded"
+! colspan="8" class="majortableheader" style="font-weight:bold;" |Enemies found in the [[Courtyard]]
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" | Resistances
+! width="240" | Abilities
+|-
+| style="text-align: center;" | [[File:Manservant.png|85px|link=Manservant]]<br>[[Manservant]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]
+| style="text-align: center;" | 10
+| style="text-align: center;" | 16
+| style="text-align: center;" | 0
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|BLOODSUCKER]]
+|
+[[File:Poptext stun.png|20px]] Stun - 40%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 15%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 30%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Infallible Servitude [[File:Poptext_guard.png|20px|Force Guard by Ally]]<br>
+The Thirst [[File:vampire_passive.png|20px|Disease: Crimson Curse]][[File:Skill_attribute_heal.png|20px|Self: Heal 5]]<br>
+Enraging Slight [[File:Tray_afflicted.png|20px|Stress +10]]
+[[File:Poptext_move.png|20px|Pull 2]]
+[[File:Poptext_tagged.png|20px|Mark]]
+|-
+| style="text-align: center;" | [[File:Esquire.png|175px|link=Esquire]]<br>[[Esquire]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]
+| style="text-align: center;" | 16
+| style="text-align: center;" | 4
+| style="text-align: center;" | 0
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|BLOODSUCKER]]
+|
+[[File:Poptext stun.png|20px]] Stun - 40%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 10%
+<br> [[File:Poptext move.png|20px]] Move - 35%
+| style="text-align: left;" |Rib Cracker [[File:Poptext_debuff.png|20px|Debuff: -2 SPD]][[File:Poptext_move.png|20px|Knock back 1]]<br>
+The Thirst [[File:vampire_passive.png|20px|Disease: Crimson Curse]][[File:Skill_attribute_heal.png|20px|Self: Heal 5]]<br>
+Skewering Repartee  [[File:Poptext_bleed.png|20px|Bleed 2]][[File:Poptext_riposte.png|20px|Activates Riposte]]
+|-
+| style="text-align: center;" | [[File:Courtesan.png|85px|link=Courtesan]]<br>[[Courtesan]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]
+| style="text-align: center;" | 13
+| style="text-align: center;" | 8
+| style="text-align: center;" | 0
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|BLOODSUCKER]]
+|
+[[File:Poptext stun.png|20px]] Stun - 45%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 35%
+<br> [[File:Poptext move.png|20px]] Move - 30%
+| style="text-align: left;" |
+Mind Your Manners [[File:Poptext_tagged.png|20px|Mark]]<br>
+Careless Whispers [[File:Poptext_debuff.png|20px|Debuff]][[File:Poptext_horror.png|20px|Horror 5]]<br>
+The Thirst [[File:vampire_passive.png|20px|Disease: Crimson Curse]][[File:Skill_attribute_heal.png|20px|Self: Heal 5]]<br>
+Midnight Minuet [[File:Poptext move.png|20px|Shuffles Enemy Party]][[File:Poptext_debuff.png|20px|Debuff: -16 ACC]]
+[[File:Poptext_buff.png|20px|Buff: +20% DMG, +4 SPD]]<br>
+Damsel In Distress [[File:Poptext_guard.png|20px|Force Guard by Ally]]
+<section begin="farmsteadboss6" />
+|-
+| style="text-align: center;" | [[File:Crocodile.png|175px|link=Crocodilian]]<br>'''[[Crocodilian]]'''<br>[[File:Poptext_vampire_resist.png|20px|The Crimson Court]]<!--Crocodile-->
+| style="text-align: center;" | 118
+| style="text-align: center;" | 10
+| style="text-align: center;" | 10
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|BLOODSUCKER]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 80%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 50%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 75%
+<br> [[File:Poptext move.png|20px]] Move - 35%
+| style="text-align: left;" |
+Swarming Corruption [[File:Poptext_debuff.png|20px|Debuff: -10 ACC]][[File:Tray_afflicted.png|20px|Stress +15]]<br>
+Teeth Rake [[File:Poptext_bleed.png|20px|Bleed]][[File:Poptext_move.png|20px|Pull 2]]<br>
+Submerge [[File:Skill_attribute_heal.png|20px|Self: Heal 12]][[File:Poptext_buff.png|20px|Self Buff: +35 DODGE]]<br>
+Lurking Fear [[File:Poptext_buff.png|20px|Self Buff: DMG +20% PROT +10%]][[File:Poptext_move.png|20px|Self: Back 1]]<br>
+Apex Predator [[File:Poptext_bleed.png|20px|Bleed]]
+|-
+| style="text-align: center;" | [[File:Bulrush.png|75px|link=Crocodilian#Vegetation|Bulrush]]<br>'''[[Crocodilian#Vegetation|Bulrush]]<br>[[File:Poptext_vampire_resist.png|20px|The Crimson Court]]'''
+| style="text-align: center;" | 100
+| style="text-align: center;" | 200
+| style="text-align: center;" | 80%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Other|VEGETATION]]
+|
+[[File:Poptext stun.png|20px]] Stun - 215%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 200%
+| style="text-align: left;" |None.
+|-
+| style="text-align: center;" | [[File:Cattail.png|75px|link=Crocodilian#Vegetation|Cattail]]<br>'''[[Crocodilian#Vegetation|Cattail]]<br>[[File:Poptext_vampire_resist.png|20px|The Crimson Court]]'''
+| style="text-align: center;" | 100
+| style="text-align: center;" | 200
+| style="text-align: center;" | 80%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Other|VEGETATION]]
+|
+[[File:Poptext stun.png|20px]] Stun - 215%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 200%
+| style="text-align: left;" | None.
+<section end="farmsteadboss6" />
+|-
+| style="text-align: center;" | [[File:Baron.png|175px|link=Baron]]<br>'''[[Baron]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 280
+| style="text-align: center;" | 20
+| style="text-align: center;" | 10%
+| style="text-align: center;" | 10
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|BLOODSUCKER]]
+|
+[[File:Poptext stun.png|20px]] Stun - 87%
+<br> [[File:Poptext poison.png|20px]] Blight - 85%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 55%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 60%
+<br> [[File:Poptext move.png|20px]] Move - 85%
+| style="text-align: left;" |
+The Show Begins [[File:Panel_monster_newmove.png|20px|Hides in one of the 4 Throbbing Cocoons]]<br>
+The Second Act [[File:Panel_monster_newmove.png|20px|Hides in one of the 4 Throbbing Cocoons]]<br>
+The Third Act [[File:Panel_monster_newmove.png|20px|Hides in one of the 4 Throbbing Cocoons]]<br>
+Guests of Honor [[File:Panel_monster_newmove.png|20px|Ruptures all Throbbing Cocoons, releasing enemies hidden inside]]<br>
+Crowd Pleaser <br>
+Necessary Discipline [[File:Tray afflicted.png|20px|Stress +20]][[File:Poptext bleed.png|20px|Bleed 4]][[File:Poptext move.png|20px|Pull 1]][[File:Poptext_horror.png|20px|Horror 4]]<br>
+The Thirst [[File:Skill_attribute_heal.png|20px|Heal 18]][[File:Poptext_buff.png|20px|Buff Self: +3 SPD]][[File:Poptext_debuff.png|20px|Debuff Self: -23% Bleed resist, -15% DMG]]<br>
+Forced Enthusiasm [[File:Poptext_buff.png|20px|Buff Self: +10% DMG, +4 SPD, +3% crit]]<br>
+|-
+| style="text-align: center;" | [[File:Cocoon.png|140px|link=Baron#Pulsating_Egg|Pulsating Egg]]<br>'''[[Baron#Pulsating_Egg|Pulsating Egg]][[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''<!--baron-->
+| style="text-align: center;" | [[File:Panel_monster_newmove.png|20px|No HP is show, and it dies in one hit]]
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Bloodsucker|BLOODSUCKER]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 200%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 55%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 55%
+| style="text-align: left;" |
+None<br><br>
+Passive: [[File:Passive_debuff.png|While the Pulsating Egg is alive, heroes cannot use healing skills.]]
+|-
+| style="text-align: center;" | [[File:Viscount.png|190px|link=Viscount]]<br>'''[[Viscount]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 127
+| style="text-align: center;" | 23
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|BLOODSUCKER]]
+|
+[[File:Poptext stun.png|20px]] Stun - 55%
+<br> [[File:Poptext poison.png|20px]] Blight - 95%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 70%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 70%
+<br> [[File:Poptext move.png|20px]] Move - 95%
+| style="text-align: left;" |
+Hungry Eyes [[File:Tray_afflicted.png|20px|Stress +15]][[File:Poptext_buff.png|20px|Buff Self: +20 ACC]][[File:Poptext_riposte.png|20px|Activates Riposte]]<br>
+Refined Pairing [[File:Tray_afflicted.png|20px|Stress +8]][[File:Poptext_bleed.png|20px|Bleed 3]]<br>
+Miserly Morsel [[File:Skill_attribute_heal.png|20px|Heal 10]][[File:Poptext_buff.png|20px|Buff Self: +5% crit]][[File:Poptext_debuff.png|20px|Debuff Self: -25% DMG]]<br>
+Square Meal [[File:Skill_attribute_heal.png|20px|Heal 25]][[File:Poptext_buff.png|20px|Buff Self: +25 DODGE, +20 ACC, +6 SPD]]<br>
+Ravenous Feast [[File:Skill_attribute_heal.png|20px|Heal 50]][[File:Poptext_buff.png|20px|Buff Self: +50% DMG]][[File:Poptext_debuff.png|20px|Debuff Self: -20 DODGE, -20 ACC, -4 SPD]]<br>
+Served Rare [[File:Tray_afflicted.png|20px|Stress +10]]
+|-
+| style="text-align: center;" | [[File:Bodybag1.png|50px|link=Viscount#Bloodbags|Emaciated Body]]<br>'''[[Viscount#Bloodbags|Emaciated Body]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 31
+| style="text-align: center;" | 0
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Other|BLOODBAG]]
+|
+[[File:Poptext stun.png|20px]] Stun - 90%
+<br> [[File:Poptext poison.png|20px]] Blight - 50%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 110%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 245%
+<br> [[File:Poptext move.png|20px]] Move - 50%
+| style="text-align: left;" |
+None.
+|-
+| style="text-align: center;" | [[File:Bodybag2.png|50px|link=Viscount#Bloodbags|Emaciated Body]]<br>'''[[Viscount#Bloodbags|Body]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 55
+| style="text-align: center;" | 0
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Other|BLOODBAG]]
+|
+[[File:Poptext stun.png|20px]] Stun - 90%
+<br> [[File:Poptext poison.png|20px]] Blight - 70%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 80%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 245%
+<br> [[File:Poptext move.png|20px]] Move - 80%
+| style="text-align: left;" | None.
+|-
+| style="text-align: center;" | [[File:Bodybag3.png|70px|link=Viscount#Bloodbags|Emaciated Body]]<br>'''[[Viscount#Bloodbags|Bloodstuffed Body]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 72
+| style="text-align: center;" | 0
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Other|BLOODBAG]]
+|
+[[File:Poptext stun.png|20px]] Stun - 90%
+<br> [[File:Poptext poison.png|20px]] Blight - 90%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 60%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 245%
+<br> [[File:Poptext move.png|20px]] Move - 120%
+| style="text-align: left;" | None.
+|-
+| rowspan="3" style="text-align: center;" | [[File:Countess.png|175px|link=Countess]]<br>'''[[Countess]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| rowspan="3" style="text-align: center;" | 400
+| rowspan="3" style="text-align: center;" | 25
+| rowspan="3" style="text-align: center;" | 30%
+| rowspan="3" style="text-align: center;" | 4
+| rowspan="3" style="text-align: center;" | [[Enemy Type#Bloodsucker|BLOODSUCKER]]
+| rowspan="3" |
+[[File:Poptext stun.png|20px]] Stun - 140%
+<br> [[File:Poptext poison.png|20px]] Blight - 110%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 90%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 120%
+<br> [[File:Poptext move.png|20px]] Move - 220%
+| style="text-align: left;" |
+''Thirsty Form''<br>
+Disrobe <br>
+Sway With Me [[File:Poptext_move.png|20px|Stumble]][[File:Poptext_poison.png|20px|Blight 6]][[File:Tray_afflicted.png|20px|Stress +25]]<br>
+Love Letter [[File:Panel_monster_newmove.png|20px|Injects a Parasite Egg, Self: -10 HP]]<br>
+Flushed [[File:Panel_monster_newmove.png|20px|Change to Flushed form]][[File:Poptext_debuff.png|20px|Debuff Self: -40% Stun resist, -40% Blight resist, -40% Bleed resist, -40% Debuff resist]]<br>
+|-
+| style="text-align: left;" |
+''Flushed Form''<br>
+Momentary Overexertion [[File:Poptext_buff.png|20px|Buff Self: +10% Stun resist, +10% Blight resist, +10% Bleed resist, +10% Debuff resist]]<br>
+Metamorphosis [[File:Panel_monster_newmove.png|20px|Change to Bloodlust form]][[File:Poptext_horror.png|20px|Horror 5]]<br>
+|-
+| style="text-align: left;" |
+''Bloodlust Form''<br>
+Indecent Proposal [[File:Poptext_bleed.png|20px|Bleed 3]]<br>
+The Thirst [[File:Skill_attribute_heal.png|20px|Heal 20]]<br>
+Throes of Ecstasy [[File:Poptext_stun.png|20px|Stun]]<br>
+Disrobe <br>
+Courtship Renewed [[File:Panel_monster_newmove.png|20px|Change to Thirsty form]]<br>
+|-
+| style="text-align: center;" | [[File:Garden Guardian.png|170px|link=Garden Guardian]]<br>'''[[Garden Guardian]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 246
+| style="text-align: center;" | 0
+| style="text-align: center;" | 50%
+| style="text-align: center;" | 3
+| style="text-align: center;" | [[Enemy Type#Other|STONEWORK]]<BR>[[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 245%
+<br> [[File:Poptext poison.png|20px]] Blight - 245%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 245%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 245%
+<br> [[File:Poptext move.png|20px]] Move - 245%
+| style="text-align: left;" |
+Hatred Beyond Time  [[File:Poptext_buff.png|20px|Buff Self: +10% DMG, +5 ACC, +3% CRIT]][[File:Panel monster newmove.png|20px|Used only at the end of the round when the Stone Shield is destroyed]]<br>
+Annihilating Glare  [[File:Tray afflicted.png|20px|Stress +5]][[File:Panel monster newmove.png|20px|Used only at the start of the round when the Stone Shield is destroyed]]<br>
+|-
+| style="text-align: center;" | [[File:Blood Fount.png|120px|link=Garden Guardian]]<br>'''[[Garden Guardian|Blood Fount]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 62
+| style="text-align: center;" | 0
+| style="text-align: center;" | 40%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Other|STONEWORK]]<BR>[[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 245%
+<br> [[File:Poptext poison.png|20px]] Blight - 245%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 245%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 245%
+<br> [[File:Poptext move.png|20px]] Move - 245%
+| style="text-align: left;" |
+Feed the Soil [[File:Poptext bleed.png|20px|Bleed 2]][[File:Tray afflicted.png|20px|Stress +10]]
+|-
+| style="text-align: center;" | [[File:Stone Shield.png|150px|link=Garden Guardian]]<br>'''[[Garden Guardian|Stone Shield]]<br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]'''
+| style="text-align: center;" | 72
+| style="text-align: center;" | 0
+| style="text-align: center;" | 60%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Other|STONEWORK]]<BR>[[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 245%
+<br> [[File:Poptext poison.png|20px]] Blight - 245%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 245%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 245%
+<br> [[File:Poptext move.png|20px]] Move - 245%
+| style="text-align: left;" |
+Skyward Shield <br>
+Plummeting Doom [[File:Poptext stun.png|20px|Stun]][[File:Poptext move.png|20px|Push 2]]
+<!--
+|-
+| style="text-align: center;" | <br>[[File:Poptext_vampire_resist.png|20px|center|The Crimson Court]]
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" | [[Enemy Type#Bloodsucker|BLOODSUCKER]]
+|
+[[File:Poptext stun.png|20px]] Stun - 0%
+<br> [[File:Poptext poison.png|20px]] Blight - 0%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 0%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 0%
+<br> [[File:Poptext move.png|20px]] Move - 0%
+| style="text-align: left;" |
+-->
+|}<section end="courtyard"/>
+
+===[[Farmstead]]===
+
+The only reason why this new source of evil and corruption has not taken over the Estate is because of the Enchanted Stone Slabs on the perimeter of the Farmstead keep this new evil contained. But like all things, it is only matter of time before the barrier is pierced by this terror from the stars.
+
+Bosses and regular enemies from other dungeons will also appear in the Farmstead.
+<section begin="farmstead"/>
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="8" class="majortableheader" style="font-weight:bold;" |Enemies found within the [[Farmstead]]
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" width="23%" | Resistances
+! class="unsortable" width="23%" | Abilities
+|-
+| style="text-align: center;" | [[File:Farmhand.png|75px|link=Farmhand]]<br>[[Farmhand]]<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" | 12
+| style="text-align: center;" | 8
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 2
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]<br>[[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 20%
+<br> [[File:Poptext poison.png|20px]] Blight - 50%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Ceaseless Labor <br>
+Sow the Seeds [[File:Poptext_poison.png|20px|Blight 2]]<br>
+Pause From Labor [[File:Skill_attribute_heal.png|20px|Heal 4]][[File:Poptext_buff.png|20px|Buff self: +3 SPD]]<br>
+|-
+| style="text-align: center;" | [[File:Foreman.png|180px|link=Foreman]]<br>[[Foreman]]<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" | 26
+| style="text-align: center;" | 0
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 3
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]<br>[[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 20%
+<br> [[File:Poptext poison.png|20px]] Blight - 50%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 20%
+<br> [[File:Poptext move.png|20px]] Move - 20%
+| style="text-align: left;" |
+Stir the Rabble [[File:Poptext_buff.png|20px|Buff target: Blight duration +50%, blight skill chance + 10%, SPD + 3]][[File:Poptext_riposte.png|20px|Activates Riposte on Target(-40% damage)]]<br>
+No Trespassers [[File:Poptext debuff.png|20px|Debuff: + 100% stress, +20% DMG recieved]][[File:Poptext bleed.png|20px|bleed 2]][[File:Poptext_tagged.png|20px|Mark target]]<br>
+Many Hands [[File:Poptext_buff.png|20px|Buff target: SPD + 1, PROT + 20%]]<br>
+|-
+| style="text-align: center;" | [[File:Scarecrow.png|120px|link=Scarecrow]]<br>[[Scarecrow]]<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" | 12
+| style="text-align: center;" | 15
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 6
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun - 60%
+<br> [[File:Poptext poison.png|20px]] Blight - 25%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 200%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 10%
+| style="text-align: left;" |
+Haunting Revelation  [[File:Poptext_horror.png|20px|Horror 3]]<br>
+Flail the Crops  [[File:Poptext poison.png|20px|Blight 2]]<br>
+|-
+| style="text-align: center;" | [[File:Plowhorse.png|135px|link=Plow Horse]]<br>[[Plow Horse]]<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" | 20
+| style="text-align: center;" | 5
+| style="text-align: center;" | 15%
+| style="text-align: center;" | 7
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]<br>[[Enemy Type#Beast|Beast]]
+|
+[[File:Poptext stun.png|20px]] Stun - 50%
+<br> [[File:Poptext poison.png|20px]] Blight - 20%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 20%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 60%
+| style="text-align: left;" |
+Trample [[File:Poptext move.png|20px|Self back 4]][[file:Tray_stealth.png|20px|Removes stealth on self]]<br>
+Rearing Strike [[File:Poptext stun.png|20px|Stun]][[File:Poptext bleed.png|20px|Bleed 1]]<br>
+Paw the Ground [[File:Poptext move.png|20px|Shuffle party, self back 4]][[file:Tray_stealth.png|20px|Grants Stealth]]<br>
+Bestial Scream [[File:Tray_afflicted.png|20px|+ 8 Stress]]<br>
+|-
+| style="text-align: center;" | [[File:Crystalline Aberration.png|100px|link=Crystalline Aberration]]<br>[[Crystalline Aberration]]<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" | 5
+| style="text-align: center;" | 0
+| style="text-align: center;" | 0%
+| style="text-align: center;" | -4
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun - 200%
+<br> [[File:Poptext poison.png|20px]] Blight - 0%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 100%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 200%
+<br> [[File:Poptext move.png|20px]] Move - 0%
+| style="text-align: left;" |
+Unstable Resonance [[File:Poptext poison.png|20px|Blight 2]][[File:Tray_afflicted.png|20px|+ 8 Stress]]<br>
+Explosive Undoing [[File:Poptext_horror.png|20px|Horror 3]]<br>
+|-
+| style="text-align: center;" | [[File:Sleeper_Herald.png|70px|link=Sleeper's Herald]]<br>''[[Sleeper's Herald]]''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" | 11
+| style="text-align: center;" | 20
+| style="text-align: center;" | 45%
+| style="text-align: center;" | 3
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun - 140%
+<br> [[File:Poptext poison.png|20px]] Blight - 140%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 140%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 100%
+<br> [[File:Poptext move.png|20px]] Move - 60%
+| style="text-align: left;" |
+Reality Bend [[File:Tray_afflicted.png|20px|+ 8 Stress]][[File:Poptext debuff.png|20px|Debuff:-25% Healing Received, -10 ACC, +35% Random Target Chance]]<br><br>
+Passive:[[File:Poptext_riposte.png|20px|Riposte]][[File:Poptext debuff.png|20px|Riposte inflicts Debuff: +20% Stress]]
+|-
+| style="text-align: center;" | [[File:Sleeper_Dream.png|70px|link=Sleeper's Dream]]<br>''[[Sleeper's Dream]]''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun -
+<br> [[File:Poptext poison.png|20px]] Blight -
+<br> [[File:Poptext bleed.png|20px]] Bleed -
+<br> [[File:Poptext debuff.png|20px]] Debuff -
+<br> [[File:Poptext move.png|20px]] Move -
+| style="text-align: left;" |
+Beyond Space and Time [[File:Panel_monster_newmove.png|20px|Teleports party to another room]]<br>
+|-
+| style="text-align: center;" | [[File:Miller.png|175px|link=Miller]]<br>'''[[Miller]]'''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" | 181
+| style="text-align: center;" | 6
+| style="text-align: center;" | 20%
+| style="text-align: center;" | 6
+| style="text-align: center;" |[[Enemy Type#Poor Soul|Poor Soul]]
+|
+[[File:Poptext stun.png|20px]] Stun - 115%
+<br> [[File:Poptext poison.png|20px]] Blight - 80%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 240%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 80%
+<br> [[File:Poptext move.png|20px]] Move - 90%
+| style="text-align: left;" |
+*The Harvest [[File:Skill_attribute_heal.png|20px|Self: Heal 20]]
+*The Reaping 
+*Winter's Breath [[File:Panel monster newmove.png|20px|Transforms Farmhand into Frozen Farmhand]]
+*The Master Beckons [[File:New_game_plus_save_icon.png|25px|Summon Random Farmstead Enemy]]
+*Immortal Beloved [[File:Poptext_debuff.png|20px|Debuff: -20% PROT (% chance)]][[File:Poptext_debuff.png|20px|Debuff: Self: -20% PROT]][[File:Panel monster newmove.png|20px|Used only if a hero has Mildred's Locket equipped]]
+|-
+| style="text-align: center;" | [[File:Frozen_Farmhand.png|80px|link=Frozen Farmhand]]<br>'''[[Frozen Farmhand]]'''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" | 35
+| style="text-align: center;" | 0
+| style="text-align: center;" | 35%
+| style="text-align: center;" | 3
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]<br>[[Enemy Type#Human|Human]]
+|
+[[File:Poptext stun.png|20px]] Stun - 90%
+<br> [[File:Poptext poison.png|20px]] Blight - 40%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 90%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 40%
+<br> [[File:Poptext move.png|20px]] Move - 40%
+| style="text-align: left;" |
+Hollow Keening <br><br>
+Passive: [[File:Poptext_guard.png|20px|Always guarding Miller]]
+|-
+| style="text-align: center;" | [[File:Spire.png|100px|link=Fracture]]<br>'''[[Fracture]]'''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" |115
+| style="text-align: center;" |20
+| style="text-align: center;" |0%
+| style="text-align: center;" |6
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun - 140%
+<br> [[File:Poptext poison.png|20px]] Blight - 120%  
+<br> [[File:Poptext bleed.png|20px]] Bleed - 240%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 90%
+<br> [[File:Poptext move.png|20px]] Move - 140%
+| style="text-align: left;" |
+* Seeds of Despair  [[File:New_game_plus_save_icon.png|20px|Summons Focus Point x3]]
+* Vile Focusing  [[File:New_game_plus_save_icon.png|20px|Summons a Focus Point]]
+* Befouling Tint  [[File:Panel_monster_newmove.png|20px|Transforms Focus Point into a random color of Unfinished Aberration]]
+* Ceaseless Expansion  [[File:Panel_monster_newmove.png|20px|Transforms Unfinished Aberration into a same colored Finished Aberration]]
+* Blooming Chaos  [[File:Panel_monster_newmove.png|20px|Transforms into The Sleeper]]
+|-
+| style="text-align: center;" | [[File:Seed grey.png|100px|link=Fracture]]<br>'''[[Focus Point]]'''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun -
+<br> [[File:Poptext poison.png|20px]] Blight -  
+<br> [[File:Poptext bleed.png|20px]] Bleed -
+<br> [[File:Poptext debuff.png|20px]] Debuff -
+<br> [[File:Poptext move.png|20px]] Move -
+| style="text-align: left;" |None
+|-
+| style="text-align: center;" | [[File:Seedling black.png|55px|link=Fracture]][[File:Seedling blue.png|55px|link=Fracture]]<br>[[File:Seedling yellow.png|55px|link=Fracture]][[File:Seedling purple.png|55px|link=Fracture]][[File:Seedling red.png|55px|link=Fracture]]<br>'''[[Unfinished Aberration]]'''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun -
+<br> [[File:Poptext poison.png|20px]] Blight -  
+<br> [[File:Poptext bleed.png|20px]] Bleed -
+<br> [[File:Poptext debuff.png|20px]] Debuff -
+<br> [[File:Poptext move.png|20px]] Move -
+| style="text-align: left;" |
+None
+|-
+| style="text-align: center;" | [[File:Seed black.png|55px|link=Fracture]][[File:Seed blue.png|55px|link=Fracture]]<br>[[File:Seed yellow.png|55px|link=Fracture]][[File:Seed purple.png|55px|link=Fracture]][[File:Seed red.png|55px|link=Fracture]]<br>'''[[Finished Aberration]]'''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun -
+<br> [[File:Poptext poison.png|20px]] Blight -  
+<br> [[File:Poptext bleed.png|20px]] Bleed -
+<br> [[File:Poptext debuff.png|20px]] Debuff -
+<br> [[File:Poptext move.png|20px]] Move -
+| style="text-align: left;" |
+Eternal Blossom:<br>
+<span style="color:#938785">Traumatic Aberration</span>: [[File:Poptext_horror.png|20px|Horror 6]][[File:Poptext debuff.png|20px|-75% Heals Received]]<br>
+<span style="color:#92af78">Pestilential Aberration</span>: [[File:Poptext poison.png|20px|5]]<br>
+<span style="color:#625e89">Temporal Aberration</span>: [[File:Poptext stun.png|20px|Stun]]<br>
+<span style="color:#c0495c">Unstable Aberration</span>: [[File:Skill_attribute_heal.png|20px|Heals Fracture]]<br>
+<span style="color:#628193">Adamantite Aberration</span>: None, guards '''Fracture'''
+|-
+| style="text-align: center;" | [[File:The Sleeper.png|200px|link=The Sleeper]]<br>'''[[The Sleeper]]'''<br>[[File:CoM_Icon.png|24px|center|Color of Madness]]
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |
+| style="text-align: center;" |[[Enemy Type#Husk|Husk]]
+|
+[[File:Poptext stun.png|20px]] Stun -
+<br> [[File:Poptext poison.png|20px]] Blight -  
+<br> [[File:Poptext bleed.png|20px]] Bleed -
+<br> [[File:Poptext debuff.png|20px]] Debuff -
+<br> [[File:Poptext move.png|20px]] Move -
+| style="text-align: left;" |
+The Sleeper Awakens  [[File:Tray_afflicted.png|20px|+ 20 Stress]] <br>
+The Sleeper Stirs [[File:Poptext_poison.png|20px|Blight 4, 5 rounds]][[File:Poptext_horror.png|20px|Horror 3, 5 rounds]]
+|}<section end="farmstead"/>
+===[[Darkest Dungeon (location)|Darkest Dungeon]]===
+{{spoiler|the Darkest Dungeon}}
+When the Ancestor finally managed to dig up the Portal under his manor, he was horrified and driven to suicide from the cosmic entity he unleashed. However, some saw this creature as a deity to be worshiped and protected. Now, devoted Cultists patrol the estate, making pilgrimage to join their vastly more powerful brothers and sisters in the manor. There, they give their lives to protect their God and its spawn of fleshy monstrosities.
+<section begin="darkest"/>
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! colspan="8" class="majortableheader" style="font-weight:bold;" |Enemies found within the Darkest Dungeon
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" | Resistances
+! width="240" | Abilities
+|-
+| style="text-align: center;" | [[File:Ascended Brawler.png|215px|link=Ascended Brawler]]<br>[[Ascended Brawler]]<!--cultist_warlord-->
+| style="text-align: center;" | 32
+| style="text-align: center;" | 23.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Human|HUMAN]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 67.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 62.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Rend For The New God [[File:Poptext_bleed.png|20px|Bleed 6]][[File:Tagdamage.png|20px|+50% DMG vs Mark]][[File:Poptext_debuff.png|20px|Debuff: +20% Stress]]<br>
+Stumbling Scratch 
+|-
+| style="text-align: center;" | [[File:Ascended_Witch.png|125px|link=Ascended Witch]]<br>[[Ascended Witch]]<!--cultist_harpy-->
+| style="text-align: center;" | 27
+| style="text-align: center;" | 36.25%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Human|HUMAN]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 67.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 87.5%
+<br> [[File:Poptext move.png|20px]] Move - 58%
+| style="text-align: left;" |
+Fate's Pull [[File:Poptext_move.png|20px| Pull 2]][[File:Tray_afflicted.png|20px|Stress +8]]<br>
+Fate's Push [[File:Poptext_move.png|20px| Push 2]][[File:Tray_afflicted.png|20px|Stress +8]]<br>
+Fate's Reveal [[File:Tray_afflicted.png|20px|Stress +20]][[File:Campfire_flame_invert.png|20px|Torch -10]][[File:Poptext_tagged.png|20px|Mark]]
+|-
+| style="text-align: center;" | [[File:Rapturous_Cultist.png|55px|link=Rapturous Cultist]]<br>[[Rapturous Cultist]]<!--cultist_orgiastic-->
+| style="text-align: center;" | 21
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Human|HUMAN]]<br>[[Enemy Type#Unholy|UNHOLY]]
+|
+[[File:Poptext stun.png|20px]] Stun - 47.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 47.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 47.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 47.5%
+<br> [[File:Poptext move.png|20px]] Move - 48%
+| style="text-align: left;" |
+Flesh to Flesh [[File:Skill_attribute_heal.png|20px|Target: Heal 6-12]]<br>
+Flesh Wall [[File:Poptext_guard.png|20px|Guards Ally]]
+|-
+| style="text-align: center;" | [[File:Cultist_Priest.png|75px|link=Cultist Priest]]<br>[[Cultist Priest]]<!--cultist_shrouded-->
+| style="text-align: center;" | 38
+| style="text-align: center;" | 23.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 7
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 57.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 107.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Death Lash [[File:Tray_afflicted.png|20px|Stress +5]][[File:Poptext_debuff.png|20px|Debuff: -23% Bleed Resist]]<br>
+The Finger [[File:Tray_afflicted.png|20px|Stress +15]][[File:Tagdamage.png|20px|+50% DMG vs Mark]][[File:Poptext_bleed.png|20px|Bleed 6]]
+|-
+| style="text-align: center;" | [[File:Malignant_Growth.png|75px|link=Malignant Growth]]<br>[[Malignant Growth]]<!--totem_attack-->
+| style="text-align: center;" | 42
+| style="text-align: center;" | 18.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 4
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 77.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 197.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 47.5%
+<br> [[File:Poptext move.png|20px]] Move - 148%
+| style="text-align: left;" |
+Maul the Flesh [[File:Poptext_bleed.png|20px|Bleed 4]]<br>
+Daze the Mind [[File:Poptext_stun.png|20px|Stun]]
+|-
+| style="text-align: center;" | [[File:Defensive_Growth.png|75px|link=Defensive Growth]]<br>[[Defensive Growth]]<!--totem_guard-->
+| style="text-align: center;" | 42
+| style="text-align: center;" | 13.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 10
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 97.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 77.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 197.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 47.5%
+<br> [[File:Poptext move.png|20px]] Move - 148%
+| style="text-align: left;" |
+Grand Guard [[File:Poptext_guard.png|20px|Guard Ally]][[File:Poptext_buff.png|20px|Self Buff: +33% PROT]]<br>
+Bolster [[File:Poptext_buff.png|20px|Buff: +5 SPD, +10 ACC, +10% CRT]]<br>
+Ritualistic Restoration [[File:Skill_attribute_heal.png|20px|Target: Heal 10-18]]<br>
+Unbearable Tremors [[File:Tray_afflicted.png|20px|Stress +7]]
+|-
+| style="text-align: center;" | [[File:Flesh_Hound.png|185px|link=Flesh Hound]]<br>[[Flesh Hound]]<!--errant_flesh_dog-->
+| style="text-align: center;" | 34
+| style="text-align: center;" | 28.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 77.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Gnash [[File:Tray_afflicted.png|20px|Stress +5]][[File:Tagdamage.png|20px|+50% DMG vs Mark]]<br>
+Nibble <br>
+Fetch [[File:Poptext_move.png|20px|Pull 2]][[File:Poptext_stun.png|20px|Stun]]
+|-
+| style="text-align: center;" | [[File:Polyp.png|115px|link=Polyp]]<br>[[Polyp]]<!--errant_flesh_bat-->
+| style="text-align: center;" | 25
+| style="text-align: center;" | 33.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 12
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 87.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Venemous Phlegm [[File:Poptext_poison.png|20px|Blight 6]][[File:Poptext_tagged.png|20px|Mark]]<br>
+Violent Hack <br>
+Banish [[File:Poptext_move.png|20px|Knockback 2]]
+|-
+| style="text-align: center;" | [[File:Templar_Impaler.png|195px|link=Templar Impaler]]<br>'''[[Templar Impaler]]<!--templar_melee_mb-->'''
+| style="text-align: center;" | 137
+| style="text-align: center;" | 26.25%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 97.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 97.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Torment <br>
+Stinger Stab [[File:Poptext_poison.png|20px|Blight 10]]<br>
+Body Slam [[File:Poptext_move.png|20px|Push 2]][[File:Poptext_stun.png|20px|Stun]]<br>
+Revelation [[File:Tray_afflicted.png|20px|Stress +40]]
+|-
+| style="text-align: center;" | [[File:Templar_Warlord.png|195px|link=Templar Warlord]]<br>'''[[Templar Warlord]]<!--templar_ranged_mb-->'''
+| style="text-align: center;" | 105
+| style="text-align: center;" | 28.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 6
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 97.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 97.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 98%
+| style="text-align: left;" |
+Torment <br>
+Stinger Shot [[File:Poptext_poison.png|20px|Blight 6]][[File:Poptext_debuff.png|20px|Debuff: -33% DMG, -10% CRT]]<br>
+Doomsday [[File:Poptext_poison.png|20px|Blight 4]]<br>
+Revelation [[File:Tray_afflicted.png|20px|Stress +40]]
+|-
+| style="text-align: center;" | [[File:Templar_Gladiator.png|195px|link=Templar Gladiator]]<br>[[Templar Gladiator]]<!--templar_melee-->
+| style="text-align: center;" | 137
+| style="text-align: center;" | 46.25%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 5
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 98%
+<br> [[File:Poptext poison.png|20px]] Blight - 98%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 68%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 68%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Torment <br>
+Stinger Stab [[File:Poptext_poison.png|20px|Blight 10]]<br>
+Body Slam [[File:Poptext_move.png|20px|Push 2]][[File:Poptext_stun.png|20px|Stun]]
+|-
+| style="text-align: center;" | [[File:Templar_Sniper.png|195px|link=Templar Sniper]]<br>[[Templar Sniper]]<!--templar_ranged-->
+| style="text-align: center;" | 105
+| style="text-align: center;" | 46.25%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 6
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 97.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 97.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 48%
+| style="text-align: left;" |
+Torment <br>
+Stinger Shot [[File:Poptext_poison.png|20px|Blight 6]][[File:Poptext_debuff.png|20px|Debuff: -33% DMG, -10% CRT]]<br>
+Doomsday [[File:Poptext_poison.png|20px|Blight 4]]<br>
+|-
+| style="text-align: center;" | [[File:Antibody.png|75px|link=Antibody]]<br>[[Antibody]]<!--cell_battle-->
+| style="text-align: center;" | 38
+| style="text-align: center;" | 28.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 6
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 98%
+<br> [[File:Poptext poison.png|20px]] Blight - 68%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 88%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 68%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Stunning Secretion [[File:Poptext_stun.png|20px|Stun]]
+|-
+| style="text-align: center;" | [[File:White_Cell_Stalk.png|75px|link=White Cell Stalk]]<br>'''[[White Cell Stalk]]<!--cell_white-->'''
+| style="text-align: center;" | 25
+| style="text-align: center;" | 38.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 8
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 67.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 87.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Reconstitute [[File:Poptext_buff.png|20px|Buff: +15% PROT, +3SPD]][[File:Skill_attribute_heal.png|20px|Target: Heal 8-18]]<br>
+Teleport [[File:Panel_monster_newmove.png|20px|Teleports party to another room]]<br>
+Displace [[File:Poptext_move.png|20px|Shuffle]][[File:Poptext_debuff.png|20px|Debuff: -5 SPD]]
+|-
+| style="text-align: center;" | [[File:Mammoth_Cyst.png|195px|link=Mammoth Cyst]]<br>'''[[Mammoth Cyst]]<!--cyst-->'''
+| style="text-align: center;" | 158
+| style="text-align: center;" | 23.75%
+| style="text-align: center;" | 25%
+| style="text-align: center;" | 3
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Beast|BEAST]]
+|
+[[File:Poptext stun.png|20px]] Stun - 97.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 87.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Digestion [[File:Poptext_poison.png|20px|Blight 8]]<br>
+Bulging Gaze [[File:Tray_afflicted.png|20px|Stress +15]][[File:Poptext_debuff.png|20px|-20% DMG]]<br>
+Revivify [[File:Skill_attribute_heal.png|20px|Self Heal: 10-20]][[File:Poptext_buff.png|20px|Self Buff: +25% PROT]]<br>
+Summon [[File:New_game_plus_save_icon.png|25px|Summons 1 White Cell Stalk]]
+|-
+| style="text-align: center;" | [[File:Shuffling_Horror.png|215px|link=Shuffling Horror]]<br>'''[[Shuffling Horror]]<!--shuffler-->'''
+| style="text-align: center;" | 162
+| style="text-align: center;" | 23.75%
+| style="text-align: center;" | 33%
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 147.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 107.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 87.5%
+<br> [[File:Poptext move.png|20px]] Move - 98%
+| style="text-align: left;" |
+Lacerate [[File:Poptext_bleed.png|20px|Bleed 4]]<br>
+Echoing Disassembly [[File:Tray_afflicted.png|20px|Stress +15]][[File:New_game_plus_save_icon.png|25px|Summons 1 Cultist Priest or Defensive Growth]][[File:Campfire_flame_invert.png|20px|Torch -25]]<br>
+Undulations [[File:Poptext_move.png|20px|Shuffle party]]
+|-
+| style="text-align: center;" | [[File:Ancestor_Small.png|75px|link=Ancestor]]<br>'''[[Ancestor]]<!--ancester_small-->'''
+| style="text-align: center;" | 5
+| style="text-align: center;" | 23.75%
+| style="text-align: center;" | 100%
+| style="text-align: center;" | 12
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Human|HUMAN]]
+|
+[[File:Poptext stun.png|20px]] Stun - 122.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 247.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 247.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 72.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Perfect Replication [[File:New_game_plus_save_icon.png|25px|Summon 3 Perfect Reflections]]<br>
+Sporadic Reproduction [[File:New_game_plus_save_icon.png|25px|Summon 3 Perfect or Imperfect Reflections]]<br>
+Imperfect Reproduction [[File:New_game_plus_save_icon.png|25px|Summon 3 Perfect or Imperfect Reflections]]<br>
+Time Heals All [[File:Skill_attribute_heal.png|20px|Reflections: Heal 7-11]]
+|-
+| style="text-align: center;" | [[File:Perfect_Reflection.png|75px|link=Perfect Reflection]]<br>'''[[Perfect Reflection]]<!--ancestor_perfect-->'''
+| style="text-align: center;" | 36
+| style="text-align: center;" | 17.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 9
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Human|HUMAN]]
+|
+[[File:Poptext stun.png|20px]] Stun - 73%
+<br> [[File:Poptext poison.png|20px]] Blight - 58%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 68%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 58%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Reunion [[File:Poptext_bleed.png|20px|Bleed 3]][[File:Tagdamage.png|20px|+50% DMG vs Mark]][[File:Tray_afflicted.png|Stress +8]]<br>
+We Are the Same [[File:Tray_afflicted.png|Stress +18]]
+|-
+| style="text-align: center;" | [[File:Imperfect_Reflection.png|75px|link=Imperfect Reflection]]<br>'''[[Imperfect Reflection]]<!--ancestor_flawed-->'''
+| style="text-align: center;" | 29
+| style="text-align: center;" | 16.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 4
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Human|HUMAN]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 57.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 57.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 57.5%
+<br> [[File:Poptext move.png|20px]] Move - 58%
+| style="text-align: left;" |
+It Chooses [[File:Poptext_tagged.png|20px|Mark]][[File:Poptext_stun.png|20px|Stun]]<br>
+We Are the Same [[File:Tray_afflicted.png|Stress +8]]
+|-
+| style="text-align: center;" | [[File:Ancestor_Big.png|75px|link=Ancestor]]<br>'''[[Ancestor]]<!--ancestor_big-->'''
+| style="text-align: center;" | 252
+| style="text-align: center;" | 15.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 10
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]<br>[[Enemy Type#Human|HUMAN]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 67.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 77.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 0%
+| style="text-align: left;" |
+Refashion Them [[File:Poptext_bleed.png|20px|Bleed 5]][[File:Poptext_move.png|20px|Shuffle Self]][[File:Tray_afflicted.png|Stress +7]]<br>
+Unmake Them All [[File:Poptext_bleed.png|20px|Bleed 3]][[File:Poptext_move.png|20px|Shuffle Self]][[File:Tray_afflicted.png|Stress +7]]<br>
+Embrace Futility [[File:Poptext_move.png|20px|Shuffle]][[File:Poptext_debuff.png|20px|Debuff: -20% DMG, -5 SPD, -10% CRT]][[File:Tray_afflicted.png|20px|Stress +18]]
+|-
+| style="text-align: center;" | [[File:Absolute_Nothingness.png|75px|link=Absolute Nothingness]]<br>'''[[Absolute Nothingness]]'''
+| style="text-align: center;" | 999
+| style="text-align: center;" | 999%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 0
+| style="text-align: center;" | [[Enemy Type#Unique types|COSMIC]]
+|
+[[File:Poptext stun.png|20px]] Stun - 1,000%
+<br> [[File:Poptext poison.png|20px]] Blight - 1,000%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 1,000%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 1,000%
+<br> [[File:Poptext move.png|20px]] Move - 1,000%
+| style="text-align: left;" |
+None
+|-
+| style="text-align: center;" | [[File:Gestating_Heart.png|135px|link=Gestating Heart]]<br>'''[[Gestating Heart]]<!--ancestor_pod-->'''
+| style="text-align: center;" | 189
+| style="text-align: center;" | 23.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 2
+| style="text-align: center;" | [[Enemy Type#Eldritch|ELDRITCH]]
+|
+[[File:Poptext stun.png|20px]] Stun - 72.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 87.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 67.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 73%
+| style="text-align: left;" |
+Dispersion [[File:Poptext_poison.png|20px|Blight 2]]<br>
+Ascension [[File:Panel_monster_newmove.png|20px|Transforms into Heart of Darkness]]
+|-
+| style="text-align: center;" | [[File:Heart_of_Darkness.png|165px|link=Heart of Darkness]]<br>'''[[Heart of Darkness]]<!--ancestor_heart-->'''
+| style="text-align: center;" | 252
+| style="text-align: center;" | 23.75%
+| style="text-align: center;" | 0%
+| style="text-align: center;" | 10
+| style="text-align: center;" | [[Enemy Type#Unique types|COSMIC]]
+|
+[[File:Poptext stun.png|20px]] Stun - 87.5%
+<br> [[File:Poptext poison.png|20px]] Blight - 47.5%
+<br> [[File:Poptext bleed.png|20px]] Bleed - 47.5%
+<br> [[File:Poptext debuff.png|20px]] Debuff - 67.5%
+<br> [[File:Poptext move.png|20px]] Move - 88%
+| style="text-align: left;" |
+Know This [[File:Tray_afflicted.png|Stress +22]]<br>
+Puncture [[File:Poptext_bleed.png|20px|Bleed 5]][[File:Tray_afflicted.png|Stress +10]]<br>
+Dissolution [[File:Poptext_poison.png|20px|Blight 5]][[File:Poptext_stun.png|20px|Stun]] [[File:Tray_afflicted.png|Stress +10]]<br>
+Come Unto Your Maker [[File:Ability_move.png|18px|Used when the Heart's health reaches 67% or less]][[File:Ability_move.png|18px|Used when the Heart's health reaches 33% or less]][[File:Deathsdoor.png|20px|Instant Deathblow]]
+|}<section end="darkest"/>
+
+==Achievements==
+{{Achievements
+|-
+| A killer of striking force and wit...
+|-
+| The fiends must be driven back...
+|-
+| And we slew the men who were wicked...
+|-
+| And we slew the beasts that creepeth...
+|-
+| And we slew the abominations that haunteth...
+|-
+| And we slew the evils that lurketh...
+|-
+| Four on the Floor
+}}
+
+==Trivia==
+Despite some monsters only appearing in high level dungeons (i.e. [[Bone Bearer]]), files containing their lower level counterparts still exist in the game.
+
+[[Category:Enemies]]

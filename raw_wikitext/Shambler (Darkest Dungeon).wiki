@@ -1,0 +1,347 @@
+<div id="infobox" style="float:right; padding: 10px; width: 30em;">
+<tabber>
+|-|Shambler =
+{{EnemyInfobox
+| name = Shambler
+| image = [[File:Shambler.png|300px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Large]] (2)
+| turns = [[File:Turnticker.png|20px]]
+| varA = Shambler
+| varB = Grotesque<br/>Shambler
+| varC = Abhorrent<br/>Shambler
+| hpA = 77
+| hpB = 116
+| hpC = 158
+| dodgeA = 0
+| dodgeB = 8.75
+| dodgeC = 22.5
+| protectionA = 33
+| protectionB = 33
+| protectionC = 33
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stun = 100
+| blight = 40
+| bleed = 40
+| debuff = 40
+| mov = 50
+}}
+|-|Shambler Tentacle =
+{{EnemyInfobox
+| name = Shambler Tentacle
+| image = [[File:Shambler_Tentacle.png|150px]]
+| enemyclass = [[Enemy Type|Eldritch]]
+| size = [[Size|Small]] (1)
+| turns = [[File:Turnticker.png|20px]] 
+| varA = Shambler<br/> Sycophant
+| varB = Shambler<br/> Spore
+| varC = Shambler<br/> Spawn
+| hpA = 8
+| hpB = 12
+| hpC = 16
+| dodgeA = 17.5
+| dodgeB = 26.25
+| dodgeC = 40
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 10
+| speedB = 11
+| speedC = 12
+| stun = 50
+| blight = 40
+| bleed = 40
+| debuff = 40
+| mov = 40 
+}}</tabber>
+</div>
+{{DisambigMsg|the boss in [[Darkest Dungeon]]|its appearance in the sequel|Shambler (Darkest Dungeon II)}}
+{{quote|Behold the infinite malignity of the stars!|[[The Ancestor]]}}
+
+The '''Shambler''' is a dangerous [[Enemy_Type#Eldritch|Eldritch]] [[boss|miniboss]] that lurks in blackest pitch, dropping [[#Loot|Ancestral trinkets]] when killed.
+
+__TOC__
+
+==Encountering the Shambler==
+The Shambler is usually encountered in one of two ways. When traveling at 0 [[Light_Meter|torchlight]], the Shambler may ambush the party replacing any hallway fight (1% chance on Apprentice, 8% on Veteran, 12% Champion). The Shambler may also be summoned by using a Torch on a [[Shambler's Altar]], which will also set the light level to 0.
+
+Lastly, the Shambler may appear as a boss in the [[Endless Harvest]]. This is the only case where the fight does not take place at 0 torchlight, so this version of the Shambler has slight buffs to its HP and damage to make up for the otherwise reduced difficulty.
+
+==Behavior==
+While the Shambler is alive the [[Light Meter]] will be fixed at 0—and the light level cannot be altered in any way with [[Torch|torches]] or skills! This greatly increases the [[Stress]] and damage that the party will receive. The party will always be [[Surprise|surprised]] when the battle starts, disrupting party formation. 
+
+Each round, the Shambler will likely attempt to summon two Shambler Tentacles with ''Obdurous Advancement'' or ''Undulating Withdrawal''. When initially summoned a Tentacle is quite weak, but every turn it will heavily [[buff]] its own offensive and defensive stats with ''Clapperclaw''. If at least one tentacle is left alive, the Shambler has a chance to use ''Stentorious Lament'', shuffling the party in addition to causing heavy [[stress]].
+
+The Shambler and its Tentacles have opposite but complementary attack patterns: the Shambler deals {{Bleed|-}} or {{Blight|-}} to the entire party along with a small amount of damage; while the Tentacles deal heavy damage to a single target, prioritising heroes with {{Mark|-}}.
+
+The Shambler is extremely slow, while the Tentacles are extremely fast and will buff their SPD even further. This means that each round, the Tentacles are likely to act first, then the party, then finally the Shambler—resummoning any Tentacles that the heroes may have killed.
+
+Unlike most boss minions, Shambler Tentacles will ''not'' automatically disappear after the Shambler is killed. This greatly increases the difficulty of the battle: even with the Shambler gone, the Tentacles can still deal an extreme amount of damage, especially if they've buffed themselves several times.
+
+==Abilities==
+<tabber>
+|-|Apprentice=
+====Shambler====
+{{monsterabilities
+|level=1
+|attack1name=Obdurous Advancement
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=82.5
+|attack1crit=2
+|attack1damage=1
+|attack1effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2<br/>[[File:New_game_plus_save_icon.png|20px]] Summon 2 '''Shambler Tentacles'''
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+|attack2name=Undulating Withdrawal
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1+2+3+4
+|attack2acc=82.5
+|attack2crit=2
+|attack2damage=1
+|attack2effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 2<br/>[[File:New_game_plus_save_icon.png|20px]] Summon 2 '''Shambler Tentacles'''
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+|attack3name=Stentorious Lament 
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1+2+3+4
+|attack3acc=82.5
+|attack3crit=2
+|attack3damage=1
+|attack3effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Poptext_move.png|20px]] 80% [[Move|Shuffle]] Party
+|attack3self=
+}}
+====Shambler Tentacle====
+{{monsterabilities
+|level=1
+|attack1name=Clapperclaw
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=82.5
+|attack1crit=2
+|attack1damage=2-4
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=[[File:Poptext_buff.png|20px]] [[Buff]]: +20 ACC, +5% CRIT,<br>+50% DMG, +3 SPD, +25% PROT
+}}
+|-|Veteran=
+====Shambler====
+{{monsterabilities
+|level=2
+|attack1name=Obdurous Advancement
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=88.75
+|attack1crit=6
+|attack1damage=1-2
+|attack1effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 3<br/>[[File:New_game_plus_save_icon.png|20px]] Summon 2 '''Shambler Tentacles'''
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+|attack2name=Undulating Withdrawal
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1+2+3+4
+|attack2acc=88.75
+|attack2crit=6
+|attack2damage=1-2
+|attack2effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3<br/>[[File:New_game_plus_save_icon.png|20px]] Summon 2 '''Shambler Tentacles'''
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+|attack3name=Stentorious Lament 
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1+2+3+4
+|attack3acc=92.5
+|attack3crit=6
+|attack3damage=1-2
+|attack3effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Poptext_move.png|20px]] 90% [[Move|Shuffle]] Party
+|attack3self=
+}}
+====Shambler Tentacle====
+{{monsterabilities
+|level=2
+|attack1name=Clapperclaw
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=88.75
+|attack1crit=6
+|attack1damage=3-5
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=[[File:Poptext_buff.png|20px]] [[Buff]]: +20 ACC, +5% CRIT,<br>+50% DMG, +3 SPD, +25% PROT
+}}
+|-|Champion=
+====Shambler====
+{{monsterabilities
+|level=3
+|attack1name=Obdurous Advancement
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=102.5
+|attack1crit=9
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 4<br/>[[File:New_game_plus_save_icon.png|20px]] Summon 2 '''Shambler Tentacles'''
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+|attack2name=Undulating Withdrawal
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=1+2+3+4
+|attack2acc=102.5
+|attack2crit=9
+|attack2damage=1-3
+|attack2effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 4<br/>[[File:New_game_plus_save_icon.png|20px]] Summon 2 '''Shambler Tentacles'''
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+|attack3name=Stentorious Lament 
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1+2+3+4
+|attack3acc=100
+|attack3crit=9
+|attack3damage=1-3
+|attack3effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Poptext_move.png|20px]] 100% [[Move|Shuffle]] Party
+|attack3self=
+}}
+====Shambler Tentacle====
+{{monsterabilities
+|level=3
+|attack1name=Clapperclaw
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=102.5
+|attack1crit=9
+|attack1damage=4-7
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=[[File:Poptext_buff.png|20px]] [[Buff]]: +20 ACC, +5% CRIT,<br>+50% DMG, +3 SPD, +25% PROT
+}}
+</tabber>
+
+===Notes===
+* Since the [[Light Meter]] is set to 0 while the Shambler is alive, the abilities above will gain +25% DMG, +5% CRIT, +12.5 ACC, not to mention heroes will take +40% [[stress]].
+* Tentacles will be summoned even if the Shambler's attack misses.
+
+==Loot==
+The primary reason to hunt down the Shambler is to acquire its unique Ancestral [[trinkets]]. A defeated Shambler will drop one of the five trinkets below until all of them have been acquired, at which point it will drop gems instead. Trinkets are dropped regardless of the Shambler's difficulty level, so it is usually preferable to hunt Apprentice- and Veteran-level Shamblers if the goal is to acquire them.
+{{TrinketsTable|
+{{Trinkets/Unique/Shambler}}
+}}
+
+==Strategy==
+The Shambler is easily more dangerous than most other bosses, and it is best to finish the quest first before summoning it as the party will likely be in very poor condition afterwards. 
+
+Prepare for the party to be shuffled repeatedly: the fight always begins with an ambush, and ''Stentorious Lament'' will shuffle the party as well. It is recommended to bring rank-flexible heroes, or heroes with movement skills, so they don't waste many turns getting back into position. It is also recommended to pre-arrange the party into its ''worst'' possible configuration before starting the fight so any shuffle will strictly improve their positioning.
+
+The main challenge, even more important than killing the Shambler itself, is dealing with its Tentacles in an action-efficient way. A Tentacle must be killed quickly because ''Clapperclaw'''s self-buff makes it extremely dangerous if left alive (up to +150% DMG, +15% CRIT, +60 ACC, +75% PROT, and +9 SPD after three turns). However the Shambler will re-summon a Tentacle every time it is killed; so the party must constantly spend actions killing or stunning Tentacles, while at the same time trying to damage the Shambler itself.
+
+The Shambler and Tentacles' alternating attack patterns can kill heroes very quickly: ''Clapperclaw'''s high damage can bring a hero to [[Death's Door]], to be finished off by the Shambler's party-wide {{Bleed|-}} and {{Blight|-}}. For this reason [[Holy Water]], [[Antivenom]], and [[Bandage]]s are quite helpful, because they counter much of the Shambler's kill potential.
+
+{{Riposte|-}} is highly efficient against the Shambler, for two reasons:
+* The Shambler's attacks hit the entire party, so {{Riposte}} is guaranteed to trigger many times.
+* {{Riposte}} triggers before the Tentacle's PROT buff, allowing it to deal more damage than normal.
+
+Likewise {{Bleed|-}} and {{Blight|-}} bypass PROT and are effective against the Shambler and its Tentacles. {{Bleed}}{{Blight}} have an additional benefit because they kill the enemy on ''its'' turn. Due to speed differences, each combat round will usually proceed in the following order:
+# Tentacles attack first.
+# Heroes take their turns.
+# The Shambler acts, likely re-summoning any dead Tentacles.
+
+So if a hero kills a Tentacle with a direct attack, it will get re-summoned immediately; but {{Bleed}}{{Blight}} will cause a Tentacle to die harmlessly at the beginning of the ''next'' round, effectively causing the Tentacle to lose a turn.
+
+{{Stun|-}} is extremely effective. In particular, stunning the Shambler on the first round is one of the most efficient actions in the fight, since it prevents two tentacles from being summoned. Likewise stunning Tentacles buys the party more time to deal with it; one {{Stun}} plus a {{Bleed}} or {{Blight}} skill is usually enough to kill a Tentacle.
+
+If using any of the above tactics, note that both the Shambler and its Tentacles have generally high resistances, so [[Trinkets]] are required for {{Stun}}, {{Bleed}}, and {{Blight}} to be effective.
+
+Tentacles are weakest when first summoned, before they buff their PROT. For this reason both extremely high and extremely low SPD are useful, allowing a hero to either act very early (before the Tentacle manages to buff itself), or very late (immediately after the Shambler summons them). {{Bleed|-}} and {{Blight|-}} applied at this time also get an extra tick, killing the Tentacles more quickly and reducing the number of their buffed-up attacks.
+
+DODGE can also be useful because a Tentacle does not buff itself when missing. A Tentacle without buffs is as weak as a newly summoned one, and in this case it may be preferable to {{Stun|-}} it without killing it outright, otherwise the Shambler will just re-summon it. Note, however, that ''Clapperclaw'' buffs ACC, so it becomes much more difficult to dodge attacks from already buffed Tentacles; as usual, these should be disabled and killed as quickly as possible.
+
+Certain area-of-effect attacks like ''[[Abomination#Rake|Rake]]'' or ''[[Leper#Hew|Hew]]'' can deal enough burst damage to kill Tentacles before they become a threat.
+
+{{Mark|-}} compositions are especially effective at bursting down the Shambler, especially using the [[Houndmaster|Houndmaster's]] ''[[Houndmaster#Target Whistle|Target Whistle]]''.
+
+Shambler Tentacles, like most boss minions, disable [[Stalling|stall]] penalties, so a properly prepared party can stall against them. {{Stun|-}} can be used to prolong the battle while preventing the Tentacles from attacking; not to mention, the Tentacles' self-buff increases their PROT, buying the party even more time to heal.<ref>An example of stalling against Shambler Tentacles may be found in [https://www.reddit.com/r/darkestdungeon/comments/pwhda7/0_gold_run_finally_done_beat_dd_without_ever/ this thread]. A video of the Shambler fight and subsequent stalling can be found [https://www.youtube.com/live/W6ONBSzdQ5Y?feature=shared&t=7928 here].</ref>
+
+===Shambler Hunting===
+Players may seek out the Shambler in order to acquire its [[#Ancestral Trinkets|Ancestral Trinkets]]. The chance of any given hallway curio being a Shambler's Altar is quite rare, around 1% to 1.5% depending on the region:
+{|class="wikitable"
+! Region !! Chance
+|-
+| [[Ruins]] || 1/79 (1.27%)
+|-
+| [[Weald]] || 1/79 (1.27%)
+|-
+| [[Warrens]] || 1/76 (1.32%)
+|-
+| [[Cove]] || 1/66 (1.52%)
+|}
+
+Based on these numbers, the Cove would seem to be the best location to hunt Shamblers, not to mention [[Enemy Type#Appearance Frequency|the high proportion of Eldritch enemies]] makes it efficient to equip trinkets and skills that grant bonuses against them. However, one should also consider the average size of each dungeon, the number of hallway curios generated, and other strategic considerations like the chosen party's strength in a particular region.
+
+==Team Selection==
+===Preferred Heroes===
+* [[Abomination (Darkest Dungeon)|Abomination]] - Both forms are quite strong against the Shambler:
+** Human form's ''[[Abomination (Darkest Dungeon)#Manacles|Manacles]]'', when paired with the {{CoM-DLC}} Broken Key, is a very strong {{Stun|-}}, and ''[[Abomination_(Darkest_Dungeon)#Beast's_Bile|Beast's Bile]]'' can {{Blight|-}} multiple targets. ''[[Abomination_(Darkest_Dungeon)#Absolution|Absolution]]'' can heal his health and stress.
+** Beast form can deal with the Tentacles almost entirely by himself thanks to ''[[Abomination (Darkest Dungeon)#Rake|Rake]]'', his high DMG, and high SPD. Can reposition himself with ''[[Abomination (Darkest Dungeon)#Slam|Slam]]''. This allows the other three heroes to focus on killing the Shambler, making the fight much easier.
+* [[Crusader (Darkest Dungeon)|Crusader]] - Very rank-flexible: ''[[Crusader#Stunning Blow|Stunning Blow]]'' and ''[[Crusader#Holy Lance|Holy Lance]]'' allow him to {{Stun|-}} or deal high damage every turn, and his extremely low SPD allows him to act after the Shambler in order to stun or kill newly summoned Tentacles. He is also a strong dancing parter with the Highwayman. Can also heal health and stress from any position with ''[[Crusader#Battle Heal|Battle Heal]]'' or ''[[Crusader#Inspiring Cry|Inspiring Cry]]''.
+* {{FE-DLC}}[[Duelist (Darkest Dungeon)|Duelist]] - Rank-flexible and very strong {{Riposte|-}}. ''[[Duelist (Darkest Dungeon)#Touché|Touché]]'', ''[[Duelist (Darkest Dungeon)#Disengage|Disengage]]'' and ''[[Duelist (Darkest Dungeon)#Meditation|Meditation]]'' greatly boosts her DODGE . ''[[Duelist (Darkest Dungeon)#Coup de Grâce|Coup de Grâce]]'' is very efficient for killing weakened Tentacles, ignoring PROT and giving her a free action on kill.
+* {{CC-DLC}}[[Flagellant (Darkest Dungeon)|Flagellant]] - High SPD, and the strongest (single- and multi-target) {{Bleed|-}} attacks. Great recovery skills to save himself and allies. Can move to to the front in a single turn. Excellent synergy with the Plague Doctor.
+* [[Grave Robber (Darkest Dungeon)|Grave Robber]] - Her high SPD also allows her to ''[[Grave Robber (Darkest Dungeon)#Lunge|Lunge]]'' Tentacles before they can act. High DODGE. Rank-flexible, with ''Lunge'' and ''[[Grave Robber#Shadow Fade|Shadow Fade]]'' helping fix the party's positioning. ''[[Grave Robber (Darkest Dungeon)#Pick to the Face|Pick to the Face]]'' and ''[[Grave Robber (Darkest Dungeon)#Poison Dart|Poison Dart]]'' also ignore PROT.
+* [[Highwayman (Darkest Dungeon)|Highwayman]] - ''[[Highwayman (Darkest Dungeon)#Duelist's Advance|Duelist's Advance]]'' is a strong {{Riposte|-}} and also makes him resistant to shuffling. ''[[Highwayman (Darkest Dungeon)#Open Vein|Open Vein]]'' can kill Tentacles with {{Bleed|-}}.
+* [[Houndmaster (Darkest Dungeon)|Houndmaster]] - Fairly rank-flexible and resilient, and has great synergies with allies. ''[[Houndmaster (Darkest Dungeon)#Target Whistle|Target Whistle]]'' is arguably the best PROT debuff and the best {{Mark|-}} in the game. ''[[Houndmaster_(Darkest_Dungeon)#Hound's_Harry|Hound's Harry]]'' is weak on its own, but becomes very powerful when stacked with other damage-over-time like the Runaway's ''[[Runaway_(Darkest_Dungeon)#Play_with_Fire|Play with Fire]]'' or the ''[[Trinkets_(Darkest_Dungeon)#Jar_of_Ash|Jar of Ash]]''. ''[[Houndmaster_(Darkest_Dungeon)#Blackjack|Blackjack]]'' is a strong stun, especially with ''[[Houndmaster_(Darkest_Dungeon)#Cudgel_Weight|Cudgel Weight]]''. [[Dog Treats]] greatly buff his own damage. Alternatively can serve as a DODGE tank with ''[[Houndmaster (Darkest Dungeon)#Guard Dog|Guard Dog]]''. Also has many in-combat and camping skills can to heal his own health and the party's stress.
+* [[Jester (Darkest Dungeon)|Jester]] - Rank-flexible. ''[[Jester (Darkest Dungeon)#Solo|Solo]]'' is the one of the strongest DODGE tanking skills in the game, greatly buffing his own DODGE, applying a self-{{Mark|-}} to draw aggro, and allowing him to fix the party's positioning at the same time. When stacked with DODGE [[trinkets (Darkest Dungeon)|trinkets]], can singlehandedly negate a lot of the Tentacles' actions. (Note, however, that most good early-game DODGE trinkets, for example ''Camouflage Cloak'' and ''Sun Cloak'', require high [[torch]] light.) High SPD allows him to ''[[Jester (Darkest Dungeon)#Dirk Stab|Dirk Stab]]'' Tentacles before they act. All his skills also contribute to a massive ''[[Jester (Darkest Dungeon)#Finale|Finale]]''. Alternatively, a support Jester can buff the team's SPD with ''[[Jester (Darkest Dungeon)#Battle Ballad|Battle Ballad]]''. Afterwards ''[[Jester (Darkest Dungeon)#Inspiring_Tune|Inspiring Tune]]'' and camping skills can heal the party's stress.
+* [[Man-at-Arms (Darkest Dungeon)|Man-at-Arms]] - ''[[Man-at-Arms (Darkest Dungeon)#Retribution|Retribution]]'' enables {{Riposte|-}}. ''[[Man-at-Arms (Darkest Dungeon)#Bolster|Bolster]]'' and ''[[Man-at-Arms (Darkest Dungeon)#Tactics|Tactics]]'' greatly boost the party's DODGE. ''[[Man-at-Arms (Darkest Dungeon)#Rampart|Rampart]]'' is a great {{Stun|-}}, making him shuffle resistant, allowing him to dance (with his slow SPD), and fixing the party's positioning.
+* [[Occultist (Darkest Dungeon)|Occultist]] - ''[[Occultist (Darkest Dungeon)#Hands from the Abyss|Hands from the Abyss]]'', when paired with Demon's Cauldron, is the best single-target {{Stun|-}} in the game. Not to mention, its usual downside, reducing the [[Light Meter]], is irrelevant here. ''[[Occultist (Darkest Dungeon)#Occultist#Vulnerability_Hex|Vulnerability Hex]]'' is a good {{Mark|-}}.
+* {{SB-DLC}}[[Shieldbreaker (Darkest Dungeon)|Shieldbreaker]] - High SPD and rank-flexible. ''[[Shieldbreaker (Darkest Dungeon)#Pierce|Pierce]]'' ignores PROT and fixes the party's positioning. ''[[Shieldbreaker (Darkest Dungeon)#Snake Eyes|Snake Eyes]]'' allows the entire party to pierce some PROT.
+* [[Plague Doctor (Darkest Dungeon)|Plague Doctor]] - High SPD and the strongest (single- and multi-target) {{Blight|-}} attacks. Great {{Stun|-}} and DODGE with the standard Blasphemous Vial / {{CoM-DLC}} Ashen Distillation build. ''[[Plague_Doctor (Darkest Dungeon)#Battlefield_Medicine|Battlefield Medicine]]'' can heal and cure {{Bleed}}{{Blight}} from two heroes at once. Excellent synergy with the {{CC-DLC}} [[Flagellant (Darkest Dungeon)|Flagellant]]. She is less rank-flexible than the other heroes, however, and will likely need help with re-positioning.
+* {{FE-DLC}}[[Runaway (Darkest Dungeon)|Runaway]] - {{Burn|-}} cannot be resisted. ''[[Runaway (Darkest Dungeon)#Play with Fire|Play with Fire]]'' also allows any hero to apply {{Burn|-}} with any attack and synergizes well with skills that can hit multiple ranks. ''[[Runaway_(Darkest_Dungeon)#Run_and_Hide|Run and Hide]]'' protects her and repositions the party at the same time.
+
+===Reasonable Choices===
+* [[Antiquarian (Darkest Dungeon)|Antiquarian]] - ''[[Antiquarian (Darkest Dungeon)#Invigorating Vapours|Invigorating Vapours]]'' is a strong party-wide DODGE buff and a critical skill for most DODGE parties. ''[[Antiquarian (Darkest Dungeon)#Get Down!|Get Down!]]'' moves her back while greatly buffing her DODGE and SPD.
+* [[Arbalest (Darkest Dungeon)|Arbalest]]/[[Musketeer (Darkest Dungeon)|Musketeer]] - Can move to the back with a single action. {{Mark|-}} greatly boosts her damage, and will also last fairly long due to the Shambler only having 1 action per round. Can heal with ''[[Arbalest (Darkest Dungeon)#Battlefield_Bandage|Battlefield Bandage]]''.
+* [[Bounty Hunter (Darkest Dungeon)|Bounty Hunter]] - Can be a strong damage dealer with {{Mark|-}} as well as a strong {{Stun|-}}ner for tentacles. Weak when shuffled to Rank 4, but the party can be pre-shuffled to avoid this. Can also use ''[[Bounty_Hunter_(Darkest_Dungeon)#Caltrops|Caltrops]]'' from the back ranks to boost the party's damage.
+* [[Hellion (Darkest Dungeon)|Hellion]] - Somewhat weak to being repositioned since ''[[Hellion (Darkest Dungeon)#Breakthrough|Breakthrough]]'', her only movement skill, is not very strong. PROT also reduces the effectiveness of her attacks. A {{Bleed|-}} build can function well since ''[[Hellion (Darkest Dungeon)#If it Bleeds|If it Bleeds]]'' can be used from rank 1-3. In many cases ''[[Hellion (Darkest Dungeon)#Barbaric Yawp|Barbaric Yawp]]'''s double {{Stun|-}} may be preferable to attacking directly, but the Hellion does not usually equip enough stun chance trinkets to make this reliable against the Shambler or its Tentacles.
+
+===Discouraged Heroes===
+* [[Leper (Darkest Dungeon)|Leper]] - Useless if shuffled to the rear, and can only move forward one rank at a time. His low SPD means he'll usually act after the Tentacles buff themselves, so his attacks will struggle against their high PROT. That said, his extremely high base DMG can still make ''[[Leper (Darkest Dungeon)#Chop|Chop]]'' and ''[[Leper (Darkest Dungeon)#Hew|Hew]]'' effective—given proper setup and support from his teammates. Unconventionally, [[Leper (Darkest Dungeon)/Strategy#Solo/Duo_Leper|a duo Leper party]] can also be effective because it negates their greatest weakness, movement.
+* [[Vestal (Darkest Dungeon)|Vestal]] - Her healing is not as impactful as preventing damage by killing enemies or {{Stun|-}}ning them. Unfortunately she has very low damage, and ''[[Vestal (Darkest Dungeon)#Dazzling_Light|Dazzling Light]]'''s stun is not particularly reliable against the Shambler or its Tentacles. In the worst case ''[[Vestal (Darkest Dungeon)#Divine Comfort|Divine Comfort]]'' can save multiple heroes on {{DeathsDoor|-}}, but one should not allow the fight to reach this point to begin with.
+
+==Related Enemies==
+===Wandering Bosses===
+* [[The Collector]]
+* [[The Fanatic]]
+* [[Thing from the Stars]]
+
+==Gallery==
+<gallery>
+Shambler-optmized.gif|Shambler's combat animation
+Shambler Tentacles.png|The Shambler using ''Obdurous Advancement''
+Shambler Spores.png|The Shambler using ''Undulating Withdrawal''
+Shambler.png|The Shambler using ''Stentorious Lament''
+Shambler Defend.png|The Shambler defending
+Shambler Dead.png|The Shambler's corpse
+Shambler-tentacle.gif|Shambler Tentacle's combat animation
+Shambler Tentacle.png|A Shambler Tentacle attacking
+Shambler Tentacle Defend.png|A Shambler Tentacle defending
+</gallery>
+
+==Trivia==
+*In the early access and the original release, the Shambler left a normal-sized [[Corpse]] after it was killed instead of a large one, despite it taking up two Ranks during a fight.
+*As evidenced by its corpse, the Shambler has purple blood.
+*The [[Shuffling Horror]], the boss from the first Darkest Dungeon quest, "[[Darkest Dungeon (location)|We Are the Flame]]," is a stronger, corrupted version of the Shambler. This version does not summon tentacles, but instead has another unit guarding it.
+*The Shambler features in two [[Journal Pages|Journals]] that can be found in the game. The first, "Journal of Darius, Highwayman", ends with Darius' party being ambushed and slaughtered by a Shambler. The other one, "The Blackest of Fates", documents the fate of a party whose occultist, "thrice damned Mizir", activated a Shambler Altar and unleashed a Shambler upon everyone.
+* As of the Inhuman Bondage update, the Shambler will physically drag the party into another dimension. The area resembles a violet galaxy and functions the same as Pitch Black.
+* The name "Shambler" likely comes from the "Dimensional Shambler", one of HP Lovecraft's creations. The Dimensional Shambler is a creature that comes from another dimension and attacks its prey by using a form of hypnosis to make the victim believe they've been dragged into another plane of existence. However the appearance of the Shambler does not match the description given of the Dimensional Shamblers, as they are mostly humanoid. Rather the Shambler's appearance closely resembles the description given of the Shoggoth, said to be "vaster than any subway train— a shapeless congeries of protoplasmic bubbles, faintly self-luminous, and with myriads of temporary eyes forming and un-forming.<ref>H. P. Lovecraft, At The Mountains of Madness</ref>"
+*Another reference to Lovecraft is when the narrator calls it a "Star-Spawned horror." In Lovecraft's work the Star Spawn are another name for the Cthulhi, which are spawn of the Great Old One Cthulhu, one of the central beings of Lovecraft's mythos. 
+*The word "Obdurous" in "Obdurous Advancement" does not exist, the actual word is "Obdurate", meaning "stubbornly persistent in wrongdoing".
+
+==See Also==
+* [[Shuffling Horror]]
+* [[Shambler (Darkest Dungeon II)]]
+
+==References==
+<references/>
+
+{{BossesNav}}
+[[Category:Eldritch]]

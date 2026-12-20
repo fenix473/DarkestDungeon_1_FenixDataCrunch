@@ -1,0 +1,151 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Adder
+| image = [[File:Big Adder.png|260px]]
+| enemyclass = [[Enemy Type|Beast]]
+| size = 2
+| turns = {{turn}}
+| varA = Death<br>Adder
+| varB = Sinister<br>Adder
+| varC = Nightmarish<br>Adder
+| hpA = 45
+| hpB = 63
+| hpC = 88
+| dodge = 5
+| protectionA = 20
+| protectionB = 20
+| protectionC = 20
+| speedA = 4
+| speedB = 5
+| speedC = 6
+| stun = 50
+| blight = 75
+| bleed = 20
+| debuff = 40
+| mov = 80
+}}</div>
+{{Quote|As the firelight fades, ghastly memories gather their strength.}}
+The '''Adder''' is a [[Enemy Type|Beast]] type enemy that appears during the [[Shieldbreaker|Shieldbreaker's]] [[Shieldbreaker#Nightmare_Made_Material|nightmares]], or in very rare encounters after all the nightmares have been completed. Hulking, two-headed monsters, Adders are capable of delivering very powerful [[stun|stuns]], significant damage, and prolonged [[blight]], and have the ability to heal themselves while curing any [[bleed]], blight, or [[debuff|debuffs]].
+
+__TOC__
+==Behavior==
+The Adder prioritizes marked targets (2x) and heroes with lower stun (1.5x) or blight resistance (1.5x) for ''Paralyzing Quills'' and ''Adder's Fang'', respectively. The blight effect from Adder's Fang lasts for 4 rounds on any difficulty. Its self-healing ability, ''Molt'', has a 1-turn cooldown and has 5x more chance to be used if the Adder's health is below 50% or 20%, and 3x chance to be used if the Adder has bleed or blight on itself. 
+
+==Strategy==
+Adders have a huge health pool and [[protection|PROT]], and can also heal themselves with ''Molt'', so it is recommended to take out other, weaker enemies before focusing on the Adder—just be conscious of its ability to stun, which could spell disaster for the party at the wrong moment.
+
+On their own, Adders are much less of a threat (even with the high damage of ''Paralyzing Quills''), but will take a long time to kill because of their high health and ability to heal. [[Blight]], [[bleed]], and [[debuff|debuffs]] are all very ineffective, as ''Molt'' will cure them all in addition to healing. Single high-damage attacks, like the [[Bounty Hunter|Bounty Hunter's]] ''Collect Bounty'' or the [[Leper|Leper's]] ''Chop'' are the most effective way to take down the Adder quickly, and are able to deal damage faster than it can heal. The [[Shieldbreaker|Shieldbreaker's]] ''Pierce'' skill is also a viable option to ignore the Adder's PROT.
+
+Defeating the group of snakes brings great rewards, as they drop [[Aegis Scale|Aegis Scales]] when they die, as well as a Shieldbreaker-specific [[Trinkets|trinket]] and [[Journal Pages|journal pages]] for the Shieldbreaker's story. The entire party also receives a quest buff for -15% Stress, except for the Shieldbreaker, who receives -33% Stress and +3% CRIT. However, the battle will end if the Shieldbreaker falls on [[Death's Door]], and failing will cause a terrible quest-long debuff on the party instead, granting +33% Stress and -5 ACC for the Shieldbreaker and +15% Stress for all other party members.
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Adder's Fang
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=92.5
+|attack1crit=2
+|attack1damage=2-4
+|attack1effect={{EnemyEffect|blight|p=100|val=3|dur=4}}
+|attack1self=
+|attack2name=Paralyzing Quills
+|attack2type=Melee
+|attack2req=1,2,3
+|attack2tar=1,2,3
+|attack2acc=97.5
+|attack2crit=2
+|attack2damage=5-9
+|attack2effect={{EnemyEffect|stun|p=120}}
+|attack2self=
+|attack3name=Molt
+|attack3type=Support
+|attack3req=2,3
+|attack3tar=Self
+|attack3acc=0
+|attack3crit=0
+|attack3damage=
+|attack3effect=
+|attack3self={{EnemyEffect|heal|val=8}}<br>{{EnemyEffect|cure}}<br>{{EnemyEffect|cure|val=debuffs}}<br>{{EnemyEffect|buff|val=+10% <span class="blight">Blight</span> Skill Chance, +10% DMG|dur=3}}
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Adder's Fang
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=98.75
+|attack1crit=6
+|attack1damage=3-5
+|attack1effect={{EnemyEffect|blight|p=120|val=4|dur=4}}
+|attack1self=
+|attack2name=Paralyzing Quills
+|attack2type=Melee
+|attack2req=1,2,3
+|attack2tar=1,2,3
+|attack2acc=103.75
+|attack2crit=6
+|attack2damage=6-13
+|attack2effect={{EnemyEffect|stun|p=140}}
+|attack2self=
+|attack3name=Molt
+|attack3type=Support
+|attack3req=2,3
+|attack3tar=Self
+|attack3acc=0
+|attack3crit=0
+|attack3damage=
+|attack3effect=
+|attack3self={{EnemyEffect|heal|val=12}}<br>{{EnemyEffect|cure}}<br>{{EnemyEffect|cure|val=debuffs}}<br>{{EnemyEffect|buff|val=+10% <span class="blight">Blight</span> Skill Chance, +10% DMG|dur=3}}
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Adder's Fang
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=112.5
+|attack1crit=9
+|attack1damage=4-7
+|attack1effect={{EnemyEffect|blight|p=140|val=4|dur=4}}
+|attack1self=
+|attack2name=Paralyzing Quills
+|attack2type=Melee
+|attack2req=1,2,3
+|attack2tar=1,2,3
+|attack2acc=117.5
+|attack2crit=9
+|attack2damage=9-17
+|attack2effect={{EnemyEffect|stun|p=160}}
+|attack2self=
+|attack3name=Molt
+|attack3type=Support
+|attack3req=2,3
+|attack3tar=Self
+|attack3acc=0
+|attack3crit=0
+|attack3damage=
+|attack3effect=
+|attack3self={{EnemyEffect|heal|val=16}}<br>{{EnemyEffect|cure}}<br>{{EnemyEffect|cure|val=debuffs}}<br>{{EnemyEffect|buff|val=+10% <span class="blight">Blight</span> Skill Chance, +10% DMG|dur=3}}
+}}
+</tabber></div>
+
+==Gallery==
+<gallery>
+Snake-adder.gif|Adder's combat animation
+Big_adder_bite.png|Adder using ''Adder's Fang''
+Big_adder_slam.png|Adder using ''Paralyzing Quills''
+Big_Adder.png|Adder using ''Molt''
+Big_adder_defend.png|Adder defending
+Big_adder_dead.png|Adder's corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Beast]]

@@ -1,0 +1,51 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Antibody
+| image = [[File:Antibody.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 38
+| hpB= 46
+| dodgeA = 28.75%
+| protectionA = 0%
+| speedA = 6
+| stunA = 97.5%
+| blightA = 67.5%
+| bleedA = 87.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+'''Antibodies''' are only encountered in the third [[Darkest Dungeon (location)|Darkest Dungeon]] mission, Belly of the Beast.
+
+__TOC__
+== Behavior ==
+They have average resilience and resistance, and their one attack simply deals damage with a good chance of stunning. They can be found alongside [[Flesh Hound]]s and [[Polyp]]s; Flesh Hounds go down a bit quicker, but don't have the damage or reliable stun of an Antibody, whereas Polyps die quick, with 13 fewer HP and lower resistances than Antibodies. Antibodies can get annoying with stun-locking the party, but are generally of low threat compared to the Polyps and Flesh Hounds working together.
+{{clear}}
+
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Stunning Secretion
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=113.75
+|attack1crit=0
+|attack1damage=8-17
+|attack1effect=[[File:Poptext_stun.png|20px]] 150% [[Stun]]
+|attack1self=No Effect
+}}
+
+== Gallery ==
+<gallery>
+Antibody.gif|Antibody's combat animation
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]
+[[Category:Beast]]
+[[Category:Darkest Dungeon Enemies]]

@@ -1,0 +1,148 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Bone Arbalist
+| image = [[File:Bone_Arbalist.png|200px]]
+| enemyclass = [[Enemy_Type|Unholy]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Bone<br/>Arbalist
+| varB = Bone<br/>Marksman
+| varC = Bone<br/>Sharpshooter
+| hpA = 15
+| hpB = 22
+| hpC = 31
+| hpD = 18
+| hpE = 27
+| hpF = 38
+| dodgeA = 5%
+| dodgeB = 13.75%
+| dodgeC = 27.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}
+</div>
+The '''Bone Arbalist''' is a common long-range combatant found in the [[Ruins]]. Like the player's own [[Arbalest]]s, they operate by firing crossbow bolts into the fray from the safety of the back ranks, and end up in an awkward position if drawn to the front.
+
+__TOC__
+==Behavior==
+When encountered, the Bone Arbalist will always spawn on the third and/or fourth rank. While in the rear ranks, he will use his ''Quarrel'' ability to snipe your heroes in the third or fourth ranks. This attack is quite powerful on its own and has a good chance to crit. However, this attack is even more lethal to heroes that have been [[Mark|marked]]. Be especially careful if the Arbalist is joined by a [[Cultist Acolyte]] on Veteran and Champion levels. 
+
+A good strategy is to take advantage of the Arbalist's low [[move]] [[Status effects|resistance]] and bring him to the front ranks. While in the first or second rank, he will use his ''Bayonet Jab'' ability, which is substantially weaker but does move him back one rank. Additionally, this attack can only target the heroes in the first two ranks, who usually have higher defenses. 
+{{clear}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Quarrel 
+|attack1type=Ranged
+|attack1req=3, 4.
+|attack1tar=2, 3, 4.
+|attack1acc=82.5
+|attack1crit=12
+|attack1damage=3-7, [[File:Tagdamage.png|20px]] +25% DMG vs [[Mark]]
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Bayonet Jab
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=72.5
+|attack2crit=2
+|attack2damage=2-4
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Quarrel 
+|attack1type=Ranged
+|attack1req=3, 4.
+|attack1tar=2, 3, 4.
+|attack1acc=88.75
+|attack1crit=16
+|attack1damage=5-9, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Bayonet Jab 
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=78.75
+|attack2crit=6
+|attack2damage=3-5
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Quarrel 
+|attack1type=Ranged
+|attack1req=3, 4.
+|attack1tar=2, 3, 4.
+|attack1acc=102.5
+|attack1crit=17
+|attack1damage=6-13, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Bayonet Jab 
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=92.5
+|attack2crit=7
+|attack2damage=4-7
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+</tabber>
+
+== Gallery ==
+<gallery>
+Bone-arbalest.gif|Bone Arbalest's combat animation
+Bone_Arbalist.png|Bone Arbalist using Quarrel
+Bone_Arbalist_jab.png|Bone Arbalist using Bayonet Jab
+Bone_Arbalist_defend.png|Bone Arbalist defending
+Bone_Arbalist_corpse.png|Bone Arbalist's corpse
+</gallery>
+
+== Related Enemies ==
+===All Areas===
+*[[Bone Rabble]]
+===Ruins===
+*[[Bone Soldier]]
+*[[Bone Courtier]]
+*[[Bone Defender]]
+*[[Bone Captain]]
+*[[Bone Spearman]]
+*[[Bone Bearer]]
+===Boss===
+*[[Necromancer]]
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]

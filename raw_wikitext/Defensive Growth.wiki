@@ -1,0 +1,83 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Defensive Growth
+| image = [[File:Defensive_Growth.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 42
+| hpB = 51
+| dodgeA = 13.75%
+| protectionA = 0%
+| speedA = 10
+| stunA = 97.5%
+| blightA = 77.5%
+| bleedA = 197.5%
+| debuffA = 47.5%
+| movA = 148%
+}}
+</div>
+
+Defensive Growth is a part of the [[Enemy_Type|Eldritch]] interior of the [[Darkest Dungeon (location)|Darkest Dungeon]]. Always residing in the back ranks, it fills the support role, with [[Guard|guarding]], [[Buff|buffing]] and healing. Because of its minimal offensive capabilities, it is recommended to [[stun]] the Growth out of the combat, while dealing with more dangerous enemies.
+
+__TOC__
+== Behavior ==
+* Cooldowns: The Defensive Growth cannot use Grand Guard more than once every three turns.
+* On a full health party (enemy party), the Growth will use 5/6 times Grand Guard (5.0 chance). Bolster has a 1.0 chance of being used while Ritualic Restorations has a 3.0 chance of being used but may only be done so if one of the enemy members has an actual HP value of equal or under 50%.
+** That means, for instance, that if the Growth has guarded an ally the last turn and all of them have their HP over 50%, it will '''ALWAYS''' use Bolster. In case the HP condition is fulfilled, 3/4 times the Growth will spend the turn healing an ally. Other combinations can be deduced from the values provided above.
+* Unbearable Tremors: If there are other monsters alive, the Growth will '''NOT''' use this skill, meaning it will be his last resort after the rest of the enemy party has been wiped out. There is, however, an exception. If a single Rapturous Cultist is alive it will most likely ignore guarding or buffing it and instead use this skill (20.0 chance).
+{{clear}}
+
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Grand Guard
+|attack1type=Support
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack1self=[[File:Poptext_buff.png|20px]] [[Buff]]: +33% PROT
+|attack2name=Bolster
+|attack2type=Support
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Poptext_buff.png|20px]] [[Buff]]: +5 SPD, +10% ACC, +10% CRT
+|attack2self=No Effect
+|attack3name=Ritualic Restoration
+|attack3type=Support
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4 (allies).
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Skill_attribute_heal.png|20px]] Heal 10-18
+|attack3self=No Effect
+|attack4name=Unbearable Tremors
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1+2+3+4.
+|attack4acc=113.75
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +7
+|attack4self=No Effect
+}}
+
+== Gallery ==
+<gallery>
+Totem-defensive-growth.gif|Defensive Growth's combat animation
+Defensive_Growth.png|Buffing
+Totem_guard_defend.png|Defending
+Totem_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]
+[[Category:Darkest Dungeon Enemies]]

@@ -1,0 +1,410 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Plague Doctor (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Plague Doctor
+| image = [[File:PlagueDoc.png|250px]]
+| maxhp = 22
+| maxhpperrank = 4
+| dodge = 0
+| dodgeperrank = 5
+| protection = 0
+| speed = 7
+| speed2 = 7
+| speed3 = 8
+| speed4 = 8
+| speed5 = 9
+| accuracy = 0
+| criticalhit = 2
+| criticalhit2 = 3
+| criticalhit3 = 4
+| criticalhit4 = 5
+| criticalhit5 = 6
+| damage = 4-7
+| damage2 = 5-8
+| damage3 = 6-10
+| damage4 = 6-11
+| damage5 = 7-13
+| stun = 20
+| blight = 60
+| disease = 50
+| deathblow = 67
+| mov = 20
+| bleed = 20
+| debuff = 50
+| trap = 20
+| provisions = Antivenom
+|critbonus=+20% <span class="blight">Blight</span> Skill Chance}}
+</div>
+{{quote|What better laboratory than the blood-soaked battlefield?|[[The Ancestor]]}}
+
+The '''Plague Doctor''' is a [[Heroes (Darkest Dungeon)|hero]] in ''[[Darkest Dungeon]]''.
+
+__TOC__
+
+==Combat Skills==
+{{quote|A doctor, researcher and alchemist who prefers to hang back, eating away at her foes with stacking damage-over-time abilities like toxic clouds & plague-filled grenades. She is equally effective in a support role, blinding and confusing foes while enhancing a party's survival with damage-increasing tonics, and remedies for bleed and blight effects.|[[Guild]]}}
+
+{{heroability
+|name=Noxious Blast
+|image=Plague_doctor_noxious_blast.png
+|heal=
+|range=ranged
+|rank=234
+|target=12
+|value=-80%
+|accuracy=95
+|crit=5%
+|effect=<span class="blight">Blight</span> (100% base) 5 pts/rd for 3 rds<br>-5 ACC (100% base, 3 rds)
+|self=
+|valuelv2=-80%
+|accuracylv2=100
+|critlv2=6%
+|effectlv2=<span class="blight">Blight</span> (110% base) 5 pts/rd for 3 rds<br>-5 ACC (110% base, 3 rds)
+|selflv2=
+|valuelv3=-80%
+|accuracylv3=105
+|critlv3=7%
+|effectlv3=<span class="blight">Blight</span> (120% base) 6 pts/rd for 3 rds<br>-6 ACC (120% base, 3 rds)
+|selflv3=
+|valuelv4=-80%
+|accuracylv4=110
+|critlv4=8%
+|effectlv4=<span class="blight">Blight</span> (130% base) 6 pts/rd for 3 rds<br>-6 ACC (130% base, 3 rds)
+|selflv4=
+|valuelv5=-80%
+|accuracylv5=115
+|critlv5=9%
+|effectlv5=<span class="blight">Blight</span> (140% base) 7 pts/rd for 3 rds<br>-7 ACC (140% base, 3 rds)
+|selflv5=
+|sound1=[[File:Char al plg noxiousblast.wav]]
+|sound2=[[File:Char al plg noxiousblast miss.wav]]
+}}
+{{heroability
+|name=Plague Grenade
+|image=Plague_doctor_plague_grenade.png
+|heal=
+|range=Ranged
+|rank=34
+|target=3+4
+|value=-90%
+|accuracy=95
+|crit=0%
+|effect=<span class="blight">Blight</span> (100% base)<br>4 pts/rd for 3 rds 
+|self=
+|valuelv2=-90%
+|accuracylv2=100
+|critlv2=1%
+|effectlv2=<span class="blight">Blight</span> (110% base)<br>4 pts/rd for 3 rds 
+|selflv2=
+|valuelv3=-90%
+|accuracylv3=105
+|critlv3=2%
+|effectlv3=<span class="blight">Blight</span> (120% base)<br>5 pts/rd for 3 rds 
+|selflv3=
+|valuelv4=-90%
+|accuracylv4=110
+|critlv4=3%
+|effectlv4=<span class="blight">Blight</span> (130% base)<br>5 pts/rd for 3 rds 
+|selflv4=
+|valuelv5=-90%
+|accuracylv5=115
+|critlv5=4%
+|effectlv5=<span class="blight">Blight</span> (140% base)<br>6 pts/rd for 3 rds 
+|selflv5=
+|sound1=[[File:Char al plg plaguegrenade.wav]]
+|sound2=[[File:Char al plg plaguegrenade miss (2).wav]]
+}}
+{{heroability
+|name=Blinding Gas
+|image=Plague_doctor_blinding_gas.png
+|heal=
+|range=Ranged
+|rank=34
+|target=3+4
+|value=-100%
+|accuracy=95
+|crit=
+|effect=<span class="stun">Stun</span> (100% base)
+|self=
+|valuelv2=-100%
+|accuracylv2=100
+|critlv2=
+|effectlv2=<span class="stun">Stun</span> (110% base)
+|selflv2=
+|valuelv3=-100%
+|accuracylv3=105
+|critlv3=
+|effectlv3=<span class="stun">Stun</span> (120% base)
+|selflv3=
+|valuelv4=-100%
+|accuracylv4=110
+|critlv4=
+|effectlv4=<span class="stun">Stun</span> (130% base)
+|selflv4=
+|valuelv5=-100%
+|accuracylv5=115
+|critlv5=
+|effectlv5=<span class="stun">Stun</span> (140% base)
+|selflv5=
+|sound1=[[File:Char al plg blindinggas.wav]]
+|sound2=[[File:Char al plg blindinggas miss.wav]]
+|Limit=3 Uses per Battle}}
+{{heroability
+|name=Incision
+|image=Plague_doctor_incision.png
+|heal=
+|range=melee
+|rank=123
+|target=12
+|value=+0%
+|accuracy=85
+|crit=5%
+|effect=<span class="bleed">Bleed</span> (100% base)<br>2 pts/rd for 3 rds 
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=6%
+|effectlv2=<span class="bleed">Bleed</span> (110% base)<br>2 pts/rd for 3 rds 
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=7%
+|effectlv3=<span class="bleed">Bleed</span> (120% base)<br>3 pts/rd for 3 rds 
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=8%
+|effectlv4=<span class="bleed">Bleed</span> (130% base)<br>3 pts/rd for 3 rds 
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=9%
+|effectlv5=<span class="bleed">Bleed</span> (140% base)<br>4 pts/rd for 3 rds 
+|selflv5=
+|sound1=[[File:Char al plg incision.wav]]
+}}
+{{heroability
+|name=Battlefield Medicine
+|image=Plague_doctor_battlefield_medicine.png
+|heal=yes
+|range=
+|rank=34
+|target=1234
+|value=1-1
+|accuracy=
+|crit=
+|effect=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|self=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|valuelv2=1-2
+|accuracylv2=
+|critlv2=
+|effectlv2=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|selflv2=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|valuelv3=2-2
+|accuracylv3=
+|critlv3=
+|effectlv3=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|selflv3=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|valuelv4=2-3
+|accuracylv4=
+|critlv4=
+|effectlv4=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|selflv4=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|valuelv5=3-3
+|accuracylv5=
+|critlv5=
+|effectlv5=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|selflv5=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|sound1=[[File:Char al plg battlemed.wav]]
+|sound2=[[File:Char al plg battlemed miss.wav]]
+}}
+{{heroability
+|name=Emboldening Vapours
+|image=Emboldening_Vapours.png
+|heal=buff
+|range=
+|rank=1234
+|target=1234
+|value=
+|accuracy=
+|crit=
+|effect=+20% DMG<br>+3 SPD<br>(1 Battle)
+|self=
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=+21% DMG<br>+3 SPD<br>(1 Battle)
+|selflv2=
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=+22% DMG<br>+4 SPD<br>(1 Battle)
+|selflv3=
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=+23% DMG<br>+4 SPD<br>(1 Battle)
+|selflv4=
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=+25% DMG<br>+5 SPD<br>(1 Battle)
+|selflv5=
+|sound1=[[File:Char al plg emboldenvap.wav]]
+|sound2=[[File:Char al plg emboldenvap miss.wav]]
+|Limit=2 Uses per Battle}}
+{{heroability
+|name=Disorienting Blast
+|image=Plague_doctor_disorienting_blast.png
+|heal=
+|range=ranged
+|rank=234
+|target=234
+|value=-100%
+|accuracy=95
+|crit=
+|effect=<span class="shuffle">Shuffle</span> Single (100% base)<br><span class="stun">Stun</span> (100% base)<br>Clear all Corpses
+|self=
+|valuelv2=-100%
+|accuracylv2=100
+|critlv2=
+|effectlv2=<span class="shuffle">Shuffle</span> Single (110% base)<br><span class="stun">Stun</span> (110% base)<br>Clear all Corpses
+|selflv2=
+|valuelv3=-100%
+|accuracylv3=105
+|critlv3=
+|effectlv3=<span class="shuffle">Shuffle</span> Single (120% base)<br><span class="stun">Stun</span> (120% base)<br>Clear all Corpses
+|selflv3=
+|valuelv4=-100%
+|accuracylv4=110
+|critlv4=
+|effectlv4=<span class="shuffle">Shuffle</span> Single (130% base)<br><span class="stun">Stun</span> (130% base)<br>Clear all Corpses
+|selflv4=
+|valuelv5=-100%
+|accuracylv5=115
+|critlv5=
+|effectlv5=<span class="shuffle">Shuffle</span> Single (140% base)<br><span class="stun">Stun</span> (140% base)<br>Clear all Corpses
+|selflv5=
+|sound1=[[File:Char al plg disorientingblast.wav]]
+|sound2=[[File:Char al plg disorientingblast miss.wav]]
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* A newly recruited Plague Doctor will always have [[#Plague Grenade|Plague Grenade]] unlocked and equipped.
+
+==Camping Skills==
+{{quote| The Plague Doctor makes use of experimental remedies and risky healing practices to cure her companions' ailments, and restore their vigor. Eager to prove the effectiveness of her latest untested concoction, she will inject herself - blindly faithful in its beneficial results.|[[Survivalist]]}}
+{{Template:CampSkills
+| name1 =Experimental Vapours
+| image1 =Camp_skill_experimental_vapours.png
+| timecost1 =4
+| target1 =One Companion
+| description1 =<span class="heal">Heal</span> 50% HP<br>+33% <span class="heal">Healing</span> Received (4 Battles)
+| name2 =Leeches
+| image2 =Camp_skill_leeches.png
+| timecost2 =3
+| target2 =One Companion
+| description2 =<span class="heal">Heal</span> 15% HP<br>Remove <span class="blight">Blight</span><br>Remove <span class="disease">Disease</span>
+| name3 =The Cure
+| image3 =The_Cure.png
+| timecost3 =1
+| target3 =Self
+| description3 =Remove <span class="disease">Disease</span><br>+20% <span class="disease">Disease</span> Resist (4 Battles)
+| name4 =Self-Medicate
+| image4 =Self-Medicate.png
+| timecost4 =3
+| target4 =Self 
+| description4 =-10 '''Stress'''<br><span class="heal">Heal</span> 20% HP<br>Remove <span class="blight">Blight</span>/<span class="bleed">Bleeding</span><br>+10 ACC (4 Battles)
+| info = The Plague Doctor practices and experiments during camp, and her tonics yield health benefits for the party and herself. She can cure disease, buff and heal. 
+| barkE =Here...quaff this tonic. It restores the humors."''<br>''"Apply this unguent. It strengthens the will."''<br>''"Smoke this leaf. It will restore your confidence.
+| barkW =Let me drain the fluids. They could be useful."''<br>''"Change that dressing twice daily and you may yet live."''<br>''"An impressive wound! Let me make a quick sketch.
+| barkP =We can cure this place's ills. We are its medicine."''<br>''"Like a vaccine, we shall inoculate this land against evil!"''<br>''"Fear wears off in time, much like a mild poison.	
+| bark1 =Inhale this. It *should* make you feel much better.
+| bark2 =The leeches shall purify your blood.
+| bark3 =This injection shall fortify against any internal assault on my flesh.
+| bark4 =This needle is for me. Finally.
+|sound1=[[File:Camp skill experimentalvapours.wav]]
+|sound2=[[File:Camp skill leeches.wav]]
+|sound3=[[File:Camp skill preventativemedicine.wav]]
+|sound4=[[File:Camp skill selfmedicate.wav]]
+}}
+
+==Equipment==
+{{quote|The Plague Doctor wears only light cloth - intent on remaining as far from melee combat as possible. From a distance she lobs toxic sachets that can blind, disorient, and eat away at her foes.|[[Blacksmith]]}}
+{{Template:EquipmentInfoBox
+| weapon = Grenades
+| imagelv1w = [[File:Eqp_weapon_0doc (1).png]]
+| imagelv2w = [[File:Eqp weapon 0doc (2).png]]
+| imagelv3w = [[File:Eqp weapon 0doc (3).png]]
+| imagel4vw = [[File:Eqp weapon 0doc (4).png]]
+| imagelv5w = [[File:Eqp weapon 0doc (5).png]]
+| namelv1w =Crude Sachets
+| namelv2w =Crafted Sachets
+| namelv3w =Diseased Sachets
+| namelv4w =Toxic Grenades 
+| namelv5w = '''''The Bubonic Herald'''''
+| DMG1 = 4-7
+| DMG2 = 5-8
+| DMG3 = 6-10
+| DMG4 = 6-11
+| DMG5 = 7-13
+| CRT1 = 2.0%
+| CRT2 = 3.0%
+| CRT3 = 4.0%
+| CRT4 = 5.0%
+| CRT5 = 6.0%
+| SPD1 = 7
+| SPD2 = 7
+| SPD3 = 8
+| SPD4 = 8
+| SPD5 = 9
+| armor = Doctor's Robes
+| imagelv1a = [[File:Eqp armour 0doc.png]]
+| imagelv2a = [[File:Eqp_armour_1doc.png]]
+| imagelv3a = [[File:Eqp_armour_2doc.png]]
+| imagelv4a = [[File:Eqp_armour_3doc.png]]
+| imagelv5a = [[File:Eqp_armour_4doc.png]]
+| namelv1a = Attendant's Robes
+| namelv2a = Intern's Robes
+| namelv3a = Doctor's Robes
+| namelv4a = Surgeon's Robes
+| namelv5a = '''''The Malignant Mantle'''''
+| DODGE1 = 0
+| DODGE2 = 5
+| DODGE3 = 10
+| DODGE4 = 15
+| DODGE5 = 20
+| HP1 = 22
+| HP2 = 26
+| HP3 = 30
+| HP4 = 34
+| HP5 = 38
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Plague Doctor has eight; 3 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, her trinkets are herbs, vials, and a censer. The Crimson Court DLC adds a subject notes and dissection tools.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Plague Doctor}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Plague Doctor}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Plague Doctor}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Athenaeum}}
+}}
+
+== Trivia ==
+* The Plague Doctor's predetermined name is Paracelsus, taken from the [[wikipedia:Paracelsus|Swiss physician of the same name]] who is credited as the founder of toxicology.
+*While most characters have seven trinkets, The [[Crusader]], [[Highwayman]], [[Plague Doctor]], and [[Vestal]] all have the most at eight.
+*The plague doctors of popular culture (those of the time of the bubonic plague) were not officials and many were completely unqualified. Those who took up the iconic garb were mostly young, inexperienced outcasts from the world of medicine at the time. These individuals were known to create and sell radical, bizarre, and quackish remedies based on personal theories.
+*"Auribus Teneo Lupum", mentioned in a Hopeless camping quote, is Latin for "Holding a Wolf by the Ears". It describes a situation in which there is no right answer or no good outcome.
+
+{{HeroesNav}}
+[[Category: Heroes]]

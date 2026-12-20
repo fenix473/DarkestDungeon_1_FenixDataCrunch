@@ -1,0 +1,129 @@
+<div id="infobox" style="float:right; padding: 10px; max-width: 450px">
+<tabber>
+Empty =
+{{EnemyInfobox
+| name = Cauldron(Empty)
+| image = [[File:Cauldron.png|200px]]
+| enemyclass = [[Enemy Types|Crockery]]
+| size = [[Size|Large]] (2)
+| turns = None
+| varA = Cauldron<br/>(Empty)
+| varB = Cauldron<br/>(Empty)
+| varC = Cauldron<br/>(Empty)
+| hpA = 100
+| hpB = 150
+| hpC = 205
+| hpD = 120
+| hpE = 180
+| hpF = 246
+| dodgeA = 0%
+| dodgeB = 10%
+| dodgeC = 20%
+| protectionA = 100%
+| protectionB = 100%
+| protectionC = 100%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 200%
+| stunB = 220%
+| stunC = 245%
+| blightA = 200%
+| blightB = 220%
+| blightC = 245%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 200%
+| debuffB = 220%
+| debuffC = 245%
+| movA = 200%
+| movB = 220%
+| movC = 245% 
+}}
+|-|
+Full =
+{{EnemyInfobox
+| name = Cauldron(Full)
+| image = [[File:Cauldron_Full.png|210px]]
+| enemyclass = [[Enemy Types|Crockery]]
+| size = [[Size|Large]] (2)
+| turns = None
+| varA = Cauldron<br/>(Full)
+| varB = Cauldron<br/>(Full)
+| varC = Cauldron<br/>(Full)
+| hpA = 14
+| hpB = 21
+| hpC = 29
+| hpD = 17
+| hpE = 26
+| hpF = 35
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 200%
+| stunB = 220%
+| stunC = 245%
+| blightA = 200%
+| blightB = 220%
+| blightC = 245%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 200%
+| debuffB = 220%
+| debuffC = 245%
+| movA = 200%
+| movB = 220%
+| movC = 245% 
+}}
+</tabber>
+</div>
+
+The Cauldron is an enemy which is always encountered alongside [[Hag|The Hag]]. It is largely passive, but a key component of this encounter.
+
+__TOC__
+==Behavior==
+The Cauldron will always spawn occupying the first 2 ranks during the boss fight, while the Hag lurks behind it on the 3rd and 4th Rank.
+
+With 100% PROT and high health, the Cauldron is also completely invincible — successfully landed hits will trigger an IMMUNE! and deal no damage, and trigger no effects. This lasts until the Hag uses her "Into The Pot!" ability, which puts the targeted Hero into the Cauldron. When a Hero is inside the Cauldron, it becomes vulnerable to attacks, during which the Hero will also suffer damage equal to 8.75% of his/her max HP after any action on any turn is performed. The Cauldron will tip over and release the Hero into the front rank of your party either when it is reduced to 0 HP, or if the Hero inside falls to 0 HP and enters [[Death's Door]]. When the Hag dies, the Cauldron will also be destroyed, and anyone still inside will be automatically released.
+
+Fleeing from the fight while a Hero is inside the Cauldron will result in the death of the Hero.
+
+Prior to the Shieldbreaker patch, it was possible to destroy the Cauldron, removing it from battle with no ill effects.
+
+==Strategy==
+
+Generally speaking, it's best to ignore the pot and focus all your attacks on the Hag. However, it may be wise to tip over the Cauldron prematurely if the Hag placed your main damage dealer inside — in that case, free them and hope the Hag takes someone else the next time she uses "Into the Pot!".
+
+If you are expecting to keep adventuring after defeating the Hag, or are encountering the Hag in the [[Farmstead|Endless Harvest]], a more conservative approach may be prudent — in this case, attacks that hit both the cauldron and the Hag would be ideal.
+
+== Gallery ==
+<gallery>
+Cauldron-optimized.gif|Cauldron's combat animation
+Cauldron-full-optimized.gif|Full Cauldron's combat animation
+Cauldronturned-optimized.gif|Cauldron turning animation
+</gallery>
+
+== Related Enemies ==
+===Weald===
+*[[Fungal Scratcher]]
+*[[Fungal Artillery]]
+*[[Crone]]
+*[[Unclean Giant]]
+*[[Hateful Virago]]
+*[[Necrotic Fungus]]
+===Bosses===
+*[[Hag]]
+
+== Trivia ==
+* Regardless of which class is sent into the cauldron, the hands and dialogue of the cooking [[Heroes|hero]] will always be the same.
+
+[[Category:Enemies]]
+[[Category:Bosses]]

@@ -1,0 +1,138 @@
+<div id="infobox" style="float:right; padding: 0.5em;">
+{{EnemyInfoboxBig
+| name = Uca Major
+| image = [[File:Uca_Crusher.png|200px]]
+| enemyclass = [[Enemy Types|Eldritch]]
+| size = [[Size|Large]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Uca<br/>Crab
+| varB = Uca<br/>Crusher
+| varC = Uca<br/>Savage
+| hpA = 42
+| hpB = 59
+| hpC = 82
+| hpD = 51
+| hpE = 71
+| hpF = 99
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 21.25%
+| protectionA = 33%
+| protectionB = 50%
+| protectionC = 50%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 50%
+| stunB = 70%
+| stunC = 90%
+| blightA = 10%
+| blightB = 30%
+| blightC = 50%
+| bleedA = 60%
+| bleedB = 80%
+| bleedC = 100%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 60%
+| movA = 50%
+| movB = 70%
+| movC = 90% 
+}}
+</div>
+
+The Uca are a large enemy encountered in the Cove, covered in a thick, heavy carapace capable of withstanding even the mightiest of blows. In addition to their nigh-impenetrable shell, they possess massive claws capable of sundering even the thickest of armor and inflicting gaping wounds upon flesh. 
+
+__TOC__
+==Behavior==
+The Uca Major is [[Enemy Types|Eldritch]]-type and the [[Size|Large]] enemy of the [[Cove]]. While the Uca deals very little direct damage, unlike most other Large enemies, they make up for it with the sheer chaos they can cause. Their ''Tidal Slam'' ability possess a fairly decent critical chance and is capable of [[Stun|stunning]] and [[Knockback|knocking]] your front row heroes to the back ranks, effectively disabling them for several turns. However, it is their other ability, ''Arterial Pinch'', that you need to watch out for. While it does very little direct damage (around 1 to 3), it causes a catastrophic amount of [[Bleed|bleeding]]: 8 Damage per round on Veteran levels and 10 on Champion! Even worse is that the effect can stack, causing a staggering 16 or 20 bleed damage per round! This, coupled with the fact that Arterial Pinch inflicts a debuff that reduces healing received, can quickly result in a hero being brought to [[Death's Door]] or even killed if left untreated. To make matters even worse, Ucas have a large [[Health Bar|HP]] pool and a very high [[Protection Points|protection]] stat, making them very difficult and time consuming to bring down. 
+
+The best strategy when facing Ucas is to keep to try and keep them stunned (be warned that they do have a reasonably high Stun resistance) while stacking [[blight]] to bypass their armor and quickly whittle down their health. A [[Plague Doctor]] is an excellent choice for dealing with this enemy as she can cure the bleed with her ''Battlefield Medicine'' ability and can also use her attacks to inflict blight and/or stuns. It is also highly recommended to bring [[Bandage|bandages]] as well. Another way to deal with Ucas is to use protection debuffs, such as [[Houndmaster]]'s Target Whistle.
+{{clear}}
+
+== Abilities ==
+This enemy does not appear in Apprentice level dungeons.
+<tabber>
+Veteran =
+{{Monsterabilities
+|level=2+
+|attack1name=Arterial Pinch
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=88.75
+|attack1crit=12
+|attack1damage=1-2
+|attack1effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 8<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -33% Heals Received
+|attack1self=No Effect
+|attack2name=Tidal Slam
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=88.75
+|attack2crit=12
+|attack2damage=5-9
+|attack2effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 120% [[Move|Knockback]] 3
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{Monsterabilities
+|level=3
+|attack1name=Arterial Pinch
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=102.5
+|attack1crit=14
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 10<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -33% Heals Received
+|attack1self=No Effect
+|attack2name=Tidal Slam
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=102.5
+|attack2crit=14
+|attack2damage=6-13
+|attack2effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 3
+|attack2self=No Effect
+}}
+</tabber>
+
+==Related Enemies==
+
+'''Cove: The Pelagics'''
+*[[Pelagic Grouper]]
+*[[Pelagic Shaman]]
+*[[Pelagic Guardian]]
+*[[Sea Maggot]]
+*[[Deep Stinger]]
+
+'''Bosses'''
+*[[Siren]]
+
+'''Cove: The Drowned'''
+*[[Drowned Thrall]]
+*[[Squiffy Ghast]]
+
+'''Bosses'''
+*[[Drowned Crew]]
+*[[Drowned Anchorman]]
+
+== Trivia ==
+*With one of its claw being larger than the other, the Uca Crusher resembles the characteristic of [[Wikipedia:Fiddler crab|fiddler crabs]], which are semi-terrestrial marine crabs that make up the genus Uca.
+**That being said, the Uca Crusher is a male crab.
+*Despite not appearing in Apprentice level dungeon, the game still contains the Uca's Apprentice level variant like all other monsters in the game. The Apprentice level variant for the Uca is refered to as Uca Major according to string files.
+
+== Gallery ==
+<gallery>
+Uca-major.gif|Uca Major's combat animation
+Fishman_crabby_pinch.png|Using Arterial Pinch
+Uca_Crusher.png|Using Tidal Slam
+Fishman_crabby_defend.png|Defending
+Fishman_crabby_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Eldritch]]

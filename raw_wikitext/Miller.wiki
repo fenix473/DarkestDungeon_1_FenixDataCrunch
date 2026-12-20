@@ -1,0 +1,267 @@
+{{spoiler|[[The Color of Madness|The Color of Madness DLC]]}}
+<div id="infobox" style="float:right; padding: 10px; max-width:350px"><tabber>
+|-|Miller=
+{{EnemyInfoboxBig
+| name = {{CoM-DLC|Miller}}
+| image = [[File:TheMiller.png|250px]]
+| enemyclass = [[Enemy Types|Poor Soul]]
+| size = 2
+| turns = {{turn}}{{turn}}{{turn|"Immortal Beloved" is used every 5 turns if one of the party members has the Mildred's Locket trinket equipped}}
+| varB = Miller
+| varC = Miller
+| hpA = 95
+| hpB = 143
+| hpC = 181
+| dodge = 5
+| protectionA = 20
+| protectionB = 20
+| protectionC = 20
+| speedB = 5
+| speedC = 6
+| stun = 75
+| blight = 40
+| bleed = 200
+| debuff = 40
+| mov = 50
+}}
+|-|Frozen Farmhand=
+{{EnemyInfoboxBig
+| name = {{CoM-DLC|Frozen Farmhand}}
+| image = [[File:Frozen Farmhand.png|150px]]
+| enemyclass = [[Enemy Types|Husk]]
+| size = 1
+| turns = {{turn}}{{turn|guard|Miller}}{{turn|debuff|Disable Guard Skills}}
+| varB = Frozen Farmhand
+| varC = Frozen Farmhand
+| hpA = 18
+| hpB = 25
+| hpC = 35
+| dodgeA = 0
+| dodgeB = 0
+| dodgeC = 0
+| protectionA = 35
+| protectionB = 35
+| protectionC = 35
+| speedB = 2
+| speedC = 3
+| stun = 50
+| blight = 0
+| bleed = 50
+| debuff = 50
+| mov = 0
+}}
+</tabber></div>
+{{quote|''The poor Miller — thrice a victim. The seasons took his livelihood, I took [[Farmstead|his land]], and now, uncountable years later, [[The Sleeper|the comet]] has taken his humanity. My only regret is that I did not live to see that shoddy mill smashed to pieces by the miraculous bounty I reaped from beyond the void.''
+
+[[File:Miller_audio.ogg|60px]]|[[The Ancestor]]}}
+
+The '''Miller''' is a [[boss]] found within the [[Farmstead]]. He must be defeated to unlock the Endless Harvest mode, and is also always the first boss encountered on every Endless Harvest run.
+
+__TOC__
+==Behavior==
+The Miller has a versatile set of skills, with his most offensive attack being ''The Reaping'', a skill that inflicts heavy AoE damage, especially to heroes in the front. He can also summon various enemies from the Farmstead with ''The Master Beckons'', including [[Scarecrow|Scarecrows]], [[Sleeper's Herald|Sleeper's Heralds]], and [[Farmhand|Farmhands]], with a cooldown of 7, 5, and 8 turns, respectively. The enemies the Miller summons '''do roll initiatives''', and will be able to act as soon as they are summoned.
+
+If a Farmhand is present on the battlefield, the Miller will use ''Winter's Breath'' to transform it into a '''Frozen Farmhand''', a unique enemy found only during this battle. The Frozen Farmhand will permanently [[guard]] the Miller, and disable all guard skills for heroes while it is alive. It also has a 0-damage attack called ''Hollow Keening'' that deals a fair bit of [[stress]] and [[Horror]]. If it survives for 3 or more turns, it may use ''The Soil Thaws'' to revert itself back to a normal Farmhand.
+
+The Miller also has the rarely-used ability ''The Harvest'', which can only be used if at least one hero has over 50 stress, ''and'' the Miller is below 70% health. It is very unique in that it will actually heal a hero's stress, while giving the Miller a modest heal and a short buff for +15% PROT. It has a cooldown of 4 turns.
+
+Lastly, an important note about this battle is the existence of the [[Trinkets|trinket]] '''Mildred's Locket''' (obtained from interacting with the husk of the Miller's wife, [[Curio#mildred|Mildred]], might be found before the battle). Equipping it will have the unique effect of giving the Miller a new ability, ''Immortal Beloved'', which debuffs himself by removing his inherent PROT for a short time. Additionally, the hero with Mildred's Locket takes no damage from ''The Reaping'', and deals +40% extra damage to the Miller.
+
+The Miller has fairly long cooldowns on all of his abilities except for ''The Reaping''. This can create a situation where the ''only'' ability the Miller can use is ''The Reaping'', and he will use it twice in one round, which can be very painful for the party. 
+
+==Strategy==
+The Miller is a very powerful soul, considering his nature as a shriveled husk. He has fairly high HP, 20% PROT, and a number of powerful moves. It would be more than ideal to equip one of your heroes with Mildred's Locket, which you may find before his fight (or bring it with you, if on Endless mode), as the debuff the Miller gives himself with ''Immortal Beloved'' will give a much-needed offensive boost to the party. It is recommended to give the Locket to someone in the front ranks, both because ''The Reaping'' deals the most damage there and heroes with the Locket deal significantly more damage to the Miller.
+
+The Miller has two actions per round, and when the battle begins he will most likely use ''The Master Beckons'' to summon a Farmhand, which he will transform on his second action with ''Winter's Breath''.
+
+The Frozen Farmhand created from ''Winter's Breath'' is typically only a minor nuisance; it will disable [[guard]] skills for the heroes (but not remove existing guards), but the most damaging attack in the battle (''The Reaping'') will bypass guards anyway since it targets the whole party. The more annoying effect of the Frozen Farmhand's presence is that it guards the Miller until defeated (or reverted back to a normal Farmhand). It has 35% PROT, but relatively low HP and resistances, particularly against [[blight]].
+
+Destroying his summons can mitigate the Miller's damage output, as he will often spend at least one turn summoning a new enemy, most likely a [[Sleeper's Herald]]. However, his cooldowns will all but guarantee that at some point he will use ''The Reaping'' multiple times in quick succession, as that may be the only move he has available. His large damage output can quickly destroy even a full health party in short order, so be ready to give out some very necessary heals, especially with very low-HP heroes like the [[Jester]] or [[Occultist]].
+
+The Miller is effectively immune to bleed (disregarding debuffs), but weak to blight, favoring a party with [[Plague Doctor|Plague Doctors]] or [[Shieldbreaker|Shieldbreakers]]{{excl|dlc=sb|size=small}}, who both can deal significant blight to the Miller regardless of their position. The Shieldbreaker has the bonus of being able to pierce through the Miller's inherent PROT, and disabling the Frozen Farmhand's guard with ''Puncture''. An additional strategy is to use a [[Bounty Hunter]] with Mildred's Locket; a single [[Critical Hit|crit]] with ''Collect Bounty'' on a [[mark|marked]] Miller can easily take off a quarter to a third of his health. However, be warned that the Miller's 2 actions per round will reduce the effective duration of the [[mark]], and Frozen Farmhands using guard will further interfere with this strategy. A fast way kill the miller is with a party centered around [[Riposte (Darkest Dungeon)|riposte]]. This can be achieved by abusing ''The Reaping'' AoE by bringing a [[Highwayman (Darkest Dungeon)|Highwayman]], a [[Duelist (Darkest Dungeon)|Duelist]] and a [[Man-at-Arms (Darkest Dungeon)|Man-at-Arms]], who can also increase the party [[DODGE]] to ridiculous amounts with B''olster'' and [[Shard Dust]].
+
+==Abilities==
+<tabber>
+Veteran =
+===Miller===
+{{monsterabilities
+|level=2
+|attack1name=The Reaping
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=103.75
+|attack1crit=8
+|attack1damage=6-10 vs Rank 1<br>5-8 vs Rank 2<br>5-7 vs Rank 3<br>2-4 vs Rank 4
+|attack1effect=
+|attack1self=
+|attack2name=The Harvest
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=103.75
+|attack2crit=0
+|attack2damage=3-5
+|attack2effect={{EnemyEffect|stressheal|val=5}}
+|attack2self={{EnemyEffect|heal|val=15}}<br>{{EnemyEffect|buff|val={{BuffEffect|stat|prot|val=15}}|dur=2}}
+|attack3name=The Master Beckons
+|attack3type=Support
+|attack3req=1,2,3,4
+|attack3tar=Self
+|attack3acc=0
+|attack3crit=0
+|attack3damage=
+|attack3effect={{EnemyEffect|summon|val=1 [[Scarecrow]], [[Farmhand]], or [[Sleeper's Herald]]}}
+|attack3self=
+|attack4name=Winter's Breath*
+|attack4type=Support
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4<br>(allies)
+|attack4acc=0
+|attack4crit=0
+|attack4damage=
+|attack4effect={{EnemyEffect|transform|val=[[Farmhand]] into '''Frozen Farmhand'''}}
+|attack4self=
+|attack5name=Immortal Beloved**
+|attack5type=Ranged
+|attack5req=1,2,3,4
+|attack5tar=1,2,3,4
+|attack5acc=208.75
+|attack5crit=0
+|attack5damage=2
+|attack5effect=<br>-15% '''Stress''' (3 rds)
+|attack5self={{EnemyEffect|debuff|val={{BuffEffect|stat|prot|val=-20}}|dur=3}}
+}}
+===Frozen Farmhand===
+{{monsterabilities
+|level=2
+|attack1name=Hollow Keening
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=92.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect={{EnemyEffect|stress|val=5}}<br>{{EnemyEffect|horror|val=5|dur=3}}
+|attack1self=
+|attack2name=The Soil Thaws
+|attack2type=Support
+|attack2req=1,2,3,4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=
+|attack2effect=
+|attack2self={{EnemyEffect|transform|val=back into [[Farmhand]]}}
+}}
+|-|
+Endless =
+===Miller===
+{{monsterabilities
+|level=4
+|attack1name=The Reaping
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=115
+|attack1crit=10
+|attack1damage=8-14 vs Rank 1<br>7-12 vs Rank 2<br>7-12 vs Rank 3<br>4-7 vs Rank 4
+|attack1effect=
+|attack1self=
+|attack2name=The Harvest
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=115
+|attack2crit=0
+|attack2damage=4-7
+|attack2effect={{EnemyEffect|stressheal|val=7}}
+|attack2self={{EnemyEffect|heal|val=20}}<br>{{EnemyEffect|buff|val={{BuffEffect|stat|prot|val=15}}|dur=2}}
+|attack3name=The Master Beckons
+|attack3type=Support
+|attack3req=1,2,3,4
+|attack3tar=Self
+|attack3acc=0
+|attack3crit=0
+|attack3damage=
+|attack3effect={{EnemyEffect|summon|val=1 [[Scarecrow]], [[Farmhand]], or [[Sleeper's Herald]]}}
+|attack3self=
+|attack4name=Winter's Breath*
+|attack4type=Support
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4<br>(allies)
+|attack4acc=0
+|attack4crit=0
+|attack4damage=
+|attack4effect={{EnemyEffect|transform|val=[[Farmhand]] into '''Frozen Farmhand'''}}
+|attack4self=
+|attack5name=Immortal Beloved**
+|attack5type=Ranged
+|attack5req=1,2,3,4
+|attack5tar=1,2,3,4
+|attack5acc=222.5
+|attack5crit=0
+|attack5damage=2
+|attack5effect=<br>-15% '''Stress''' (3 rds)
+|attack5self={{EnemyEffect|debuff|val={{BuffEffect|stat|prot|val=-20}}|dur=3}}
+}}
+===Frozen Farmhand===
+{{monsterabilities
+|level=4
+|attack1name=Hollow Keening
+|attack1type=Ranged
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=102.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect={{EnemyEffect|stress|val=8}}<br>{{EnemyEffect|horror|val=6|dur=3}}
+|attack1self=
+|attack2name=The Soil Thaws
+|attack2type=Support
+|attack2req=1,2,3,4
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=
+|attack2effect=
+|attack2self={{EnemyEffect|transform|val=back into [[Farmhand]]}}
+}}
+</tabber>
+<nowiki>*</nowiki> <sub>Can only target a [[Farmhand]].</sub>
+
+<nowiki>**</nowiki> <sub>Used when a party member has Mildred's Locket
+
+==Barks==
+Some of the Miller's abilities trigger unique [[bark|barks]] from targeted heroes. These are not class-specific.
+
+{| class="wikitable" float:left; width="90%"; height:450px"
+! class="tabletitle"| Skill
+! class="tabletitle"| Bark
+|-
+| class="tablebg" style="text-align: center;"|'''The Reaping
+| style="text-align: left;" |''"The ground itself thirsts for our blood!"''<br>''"Ashes to ashes!"''
+|-
+| class="tablebg" style="text-align: center;"|'''The Harvest*
+| style="text-align: left;" |''"My breath turns to ash!"''
+|-
+| class="tablebg" style="text-align: center;"|'''Immortal Beloved
+| style="text-align: left;" |''"Is this the same man portrayed in the locket..?"''<br>''"His grief causes my heart to quail in sympathy!"''
+|}
+
+<nowiki>*</nowiki> <sub>This line is bugged and does not appear in-game, as the effect that is meant to trigger it doesn't actually target a hero, but the Miller himself.</sub>
+==Gallery==
+<gallery>
+Miller-optimized.gif|Miller's combat animation
+Miller Grind.png|The Miller using ''The Reaping''
+Miller Harvest.png|The Miller using ''The Harvest''
+Miller.png|The Miller using ''Winter's Breath''
+Miller Summon.png|The Miller using ''The Master Beckons''
+Miller Despair.png|The Miller using ''Immortal Beloved''
+Miller Defend.png|The Miller defending
+Miller Dead.png|The Miller's corpse
+Frozen-farmhand-optimized.gif|Frozen Farmhand's combat animation
+</gallery>
+
+{{BossesNav}}
+[[Category:Color of Madness Enemies]]

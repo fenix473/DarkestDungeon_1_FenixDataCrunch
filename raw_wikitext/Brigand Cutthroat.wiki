@@ -1,0 +1,210 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Brigand Cutthroat
+| image = [[File:Brigand-cutthroat.gif|150px]]
+| turns = [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy Type|Human]]
+| size = [[Size|Average]]
+| varA = Brigand<br />Cutthroat
+| varB = Outlaw<br />Cutthroat
+| varC = Infamous<br />Cutthroat
+| hpA = 12
+| hpB = 17
+| hpC = 23
+| dodge = 2.5
+| protectionA = 15
+| protectionB = 25
+| protectionC = 25
+| speedA = 3
+| speedB = 4
+| speedC = 5
+| stun = 25
+| blight = 20
+| bleed = 20
+| debuff = 15
+| mov = 25
+}}
+</div>
+'''Brigand Cutthroat''' is a [[Enemy Type|human]]-type enemy that can be found in every dungeon, but is more common in the [[Weald]]<!--I didn't believe it, turns out this is true but only at the Apprentice difficulty with a 3% higher spawn rate than any other dungeon-->. 
+
+He is masterfully skilled with his blades, and able to deliver deadly thrusts that can easily decimate even the toughest of adventuring parties.
+
+__TOC__
+== Behaviour ==
+While fragile with low health and negligible [[Protection Points|protection]], Brigand Cutthroats have a high chance to land [[Critical Chance|critical hits]], and as such can easily decimate even the healthiest of parties. They usually appear together with a [[Brigand Bloodletter]] and [[Brigand Fusilier]] each, or as a pair with 2 [[Brigand Fusilier|Brigand Fusiliers]]. Although the Bloodletters may seem more intimidating, you should focus on killing the Cutthroats first - they can do a lot more direct damage if left unchecked. Cutthroats can be neutralized for a turn if [[Move|pushed]] to the back rank.
+
+In Veteran and Champion-level dungeons, they will usually start by debuffing [[Bleed]] resist using their ''Slice And Dice'' attack, before exploiting it with ''Shank'' in the 2nd turn, becoming an even greater threat to your party. Additionally, the [[Brigand Bloodletter]] if present alongside a Cutthroat will use  ''[[Brigand Bloodletter#Abilities|Rain of Whips]]'' more often. Get rid of the Cutthroat quickly to avoid all of this.
+
+=== Skill Selection ===
+<tabber>
+Apprentice =
+The Cutthroat's skills all have an equal chance to be selected.
+|-|
+Veteran and Champion =
+If it's the Cutthroat's first turn, he has a 7/10 chance to select ''Slice and Dice'', a 1/10 chance to select ''Uppercut Slice'' and a 2/10 chance to select ''Shank''.<br>If the Cutthroat is in Rank 3, ''Uppercut Slice'' cannot be used, so it becomes a 7/9 chance to select ''Slice and Dice'' and a 2/9 chance to select ''Shank''.<br><br>If it's the Cutthroat's second turn, he has a 2/9 chance to select ''Slice and Dice'', a 1/9 chance to select ''Uppercut Slice'' and a 6/9 chance to select ''Shank''.<br>If the Cutthroat is in Rank 3, ''Uppercut Slice'' cannot be used, so it becomes a 2/8 chance to select ''Slice and Dice'' and a 6/8 chance to select ''Shank''.<br><br>Afterwards, the Cutthroat has a 2/5 chance to select ''Slice and Dice'', a 1/5 chance to select ''Uppercut Slice'' and a 2/5 chance to select ''Shank''.<br>If the Cutthroat is in Rank 3, ''Uppercut Slice'' cannot be used, so it becomes a 2/4 chance to select ''Slice and Dice'' and a 2/4 chance to select ''Shank''.
+|-|
+</tabber>
+If the Cutthroat is in Rank 4, he will always select ''Harmless Poke'', since that is the only skill he can use.
+=== Skill Targeting ===
+''Note that "+100% chance" in the context of skill targeting doesn't mean that targeting will be guaranteed against that victim.<br>Consider the scenario where a skill can target four heroes - if one of these four heroes has a +100% chance to be targeted by that skill, it will amount to that hero having a 2/5 chance to be targeted, with the three other heroes each having a 1/5 chance to be targeted.''
+{| class="wikitable"
+|-
+! Slice and Dice !! Uppercut Slice !! Shank !! Harmless Poke
+|-
+| Always targets the heroes in Ranks 1 and 2. || Always targets a random hero. || +100% chance to target the hero with the lowest {{Bleed}}Bleed resistance.<br>At Apprentice difficulty, +200% chance to target {{Mark|Marked}} heroes.<br>At Veteran difficulty, +300% chance to target {{Mark|Marked}} heroes.<br>At Champion difficulty, +400% chance to target {{Mark|Marked}} heroes. || Always targets a random hero.
+|}
+
+== Abilities == 
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Slice And Dice
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1+2
+|attack1acc=72.5
+|attack1crit=12
+|attack1damage=3-5
+|attack1effect=[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -15% Bleed Resist
+|attack1self=
+|attack2name=Uppercut Slice
+|attack2type=Melee
+|attack2req=1,2
+|attack2tar=1,2,3
+|attack2acc=72.5
+|attack2crit=6
+|attack2damage=2-4
+|attack2effect=[[File:Poptext_move.png|20px]] 100% [[Move|Knockback]] 1
+|attack2self=
+|attack3name=Shank
+|attack3type=Melee
+|attack3req=1,2,3
+|attack3tar=1,2,3,4
+|attack3acc=72.5
+|attack3crit=6
+|attack3damage=4-8
+|attack3effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleeding|Bleed]] 1
+|attack3self=
+|attack4name=Harmless Poke
+|attack4type=Melee
+|attack4req=4
+|attack4tar=1,2,3,4
+|attack4acc=42.5
+|attack4crit=0
+|attack4damage=2-4
+|attack4effect=
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: SPD +2
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Slice And Dice
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1+2
+|attack1acc=78.75
+|attack1crit=16
+|attack1damage=4-7
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -25% Bleed Resist
+|attack1self=
+|attack2name=Uppercut Slice
+|attack2type=Melee
+|attack2req=1,2
+|attack2tar=1,2,3
+|attack2acc=78.75
+|attack2crit=12
+|attack2damage=3-5
+|attack2effect=[[File:Poptext_move.png|20px]] 120% [[Move|Knockback]] 1
+|attack2self=
+|attack3name=Shank
+|attack3type=Melee
+|attack3req=1,2,3
+|attack3tar=1,2,3,4
+|attack3acc=82.5
+|attack3crit=12
+|attack3damage=5-11
+|attack3effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 2
+|attack3self=
+|attack4name=Harmless Poke
+|attack4type=Melee
+|attack4req=4
+|attack4tar=1,2,3,4
+|attack4acc=52.5
+|attack4crit=0
+|attack4damage=3-5
+|attack4effect=
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: SPD +2
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Slice And Dice
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1+2
+|attack1acc=92.5
+|attack1crit=19
+|attack1damage=5-10
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -35% Bleed Resist
+|attack1self=
+|attack2name=Uppercut Slice
+|attack2type=Melee
+|attack2req=1,2
+|attack2tar=1,2,3
+|attack2acc=92.5
+|attack2crit=14
+|attack2damage=4-7
+|attack2effect=[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 1
+|attack2self=
+|attack3name=Shank
+|attack3type=Melee
+|attack3req=1,2,3
+|attack3tar=1,2,3,4
+|attack3acc=90
+|attack3crit=14
+|attack3damage=7-15
+|attack3effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 3
+|attack3self=
+|attack4name=Harmless Poke
+|attack4type=Melee
+|attack4req=4
+|attack4tar=1,2,3,4
+|attack4acc=60
+|attack4crit=0
+|attack4damage=4-7
+|attack4effect=
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: SPD +2
+}}
+</tabber></div>
+
+== Related Enemies ==
+===All Areas===
+<!--*[[Brigand Cutthroat]]-->
+*[[Brigand Fusilier]]
+*[[Brigand Bloodletter]]
+*[[Brigand Raider]]
+*[[Brigand Hunter]]
+===Bosses===
+*[[Brigand Pounder]]
+*[[Brigand Matchman]]
+*[[Brigand Vvulf]]
+*[[Barrel O' Bombs]]
+
+==Gallery==
+<gallery>
+Brigand-cutthroat.gif|Brigand Cutthroat's combat animation
+Cutthroat Lunge.png|Brigand Cutthroat using Slice And Dice
+Brigand_Cutthroat.png|Sprite for all other attacks
+Cutthroat Defend.png|Brigand Cutthroat defending
+Cutthroat Dead.png|Brigand Cutthroat's corpse.
+</gallery>
+
+== Trivia ==
+He is the very first enemy encountered in the game, but there is an alternative option to reduce torch light to 0 and having 1% chance for [[Shambler]] to appear instead of the Brigand Cutthroat.
+
+{{EnemyNav}}
+[[Category: Enemies]]
+[[Category: Human]]

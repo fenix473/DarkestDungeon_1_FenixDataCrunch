@@ -1,0 +1,157 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Foreman{{excl|dlc=com|size=large}}
+| image = [[File:Foreman Whip.png|350px]]
+| turns = {{turn}}{{turn|"Stir the Rabble" is used at the beginning of every round if there is at least 1 Farmhand and none of them have Riposte active}}
+| enemyclass = [[Enemy Type|Husk]]/[[Enemy Type|Human]] 
+| size = 1
+| varA = Foreman
+| varB = Foreman
+| varC = Foreman
+| hpA = 26
+| hpB = 36
+| hpC = 47
+| dodgeA = 0
+| dodgeB = 8.75
+| dodgeC = 20
+| protectionA = 15
+| protectionB = 15
+| protectionC = 15
+| speedA = 3
+| speedB = 4
+| speedC = 5
+| stun = 20
+| blight = 50
+| bleed = 20
+| debuff = 20
+| mov = 20 
+}}</div>
+
+'''Foremen''' are [[Enemy_Type#Husk|Husk]]/[[Enemy_Type#Human|Human]] type enemies found only in the [[Farmstead]]. They will typically appear alongside [[Farmhand|Farmhands]], and have unique buffs that are only used when a Farmhand is present.
+
+__TOC__
+== Behavior ==
+Foremen have three skills, two of which are buffs. ''Stir The Rabble'' will be automatically used on a Farmhand if any are present; this will not take up the Foreman's turn, and will give the targeted Farmhand a low damage [[Riposte]] and a buff to its [[blight]] ability ''Sow the Seeds''. ''Many Hands'' can be used on any ally (except the Foreman itself), and will give a PROT and SPD buff.
+
+The Foreman's only offensive attack is ''No Trespassers'', which is a high-damage ability with a powerful [[bleed]] and minor stress [[debuff]]. It will additionally [[mark]] heroes, which will likely cause Farmhands to target them with ''Ceaseless Labor''. It is twice as likely to use ''No Trespassers'' over ''Many Hands'' on any given turn.
+
+Both ''No Trespassers'' and ''Many Hands'' have a cooldown of 2 turns, meaning it will be forced to alternate between the two.
+
+==Strategy==
+Foremen are fairly tanky, with a good amount of HP and PROT for a size 1 enemy. While their buffs are not that significant aside from the blight buffs on ''Stir The Rabble'', ''No Trespassers'' inflicts high damage and bleed to any member of the party; since other enemies are likely to just be weak Farmhands or [[stealth|stealthed]] Scarecrows, this makes Foremen easy choices as a priority target. They will typically either spawn or be pushed to the back rows, so use any backline damage from heroes like the [[Arbalest]], [[Hellion]], or [[Crusader]] to clear them out.
+
+Another note is that the Foreman's resistances are very low, particularly for [[bleed]]; this makes it particularly vulnerable to characters that damage primarily through DoTs like [[Plague Doctor|Plague Doctors]].
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Stir The Rabble*
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|buff|val={{BuffEffect|skill|blight|val=10}}, {{BuffEffect|dur|blight|val=50}}, {{BuffEffect|stat|spd|val=3}}|dur=2}}<br>{{EnemyEffect|riposte|val={{BuffEffect|stat|dmg|val=-40}}|dur=2}}
+|attack1self=
+|attack2name=No Trespassers
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=82.5
+|attack2crit=2
+|attack2damage=5-9
+|attack2effect={{EnemyEffect|debuff|p=85|val={{BuffEffect|rec|stress|val=20}}|dur=3}}<br>{{EnemyEffect|bleed|p=100|val=2|dur=3}}<br>{{EnemyEffect|mark|dur=3}}
+|attack2self=
+|attack3name=Many Hands
+|attack3type=Support
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4<br>(allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=
+|attack3effect={{EnemyEffect|buff|val={{BuffEffect|stat|spd|val=1}}, {{BuffEffect|stat|prot|val=20}}|dur=3}}
+|attack3self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Stir The Rabble*
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|buff|val={{BuffEffect|skill|blight|val=10}}, {{BuffEffect|dur|blight|val=50}}, {{BuffEffect|stat|spd|val=3}}|dur=2}}<br>{{EnemyEffect|riposte|val={{BuffEffect|stat|dmg|val=-40}}|dur=2}}
+|attack1self=
+|attack2name=No Trespassers
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=88.75
+|attack2crit=6
+|attack2damage=7-12
+|attack2effect={{EnemyEffect|debuff|p=105|val={{BuffEffect|rec|stress|val=20}}|dur=3}}<br>{{EnemyEffect|bleed|p=120|val=3|dur=3}}<br>{{EnemyEffect|mark|dur=3}}
+|attack2self=
+|attack3name=Many Hands
+|attack3type=Support
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4<br>(allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=
+|attack3effect={{EnemyEffect|buff|val={{BuffEffect|stat|spd|val=2}}, {{BuffEffect|stat|prot|val=22}}|dur=3}}
+|attack3self=
+}}
+|-|
+Endless =
+{{monsterabilities
+|level=4
+|attack1name=Stir The Rabble*
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|buff|val={{BuffEffect|skill|blight|val=15}}, {{BuffEffect|dur|blight|val=50}}, {{BuffEffect|stat|spd|val=3}}|dur=2}}<br>{{EnemyEffect|riposte|val={{BuffEffect|stat|dmg|val=-40}}|dur=2}}
+|attack1self=
+|attack2name=No Trespassers
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=100
+|attack2crit=9
+|attack2damage=9-16
+|attack2effect={{EnemyEffect|debuff|p=125|val={{BuffEffect|rec|stress|val=20}}|dur=3}}<br>{{EnemyEffect|bleed|p=140|val=4|dur=3}}<br>{{EnemyEffect|mark|dur=3}}
+|attack2self=
+|attack3name=Many Hands
+|attack3type=Support
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4<br>(allies)
+|attack3acc=0
+|attack3crit=0
+|attack3damage=
+|attack3effect={{EnemyEffect|buff|val={{BuffEffect|stat|spd|val=2}}, {{BuffEffect|stat|prot|val=22}}|dur=3}}
+|attack3self=
+}}
+</tabber></div>
+<nowiki>*</nowiki> <sub>Can only target a [[Farmhand]].</sub>
+
+==Gallery==
+<gallery>
+Foreman-optimized.gif|Foreman's combat animation
+Foreman idle.png|Idle stance
+Foreman.png|Foreman using ''Stir the Rabble''
+Foreman Whip.png|Foreman using ''No Trespassers''
+Foreman Hands.png|Foreman using ''Many Hands''
+Foreman Defend.png|Foreman defending <!-- dab on em -->
+Foreman Dead.png|Foreman's corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Husk]]

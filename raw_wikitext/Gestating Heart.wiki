@@ -1,0 +1,62 @@
+{{spoiler|the final boss}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Gestating Heart
+| image = [[File:Gestating_Heart.png|200px]]
+| enemyclass = [[Enemy Type|Eldritch]]
+| size = [[Size|Unimaginable]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 189
+| hpB = 227
+| dodgeA = 23.75%
+| protectionA = 0%
+| speedA = 2
+| stunA = 72.5%
+| blightA = 87.5%
+| bleedA = 67.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+{{quote|The flesh is immortal, it is undying! Pray it does not take too hideous a form...|The Ancestor}}
+
+The [[Gestating Heart]] is the second-to-last form of the final [[boss]] of the [[Darkest Dungeon (location)|Darkest Dungeon]]. Classified as ELDRITCH, it is a wriggling mass of horror that seems to be incubating [[Heart of Darkness|an even more frightening and incomprehensible form]].
+
+__TOC__
+== Behavior ==
+Every time one of your [[Heroes]] uses an ability on the Gestating Heart, they will gain 12 health back (4 on [[Game Modes#Features of Stygian Mode|Stygian]]) and have a 150% chance to be [[Blight|Blighted]] for 2 damage (6 on Stygian) lasting 3 rounds. The Heart will only use Dispersion until the third round, at which point it casts Ascension.
+{{clear}}
+
+=== Abilities ===
+{{monsterabilities
+|level=4+
+|attack1name=Dispersion
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=113.75
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 2 (3 on Stygian)
+|attack1self=No Effect
+|attack2name=Ascension
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=Self
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=No Effect
+|attack2self=[[File:New_game_plus_save_icon.png|20px]] Transforms into [[Heart of Darkness]]
+}}
+== Gallery ==
+<gallery>
+Gestating-heart-optimized.gif|Gestating Heart's combat animation
+</gallery>
+
+== Trivia ==
+*This is the only encounter in the game with no background music.
+
+[[Category:Enemies]]
+[[Category:Bosses]]

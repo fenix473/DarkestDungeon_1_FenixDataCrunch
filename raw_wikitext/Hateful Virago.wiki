@@ -1,0 +1,98 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Hateful Virago
+| image = [[File:Hateful_Virago.png|200px]]
+| enemyclass = [[Enemy_Type#Human|Human]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]] [[File:Ability_move.png|20px|Auto-Action: "From Death Comes Life" is used at the end of a round if there is a corpse]]
+| hpA = 55
+| hpB = 66
+| dodgeA = 46.25%
+| protectionA = 7%
+| speedA = 10
+| stunA = 240%
+| blightA = 140%
+| bleedA = 80%
+| debuffA = 110%
+| movA = 70%
+}}
+</div>
+{{quote|They are known as the Daughters of the [[Hag]], wicked servants of the Hidden Moon. The Virago move unseen through the twisted fungi of the [[Weald]], flitting from shadow to shadow. Reborn from the [[Cauldron|Hag’s Cauldron]], they aid in maintaining and extending the [[Necrotic Fungus|perverted miasma]] that has twisted the natural order of the Weald. Rot and stagnation breed wherever they step, smothering growth and blighting the righteous. Woe to any that should stumble upon a Virago, for they are marked with her ruinous hex, an arcane beacon that calls to the [[Fungal Artillery|crawling]], [[Fungal Scratcher|stumbling horrors]] of the Weald!|Radiant Update Teasers<ref>https://web.archive.org/web/20170209172456/https://www.darkestdungeon.com/radiant-update-the-hateful-virago/</ref>}}
+
+The '''Hateful Virago''' is an enemy that appears in Champion-difficulty expeditions in the [[Weald]]. She is notorious for being able turn any corpse into a [[Necrotic Fungus]], which prevents heroes from healing while it is alive. She is also annoyingly difficult to disable or kill, and can direct her allies' attacks with ruinous hexes.
+
+__TOC__
+== Behavior ==
+The Hateful Virago is one of the most dangerous enemies to plague the [[Weald]], alongside the [[Unclean Giant]]. She utilises a powerful blight attack and a damaging hex that also marks those it strikes, making them more vulnerable to the attack of any [[Fungal Scratcher]]s she has with her. The Virago is also also highly difficult to lock down and kill, possessing near-immunity to {{Stun|-}}, a respectable HP pool and exceptionally high DODGE. 
+
+The Hateful Virago will automatically use ''From Death Comes Life'' at the end of any round where there is an available [[corpse]]. This turns the corpse into a [[Necrotic Fungus]], which blocks healing effects for as long as it is alive. Between this, the Virago's ability to buff her associates, and her own powerful attacks, the Virago can quickly make combat astonishingly lethal for an unprepared player. The player must destroy the corpse — either by killing the enemy with a critical hit, with [[Bleed]] or [[Blight]], or by using skills that clear corpses — or killing the Virago first, to prevent her from raising these growths. 
+
+Because of this, killing the Virago herself is often an immediate priority for the player. Failing to do so can quickly result in the heroes being unable to heal; the odds of losing one who reaches [[Death's Door]] via a critical hit being too high to ignore. However, one must also be wary of any additional enemies that accompany her. Focusing on her immediately can often open the party to excess and potentially lethal damage, worsened by being unable to heal.
+
+== Spawning ==
+The Hateful Virago will only spawn in [[Resolve Level|Champion]] level dungeons in the [[Weald]].
+{{clear}}
+
+==Abilities==
+{{monsterabilities
+|level=3
+|attack1name=Ruinous Hex
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 75% +1 Target.
+|attack1acc=97.5
+|attack1crit=9
+|attack1damage=4-7
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -10 ACC, -20 DODGE<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=No Effect
+|attack2name=Putrefying Breath
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3.
+|attack2acc=97.5
+|attack2crit=14
+|attack2damage=6-13
+|attack2effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3<br/>[[File:Poptext_move.png|20px]] 150% [[Move|Knockback]] 1
+|attack2self=No Effect
+|attack3name=From Death Comes Life*
+|attack3type=Support
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4 (allies).
+|attack3acc=122.5
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:New_game_plus_save_icon.png|20px]] Consumes a [[corpse]] and creates a [[Necrotic Fungus]]**
+|attack3self=No Effect
+}}
+
+<nowiki>*</nowiki> <sub>"From Death Comes Life" is an [[Glossary|Auto-Action]] used at the end of every round there is a corpse.</sub>
+
+<nowiki>**</nowiki> <sub>While active, Necrotic Fungus prevents healing, which can lead to you quickly losing heroes, as they won't be able to get off of [[Death's Door]].</sub>
+
+== Related Enemies ==
+===Weald===
+*[[Fungal Scratcher]]
+*[[Fungal Artillery]]
+*[[Crone]]
+*[[Unclean Giant]]
+*[[Necrotic Fungus]]
+===Bosses===
+*[[Hag]]
+*[[Cauldron]]
+
+== Gallery ==
+<gallery>
+Hateful-virago.gif|Hateful Virago's combat animation
+Hateful_Virago.png|Using Ruinous Hex
+Virago_breath.png|Using Putrefying Breath
+Virago_summon.png|Using From Death Comes Life
+Virago_defend.png|Defending
+Virago_dead.png|Corpse
+</gallery>
+
+==References==
+<references/>
+
+{{EnemyNav}}
+
+[[Category:Human]][[Category:Enemies]][[Category:Champion Enemy]]

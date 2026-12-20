@@ -1,2 +1,111 @@
 # DarkestDungeon_1_FenixDataCrunch
+
 Data driven decision making in the RPG puzzle game, Darkest Dungeon.
+
+Enemy and hero data for **Darkest Dungeon 1** (base game + The Crimson Court, The Shieldbreaker, The Color of Madness, Musketeer and The Fire's Edge), built for one job: **choosing a party for a given dungeon**.
+
+> "Don't bring the Plague Doctor's blight to the Weald, bring a bleeder" — now with numbers.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `data/monsters.csv` | **One row per (dungeon, monster).** The dungeon is the leading key; a monster found in several dungeons appears once per dungeon. Resistances (stun, blight, bleed, debuff, move) at Apprentice / Veteran / Champion, plus HP, PROT, DODGE, SPD, enemy type, what it inflicts on you, its abilities, and notes. |
+| `data/heroes.csv` | One row per hero class (20). Base resistances (stun, blight, bleed, disease, debuff, move, trap, death's-door), the same at Resolve 6, base stats, and a count of how many skills stun, blight, bleed, burn, move enemies, mark, heal and heal stress, plus damage bonuses against enemy types. |
+| `data/hero_skills.csv` | Every hero combat skill (142): usable-from and target ranks, effects at level 1 and level 5, status chances (stun/blight/bleed/move), marks, burn, and bonuses against enemy types. |
+| `data/hero_dungeon_fit.csv` | **The party-picking table.** For every hero × dungeon × difficulty: that hero's best stun, blight and bleed skill, and **how often it actually lands** on that dungeon's regular enemies (average landing %, and the % of enemies it lands on at least half the time). Also the share of enemies matching the hero's type bonus (e.g. Crusader vs Unholy). |
+| `data/dungeon_resist_summary.csv` | Per dungeon and difficulty: median, mean, min and max of each resistance, and the share of enemies at ≤40% / ≥100% / ≥140%. |
+| `data/DarkestDungeon1_data.xlsx` | All of the above in one workbook, with filters and colour scales (green = easy to land, red = resisted). |
+| `data/qa_discrepancies.txt` | The 33 values where the wiki contradicts itself (monster page vs. enemy list), so you know where to be sceptical. |
+| `scripts/` | `fetch_wiki.py` re-downloads the source pages; `build.py` rebuilds every CSV; `make_xlsx.py` rebuilds the workbook. |
+| `raw_wikitext/` | The exact wiki source the tables were built from (snapshot, December 2026). |
+
+### Monster columns worth knowing
+
+* `category`: `Common`, `Elite (Veteran/Champion only)`, or `Boss / boss fight` (boss parts such as the Prophet's pews or the Crocodilian's reeds are included).
+* `native_to_dungeon`: `yes` = this dungeon's own roster; empty = one of the wandering "shared" enemies (brigands, cultists, Madman, spiders, Bone Rabble, Ghoul, Gargoyle …) that appear in all four main dungeons.
+* `conditional_spawn`: `yes` = only shows up in special cases (Crimson Court infestation, Shieldbreaker camp ambush, Collector, Shambler, Thing From The Stars, Fanatic, town-event bosses). The `notes` column says which.
+* `resist_values` tells you how trustworthy the Veteran/Champion numbers are:
+  * `wiki (all levels)`: all three levels are on the wiki.
+  * `wiki Apprentice; Veteran/Champion estimated (+20/+45)`: see "Estimated values" below.
+  * `fixed (single-level enemy)`: the enemy only exists at one strength (the Darkest Dungeon, Crimson Court bosses, …), so the same number is repeated.
+* `inflicts_*`: what the monster can do to you (stun, bleed, blight, stress, horror, disease, move/shuffle, mark, debuff, torch drain, Crimson Curse, summon, heal, guard). Use these for provisions and trinkets (antivenom, bandages, stun resist …).
+
+## How to read resistances
+
+In DD1 the chance for a status to land is **the skill's base chance (plus trinkets and buffs) minus the target's resistance**. A level 5 skill usually has 140% base, so:
+
+* resist **≤ 40%**: lands reliably even at low skill levels
+* resist **≈ 100%**: about 40% at best with a maxed skill
+* resist **≥ 140%**: effectively immune without trinkets
+
+## Headline: what each dungeon resists (Champion, native enemies)
+
+Median resistance; in brackets, the share of native regular enemies at ≥100% (bosses and conditional spawns excluded).
+
+| Dungeon | Stun | Blight | Bleed | Debuff | Move |
+|---|---|---|---|---|---|
+| Ruins | 70 (14%) | 55 (0%) | **245 (100%)** | 60 (0%) | 70 (14%) |
+| Weald | 90 (33%) | **105 (78%)** | 65 (22%) | 85 (22%) | 70 (22%) |
+| Warrens | 77.5 (12%) | **100 (62%)** | 65 (25%) | 60 (0%) | 80 (25%) |
+| Cove | 92.5 (12%) | 55 (0%) | **95 (38%)** | 55 (0%) | 55 (0%) |
+| Courtyard | 90 (11%) | 85 (22%) | 65 (22%) | 75 (11%) | 75 (22%) |
+| Farmstead | **100 (50%)** | 82.5 (17%) | 82.5 (50%) | 85 (33%) | 60 (17%) |
+| Darkest Dungeon | 72.5 (0%) | 77.5 (0%) | 67.5 (27%) | 67.5 (0%) | 73 (18%) |
+
+What that means for your party:
+
+* **Ruins**: skeletons are effectively immune to bleed (200–245%). Bring blight (Plague Doctor, Grave Robber, Antiquarian, Shieldbreaker, Abomination). Mostly Unholy, so Crusader and Vestal bonuses apply.
+* **Weald**: the native roster resists blight hard (Ectoplasm, fungal enemies, Crone, Giant). Bleed lands well; Houndmaster, Hellion, Jester and Flagellant shine.
+* **Warrens**: the same pattern as the Weald (blight resisted, bleed fine). Many Beast and Human enemies, so Houndmaster and Bounty Hunter bonuses apply.
+* **Cove**: blight lands very well; bleed is mediocre (fish scales) and stun resist is high. Occultist's Eldritch bonus applies.
+* **Courtyard**: Bloodsuckers resist blight more than bleed, so lean on bleed.
+* **Farmstead**: high stun and bleed resists across the board; damage and blight are the safer bet. Farmstead waves also pull enemies from every other dungeon (not duplicated here).
+* **Darkest Dungeon**: a single fixed level with everything around 60–80% and no clean weakness; pick on raw damage.
+
+At Champion, the average landing chance of a maxed (level 5) skill against native regular enemies:
+
+| | Ruins | Weald | Warrens | Cove | Courtyard | Farmstead | Darkest |
+|---|---|---|---|---|---|---|---|
+| Best blight (140%) | **83%** | 36% | 35% | **84%** | 49% | 56% | 65% |
+| Best bleed (Houndmaster 150%) | 0% | 72% | 76% | 52% | 75% | 52% | 64% |
+| Best bleed (140%) | **0%** | 62% | 66% | 42% | 65% | 44% | 56% |
+| Best stun (150%) | 70% | 55% | 72% | 66% | 58% | 46% | 70% |
+
+Filter `hero_dungeon_fit.csv` by `hero` to see every dungeon and difficulty for one class, or by `dungeon` to rank all classes. The `enemy_pool` column switches between `native only` and `native + wandering` (wandering enemies have low resists and soften every dungeon's numbers).
+
+## Where the data comes from
+
+Everything is parsed from the community [Darkest Dungeon Wiki](https://darkestdungeon.wiki.gg) (wiki.gg):
+
+* dungeon membership, boss/elite markers and abilities come from the [Enemies (Darkest Dungeon)](https://darkestdungeon.wiki.gg/wiki/Enemies_(Darkest_Dungeon)) list
+* per-level resists and stats come from each monster's infobox
+* hero numbers come from each hero page's infobox and skill templates
+
+Every row has a `source` link back to its wiki page.
+
+### Estimated values (please read)
+
+The wiki gives all three difficulty levels for about half the monsters. For the rest (mostly the shared wanderers such as cultists, brigands, spiders and the Madman), only the Apprentice value is published.
+
+For those, the Veteran and Champion values are **estimated** as Apprentice +20 and Apprentice +45. This is the scaling the game uses: across the 59 monsters where the wiki lists all three levels, Veteran is always +20, and Champion is +45 (171 cases) or +40 (103 cases). So an estimate can be off by about 5 points at Champion, which doesn't change a party decision. These rows say so in `resist_values`.
+
+### Other caveats
+
+* "Shared" enemies are listed in all four main dungeons (Ruins, Weald, Warrens, Cove), as the wiki does. In practice some show up more in certain regions (e.g. Gargoyles mostly in the Ruins); see `notes`.
+* Hero resistances at Resolve 6 are base + 60 (the wiki says each Resolve level adds +10 to stun, blight, bleed, move, debuff and trap). Disease and death's-door resist don't scale.
+* The landing-chance maths ignores trinkets, camping buffs, quirks and resist-shred debuffs (e.g. Rain of Sorrows' −33% bleed resist), all of which push the numbers up in practice.
+* The Runaway's Burn can't be resisted (per the wiki), so it isn't scored against resistances.
+* Where the wiki contradicts itself, monster-page values win; every conflict is listed in `data/qa_discrepancies.txt`.
+
+## Rebuild
+
+```bash
+python3 scripts/fetch_wiki.py raw_wikitext   # optional: refresh the wiki snapshot
+python3 scripts/build.py                      # -> data/*.csv
+python3 scripts/make_xlsx.py                  # -> data/DarkestDungeon1_data.xlsx (needs openpyxl)
+```
+
+## License
+
+The code in `scripts/` is MIT licensed (see `LICENSE`). The game data in `data/` and `raw_wikitext/` is derived from the Darkest Dungeon Wiki, whose text is licensed CC BY-SA, so the data is shared under CC BY-SA. *Darkest Dungeon* is a trademark of Red Hook Studios; this is an unofficial fan project.

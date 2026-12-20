@@ -1,0 +1,141 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Sleeper's Dream
+| image = [[File:Sleeper Dream.png|150px]]
+| turns = [[File:Turnticker.png|20px]] 
+| enemyclass = [[Enemy Type|Husk]]
+| size = [[Size|Average]]
+| varA = Sleeper's <br>Dream
+| varB = Sleeper's <br>Dream
+| varC = Sleeper's <br>Dream
+| hpA = 500
+| hpB = 500
+| hpC = 500
+| hpD = 
+| hpE = 
+| hpF = 
+| dodgeA = 1000%
+| dodgeB = 1000%
+| dodgeC = 1000%
+| protectionA = 150%
+| protectionB = 150%
+| protectionC = 150%
+| speedA = 99
+| speedB = 99
+| speedC = 99
+| stunA = 200%
+| stunB = 220%
+| stunC = 240%
+| blightA = 200%
+| blightB = 220%
+| blightC = 240%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC =240%
+| debuffA = 200%
+| debuffB = 220%
+| debuffC = 240%
+| movA = 10%
+| movB = 30%
+| movC = 50% 
+}}
+
+</div>'''Sleeper's Dream''' is a [[Enemy Type#Husk|Husk]]-type enemy found only in the [[Farmstead]].
+__TOC__
+== Behavior ==
+Sleeper's Dream only spawns when the player scores at least 10 kills during a wave in The Farmstead. It will always spawn on its own (if there is still free space for more enemies to spawn, they will remain empty). Killing more than 10 enemies will reduce the amount of kills required for its next summon by the number of excess kills (e.g. if 12 enemies are killed, the next Sleeper's Dream will only require a further 8 kills before spawning). If a [[boss]] wave was fought, Sleeper's Dream will not show up and kills will not affect its spawning. 
+
+Sleeper's Dream enjoys some of the highest stats of anything in the game, being guaranteed to move ahead of anyone else and be functionally invulnerable; even if you can get around its ''1000%'' Dodge rating, its abominably high HP, PROT, and resistances (except Move) allow it to endure staggering amounts of punishment. Fortunately for your heroes, however, it also lacks any means of harming them; its only ability, "Beyond Time and Space", simply teleports the party to a safe room between waves, giving the [[Heir]] a chance to assess their condition before deciding whether to retreat to the [[Hamlet]] or continue with the grim harvest. 
+{{clear}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Beyond Time and Space
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=152.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:Panel_monster_newmove.png|20px]] Teleports party to another room
+|attack1self= 
+}}
+
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Beyond Time and Space
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=158.75
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:Panel_monster_newmove.png|20px]] Teleports party to another room
+|attack1self= 
+}}
+
+
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Beyond Time and Space
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=170
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:Panel_monster_newmove.png|20px]] Teleports party to another room
+|attack1self= 
+}}
+</tabber>
+==Strategy==
+Sleeper's Dream is functionally invincible; even disregarding its other colossal stats, its impossibly high SPD renders it practically impossible to act before it uses "Beyond Time and Space". Fortunately, this move is completely harmless, essentially marking an end to the current wave of foes. In addition the party may find one of the following [[curio|curios]] in the safe room they are teleported to:
+
+*'''Fresh Harvest:''' Restores 95% of one party member's health (restores less, if [[debuff|debuffs]] to restored health are applied).
+*'''Plentiful Bounty:''' Restores 60% of each party member's maximum health.
+*'''Rotted Fare:''' Reduces a single party member's [[stress]] by 100.
+*'''Corrupted Harvest:''' Reduces the entire party's stress by 60.
+*'''Gleaming Shards:''' Contains [[Comet Shard|Comet Shards]].
+*'''Stockpile:''' Contains random [[provision]] items. Using a Skeleton Key will increase the available loot and add a random [[Trinkets|Trinket]].
+*'''Miller's Hearth:''' Enables the party to set up [[camp]] without using up any stored Firewood.
+*'''Mildred:''' Gives the party a random Trinket or a random amount of Comet Shards. Always gives out Mildred's Locket for the first interaction.
+
+== Gallery ==
+<gallery>
+Sleeper's-dream.gif|Sleeper's Dream's combat animation
+Sleeper's-dream-teleport.gif|Sleeper's Dream using ''Beyond Time and Space''
+</gallery>
+
+==Trivia==
+*The Sleeper's Dream is easily the fastest enemy in the game, with 99 base [[speed|SPD]] in all dungeon levels; it also has the largest direct [[protection|PROT]] in the game, boasting 150% PROT in all dungeon levels. In fact, most of its stats are well in excess of any other enemy in the game - save for its Move Resist, which sits between 10% and 50%, depending on the difficulty level.
+*If one modifies the game files to have enough speed, accuracy and damage to kill the Sleeper's Dream, another one spawns on the next round, making it impossible to be stuck.
+== Related Enemies ==
+
+'''Shared'''
+* [[Thing From The Stars]]
+
+'''Farmstead'''
+* [[Farmhand]]
+* [[Foreman]]
+* [[Scarecrow]]
+* [[Plow Horse]]
+* [[Sleeper's Herald]]
+
+'''Bosses'''
+* [[Miller]]
+* [[Frozen Farmhand]]
+* [[Fracture]]
+* [[Focus Point]]
+* [[Unfinished Aberration]]
+* [[Finished Aberration]]
+* [[The Sleeper]]
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Cleanup]]

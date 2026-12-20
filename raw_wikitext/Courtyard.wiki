@@ -1,0 +1,89 @@
+{{CourtyardTabs}}
+[[File:Screen Shot 2017-06-20 at 07.57.02.png|400px|right|Loading screen of the Courtyard]]
+
+{{Quote|Soaked and sinking, these stone terraces and sprawling gardens are the site of long forgotten revelry...and well remembered regret.
+[[File:Narration_courtyard_cleanse.wav|60px]]|[[The Ancestor]]|entering a expedition in the Courtyard}}
+
+The [[Courtyard]] is a [[Locations (Darkest Dungeon)|location]] added in {{CC-DLC|-}}. The primary enemies in the Courtyard are '''bloodsuckers''', a vampire-like species that can change form.
+
+==Mechanics==
+The Courtyard modifies gameplay in several significant ways, even outside of the Courtyard itself. Exploration into the Courtyard and encountering [[Enemy Type#Bloodsucker|Bloodsucker]] enemies presents chances for members of your party to be infected with the [[Crimson Curse]], a persistent and nigh-impossible to cure disease akin in several ways to vampirism. After the first time a hero is infected with the Curse, the [[Fanatic]] will appear in town, and from then on will stalk any party with a large number of infected Heroes in it.
+
+Upon successful completion of the first Courtyard mission, Bloodsucker enemies will also begin to gradually appear in all other Locations in the game, a signifier of the spreading infestation. A new Infestation indicator will also appear on the left side of the Hamlet screen, which will indicate the current level of Infestation (Low, Moderate, or High), suggesting the approximate amount of Bloodsucker encounters that can be expected while exploring non-Courtyard Locations.  Exploring any of the game's Locations will gradually increase the Infestation level. At High Infestation, Egg Sac curios will begin to appear in non-Courtyard locations, which when interacted with triggers an encounter with more Bloodsucker creatures.
+
+The Courtyard itself maintains a persistent Torchlight level during exploration that is unique to this location, called '''Bloodlight'''. Bloodlight carries none of the effects of normal Torchlight (or lack thereof) and instead imposes a continual +Stress and -Bleed Resistance debuff. It also counts as 100% Light level, for the purposes of [[Quirk]] and [[Trinkets|Trinket]] effects.  Instead of modifying the Light level, Torches grant a party-wide +3 ACC buff for 1 Battle, and find greater opportunities for use in [[Curio]] interactions while exploring.
+
+===Main Quests===
+There are four main quests to the Courtyard:
+* ''[[Burn the Hives]]''
+* ''[[Morbid Entertainment]]''
+* ''[[Served Cold]]''
+* ''[[A Bewitching Predator]]''
+
+''Burn the Hives'' serves as an introduction to the Courtyard's mechanics, and completing each mission in the quest line will unlock the next one.
+
+There are two additional missions:
+* ''Gather the Blood'', unlocked after ''Burn the Hives'', is a more or less normal quest that enables party to gather more vials of [[The Blood]].
+* ''Slay the [[Garden Guardian]]'', unlocked after ''A Bewitching Predator'', enables the party to collect more [[Trinkets_(Darkest_Dungeon)#Trinket_Sets|set trinkets]].
+
+''Morbid Entertainment'', ''Served Cold'', and ''A Bewitching Predator'', uniquely, are ''epic''-length missions with very large maps and complicated layouts, along with a number of unique mechanics:
+* Because of the sheer length of an Epic mission, the party is allowed to leave with no penalty: heroes will not receive Stress for leaving, and may resume the quest from the same place where they left. A week will still pass, however, and the party will not recover any rewards aside from whatever is in the inventory.
+* Starting or resuming an Epic quest will consume one [[Items (Darkest Dungeon)|Invitation]]; one is given for free upon the completion of the previous quest, and additional Invitations will be dropped by [[Gatekeeper]]s that randomly appear in other dungeons.
+* [[Firewood]] will not be given at the beginning of an Epic quest. However, Firewood may be gathered from the unique [[#Wine Crate|Wine Crate]] curio.
+* Unlike other quests, in Epic quests the layout of rooms and hallways is not revealed upon entering the dungeon. Instead, entering a room will also reveal adjacent rooms and hallways. These rooms are hallway tiles are still masked by default, and [[Scouting]] is required to reveal any tile information (traps, combat, curios, etc...).
+* A critical scout will reveal information up to two rooms ahead, and can reveal a Secret Room which holds an imprisoned hero. If you find and free a prisoner, they will appear in your Stagecoach the moment you return to the Hamlet; this is your only opportunity to recruit them, or they will leave for good.
+
+==Strategy==
+The Courtyard is similar to the unique dungeons presented in other parts of the game, such as the [[Darkest Dungeon (location)|Darkest Dungeon]] and the Vvulf Dungeon. As you progress through the Courtyard, more and more will be revealed through preset scouting, and if you do not know where you are going it is easy to become lost looking for the way forward. 
+
+Don't be fooled by the early appearance of the Courtyard. While its first quest is a short Novice-tier one, it serves as the introduction to the area, hosting deadly recurring enemies that will push your team to the limit and easily kill any weak heroes sent to the place. It's best to hold off on tackling this first quest only with a team of Resolve Level 2 heroes, even if it means dealing with a recurring town event that drowns out almost all other events.
+
+Because of the extreme prevalence of Bloodsucker type enemies, be prepared for any party member that goes inside to become inflicted with the Crimson Curse, if they haven't already. Bringing a reserve of The Blood is therefore a necessity, not only for Curios, but to assuage your heroes' cravings. While The Blood may be dropped by Bloodsuckers, it is not enough to sustain them for the long term, although abuse of Curios such as Throbbing Cocoons can force combat with Bloodsuckers. Also note that non-human wandering enemies may also be found within the Courtyard but will not drop The Blood.  
+
+Another threat the party faces is constant stress. For each square you travel through the Courtyard's winding corridors, one random hero will always receive 1 Stress point. This may not seem like much compared to the normal rate, but it can quickly accumulate over a long expedition. Add that to the constant stress damage dealt by many Bloodsuckers, and stress can quickly build out of control, something that can be catastrophic when facing the minibosses, or the bosses proper, inside the Courtyard.
+
+The lighting in the Courtyard is a unique, static "Bloodlight" state that lowers Bleed resistance and raises Stress gain. It is considered above 75%, so make use of Trinkets or Quirks that benefit from these conditions. Be aware that nighttime ambushes can still happen if you choose to camp, though they will play out under Bloodlight conditions like the other random encounters.
+
+=== Provisions ===
+* [[Holy Water]] may be used on Damned Fountains for significant stress relief. Holy Water's disease resist buff also works in protecting against the Crimson Curse.
+* [[Torch]]es have no effect on light, but will boost your accuracy for the duration of one battle when used, and may also be used on [[Curio#Curios_Exclusive_to_the_Courtyard|Throbbing Cocoons]] and [[Curio|Thronging Hives]] to reduce stress and gain treasure, respectively. They are also required to clear the Shifting Mist [[obstacle]]. One stack of Torches should suffice for a typical venture in the Courtyard.
+* [[Bandage]]s are continually useful as many bloodsuckers cause bleeding, and heroes with the [[Crimson Curse]] have lowered bleed resistance even while in Bloodlust.  Bandages can also be used to clean the Pile of Strange Bones curio.
+* [[Antivenom]] is less important than Bandages. There are essentially no curios which benefit from Antivenom, but it can still prove useful against the spiders, [[Carrion Eater]]s, and [[Supplicant]]s who routinely cause blight.
+* [[The Blood]] may be given to Hooded Shrews and Wizened Shrews, which will grant trinkets, but much more importantly will be needed for infected heroes.
+* [[Shovel]]s are used for clearing Crumbling Pillar obstacles, as well as for obtaining loot from numerous curios such as Bloodflowers and the Disturbing Diversion. In particular, it may be used on a Wine Crate curio to gain Firewood for camping, the only method of obtaining Firewood in the Courtyard.
+* [[Medicinal Herbs]] may be used on Forgotten Delicacies curios to obtain extra food supplies.
+* Do not bring [[Skeleton Key]]s, as using them on a chest will replace the trinkets contained within with random loot.
+
+=== Party Composition ===
+The [[Enemy_Type#Bloodsucker|Bloodsucker]] type-enemies that infest the Courtyard are vulnerable to [[Bleed]] and resistant to [[Blight]]. Many also have strong defenses against stun while others are weak against stun (especially [[Sycophant]] and [[Chevalier]]). If a Bloodsucker is able to wound a party member with the attack "The Thirst", they will mutate into a second form with a different move set. Kills need to be quick as they will quickly heal themselves with "The Thirst" (and they tend to use it only when they lose some HP).
+
+Bloodsuckers often have many ways to inflict Bleed on your party, but in turn are more vulnerable to Bleed than Blight. Bleed-inducing heroes like the [[Flagellant]], [[Jester]], [[Houndmaster]], [[Hellion]] and [[Highwayman]] shine here, especially against high-PROT targets. A [[Plague Doctor]] can also function here by inflicting Bleed with her Incision skill and removing Bleed with Battlefield Medicine.
+
+The [[Runaway (Darkest Dungeon)|Runaway]] is an extremely potent hero against non-boss enemies in the Courtyard thanks to her Controlled Burn skill. Many enemies in the Courtyard, such as the [[Sycophant]] and the [[Supplicant (Darkest Dungeon)|Supplicant]], frequently and predictably spend their turns on abilities that move them, constantly rearranging the enemy party. A strategically placed Controlled Burn can very rapidly spread enormous amounts of Burn across the enemy party as the monsters move and are moved through it.
+
+Because of the length of dungeon runs you want your teams to be self-sufficient with healing and Stress relief. Thus, the [[Jester]], [[Houndmaster]] and [[Flagellant]] are good choices to bring for this purpose. For example, the Flagellant could move the party's stress onto himself with Endure while the Jester is also removing stress from the Flagellant with Inspiring Tune. This strategy is enough to hold an entire Courtyard quest.
+
+The [[Occultist]]'s ''Hands of the Abyss'' can be used completely without penalty in the Courtyard, since Bloodlight fixes the light level at 100. Note that Bloodlight will also make the bleed chance from ''Wyrd Reconstruction'' slightly greater (+10%), so (as in all the other dungeons), it is recommended to supplement him with a more reliable healer.
+
+The [[Fanatic]], despite being known for hunting down parties with the Crimson Curse, will never appear in the Courtyard, so you can bring a team full of infected heroes without fear of him appearing.
+
+==Notes==
+Several [[Enemy_Type#Bloodsucker|Bloodsucker]] enemies can afflict your party with the [[Crimson Curse]], an affliction unlike any typical disease.  It cannot be cured through conventional means and can cause erratic behavior among your party.
+
+==Things to watch out for==
+* [[Crocodilian]] - A powerful mini-boss with extremely high damage, health, and mobility. First encountered in the first Courtyard mission, then later on as a miniboss in later missions, a low-level party can be in trouble when facing this creature. Vulnerable to stun, but on Champion difficulty clears [[Bleed]] and [[Blight]] with its Submerge ability.
+* [[Trap|Trap]] - Courtyard traps either inflict a high amount of damage or spawn enemies.
+* A Secret Door can spawn inside this area. Within it, you can find a randomly generated leveled hero who can be rescued by clicking on them. Upon returning to the Hamlet, the hero will be available at the Stage Coach.
+
+==List of Courtyard Monsters==
+{{#lst:Enemies (Darkest Dungeon)|courtyard}}
+
+== Curios ==
+{{Curios/Table|courtyard}}
+
+==Trivia==
+* The Courtyard is the first new location added through DLC.
+* The combat music that plays within the [[Courtyard]] is called [[Soundtrack|Bloodletting of the Crimson Court]] or Bloodletting.
+
+{{LocationsNav}}
+[[Category:Locations]]

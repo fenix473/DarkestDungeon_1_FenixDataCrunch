@@ -1,0 +1,168 @@
+{{spoiler|the final boss}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD EnemyInfobox
+| name = Heart of Darkness
+| image = [[File:HoD.png|300px]]
+| enemyclass = [[Enemy Type#Other types|Cosmic]]
+| size = [[Size|Unimaginable]] (4)
+| turns = [[File:Turnticker.png|20px]][[File:Ability_move.png|20px|"Come Unto Your Maker" is used when Heart has 67% or less health and there are 4 heroes in the part alive.]][[File:Ability_move.png|20px|"Come Unto Your Maker" is used when Heart has 34% or less health and there are 3 heroes in the party alive.]]
+| hpA = 252
+| hpB = 303
+| dodgeA = 23.75%
+| protectionA = 0%
+| speedA = 10
+| stunA = 87.5%
+| blightA = 47.5%
+| bleedA = 47.5%
+| debuffA = 67.5%
+| movA = 88%
+}}
+</div>
+
+{{quote|<p>Behold the heart of the world! Progenitor of life, father and mother, alpha and omega! Our creator... and our destroyer.</p>
+[[File:Narration_bad_darkest_boss_04.wav|60px]]|The Ancestor.}}
+
+[[Heart of Darkness]] is the ultimate [[boss]] of ''[[Darkest Dungeon]]''. It is the last phase of the [[Ancestor]] fight, whose form became a vessel for the creature to cross over.
+
+Heart of Darkness is the being that is revered by the cultists and priests of the [[Darkest Dungeon (location)|Darkest Dungeon]] who have become distorted entities of multiple mouths, eyes, and tentacled appendages. The inhabitants of the [[Hamlet]] will appear momentarily disfigured in a similar fashion to the Darkest Dungeon fiends after the first mission is completed.
+
+__TOC__
+
+== Behavior ==
+=== Come Unto Your Maker ===
+Heart of Darkness has a terrible ability called Come Unto Your Maker, which instantly kills a hero - regardless of HP or stress. The player must select which one of their heroes dies, meaning they have to be strategic as to who should stay and who should die.
+Although it may seem that the final boss wantonly decides to make one of the party members instantly die, the skill "Come Unto Your Maker" will always trigger on two instances if the conditions are met:
+
+*First Time: After the boss has been downed to 2/3 of his total health (168 or 202), and your total number of party members is exactly 4.
+*Second Time: After you reduce his health bar to 1/3 of its total HP (84 or 101) and your total number of party members is exactly 3.
+*If you are able to cross both thresholds with one set of blows without killing the boss, it will cause him to trigger Come Unto Your Maker two consecutive times if you have a full party.
+
+That means that after the characters inflict a blow that reduces the boss' HP under said thresholds, it will '''immediately''' deal a deathblow to one or more of your party members on his next turn.<ref>[https://www.youtube.com/watch?v=ZjTRKMrWkko&app=desktop as shown here]</ref> It should also be noted that stunning is also not an effective prevention method. 
+
+There is only one way to stop Heart of Darkness from using the ability, which is detailed in "Surviving Come Unto Your Maker".
+
+=== Dissolution, Puncture, Know This ===
+
+Each one of these skills inflicts a different status ailment. "Know This", being a stress attack, will prioritize already stressed-out heroes, while the other two are based on your Heroes' resistances:
+
+*'''Dissolution:''' Prioritizes heroes with either low [[Stun]] or low [[Blight]] resistance.
+
+*'''Puncture:''' Prioritizes heroes with low [[Bleed]] resistance.
+
+*'''Cooldown Feature''': Every skill may not be used twice in a row. That means that after the first turn, the number of skills (not including insta-death) are reduced to two.
+
+=== Abilities ===
+{{monsterabilities
+|level=4+
+|attack1name=Come Unto Your Maker
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.*
+|attack1acc=223.75% but impossible to dodge
+|attack1crit=15
+|attack1damage=11-23
+|attack1effect=[[File:Deathsdoor.png|20px]] Instant Deathblow**
+|attack1self=No Effect
+|attack2name=Know This
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=113.75
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +22 (24 on [[Game Modes#Features of Stygian Mode|Stygian]])
+|attack2self=No Effect
+|attack3name=Puncture
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=113.75
+|attack3crit=15
+|attack3damage=13-16
+|attack3effect=[[File:Poptext_bleed.png|20px]] 150% [[Bleed]] 5 (6 on Stygian)<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10 (12 on Stygian)
+|attack3self=No Effect
+|attack4name=Dissolution
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4.
+|attack4acc=113.75
+|attack4crit=15
+|attack4damage=13-16
+|attack4effect=[[File:Poptext_stun.png|20px]] 160% [[Stun]]<br/>[[File:Poptext_poison.png|20px]] 150% [[Blight]] 5 (6 on Stygian)<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10 (12 on Stygian)
+|attack4self=No Effect
+}}
+<nowiki>*</nowiki> <sub>The player chooses the target for Come Unto Your Maker.</sub><br>
+<nowiki>**</nowiki> <sub>Come Unto Your Maker kills a target instantly, bypassing HP and Deathblow Resist.</sub>
+
+== Strategy ==
+As mentioned above, this fight will get progressively harder as you reduce the enemy's HP and therefore lose more party members. The exact amount of HP for every one hit KO are 170 and 83 HP. Although it is impossible to exactly predict the exact amount of damage your heroes deal, it should be in your best interests to make the member who is about to be sacrificed deal the last blow to optimize damage output. Beware that if Heart reaches the HP threshold on its turn due to DoT, it will still cast "Come Unto Your Maker".
+
+Another thing worth noting is if you kill [[Gestating Heart|the previous phase]] instead of letting it shift to the final form, the excess of damage dealt to that form will carry over and be dealt to Heart of Darkness, thereby starting the fight effectively with less extra HP.
+
+If you are using healers or other support characters like a buffing/stress reducing [[Jester]], it would be advisable to let them die first, while letting your main damage dealers focus on Heart of Darkness for the second and third parts of the fight.
+
+In essence, this is pretty much a rush-down boss-fight. You will want to deal as much damage as fast as possible, especially during the last third of the fight where you will only have 2 heroes available. Skills that benefit from marking are therefore invaluable for dealing high amounts of burst damage.
+
+During the early portion of the third part of the fight, you may want to consider healing up/reducing the stress on afflicted heroes, as his attacks, while powerful, will not usually put your characters immediately on death's door. Due to Heart of Darkness's relatively low [[Stun]] resistance, this would be an ideal time for stalling time and recovering.
+
+Considering this boss's mechanics, you may make your last heroes have lower bleed than blight resistance, as his blight attack can also trigger the stun effect.
+
+Heart appears to restore one action by killing anyone by other skills than "Come Unto Your Maker".  This may be a glitch.
+
+As the battle progresses, you should become more aggressive, since this is the last mission and no retreat is possible. Moreover, the fewer characters you have, the less you will be able to keep up with Heart of Darkness's onslaught.
+
+If the player manage to defeat Heart of Darkness, they will be greeted with a cinematic epilogue and have beaten the game.
+=== Surviving Come Unto Your Maker ===
+As it is used at 2/3 and 1/3 health, with careful manipulation of the boss's mechanics, it is possible to circumvent Come Unto Your Maker if you can destroy Heart in one fell swoop before it reaches one of those HP thresholds. The best way to do this is to equip powerful +DMG and/or +CRT on someone that can hit extremely hard ([[Leper]] is ideal), whittle Heart down to 2/3 or 1/3 health, while stacking buffs on a hard hitting character, or stack defence-reducing debuffs on Heart, and then hit them for one massive, shattering blow. 
+
+While saving one character by surpassing the second Maker is relatively trivial, saving everyone is far, far harder. It requires absolute precision calculation, best in slot gear, and a lucky crit to have all four of your characters walk out alive, and if you fail, you will likely endure back-to-back instant deaths from pushing Heart to low HP. [https://www.youtube.com/watch?v=tGsTZtH8308 The first documented instance of an "Everybody Lives"] was achieved by three [[Plague Doctor|Plague Doctors]] stacking Emboldening Vapours on a Leper, while the Leper stacked Revenge on himself, resulting in a 268% damage buff and obliterating Heart with a fatal critical hit of 173.
+
+[https://www.youtube.com/watch?v=HK7gBaID2-k The second way] of achieving this incredible goal is documented in this video, done by buffing the Jester with two Plague Doctors, one Man-at-Arms and four uses of Shard Dust, resulting in a destructive 199 damage critical hit. Note that a second Man-at-Arms can add more damage than a second plague doctor while making it easier to use solo to further increase finale damage without losing any jester turns to positioning (using solo then having the Men-at-Arms move forward in front of the jester more than 3 turns before the finale). 
+
+It is also possible to embark on this quest with just two characters, circumventing Come Unto Your Maker completely. However, this makes the Ancestor fight much harder, as both heroes would need to be able to heal each other and still do enough damage to prevail. One possible combination is a [[Hellion]] for damage, supported by a [[Flagellant]] for healing health and stress. Such a feat was demonstrated by youtuber Fourtwoflow, who also defeated the HoD with a [[Leper]] and a [[Crusader]], two heroes who can heal themselves and inflict high damage; the task was heavily aided by the presence of virtues, which was induced by Hero's Rings and the Valiant Spirit town event (65% virtue chance, though the Crusader can reset stress to 0, should an affliction be drawn instead of a virtue). This method is, oddly enough, less luck dependant than bringing the entire 4-man party. It is also possible to beat Heart with the [[Houndmaster]] and the Flagellant, having the former constantly guarding the latter and dodging almost all hits, while the second stage AoE attacks will still hit the Flagellant and make him use his low HP skills. Another possible 2-man party capable of defeating Heart consists of the [[Crusader]] and the [[Highwayman]], with the Crusader as the main healer and de-stresser and Highwayman as the main damage dealer, especially thanks to his riposte.
+
+The two-hero strategy becomes trivial with [[Shard Dust]] from the [[The Color of Madness]] DLC. A ''Bolster''-stacking [[Man-at-Arms]], along with some relatively common dodge trinkets, can reduce enemies' hit chance to the minimum of 5%. This effectively neutralizes any danger, allowing you to deal with the boss at your leisure. The [[Crusader]] is an ideal partner in this case—the repeated use of Shard Dust incurs large penalties to stress, and the Crusader is the only hero who can stress heal (and heal) from the front ranks.
+
+== Related Enemies ==
+===Creatures from the Darkest Dungeon===
+* [[Ascended Brawler]]
+* [[Ascended Witch]]
+* [[Rapturous Cultist]]
+* [[Cultist Priest]]
+* [[Malignant Growth]]
+* [[Defensive Growth]]
+* [[Flesh Hound]]
+* [[Polyp]]
+* [[Templar Gladiator]]
+* [[Templar Sniper]]
+* [[Antibody]]
+===Bosses===
+* [[Templar Impaler]]
+* [[Templar Warlord]]
+* [[Mammoth Cyst]]
+* [[White Cell Stalk]]
+* [[Shuffling Horror]]
+* [[Ancestor]]
+* [[Perfect Reflection]]
+* [[Imperfect Reflection]]
+* [[Absolute Nothingness]]
+* [[Gestating Heart]]
+
+==Gallery==
+<gallery>
+Heart-of-darkness-optimized.gif|Heart of Darkness's combat animation
+Ancestor heart.sprite.attack scream.png| Heart of Darkness using <i>Come Unto Your Maker</i> and  <i>Know This</i>
+Heart spores.png| Heart of Darkness using <i>Dissolution </i>
+Heart tentacle.png| Heart of Darkness using <i>Puncture </i>
+Heart defend.png| Heart of Darkness defending
+</gallery>
+
+==Trivia==
+*While the name "Heart of Darkness" is a reference to Joseph Conrad's novel ''Heart of Darkness'', the creature itself is a reference to [[Wikipedia:Cthulhu_Mythos_deities#Table_of_Great_Old_Ones|Nssu-Ghahnb/Heart of Ages]] from the Call of Cthulhu Role-Playing Game. This is supported by Nssu-Ghahnb being trapped within an alternate dimension and being responsible for spawning all the monsters in the known universe, just like Heart of Darkness.
+*Heart of Darkness seems to be restoring one action per every killed person with a skill other than "Come Unto Your Maker". If it does so it will use two different skills in one round and the third in the second forcing it to pass its turn, because all of its regular skills are cooling down. It is possible that this feature is a glitch, because the sound effect of passing its turn is anticlimactic and reveals that the boss has its fear reversing limits.
+*It is believed by some that the monologue in the gloomy and baleful ending, which includes similar imagery to the opening cinematic and concluded by the lines <i>"Ruin has come to our family"</i> implies that you, the in-game direct blood relative, will be directly responsible for the rebirth of this great and terrible evil at some point in the future. However, the earliest verses of the monologue establishes the understanding of the thing as the originator of all Earthly life; furthermore, it continues with the line "''The great family of man.''"  As such, any subsequent lines- including that signature quote- referring to family and lineage actually refers to Earthly life as a whole, not just your bloodline.
+ 
+==References==
+<references/>
+
+{{BossesNav}}

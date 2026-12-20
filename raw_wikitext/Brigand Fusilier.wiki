@@ -1,0 +1,137 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Brigand Fusilier
+| image = [[File:Brigand Fusilier.png|150px]]
+| turns = [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy Type|Human]]
+| size = [[Size|Average]]
+| stealthB = 2 rds
+| stealthC = 2 rds
+| varA = Brigand<br />Fusilier
+| varB = Outlaw<br />Fusilier
+| varC = Infamous<br />Fusilier
+| hpA = 12
+| hpB = 17
+| hpC = 23
+| dodge = 7.5
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 6
+| speedB = 7
+| speedC = 8
+| stun = 25
+| blight = 20
+| bleed = 20
+| debuff = 15
+| mov = 25
+}}
+</div>
+The Brigand Fusilier is a [[human]]-type enemy that can be found in every dungeon, but is more common in the [[Weald]].
+
+The Brigand Fusilier is armed with a blunderbuss which he uses to suppress the bandits' foes with sprays of lead. His attacks also make it harder for your [[heroes]] to dodge, allowing the [[Brigand Cutthroat|Brigand Cutthroats]] and/or [[Brigand Bloodletter]] to come in close and wail upon your heroes with their blades and whip.
+
+__TOC__
+== Behavior ==
+With their high speed, Brigand Fusiliers will generally act early on in the initiative order, using ''Blanket Fire'' turn after turn to debuff all party members and lower their dodge slightly (so their allies will be more likely to land attacks). While their damage is fairly low, don't underestimate them: the damage and debuffs can start to add up quickly, and their attack poses a serious threat to anyone on Death's Door.
+
+Brigand Fusiliers are always positioned on the back of the enemy formation, away from the range of usual front-liners such as [[Leper]] or [[Crusader]]. Their low HP, however, makes them extremely easy to take down by heroes able to target the back rows, such as the [[Grave Robber]], the [[Houndmaster]], or the [[Hellion]]. If immediate elimination is impossible, he is an easy target for stuns such as the [[Bounty Hunter]]'s [[Bounty Hunter#Combat Skills|Flashbang]] or the [[Plague Doctor]]'s [[Plague Doctor#Combat Skills|Blinding Gas]], able to give some respite from his attacks while the party deals with front-line foes defending the Fusilier or prepares with buffs. The Fusilier also has low resistances to both [[blight]] and [[bleed]], so when direct targeting is arduous, damage over time abilities, which are often able to target the back rows, can be employed successfully.
+
+Other effective measures against him are [[move|pull]] skills such as [[Bounty Hunter]]'s [[Bounty Hunter#Combat Skills|Come Hither]] or [[Occultist]]'s [[Occultist#Combat Skills|Daemon's Pull]], able to bring him to the front rows. When in the first row, the Brigand Fusilier will forfeit his regular attack in favor of ''Rushed Shot'', a weak and inaccurate single-target attack that allows him to back down to a safer position; this means that moving the Fusilier to the front position renders him all but harmless for a turn and buys you time to finish him off before he can go back on the offensive. This strategy also works with [[move|shuffle]] skills if he only has a single companion left (even though a Shuffle moves the target to a random position, it cannot leave it unchanged), which is nice since those are usually able to both stun and re-position him at the same time. Additionally, when he is paired with a [[Brigand Bloodletter]], moving the Fusilier to the front makes it possible to hit both enemies with area of effect attacks such as the [[Crusader]]'s [[Crusader#Combat Skills|Zealous Accusation]] or the [[Leper]]'s [[Leper#Combat Skills|Hew]], inflicting damage on him while weakening the much tougher Bloodletter at the same time. On top of that, the [[Brigand Cutthroat|Cutthroat]] will be moved to the back, and forced to use ''[[Brigand Cutthroat#Abilities|Harmless Poke]]''.
+
+The Fusiliers can also be quickly killed by using a Riposte. This is due to Blanket Fire attacking all positions, activating all instances of Riposte, although most times only a [[Highwayman]] is needed.
+
+==Abilities==
+<tabber>
+|-|Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Blanket Fire
+|attack1type=Ranged
+|attack1req=2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=72.5
+|attack1crit=0
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -2 DODGE
+|attack1self=
+|attack2name=Rushed Shot
+|attack2type=Melee
+|attack2req=1
+|attack2tar=1,2,3
+|attack2acc=62.5
+|attack2crit=6
+|attack2damage=2-4
+|attack2effect=
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Blanket Fire
+|attack1type=Ranged
+|attack1req=2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=78.75
+|attack1crit=4
+|attack1damage=1-4
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -4 DODGE
+|attack1self=
+|attack2name=Rushed Shot
+|attack2type=Melee
+|attack2req=1
+|attack2tar=1,2,3
+|attack2acc=68.75
+|attack2crit=12
+|attack2damage=3-5
+|attack2effect=
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Blanket Fire
+|attack1type=Ranged
+|attack1req=2,3,4
+|attack1tar=1+2+3+4
+|attack1acc=92.5
+|attack1crit=7
+|attack1damage=2-5
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -6 DODGE
+|attack1self=
+|attack2name=Rushed Shot
+|attack2type=Melee
+|attack2req=1
+|attack2tar=1,2,3
+|attack2acc=82.5
+|attack2crit=14
+|attack2damage=4-7
+|attack2effect=
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+}}
+</tabber>
+
+== Related Enemies ==
+===All Areas===
+*[[Brigand Cutthroat]]
+*[[Brigand Bloodletter]]
+*[[Brigand Raider]]
+*[[Brigand Hunter]]
+===Bosses===
+*[[Brigand Pounder]]
+*[[Brigand Matchman]]
+*[[Brigand Vvulf]]
+*[[Barrel O' Bombs]]
+
+==Gallery==
+<gallery>
+File:Brigand-fusilier.gif|Brigand Fusilier's combat animation
+File:Brigand Fusilier.png|Brigand Fusilier attacking
+File:Fusilier Defend.png|Brigand Fusilier defending
+File:Fusilier Dead.png|Brigand Fusilier's corpse.
+</gallery>
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category: Human]]

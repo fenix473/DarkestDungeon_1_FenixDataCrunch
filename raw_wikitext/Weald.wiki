@@ -1,0 +1,52 @@
+[[File:Loading_screen_Weald.png|thumbnail|500px|right|Loading screen of Weald]]
+
+{{Quote|Corruption has soaked the soil, sapping all good life from these groves. Let us burn out this evil.
+[[File:Narration_weald_cleanse.wav|60px]]|[[The Ancestor]]|entering a Skirmish expedition in the Weald}}
+
+The [[Weald]] is the second [[Locations|dungeon]] that can be explored. The only roads to the Hamlet pass through these woods, making it an important area to cleanse.
+
+The Weald plays host to a widespread and unnatural fungal infestation, and the fruits and victims of this spreading corruption are the primary dangers faced when exploring here. In addition, the Brigands make their home here, with a powerful cannon that protects them from their enemies.
+
+== Weald Music ==
+
+The music that plays during combat in the [[Weald]] is [[Soundtrack|Mournweald Encounter]].
+
+== Weald Strategy ==
+The Weald can be challenging without proper preparation. It presents a unique combination of threats that will often seek to overwhelm you in one particular way. The large creatures pack immense amounts of hit points and damage, the small creatures come in swarming numbers and sometimes with overwhelming speed, and the ever-present infected fungi make Blight a continual threat.  
+
+Monsters here usually have (expectedly) high Blight resistance, with low Bleed resistance being the only consistent weakness.
+
+As in other locations, back line creatures such as Fungal Artillery, Blighted Crones and the universal Cultist Witches are generally a priority, as they will apply stress, debuffs, and marks to your party.<br/>
+While not as prone to [[Diseases|disease]] as the [[Warrens]], Gnashers, Scratchers, and Artillery all have a chance to infect your party — Gnashers in particular are a common source of Rabies. Ectoplasms and Gnashers are weak individually, but often appear in great numbers — Gnashers in particular are very fast, have a high dodge, and a high chance to inflict bleed, making them highly effective nuisances. Ectoplasms can duplicate themselves and coalesce into larger ectoplasms, potentially making for an endless fight if the player does not focus damage correctly.<br/>
+Unclean Giants deal tremendous amounts of damage while being very difficult to kill quickly due to their high HP — they can be managed effectively with high PROT or -DMG% debuffs, as they have a low Debuff resistance.<br/>
+Fungal Scratchers are, comparatively, less threatening despite their high PROT and chance to Blight at higher levels, especially when they do not have allies to mark members of your party for extra damage. 
+
+=== Provisions ===
+* [[Bandage|Bandages]] are useful for interacting with [[Mummified Remains]] and [[Eerie Spiderweb|Eerie Spiderwebs]] for extra loot, as well as for curing Bleed effects that are inflicted by the numerous [[Rabid Gnasher (Darkest Dungeon)|Rabid Gnashers]] that are encountered in the area.
+* [[Antivenom]] protects heroes from [[Old Tree|Old Trees]] and disarms the [[Blight|poison]] traps of [[Left Luggage]] for extra loot. Furthermore, many enemies inflict Blight here. This includes the [[Fungal Artillery]], [[Unclean Giant]], [[Crone]], and higher level [[Fungal Scratcher|Fungal Scratchers]].
+* Extra [[Shovel|shovels]] are very useful since blockages are encountered more often and can be used on [[Shallow Grave|Shallow Graves]] to provide loot. 
+* Bring extra [[Torch|Torches]], as the Weald layout can have long paths that need to be backtracked.
+* [[Holy Water]] is useful for the [[Troubling Effigy]] and [[Pristine Fountain]] in order to obtain a Positive Quirk or Stress relief, respectively. 
+* [[Medicinal Herbs]] can be used on [[Beast Carcass|Beast Carcasses]] to harvest food safely, and become invaluable at veteran level and above for removing Witch debuffs.
+* [[Skeleton Key]] is occasionally needed for locked chests.
+* [[Food]] is less important here, as a lot of it can be procured through using [[Medicinal Herbs]] on curios.
+
+=== Party Composition ===
+[[Bleeding|Bleed]], debuff, and move skills are all very effective here due to low enemy resistances, with [[blight]] being much less effective due to high resistances, though the [[Plague Doctor|Plague Doctor]] remains valuable here due to Battlefield Medicine's ability to cure both Blight and Bleed, both of which are common. The Unclean Giant deals a lot of damage with Treebranch Smackdown, so it is helpful to have an [[Occultist]] or [[Leper]] to lower his damage. The [[Hound Master]] can make good use of Target Whistle to deal with fungi.
+
+The Weald has the most diverse enemy typing, with [[Enemy_Type|Unholy]] only being found in the occasional [[Bone Rabble]] and [[Ghoul]]. In apprentice level missions, the most common enemy type is [[Enemy_Type|Eldritch]]; however, veteran and champion missions add the [[Unclean Giant]] and [[Crone]] enemies, making [[Enemy_Type|Human]] the most common. The bosses of the Weald are also Human — except [[Brigand Pounder]]. Traps appear as a bed of mushrooms that deals Blight damage.
+
+===Things to watch out for===
+*[[Crone|Crones]] and [[Fungal Artillery]] are threats in any position — in the front, they mass blight your front two rows, and in the back they apply marks, blight, and debuffs. 
+*[[Ectoplasm]], particularly threatening when other Ectoplasm or Ectoplasm corpses are present, as these present opportunities for them to multiply, or to coalesce into larger ectoplasms via Ectoplasmic Profusion.
+*[[Unclean Giant|Unclean Giant's]] Treebranch Smackdown — one of the strongest single-target attacks in the game performed by a non-boss enemy.
+*Like all other Champion-level creatures, the [[Hateful Virago]] is always dangerous.
+
+==List of Weald Monsters==
+{{#lst:Enemies (Darkest Dungeon)|weald}}
+{{#lst:Enemies (Darkest Dungeon)|shared}}
+
+== Curios ==
+{{Curios/Table|all weald}}
+
+{{LocationsNav}}

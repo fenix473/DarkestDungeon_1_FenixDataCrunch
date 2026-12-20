@@ -1,0 +1,81 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Cultist Priest
+| image = [[File:Cultist Priest.png|180px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Average]]
+| turns = [[File:turnticker.png]]
+| hpA = 38
+| hpB = 46
+| dodgeA = 23.75%
+| protectionA = 0%
+| speedA = 7
+| stunA = 72.5%
+| blightA = 57.5%
+| bleedA = 107.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+Of all the Cultists who have gathered throughout this land, there are a select few whose fanatical devotion and worship is so great that they received a "Great Blessing" by their [[Heart of Darkness|New God]] and had their bodies remade in its image – a twisted amalgam of flesh, teeth, eyes, and tentacles to a "comprehensible" form unlike previous [[Flesh|failed]] [[Swine Prince|attempts]]. This new form makes the '''Cultist Priest''' a highly deadly foe within the Darkest Dungeon, as it is fast, deadly, and frightening, in exchange for no longer being recognizably human.
+
+Because of these "Great Blessings", they are among the highest ranking members of the cult, hiding their new and hideous forms underneath luxurious ritual cloaks and never seen outside of the [[Darkest Dungeon (location)|blasphemous sanctuary]] they have constructed deep beneath the manor. It is their job to carry out the devilish and arcane rituals that strengthen the thing and hasten the end.
+
+__TOC__
+== Behavior ==
+With their combination of high [[speed]], high damage attacks and their ability to inflict [[debuff]]s, heavy [[bleed]], and [[Stress]], Cultist Priests should be considered the highest priority in battle, unless accompanied by an [[Ascended Witch]]. Use [[Stun]]s and your most damaging attacks to take them down quickly.
+
+{{clear}}
+== Abilities ==
+{{monsterabilities
+|level=4
+|attack1name=Death Lash
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2.
+|attack1acc=113.75
+|attack1crit=7
+|attack1damage=4-7
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5<br/>[[File:Poptext_debuff.png|20px]] 150% [[Debuff]]: -23% Bleed Resist
+|attack1self=No Effect
+|attack2name=The Finger
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=113.75
+|attack2crit=17
+|attack2damage=7-14, [[File:Tagdamage.png|20px]] +50% DMG vs [[Mark]]
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15<br/>[[File:Poptext_bleed.png|20px]] 150% [[Bleed]] 6
+|attack2self=No Effect
+}}
+
+== Related Enemies ==
+===All Areas===
+<!--*[[Brigand Cutthroat]]-->
+*[[Cultist Brawler]]
+*[[Cultist Acolyte]]
+
+===The Darkest Dungeon===
+*[[Ascended Brawler]]
+*[[Ascended Witch]]
+*[[Rapturous Cultist]]
+*[[Templar Impaler]]
+*[[Templar Warlord]]
+*[[Templar Gladiator]]
+*[[Templar Sniper]]
+
+==Gallery==
+<gallery>
+Cultist-priest-optimized.gif|Cultist Priest's combat animation
+Cultist Priest Lash.png|Cultist Priest using Death Lash
+Cultist Priest Finger.png|Cultist Priest using The Finger
+Cultist Priest Defend.png|Cultist Priest defending
+Cultist Priest Dead.png|Cultist Priest's corpse.
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]
+[[Category:Beast]]
+[[Category:Darkest Dungeon Enemies]]

@@ -1,0 +1,103 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Maggot
+| image = [[File:Maggot.png|150px]]
+| enemyclass = [[Enemy Type|Beast]]
+| turns = [[File:Turnticker.png|20px]] 
+| size = [[Size|Small]]
+| varA = Maggot
+| varB = Twitching<br />Maggot
+| varC = Bulbous<br />Maggot
+| hpA = 6
+| hpB = 8
+| hpC = 12
+| dodge = 0
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 3
+| speedB = 4
+| speedC = 5
+| stun = 100
+| blight = 40
+| bleed = 40
+| debuff = 60
+| mov = 0
+}}
+</div>
+
+'''Maggots''' are wandering enemies that can be found in most dungeons. These simple creatures don't hit very hard, are easily defeated, and don't even leave corpses, but their nibbles can get unnerving and are a source of disease.
+
+__TOC__
+==Behavior==
+Due to their minor health pool and complete lack of protection, Maggots appear to be nothing more than a small and inconsequential obstacle during a quest. However, should one take them too lightly, they may find themselves becoming their next meal. Their sole ability, Grave Nibble, can be very dangerous; it completely ignores positioning (either the Maggot's or the target's), inflicts [[stress]] damage, has a high [[Critical Chance]] (which causes even more stress), can [[stun]], and worst of all, can potentially inflict a [[disease]]. The only good news is that this ability has very low damage and poor accuracy.
+
+Grave Nibble has a boosted chance to target the hero with the lowest {{Stun}}[[Stun]] resistance, increasing the chance that its {{Stun}}[[Stun]] will succeed.
+
+On lower difficulties, Maggots appear in pairs or in groups of four. On high difficulties, they may be paired with [[Spitter|Spitters]] or even a [[Ghoul]]. Dispatching these pests, while not very difficult, should be a high priority, lest they begin to build up stress on your heroes or inflict a disease upon them. Their resistances range from mediocre to decent (save for a high Stun resistance), but their poor durability and lack of Dodge means that they can be taken out quickly and easily with direct damage.
+{{clear}}
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Grave Nibble
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=62.5
+|attack1crit=12
+|attack1damage=2-4
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5<br/>[[File:Poptext_stun.png|20px]] 75% [[Stun]]<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack1self=
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Grave Nibble
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=68.75
+|attack1crit=16
+|attack1damage=3-5
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5<br/>[[File:Poptext_stun.png|20px]] 85% [[Stun]]<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack1self=
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Grave Nibble
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=82.5
+|attack1crit=19
+|attack1damage=4-7
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5<br/>[[File:Poptext_stun.png|20px]] 95% [[Stun]]<br/>[[File:Poptext_disease.png|20px]] 15% [[Disease]] (any)
+|attack1self=
+}}
+</tabber></div>
+
+== Related Enemies ==
+===All Areas===
+*[[Webber]]
+*[[Spitter]]
+*[[Ghoul]]
+
+==Trivia==
+* There is a hidden [[Achievements (Darkest Dungeon)#We return to the worms of the earth...|achievement]] for losing a hero to a Maggot.
+
+== Gallery ==
+<gallery>
+Maggot.gif|Maggot's combat animation
+Maggot.png|Maggot attacking
+Maggot_defend.png|Maggot defending
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Beast]]

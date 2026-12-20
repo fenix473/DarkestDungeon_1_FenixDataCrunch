@@ -1,0 +1,159 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfoboxBig
+| name = Unclean Giant
+| image = [[File:Unclean_Giant.png|250px]]
+| enemyclass = [[Enemy_Type|Human]]/[[Enemy_Type|Beast]]
+| size = [[Size|Large]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Unclean<br/>Giant
+| varB = Blighted<br/>Giant
+| varC = Corrupted<br/>Giant
+| hpA = 70
+| hpB = 98
+| hpC = 137
+| hpD = 84
+| hpE = 118
+| hpF = 165
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 21.25%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 50%
+| stunB = 70%
+| stunC = 90%
+| blightA = 60%
+| blightB = 80%
+| blightC = 100%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 60%
+| debuffA = 40%
+| debuffB = 60%
+| debuffC = 80%
+| movA = 75%
+| movB = 95%
+| movC = 115% 
+}}
+</div>
+
+The Unclean Giant is a large [[Enemy Type|Human]]/[[Enemy Type|Beast]] type that appears in the [[Weald]], infested by the terrible fungus that has run amok within it. These lumbering monsters are capable of using the spores of the fungus on their back to inflict [[Blight]] and shuffle the party, or clobber the front lines with the uprooted tree they carry.
+
+__TOC__
+== Behavior ==
+Giants have no [[Protection Points|PROT]], unlike other [[Size|Large]] enemies. They instead rely upon their heavy resistances and massive HP pool to weather the [[Heroes]]' attacks. Their ''Treebranch Smackdown'' inflicts massive damage and [[knockback]] to a single target. ''Confusion Spores'' [[Move|shuffles]] the entire party. ''Poison Spores'' [[blight]]s anywhere from one to two targets.
+
+Giants should be prioritized after the lighter enemies have been dealt with, most notably [[Crone]]s, as they can [[Debuff]] the party to increase the hit chance of the Giant's fairly inaccurate attacks. Keeping him {{Stun|-}}ed while you deal with the other monsters is a good idea. The [[Occultist]]'s ''Weakening Curse'' and the [[Man-at-Arms]]'s ''Bolster'' are very helpful here, with the former reducing the damage of the giant's attack and the latter reducing the chance of getting hit.
+
+COOLDOWNS: Both of his spore attacks have a 2 turn cooldown after each use. 
+
+In Veteran level dungeons, Giants will have a 3x probability of using ''Confusion Spores'' on the first turn, compared to the other two skills with a 2x chance each. On any other turn, should the skill not be on cooldown, they will '''always''' use ''Confusion Spores''. This, however, changes in Champion dungeons, where Giants will have a greater chance to open with ''Confusion Spores'' (4x), but on subsequent turns, they will '''rarely''' use that skill (1x chance), instead preferring to use ''Poison Spores'' or the dreaded ''Treebranch Smackdown''.
+
+Finally, for both dungeon levels, if the target has very low health, the giant's ''Poison Spores'' is twice as likely to be used, in order to possibly ensure killing an ally who is on Death's Door through Blight damage.
+
+== Strategy ==
+It is usually wise to take care of the less-resilient [[Crone]] first in order to avoid buildup of [[stress]] damage. However, if left unchecked, the Giant will wreak havoc among your party members by shuffling them and, in even greater measure, due to the massive burst damage of ''Treebranch Smackdown''.
+
+Due to the Giant's high HP, bursting him down in a single turn is unlikely or difficult. For this reason, and considering his relatively low Stun Resist, heroes equipped with Stun chance-increasing trinkets can prove to be a valuable asset to mitigate damage received. 
+
+Good strategies include: reducing his damage (via the [[Occultist]]'s ''Weakening Curse'' or the [[Leper]]'s ''Intimidate''), thereby potentially reducing the damage your heroes receive; reducing his ACC (through the [[Arbalest]]'s ''Suppressing Fire'' or the [[Antiquarian]]'s ''Flashpowder''), or by stacking DODGE buffs (through the [[Man-at-Arms|MAA]]'s ''Bolster'', [[Antiquarian]]'s ''Invigorating Vapours'' or the [[Houndmaster]]'s ''Guard Dog''), since ''Treebranch Smackdown'' has a fairly low chance of hitting. (This, however, is partly countered by the Crone's ''Curse of Vulnerability'', another reason to target her first). ''Treebranch Smackdown'''s accuracy is 97.5% at Champion level dungeons, slightly higher than the accuracy of the Fungal Crawler's ''Groping Swipe'' at 92.5%. By standing in one front-line position while using ''Defender'' on the the other, the [[Man-at-Arms|MAA]] can direct all log swipes to himself, while the skill's PROT bonus prevents critical hits from bringing the Man-at-Arms to death's door.
+
+Be prepared for party shuffles and large amounts of damage. Furthermore, in Champion level dungeons, be especially wary of the giant chaining multiple ''Treebranch Smackdown''s, easily knocking your heroes down to Death's Door. ''Treebranch Smackdown'' has a very high chance to deal critical damage, so keep SPD and healing abilities in mind.
+
+== Abilities ==
+This enemy does not appear in Apprentice level dungeons.
+<tabber>
+Veteran =
+{{monsterabilities
+|level=2+
+|attack1name=Treebranch Smackdown
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2.
+|attack1acc=83.75
+|attack1crit=14
+|attack1damage=14-27
+|attack1effect=[[File:Poptext_move.png|20px]] 120% [[Move|Knockback]] 1
+|attack1self=No Effect
+|attack2name=Confusion Spores
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=88.75
+|attack2crit=12
+|attack2damage=2
+|attack2effect=[[File:Poptext_move.png|20px]] 90% [[Move|Shuffle]] Party<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -7 ACC
+|attack2self=No Effect
+|attack3name=Poison Spores
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=88.75
+|attack3crit=6
+|attack3damage=2
+|attack3effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3
+|attack3self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Treebranch Smackdown
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2.
+|attack1acc=97.5
+|attack1crit=16
+|attack1damage=19-37
+|attack1effect=[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 1
+|attack1self=No Effect
+|attack2name=Confusion Spores
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=102.5
+|attack2crit=14
+|attack2damage=2
+|attack2effect=[[File:Poptext_move.png|20px]] 100% [[Move|Shuffle]] Party<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -10 ACC
+|attack2self=No Effect
+|attack3name=Poison Spores
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=102.5
+|attack3crit=9
+|attack3damage=2
+|attack3effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 4
+|attack3self=No Effect
+}}
+</tabber>
+
+== Related Enemies ==
+===Weald===
+*[[Fungal Scratcher]]
+*[[Fungal Artillery]]
+*[[Crone]]
+*[[Hateful Virago]]
+*[[Necrotic Fungus]]
+===Bosses===
+*[[Hag]]
+*[[Cauldron]]
+
+==Trivia==
+*This enemy's apprentice level variant is called "Unclean Giant" in the game files. However, since this enemy is programmed to only spawn in veteran dungeons or higher, it goes unused.
+
+==Gallery==
+<gallery>
+Unclean-giant.gif|Unclean Giant's combat animation
+Unclean_giant_melee.png|Using Treebranch Smackdown
+Unclean_Giant.png|Using Confusion Spores/Poison Spores
+Unclean_giant_defend.png|Defending
+Unclean_giant_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Human]][[Category:Beast]]

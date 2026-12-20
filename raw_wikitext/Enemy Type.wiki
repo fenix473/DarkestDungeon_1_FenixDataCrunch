@@ -1,0 +1,279 @@
+{{EnemiesTabs}}
+Enemies in ''[[Darkest Dungeon]]'' may have certain '''types'''. There are many [[trinkets]], skills, and [[quirks]] interact with enemy types, with both positive effects (e.g. increased damage and accuracy) and negative (increased stress and decreased accuracy). A single enemy may belong to multiple types.
+
+==Human==
+Humans are one of the most common types of enemies, and can be divided into two groups:
+* Cultists, Brigands, and Madmen are [[#Appearance Frequency|frequently encountered in each of the game's main regions]], making humans the most widespread of all enemy types. They are equally weak to {{Bleed|-}} and {{Blight|-}}, and deal {{Bleed}} but not {{Blight}}.
+* Region-specific human enemies, Fungal and Swine, appear in the [[Weald]] and [[Warrens]], respectively, and in these regions humans are nearly a majority of all enemies. Both Fungal and Swine enemies have high resistance to {{Blight|-}}.
+
+The following is a list of all human enemies:
+*[[Ascended Brawler]]
+*[[Ascended Witch]]
+*[[Brigand Bloodletter]]
+*[[Brigand Cutthroat]]
+*[[Brigand Fusilier]]
+*[[Brigand Hunter]]
+*[[Brigand Raider]]
+*[[Crone]]
+*[[Cultist Acolyte]]
+*[[Cultist Brawler]]
+*[[Fungal Artillery]]
+*[[Fungal Scratcher]]
+*[[Hateful Virago]]
+*[[Madman]]
+*[[Rapturous Cultist]]
+*[[Swine Chopper]]
+*[[Swine Drummer]]
+*[[Swine Skiver]]
+*[[Swine Slasher]]
+*[[Swinetaur]]
+*[[Unclean Giant]]
+*'''[[Ancestor]]'''
+*'''[[Brigand Vvulf]]'''
+*'''[[Hag]]'''
+*'''[[The Collector]]'''
+*'''[[The Fanatic]]'''
+
+==Beast==
+Beasts are most commonly found within the [[Warrens]] (as the Swine are all half-Beast, and the type is also carried by Carrion Eaters and their [[Large Carrion Eater|larger relatives]]) and the [[Weald]] (dogs, spiders, and giants are all Beast-type); conversely, they are rarely found in the [[Cove]].
+
+Beasts will assault you with bleed, blight, disease and even [[Swine Slasher|lower your immunity]] to disease. Many of them will also cause Stress while trying to infest you with their maladies, such as the [[Swine Wretch]] and [[Carrion Eater]].
+
+The [[Hound Master]]'s Hound's Rush does extra damage to Beasts, and some Trinkets give a hero bonus damage against Beasts.
+
+*[[Adder]]
+*[[Antibody]]
+*[[Carrion Eater]]
+*[[Cultist Priest]]
+*[[Flesh Hound]]
+*[[Large Carrion Eater]]
+*[[Maggot]]
+*[[Mammoth Cyst]]
+*[[Pliskin]]
+*[[Plow Horse]]
+*[[Polyp]]
+*[[Rabid Gnasher]]
+*[[Rattler]]
+*[[Spitter]]
+*[[Swine Chopper]]
+*[[Swine Drummer]]
+*[[Swine Skiver]]
+*[[Swine Slasher]]
+*[[Swine Wretch]]
+*[[Swinetaur]]
+*[[Templar Gladiator]]
+*[[Templar Impaler]]
+*[[Templar Sniper]]
+*[[Templar Warlord]]
+*[[Unclean Giant]]
+*[[Webber]]
+*[[White Cell Stalk]]
+*'''[[Swine Prince]]'''
+*'''[[Wilbur (Darkest Dungeon)|Wilbur]]'''
+*'''[[The Shrieker]]'''
+
+==Unholy==
+While Unholy can be encountered in any region, they are particularly rife in the [[Ruins]].
+
+Most Unholy creatures have a high resistance to Bleed but are weak to Blight. [[Ghoul]] is a notable Unholy enemy that can Bleed.
+
+The [[Crusader]] and the [[Vestal]] both use attacks that do bonus damage to Unholy creatures, and some Trinkets give heroes bonus damage against Unholy.
+*[[Bone Arbalist]]
+*[[Bone Bearer]]
+*[[Bone Captain]]
+*[[Bone Courtier]]
+*[[Bone Defender]]
+*[[Bone Rabble]]
+*[[Bone Soldier]]
+*[[Bone Spearman]]
+*[[Drowned Anchorman]]
+*[[Drowned Thrall]]
+*[[Gargoyle]]
+*[[Ghoul]]
+*[[Rapturous Cultist]]
+*[[Squiffy Ghast]]
+*[[Drowned Crew|'''Drowned Crew''']]
+*'''[[Necromancer]]'''
+*'''[[Prophet]]'''
+
+==Eldritch==
+Eldritch are mostly restricted to the [[Weald]], the [[Cove]], and the [[Darkest Dungeon (location)|Darkest Dungeon]].
+
+The resistances of these creatures vary depending on where you find them. For example, the fungus-ridden Eldritch creatures of the Weald are resistant to Blight but weak to Bleed, while the fish-headed abominations of the Cove have extra resistance to Bleed, but weak resistance to Blight.
+
+Many of the [[Occultist]]'s attacks do bonus damage to Eldritch monsters, and some Trinkets give heroes bonus damage against Eldritch.
+*[[Antibody]]
+*[[Cultist Priest]]
+*[[Deep Stinger]]
+*[[Defensive Growth]]
+*[[Drowned Thrall]]
+*[[Ectoplasm]]
+*[[Flesh Hound]]
+*[[Fungal Artillery]]
+*[[Fungal Scratcher]]
+*[[Large Ectoplasm]]
+*[[Malignant Growth]]
+*[[Mammoth Cyst]]
+*[[Pelagic Grouper]]
+*[[Pelagic Guardian]]
+*[[Pelagic Shaman]]
+*[[Polyp]]
+*[[Sea Maggot]]
+*[[Templar Gladiator]]
+*[[Templar Impaler]]
+*[[Templar Sniper]]
+*[[White Cell Stalk]]
+*[[Uca Major]]
+*'''[[Ancestor]]'''
+*'''[[Flesh]]'''
+*'''[[Garden Guardian]]'''
+*'''[[Shambler]]'''
+*'''[[Shuffling Horror]]'''
+*'''[[Siren]]'''
+*'''[[The Collector]]'''
+*'''[[The Shrieker]]'''
+*'''[[Thing from the Stars]]'''
+
+==Stonework==
+Stonework is a rare type, with only two members (though the [[Garden Guardian]] has multiple parts). The only interaction with Stonework is the ''Sculptor's Tools'' [[trinket]], which grants bonus damage.
+
+* [[Gargoyle]]
+* '''[[Garden Guardian]]'''
+
+== Bloodsucker ==
+Bloodsuckers dwell within [[The Courtyard]], but will also appear in the [[Ruins]], the [[Weald]], the [[Cove]], and the [[Warrens]] after the first Courtyard mission. They will never spawn in the [[Farmstead]] (expect for [[Crocodilian]]) or the [[Darkest Dungeon (location)|Darkest Dungeon]].
+
+They are resistant to [[Blight]] but weak to [[Bleed]]. 
+
+Most Bloodsuckers can inflict the [[Crimson Curse]].
+*[[Chevalier]]
+*[[Courtesan]]
+*[[Esquire]]
+*[[Gatekeeper]]
+*[[Manservant]]
+*[[Supplicant]]
+*[[Sycophant]]
+*'''[[Baron]]'''
+*'''[[Countess]]'''
+*'''[[Crocodilian]]'''
+*'''[[Viscount]]'''
+
+== Husk ==
+Husks are mostly found in the [[Farmstead]]. All of them specialize in blight damage as well as inflicting [[Horror]], making [[Antivenom|antivenom]] and [[Laudanum|laudanum]] prized items in dealing with their abilities
+
+Husks have various resistances to Bleed and Blight. 
+*[[Crystalline Aberration]]
+*[[Farmhand]]
+*[[Foreman]]
+*[[Plow Horse]]
+*[[Scarecrow]]
+*[[Sleeper's Herald]]
+*'''[[Fracture]]'''
+*'''[[The Sleeper]]'''
+
+==Unique types==
+The remaining types all have very few members, mostly enemies found in [[boss]] fights. Unlike the types above, there are no in-game mechanics that interact with these (semi-)unique enemy types.
+
+* CORPSE
+** Most enemies leave a [[Corpse]] when killed, bearing this type.
+* CARPENTRY
+** [[Prophet]]'s [[Pew]]s
+** [[Brigand Vvulf]]'s [[Barrel O' Bombs]]
+* CROCKERY
+** [[Hag]]'s [[Cauldron]]
+* IRONWORK
+** [[Brigand Pounder]]
+* THATCHERY
+** [[Shrieker's Nest]]
+* VEGETATION
+** [[Crocodilian]]'s Bulrush and Cattail
+* BLOODBAG
+** [[Viscount#Bloodbags|Viscount's blood bags]]
+* UNHOLY WOOD
+** [[The Fanatic]]'s [[Pyre]]
+* POOR SOUL
+** [[Miller]]
+* COSMIC
+** Various enemies [[Heart of Darkness|in the final battle]] (beware spoilers)
+
+==Appearance Frequency==
+The following table contains the appearance frequencies of each enemy type across all Champion-level enemy compositions in each of the base game locations.<ref>Calculated by user '''Cood Alume''' of the Darkest Dungeon Discord.</ref>
+{|class="wikitable tablebg"
+!Type
+!colspan=2|Ruins
+!colspan=2|Weald
+!colspan=2|Cove
+!colspan=2|Warrens
+|-
+!
+!Count
+!%
+!Count
+!%
+!Count
+!%
+!Count
+!%
+|-
+|Beast
+|35
+|11.5%
+|78
+|28.3%
+|
+|
+|182
+|53.2%
+|-
+|Eldritch
+|2.24
+|0.7%
+|52.24
+|19.0%
+|191.24
+|70%
+|2.24
+|0.6%
+|-
+|Human
+|74.5
+|24.5%
+|116.5
+|42.4%
+|45.5
+|16.6%
+|138.5
+|40.5%
+|-
+|Stonework
+|14
+|4.6%
+|4
+|1.4%
+|
+|
+|
+|
+|-
+|Unholy
+|178
+|58.6%
+|24
+|8.7%
+|36
+|13.1%
+|19
+|5.5%
+|}
+
+==Trivia==
+* Eldritch is the most popular type, with 40 different enemies in the base game having that type. Ignoring unique enemy types and enemies not found within the base game, Unholy is the least popular with a mere 17 enemies.
+* The [[Crimson Court DLC]] adds 4 new Eldritch enemies, bringing the total up to 44. The new type Bloodsuckers had the lowest population, with only 12 enemies. The Husk type, introduced in [[The Color of Madness (DLC)]], is currently the type with the lowest population; it has 13 enemies, but only 6 of them are non-unique.
+* Bloodsucker is the only non-unique enemy type in the game that does not have a [[Quirks|Quirk]] based around it.
+* At some point, Red Hook Studios considered making Unholy enemies immune to {{Bleed|-}}.<ref>RedHookTyler's comment (https://www.reddit.com/r/darkestdungeon/comments/1mpazyg/comment/n8ib0so/): "I remember at one point we thought about changing skelly bleed resist to IMMUNE but then we figured, "hey, there might be marrow in those bones somewhere and if somebody can find a way to overcome 200% resist, then they deserve it!"</ref>
+
+==References==
+<references/>
+
+[[Category:Enemies]]
+[[Category:Gameplay]]

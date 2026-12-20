@@ -1,0 +1,420 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Highwayman (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">{{CharacterInfobox
+| name = Highwayman
+| image = [[File:Hwyman.png|250px]]
+| maxhp = 23
+| maxhpperrank = 5
+| dodge = 10
+| dodgeperrank = 5
+| protection = 0
+| speed = 5
+| speed2 = 5
+| speed3 = 6
+| speed4 = 6
+| speed5 = 7
+| accuracy = 0
+| criticalhit = 5
+| criticalhit2 = 6
+| criticalhit3 = 7
+| criticalhit4 = 8
+| criticalhit5 = 9
+| damage = 5-10
+| damage2 = 6-12
+| damage3 = 7-13
+| damage4 = 8-15
+| damage5 = 9-16
+| stun = 30
+| blight = 30
+| disease = 30
+| deathblow = 67
+| mov = 30
+| bleed = 30
+| debuff = 30
+| trap = 40
+| forward = 2
+| backward = 2
+|critbonus=+2 SPD}}
+</div>
+{{quote|Elusive, evasive, persistent - righteous traits for a rogue.|[[The Ancestor]]}}
+
+The '''Highwayman''' is one of the playable [[heroes (Darkest Dungeon)|heroes]] in ''[[Darkest Dungeon]]''. He is a strong, flexible damage dealer notable for his {{Riposte|-}} skill, ''[[#Duelist's Advance|Duelist's Advance]]''. Common builds place him in {{Rank|ally|ooo.}} ranks 2-4, where he can hit every enemy rank. His very rare [[Trinkets|Trinket]], the ''Gunslinger's Buckle'', also enables [[/Strategy|a strong ranged-focused build]].
+
+__TOC__
+
+==Combat Skills==
+{{quote|A rogue, a thug and a thief, the Highwayman has honed his skills with dirk and flintlock to devastating effect. Whether at range or in a melee, he is equally effective at dispatching his foes. Be it a grapeshot area-of-effect, or single target bleed, the Highwayman's skills focus solely on dealing damage in a variety of ways.|[[Guild]]}}
+ 
+{{heroability
+|name=Wicked Slice
+|image=Highwayman.ability.one.png
+|heal=
+|range=melee
+|rank=123
+|target=12
+|value=+15%
+|accuracy=85
+|crit=5%
+|effect=
+|self=
+|valuelv2=+15%
+|accuracylv2=90
+|critlv2=6%
+|effectlv2=
+|selflv2=
+|valuelv3=+15%
+|accuracylv3=95
+|critlv3=7%
+|effectlv3=
+|selflv3=
+|valuelv4=+15%
+|accuracylv4=100
+|critlv4=8%
+|effectlv4=
+|selflv4=
+|valuelv5=+15%
+|accuracylv5=105
+|critlv5=9%
+|effectlv5=
+|selflv5=
+|sound1=[[File:Char al hwy wickedslice.wav]]
+}}
+{{heroability
+|name=Pistol Shot
+|image=highwayman pistol shot.png
+|heal=
+|range=ranged
+|rank=234
+|target=234
+|value=-15%
+|accuracy=85
+|crit=7.5%
+|effect=+25% DMG vs <span class="mark">Marked</span>
+|self=
+|valuelv2=-15%
+|accuracylv2=90
+|critlv2=8.5%
+|effectlv2=+30% DMG vs <span class="mark">Marked</span>
+|selflv2=
+|valuelv3=-15%
+|accuracylv3=95
+|critlv3=9.5%
+|effectlv3=+35% DMG vs <span class="mark">Marked</span>
+|selflv3=
+|valuelv4=-15%
+|accuracylv4=100
+|critlv4=10.5%
+|effectlv4=+40% DMG vs <span class="mark">Marked</span>
+|selflv4=
+|valuelv5=-15%
+|accuracylv5=105
+|critlv5=11.5%
+|effectlv5=+50% DMG vs <span class="mark">Marked</span>
+|selflv5=
+|sound1=[[File:Char al hwy pistolshot.wav]]
+|sound2=[[File:Char al hwy pistolshot miss.wav]]
+}}
+{{heroability
+|name=Point Blank Shot
+|image=highwayman point black shot.png
+|heal=
+|range=ranged
+|rank=1
+|target=1
+|value=+50%
+|accuracy=95
+|crit=5%
+|effect=<span class="knockback">Knockback</span> 1 (100% base)
+|self=<span class="back">Back</span>&nbsp;1
+|valuelv2=+50%
+|accuracylv2=100
+|critlv2=6%
+|effectlv2=<span class="knockback">Knockback</span> 1 (110% base)
+|selflv2=<span class="back">Back</span> 1
+|valuelv3=+50%
+|accuracylv3=105
+|critlv3=7%
+|effectlv3=<span class="knockback">Knockback</span> 1 (120% base)
+|selflv3=<span class="back">Back</span> 1
+|valuelv4=+50%
+|accuracylv4=110
+|critlv4=8%
+|effectlv4=<span class="knockback">Knockback</span> 1 (130% base)
+|selflv4=<span class="back">Back</span> 1
+|valuelv5=+50%
+|accuracylv5=115
+|critlv5=9%
+|effectlv5=<span class="knockback">Knockback</span> 1 (140% base)
+|selflv5=<span class="back">Back</span> 1
+|sound1=[[File:Char al hwy pointblank.wav]]
+}}
+{{heroability
+|name=Grapeshot Blast
+|image=highwayman grapeshot blast.png
+|heal=
+|range=ranged
+|rank=23
+|target=1+2+3
+|value=-50%
+|accuracy=75
+|crit=-9%
+|effect=+4% Crits Received (100% base, 3 rds)
+|self=
+|valuelv2=-50%
+|accuracylv2=80
+|critlv2=-8%
+|effectlv2=+5% Crits Received (110% base, 3 rds)
+|selflv2=
+|valuelv3=-50%
+|accuracylv3=85
+|critlv3=-7%
+|effectlv3=+6% Crits Received (120% base, 3 rds)
+|selflv3=
+|valuelv4=-50%
+|accuracylv4=90
+|critlv4=-6%
+|effectlv4=+7% Crits Received (130% base, 3 rds)
+|selflv4=
+|valuelv5=-50%
+|accuracylv5=95
+|critlv5=-5%
+|effectlv5=+8% Crits Received (140% base, 3 rds)
+|selflv5=
+|sound1=[[File:Char al hwy grapeshot.wav]]
+|sound2=[[File:Char al hwy grapeshot miss.wav]]
+}}
+{{heroability
+|name=Tracking Shot
+|image=highwayman take aim.png
+|heal=
+|range=ranged
+|rank=1234
+|target=234
+|value=-80%
+|accuracy=95
+|crit=0%
+|effect=Bypass/Remove <span class="stealth">Stealth</span>
+|self=+6 ACC<br>+4% CRIT<br>+12% DMG<br>(1 Battle)
+|valuelv2=-80%
+|accuracylv2=100
+|critlv2=0%
+|effectlv2=Bypass/Remove <span class="stealth">Stealth</span>
+|selflv2=+7 ACC<br>+5% CRIT<br>+14% DMG<br>(1 Battle)
+|valuelv3=-80%
+|accuracylv3=105
+|critlv3=0.5%
+|effectlv3=Bypass/Remove <span class="stealth">Stealth</span>
+|selflv3=+8 ACC<br>+6% CRIT<br>+16% DMG<br>(1 Battle)
+|valuelv4=-80%
+|accuracylv4=110
+|critlv4=0.5%
+|effectlv4=Bypass/Remove <span class="stealth">Stealth</span>
+|selflv4=+9 ACC<br>+7% CRIT<br>+18% DMG<br>(1 Battle)
+|valuelv5=-80%
+|accuracylv5=115
+|critlv5=1%
+|effectlv5=Bypass/Remove <span class="stealth">Stealth</span>
+|selflv5=+10 ACC<br>+8% CRIT<br>+20% DMG<br>(1 Battle)
+|sound1=[[File:Char al hwy tracking.wav]]
+|sound2=[[File:Char al hwy tracking miss.wav]]
+|Limit=Usable once per Battle
+}}
+{{heroability
+|name=Duelist's Advance
+|image=highwayman duelist's advance.png
+|heal=
+|range=
+|rank=234
+|target=123
+|value=-20%
+|accuracy=90
+|crit=5%
+|effect=
+|self=<span class="forward">Forward</span> 1<br>Activates <span class="riposte">Riposte</span> (3 rds)<br>''<span class="riposte">Riposte</span>'': -40% DMG (3 rds)
+|valuelv2=-20%
+|accuracylv2=95
+|critlv2=6%
+|effectlv2=
+|selflv2=<span class="forward">Forward</span> 1<br>Activates <span class="riposte">Riposte</span> (3 rds)<br>''<span class="riposte">Riposte</span>'': -33% DMG, +2% CRIT (3 rds)
+|valuelv3=-20%
+|accuracylv3=100
+|critlv3=7%
+|effectlv3=
+|selflv3=<span class="forward">Forward</span> 1<br>Activates <span class="riposte">Riposte</span> (3 rds)<br>''<span class="riposte">Riposte</span>'': -25% DMG, +3% CRIT (3 rds)
+|valuelv4=-20%
+|accuracylv4=105
+|critlv4=8%
+|effectlv4=
+|selflv4=<span class="forward">Forward</span> 1<br>Activates <span class="riposte">Riposte</span> (3 rds)<br>''<span class="riposte">Riposte</span>'': -20% DMG, +4% CRIT (3 rds)
+|valuelv5=-20%
+|accuracylv5=110
+|critlv5=9%
+|effectlv5=
+|selflv5=<span class="forward">Forward</span> 1<br>Activates <span class="riposte">Riposte</span> (3 rds)<br>''<span class="riposte">Riposte</span>'': -15% DMG, +5% CRIT (3 rds)
+|sound1=[[File:Char al hwy duelistadvance.wav]]
+}}
+{{heroability
+|name=Open Vein
+|image=highwayman open vein.png
+|heal=
+|range=melee
+|rank=123
+|target=12
+|value=-15%
+|accuracy=95
+|crit=0%
+|effect=<span class="bleed">Bleed</span> (100% base) 2 pts/rd for 3 rds<br>-20% <span class="bleed">Bleed</span> Resist (100% base)<br>-1 SPD (100% base)<br>(3 rds)
+|self=
+|valuelv2=-15%
+|accuracylv2=100
+|critlv2=1%
+|effectlv2=<span class="bleed">Bleed</span> (110% base) 2 pts/rd for 3 rds<br>-23% <span class="bleed">Bleed</span> Resist (110% base),<br>-1 SPD (110% base)<br>(3 rds)
+|selflv2=
+|valuelv3=-15%
+|accuracylv3=105
+|critlv3=2%
+|effectlv3=<span class="bleed">Bleed</span> (120% base) 3 pts/rd for 3 rds<br>-26% <span class="bleed">Bleed</span> Resist (120% base),<br>-2 SPD (120% base)<br>(3 rds)
+|selflv3=
+|valuelv4=-15%
+|accuracylv4=110
+|critlv4=3%
+|effectlv4=<span class="bleed">Bleed</span> (130% base) 3 pts/rd for 3 rds<br>-30% <span class="bleed">Bleed</span> Resist (130% base),<br>-2 SPD (130% base)<br>(3 rds)
+|selflv4=
+|valuelv5=-15%
+|accuracylv5=115
+|critlv5=4%
+|effectlv5=<span class="bleed">Bleed</span> (140% base) 4 pts/rd for 3 rds<br>-33% <span class="bleed">Bleed</span> Resist (140% base),<br>-3 SPD (140% base)<br>(3 rds)
+|selflv5=
+|sound1=[[File:Char al hwy openedvein.wav]]
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* A newly recruited Highwayman will always have ''[[#Pistol Shot|Pistol Shot]]'' equipped.
+* The Highwayman's {{Riposte|-}} attack has a base accuracy of 85 and 5% base critical chance.
+
+==Camping Skills==
+{{quote|The Highwayman relishes cynical preparedness and off-color jokes around the campfire. A life spent running and hiding has taught him the tenuous benefit of perimeter alarms, and late-night investigations into the encroaching shadows.|[[Survivalist]]}}
+{{CampSkills
+| info=The Highwayman's unique camping skills are primarily self-focused, with powerful but costly buffs for either ranged or melee abilities, but he does have ambush prevention, and a chance to heal a significant amount of stress for the whole party.
+| name1=Gallows Humor
+| image1=Ability_Gallows_Humor.png
+| timecost1=4
+| target1=Self<br>All Companions
+| description1=Self: -25 '''Stress'''
+All Companions:<br>-20 '''Stress''' (75% chance)<br>+10 '''Stress''' (25% chance)
+| name2 =Unparalleled Finesse
+| image2 =ability_Uncatchable.png
+| timecost2 =4
+| target2 =Self
+| description2 =+10 DODGE (4 Battles)<br>+2 SPD (4 Battles)<br>+20% DMG <span class="melee">Melee</span> Skills (4 Battles)<br>+10 ACC <span class="melee">Melee</span> Skills (4 Battles)<br>
+| name3 =Clean Guns
+| image3 =ability_Clean_Guns.png
+| timecost3 =4
+| target3 =Self
+| description3 =+10 ACC <span class="ranged">Ranged</span> Skills (4 Battles)<br>+20% DMG <span class="ranged">Ranged</span> Skills (4 Battles)<br>+6% CRIT <span class="ranged">Ranged</span> Skills (4 Battles)
+| name4 =Bandit's Sense
+| image4 =ability_Bandit's_Sense.png
+| timecost4 =4
+| target4 =Self
+| description4 =Prevents nighttime ambush<br>-20% Chance Party <span class="surprise">Surprised</span> (4 Battles)<br>+20% Chance Monster <span class="surprise">Surprised</span> (4 Battles)
+| barkE =Please, use my whetstone. 'Twill hone your edge."''<br>''"I've been told this coin is lucky. You have it."''<br>''"Show me your palm. Hmm... luck and love and long life!
+| barkW =Did I wash this needle? Well, too late now."''<br>''"I cleaned the wound with the last of the wine. ... SIGH."''<br>''"I'm not fond of blood, but at least it's yours.
+| barkP =Just keep your blade sharp and musket loaded. T'is all."''<br>''"In, out, and home... though all the richer."''<br>''"Let's press on. Things go pear-shaped, we flee.
+| bark1 =How many adventurers does it take to die in a pit?
+| bark2 =Naught but my own blade will find the heart of these monstrosities!
+| bark3 =<whistles>
+| bark4 =With my ear to the road, none shall surprise us...
+|sound1=[[File:Camp skill gallowshumour.wav]]
+|sound2=[[File:Camp skill uncatchable.wav]]
+|sound3=[[File:Camp skill cleanguns.wav]]
+|sound4=[[File:Camp skill bandits sense.wav]]
+}}
+
+== Equipment ==
+{{quote|The highwayman's reinforced overcoat will dull a knife-strike, but he relies more on evasion than damage mitigation. His flintlock and short sword afford him great versatility; he is never out of position, or caught unawares.|[[Blacksmith]]}}
+
+{{EquipmentInfoBox
+| weapon = Pistol & Blade
+| imagelv1w = [[File:Eqp_weapon_4hig_(2).png]]
+| imagelv2w = [[File:Eqp_weapon_4hig_(3).png]]
+| imagelv3w = [[File:Eqp_weapon_4hig_(4).png]]
+| imagel4vw = [[File:Eqp_weapon_4hig_(5).png]]
+| imagelv5w = [[File:Eqp_weapon_4hig_(1).png]]
+| namelv1w = Flintlock, Rusty Blade
+| namelv2w = Versatile Pistol and Blade
+| namelv3w = Polished Pistol and Blade
+| namelv4w = Fluted Pistol, Sharpened Edge
+| namelv5w = ''Thunder and Lightning''
+| DMG1 = 5-10
+| DMG2 = 6-12
+| DMG3 = 7-13
+| DMG4 = 8-15
+| DMG5 = 9-16
+| CRT1 = 5.0%
+| CRT2 = 6.0%
+| CRT3 = 7.0%
+| CRT4 = 8.0%
+| CRT5 = 9.0%
+| SPD1 = 5
+| SPD2 = 5
+| SPD3 = 6
+| SPD4 = 6
+| SPD5 = 7
+| armor = Bandit's Overcoat
+| imagelv1a = [[File:Eqp_armour_0hig.png]]
+| imagelv2a = [[File:Eqp_armour_1hig.png]]
+| imagelv3a = [[File:Eqp_armour_2hig.png]]
+| imagelv4a = [[File:Eqp_armour_3hig.png]]
+| imagelv5a = [[File:Eqp_armour_4hig.png]]
+| namelv1a = Worn Overcoat
+| namelv2a = Durable Overcoat
+| namelv3a = Padded Overcoat
+| namelv4a = Bandit's Overcoat
+| namelv5a = ''The Uncatchable''
+| DODGE1 = 10
+| DODGE2 = 15
+| DODGE3 = 20
+| DODGE4 = 25
+| DODGE5 = 30
+| HP1 = 23
+| HP2 = 28
+| HP3 = 33
+| HP4 = 38
+| HP5 = 43
+}}
+
+==Trinkets==
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Highwayman has eight; 3 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, his trinkets are all either belt buckles, dagger sheathes or gunpowder. The Color of Madness DLC adds another gunpowder trinket, while The Crimson Court DLC adds a his neckerchief and a locket with a picture of the woman and child from his comic.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Highwayman}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Highwayman}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Highwayman}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/House of the Yellow Hand}}
+}}
+
+==Trivia==
+*Dismas, the name of the default Highwayman, is named after the penitent thief who was crucified next to Jesus of Nazareth.
+*The Highwayman and the [[Grave Robber]] have many similarities with each other. They are also the only class that share a unique Camp Skill, that being Gallows Humor.
+*In the comic covering his introduction, it's shown that he was originally one of the many Brigands preying on the roads leading to the Hamlet. In haste to bring down what he thought was an easy mark, he accidentally killed a woman and child who were taking shelter inside the carriage. Overcome with remorse, the Highwayman left his previous path behind and now adventures to make amends.
+**Chris Bourassa has [https://twitter.com/BourassaArt/status/1002710406207496192?s=09 tweeted] that they are not his wife and child, and that he was set up to rob the wrong coach.
+**Another theory is that the Highwayman killed the crusader's wife and son, based on the similarities the woman and child share with the crusader's family. Chris Bourassa has [https://twitter.com/bourassaart/status/781187090201600000 tweeted] that this theory is not true either.
+*The Highwayman's set of skills are unique among the other heroes for two reasons. He is the only hero whose entire moveset deals damage, and he is the only hero who has no offensive skill without damage modification. This makes The Guild's statement true.
+*Despite claiming he never misses, he actually misses enemy's eyes in another one of his lines when landing a critical.
+**This, however, could be referencing him landing a headshot (which usually lands "between the eyes", hence he "missed" the eye with it).
+* While most characters have seven trinkets, The [[Crusader]], [[Highwayman]], [[Plague Doctor]], and [[Vestal]] all have the most at eight.
+* Hinted at by one of his quotes when becoming hopeless or irrational, the Highwayman may have originally been a candlemaker.
+* Hinted at by some of his quotes when becoming abusive, fearful, or hopeless, the Highwayman may speak Yiddish or the universe's counterpart, saying ''drek'' upon being hit and ''feh'' upon switching positions or becoming abusive.
+* The Highwayman makes multiple references to literature when he becomes irrational, referencing Alice from ''Alice's Adventures in Wonderland'' and Wiglaf from ''Beowulf''.
+* The Highwayman's mouth and chin are usually covered by his scarf, but his full face is revealed in [[:File:If_It_Bleeds_promo.jpg|promotional art]] for {{CC-DLC|-}}. His full face can also be seen in [[:File:Highwayman_Story.png|various art]] for ''[[Darkest Dungeon II]]''.
+
+{{HeroesNav}}

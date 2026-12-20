@@ -1,0 +1,394 @@
+<div id="infobox" style="float:right; padding: 10px; width: 30em;">
+<tabber>
+|-|Head =
+{{EnemyInfobox
+| name = Flesh (Head)
+| image = [[File:Flesh_Head.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]] (1)
+| turns = [[File:Turnticker.png|20px]]
+| varA = Inchoate<br/>Flesh
+| varB = Unstable<br/>Flesh
+| varC = Formless<br/>Flesh
+| hpA = 100
+| hpB = 152
+| hpC = 204
+| hpD = 120
+| hpE = 184
+| hpF = 248
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 50%
+| protectionB = 60%
+| protectionC = 70%
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stunA = 50%
+| stunB = 70%
+| stunC = 90%
+| blightA = 20%
+| blightB = 40%
+| blightC = 60%
+| bleedA = 40%
+| bleedB = 60%
+| bleedC = 80%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 60%
+| movA = 200%
+| movB = 220%
+| movC = 240% 
+}}
+|-|Bone =
+{{EnemyInfobox
+| name = Flesh (Bone)
+| image = [[File:Flesh_Bone.png|285px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]] (1)
+| turns = [[File:Turnticker.png|20px]] 
+| varA = Inchoate<br/>Flesh
+| varB = Unstable<br/>Flesh
+| varC = Formless<br/>Flesh
+| hpA = 100
+| hpB = 152
+| hpC = 204
+| hpD = 120
+| hpE = 184
+| hpF = 248
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 70%
+| protectionB = 80%
+| protectionC = 90%
+| speedA = 1
+| speedB = 2
+| speedC = 3
+| stunA = 50%
+| stunB = 70%
+| stunC = 90%
+| blightA = 20%
+| blightB = 40%
+| blightC = 60%
+| bleedA = 40%
+| bleedB = 60%
+| bleedC = 80%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 60%
+| movA = 200%
+| movB = 220%
+| movC = 240% 
+}}
+|-|Heart =
+{{EnemyInfobox
+| name = Flesh (Heart)
+| image = [[File:Flesh_Heart.png|275px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]] (1)
+| turns = [[File:Turnticker.png|20px]] 
+| varA = Inchoate<br/>Flesh
+| varB = Unstable<br/>Flesh
+| varC = Formless<br/>Flesh
+| hpA = 100
+| hpB = 152
+| hpC = 204
+| hpD = 120
+| hpE = 184
+| hpF = 248
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 10
+| speedB = 11
+| speedC = 12
+| stunA = 10%
+| stunB = 30%
+| stunC = 50%
+| blightA = 0%
+| blightB = 20%
+| blightC = 40%
+| bleedA = 0%
+| bleedB = 20%
+| bleedC = 40%
+| debuffA = 0%
+| debuffB = 20%
+| debuffC = 40%
+| movA = 200%
+| movB = 220%
+| movC = 240% 
+}}
+|-|Butt =
+{{EnemyInfobox
+| name = Flesh (Butt)
+| image = [[File:Flesh_Butt.png|190px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]] (1)
+| turns = [[File:Turnticker.png|20px]] 
+| varA = Inchoate<br/>Flesh
+| varB = Unstable<br/>Flesh
+| varC = Formless<br/>Flesh
+| hpA = 100
+| hpB = 152
+| hpC = 204
+| hpD = 120
+| hpE = 184
+| hpF = 248
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 30%
+| protectionB = 40%
+| protectionC = 50%
+| speedA = 8
+| speedB = 9
+| speedC = 10
+| stunA = 25%
+| stunB = 45%
+| stunC = 65%
+| blightA = 40%
+| blightB = 60%
+| blightC = 80%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 60%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 60%
+| movA = 200%
+| movB = 220%
+| movC = 240% 
+}}
+</tabber></div>
+
+The '''Flesh''' is the second [[boss]] of the [[Warrens]], appearing after the [[Swine Prince]]. Like other bosses, it has three variations (Inchoate, Unstable, and Formless). It features 4 different parts that change each round, each of which has its own specific set of abilities and stats. Each part only has one action per round no matter what form it takes. Lastly, they all share the same [[Health Bar]]; thus, all four parts are alive and active until you deplete its health to 0. 
+
+__TOC__
+==Ancestor's Memories: The Flesh==
+{{quote|
+''My zeal for blood rituals and summoning rites had begun to ebb, as each attempt invariably brought only failure and disappointment. Progress was halting, and the rapidly accumulating surplus of wasted flesh had become burdensome.''
+
+''I could not store such a prodigious amount of offal, nor could I rid myself of it easily, possessed as it was by unnameable things from outer spheres. When excavations beneath the manor broke through into an ancient network of aqueducts and tunnels, I knew I had found a solution to the problem of disposal.''
+
+''The spasmodically squirming, braying, and snorting half-corpses were heaped each upon the other, until at last I was rid of them. The warrens had become a landfill of snout and hoof, gristle and bone - a mountainous, twitching mass of misshapen flesh, fusing itself together in the darkness.''
+
+[[File:Narration_load_warrens_04.wav|60px]][[File:Narration_load_warrens_05.wav|60px]][[File:Narration_load_warrens_06.wav|60px]]|[[The Ancestor]]}}
+
+==Behavior==
+The Flesh occupies all 4 ranks with randomly selected parts, which have a shared health bar. Each part has a unique attack and stats. At the start of every turn, the Flesh will morph, randomly transforming parts. It is possible to have multiple copies of the same part.
+
+* '''Head''' - Attacks the front two ranks, with the highest base damage and a chance to inflict {{Bleed|-}}. On Veteran and Champion, it has a small chance of targeting both ranks. Has high [[Protection|PROT]] and moderate {{Stun|-}} resistance. Unlike most Warrens enemies, it is more resistant to {{Bleed|-}} than {{Blight|-}}, though only slightly.
+* '''Bone''' - Attacks any single rank, dealing low damage with a chance to {{Stun|-}}. Has the highest [[Protection|PROT]] of all the parts, but also the lowest Speed, and is still vulnerable to {{Bleed|-}} and especially {{Blight|-}}.
+* '''Heart''' - Heals whichever part is in Rank 1. Has the highest Speed, but no [[Protection|PROT]] and little to no resistances (except against {{Move|-}}).
+* '''Butt''' - Attacks the back two ranks, with high base damage, the highest [[CRIT|CRIT]] chance, and a chance to inflict {{Blight|-}}. Like the Head, it can occasionally target both ranks on Veteran and Champion. Has higher Speed and {{Blight|-}} resistance than other attacking parts, but lower [[Protection|PROT]], {{Stun|-}} resistance, and {{Bleed|-}} resistance.
+
+All four parts are effectively immune to {{Move|-}}.
+
+== Abilities ==
+The Flesh has four different forms, and each one uses a different unique attack. The table below shows which form uses which attack.
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Maws of Life<br />(Head)
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=92.5
+|attack1crit=2
+|attack1damage=6-12
+|attack1effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2
+|attack1self=No Effect
+|attack2name=Bone Zephyr<br />(Bone)
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=82.5
+|attack2crit=1
+|attack2damage=2-4
+|attack2effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]
+|attack2self=No Effect
+|attack3name=Sanguine Stroke<br />(Heart)
+|attack3type=Support
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4 (allies).
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Skill_attribute_heal.png|20px]] Heal 4-8
+|attack3self=No Effect
+|attack4name=Undulating Invasion<br />(Butt)
+|attack4type=Melee
+|attack4req=3, 4.
+|attack4tar=3, 4.
+|attack4acc=92.5
+|attack4crit=6
+|attack4damage=5-9
+|attack4effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 2
+|attack4self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Maws of Life<br />(Head)
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2, 10% +1 Target.
+|attack1acc=98.75
+|attack1crit=6
+|attack1damage=8-16
+|attack1effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 3
+|attack1self=No Effect
+|attack2name=Bone Zephyr<br />(Bone)
+|attack2type=Melee
+|attack2req=1, 2, 3.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=88.75
+|attack2crit=1
+|attack2damage=3-5
+|attack2effect=[[File:Poptext_stun.png|20px]] 110% [[Stun]]
+|attack2self=No Effect
+|attack3name=Sanguine Stroke<br />(Heart)
+|attack3type=Support
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4 (allies).
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Skill_attribute_heal.png|20px]] Heal 5-10
+|attack3self=No Effect
+|attack4name=Undulating Invasion<br />(Butt)
+|attack4type=Melee
+|attack4req=3, 4.
+|attack4tar=3, 4, 10% +1 Target.
+|attack4acc=98.75
+|attack4crit=12
+|attack4damage=6-13
+|attack4effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3
+|attack4self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Maws of Life<br />(Head)
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2, 20% +1 Target.
+|attack1acc=112.5
+|attack1crit=9
+|attack1damage=12-22
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 4
+|attack1self=No Effect
+|attack2name=Bone Zephyr<br />(Bone)
+|attack2type=Melee
+|attack2req=1, 2, 3.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=102.5
+|attack2crit=1
+|attack2damage=4-7
+|attack2effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]
+|attack2self=No Effect
+|attack3name=Sanguine Stroke<br />(Heart)
+|attack3type=Support
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4 (allies).
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Skill_attribute_heal.png|20px]] Heal 6-12
+|attack3self=No Effect
+|attack4name=Undulating Invasion<br />(Butt)
+|attack4type=Melee
+|attack4req=3, 4.
+|attack4tar=3, 4, 20% +1 Target.
+|attack4acc=112.5
+|attack4crit=14
+|attack4damage=9-17
+|attack4effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 4
+|attack4self=No Effect
+}}
+</tabber>
+
+==Trophy==
+After the Flesh is defeated on Champion difficulty, it will drop a heart as a [[Trinkets|Trophy]].
+{{TrinketsTable|
+{{Trinkets/Unique/Flesh}}
+}}
+
+==Strategy==
+3 of the 4 body parts have high [[PROT]] so damage over time is usually preferred to direct damage. Cleaves (especially DoT cleaves) are also highly effective because all the body parts share a single health bar. If using direct damage, targeting the Heart is most effective, but this is slightly RNG-dependent since the Heart may not spawn in range of the hero's strongest attacks. An alternative is to use a strong PROT debuff, like the [[Houndmaster]]'s ''Target Whistle''.
+
+The Flesh deals extremely high damage along with {{Stun|-}}, {{Bleed|-}}, and {{Blight|-}}. The on-hit damage of both the Maw and the Butt is high enough for a crit to potentially bring a hero to Death's Door, after which Bleed or Blight can immediately kill them. Being able to resist or remove {{Bleed}}/{{Blight}}/{{Stun}} can greatly reduce risk in this fight. 
+
+===Team Selection===
+====Preferred Heroes====
+* [[Abomination (Darkest Dungeon)|Abomination]] - Has good damage output with Beast's Bile and has good base Blight resist. Can also Transform in a pinch to heal himself and try to hit a Heart in the first 3 Ranks with Rage.
+* [[Arbalest (Darkest Dungeon)|Arbalest]] - Can deal huge amounts of damage to any target with {{Mark|-}}. Best paired with a Houndmaster's {{Mark|-}}, but Bounty Hunter is also viable. She also has a lot of health and can heal heroes in an emergency. She is also the only hero who can remove {{Stun|-}} from another hero.
+* {{CC-DLC}}[[Flagellant (Darkest Dungeon)|Flagellant]] - Amazing {{Bleed|-}} with both Rain of Sorrows and Exsanguinate. Reclaim can prevent Death's Door checks from Bleed and Blight, which is the main way the Flesh kills heroes. The Flagellant's high Bleed resist also helps keep him alive against the Head, which is the main damage-dealing part that will be attacking him.
+* [[Houndmaster (Darkest Dungeon)|Houndmaster]] - ''[[Houndmaster_(Darkest_Dungeon)#Hound's_Harry|Hound's Harry]]'' is arguably one of the strongest skills against the Flesh. It can {{Bleed|-}} all 4 parts, as well as a significant amount of {{Burn|-}} when buffed ''[[Runaway_(Darkest_Dungeon)#Play_with_Fire|Play with Fire]]'' and trinkets like the ''[[Trinkets_(Darkest_Dungeon)#Jar_of_Ash|Jar of Ash]]''. Can {{Guard|-}} someone in a pinch. ''Target Whistle'' is a {{Mark|-}} as well as the best PROT debuff in the game, so he enables other {{Mark}} users to deal huge damage and effectively ignore PROT.
+* [[Leper (Darkest Dungeon)|Leper]] - Extremely survivable. PROT can negate some of his damage output, but he can spend a turn using Revenge to buff his damage instead. [[Leper/Strategy#Solo/Duo Leper|Duo Leper]] is actually one of the strongest compositions for the Flesh, since it effectively negates the Flesh's damage to the back ranks. The two Lepers can simply outlast the Flesh and ''Chop'' it to death.
+* [[Plague Doctor (Darkest Dungeon)|Plague Doctor]] - Can apply large amounts of {{Blight|-}} and remove Bleed and Blight from the party. Blinding Gas also helps at keeping the backline safe from Butt crits, and even if she does get hit, her high Blight resistance makes a Death's Door check less likely.
+* {{FE-DLC}}[[Runaway (Darkest Dungeon)|Runaway]] - Can apply large amounts of {{Burn|-}}, which cannot be resisted. ''[[Runaway_(Darkest_Dungeon)#Play_with_Fire|Play with Fire]]'' synergises very well with multi-target attacks. Allies like the Houndmaster or Shieldbreaker can Burn all four parts of Flesh in a single move, greatly speeding up the fight. ''[[Runaway_(Darkest_Dungeon)#Hearthlight|Hearthlight]]'' and ''[[Runaway_(Darkest_Dungeon)#Pile_of_Ash|Piles of Ash]]'' can also greatly boost the party's CRIT and apply even more Burn.
+* [[Shieldbreaker (Darkest Dungeon)|Shieldbreaker]] - Pierce ignores PROT completely. At higher levels, Impale can {{Blight|-}} all parts at once. She is a bit more frail than the Houndmaster, but Serpent's Sway can help keep her safe. Bear in mind that she cannot use Impale on every turn, as it forces her to move back.
+
+====Reasonable Choices====
+* [[Antiquarian]] - She is very strong, optimal even, in a purely DODGE-focused strategy. Otherwise her damage and support abilities are quite weak.
+* [[Bounty Hunter]] - His Mark can take off large chunks of the PROT the parts have, enabling big on-hit damage output against all parts except the Bone. Since the Flesh is counted as a size 4 enemy, Planned Takedown will also increase the Bounty Hunter's damage output.
+* [[Crusader]] - A strong generalist hero with good reach and decent damage. Can heal in an emergency.
+* [[Grave Robber]] - Can either use Lunge on a Heart for big on-hit damage or bypass the other parts' PROT with Pick to the Face or Poison Darts. However, her low HP can be a liability.
+* [[Hellion]] - Can deal good amounts of single-target Bleed with either If It Bleeds or Bleed Out. Can also deal good on-hit damage against the Heart at any position.
+* [[Highwayman]] - Can deal good damage to any position or facilitate applying Bleed with Open Vein. 
+* [[Jester]] - Can deal good damage with Harvest, but has low HP and resistances.
+* [[Man-at-Arms]] - Doesn't deal much damage, but can focus on buffs, debuffs and {{Guard|-}} to support the party. ''Bolster'' and ''Retribution'' are very good in a DODGE party.
+
+====Discouraged Heroes====
+* [[Occultist]] - Low health and low damage. His normal strengths (debuff, support, and stun abilities) are not useful in this fight. His healing is also notoriously unreliable. 
+* [[Vestal]] - Very low damage, and her healing is not enough to counteract the Flesh's huge damage output.
+
+==Gallery==
+<gallery>
+Flesh-head.gif|Flesh Head's combat animation
+Flesh bite.png|Maws of Life
+Flesh Head.png|Head defending
+Flesh-bone.gif|Flesh Bone's combat animation
+Flesh melee.png|Bone Zephyr
+Flesh Bone.png|Bone defending
+Flesh-heart.gif|Flesh Heart's combat animation
+Flesh Heart.png|Sanguine Stroke
+Flesh heart defend.png|Heart defending
+Flesh-butt.gif|Flesh Butt's combat animation
+Flesh ranged.png|Undulating Invasion
+Flesh Butt.png|Butt defending
+</gallery>
+
+==Video==
+{{#ev:youtube|x3ias4WKi4c|350|left|The Inchoate Flesh boss fight}}
+{{-}}
+
+== Trivia ==
+*The Flesh takes heavy inspiration from the 1982 film "The Thing."
+*The Flesh does not drop [[Blueprint]]s because it is actually made up of four size 1 enemies and its drops would consequently be quadrupled as well.
+
+==Related Enemies==
+===Swinefolk===
+*[[Swine Chopper]]
+*[[Swine Slasher]]
+*[[Swine Wretch]]
+*[[Swine Drummer]]
+*[[Swinetaur]]
+*[[Swine Skiver]]
+===Bosses===
+*[[Swine Prince]]
+*[[Wilbur]]
+
+
+{{BossesNav}}
+[[Category:Swine]]
+[[Category:Beast]]

@@ -1,0 +1,277 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Hag
+| image = [[File:Hag_Sprite.png|300px]]
+| enemyclass = [[Enemy_Type|Human]]
+| size = [[Size|Large]] (2)
+| turns = [[File:turnticker.png]][[File:turnticker.png]]
+| varA = Wizened<br/>Hag
+| varB = Hag
+| varC = Hag<br/>Witch
+| hpA = 66
+| hpB = 99
+| hpC = 135
+| hpD = 80
+| hpE = 119
+| hpF = 162
+| dodgeA = 5%
+| dodgeB = 13.75%
+| dodgeC = 27.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stunA = 100%
+| stunB = 120%
+| stunC = 140%
+| blightA = 60%
+| blightB = 80%
+| blightC = 100%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 60%
+| debuffA = 40%
+| debuffB = 60%
+| debuffC = 80%
+| movA = 200%
+| movB = 220%
+| movC = 240% 
+}}
+</div>
+
+The Wizened Hag/Hag/Hag Witch is a [[Enemy_Type|Human]] [[boss]] that appears in the [[Weald]]. 
+
+__TOC__
+{{clear}}
+==Ancestor's Memoirs: The Hag==
+
+{{quote|
+''I had collected many rare and elusive volumes on ancient herbal properties and was set to enjoy several weeks immersed in comfortable study. My work was interrupted, however, by a singularly striking young woman who insisted on repeated calls to the house.''
+
+''Her knowledge of horticulturalism and its role in various arcane practices impressed me greatly. My licentious impulse gave way to a genuine professional respect, and together, we began to plant, harvest, and brew.''
+
+''As time wore on, her wild policy of self-experimentation grew intolerable. She quaffed all manner of strange fungi, herbs, and concoctions, intent on gaining some insight into the horror we both knew to be growing beneath us. The change in her was appalling, and no longer able to stomach it, I sent her to live in the weald, where her wildness would be welcomed.''
+
+[[File:Narration_load_weald_01.ogg|60px]]
+[[File:Narration_load_weald_02.ogg|60px]]
+[[File:Narration_load_weald_03.ogg|60px]]|[[The Ancestor]]}}
+
+==Behavior==
+
+The Hag always appears taking up rank 3 and 4, while her pot takes up ranks 1 and 2; neither she nor her pot can be moved from those positions. When empty, the pot cannot be damaged unless you only have one character left.
+
+During the first turn of the battle, she will use Into the Pot! on one of your heroes. This places them in the [[Cauldron]], where they cannot do anything and take constant HP damage every time you or the Hag makes a move. The Hag has multiple moves per turn.
+
+The filled [[Cauldron]] has substantially less HP and can be attacked down to 0 HP to tip it over, which releases the trapped hero into the front spot of your group. The pot immediately respawns, however, and the Hag will duly put another hero in on her next move (possibly the same one). The pot automatically tips over when the hero inside reaches death's door. The pot doesn't have a lot of HP in this stage and doesn't cause a huge amount of damage to the trapped hero per tick (but it will mount up). Therefore, it's worth maintaining DPS from all your heavy hitters on the Hag and getting her down as soon as you can whilst whittling down the pot with your smaller guns. 
+
+It is worth noting that a hero currently inside the pot will not retreat with the rest of the party, but will instead count as having died. Furthermore, if three of your heroes die and the fourth is in the pot, you lose the battle and the hero in the pot is counted as dead.
+
+Whilst a hero is inside the pot, the Hag uses Seasoned to Perfection, Meat Tenderizer, and Taste the Stew on the rest of the party, concentrating mostly on building stress. None of them do much damage, but since the Hag gets multiple turns and Meat Tenderizer hits the whole party, they are extremely dangerous to heroes at death's door. If there's only one hero left alive or all party members are at death's door, she will only use Meat Tenderizer.
+
+==Strategy==
+The Hag permanently sits in slots 3+4 and cannot be moved, so hitting these slots is required for the fight. She also has high resistance to stuns and blights, but she is somewhat vulnerable to bleeds. With 2 actions per round, bleeds and blights will tick quickly. Slots 1+2 are always taken up by the pot, which cannot be moved or destroyed. 
+
+You must be prepared to fight her with 3 heroes, as 1 will spend the fight in the pot. Even if they get out, she will promptly chuck someone else in. When someone is taken, whoever was behind them will move forward. Since you can't predict who will get thrown in, you must also be prepared for everyone to move forward at least one slot. 
+
+The pot deals 8.75% of a hero's max HP per action, including actions by both the party and the Hag. This will bring a hero from max HP down to 0 after roughly 12 actions, or 2 and a half rounds. However, the pot will not kill a hero outright; instead, the hero will automatically be dumped out when they reach 0 HP. This is the only real danger in the fight, as the Hag does little damage on her own. Rather, her frequent actions, especially the multi-target Meat Tenderizer, are designed to finish off heroes who exit the pot on Death's Door. Timely healing is key in disrupting this lethal combo.
+
+Although it is possible to hit the pot to dump a hero early, it is often a waste of time, as the Hag will simply throw someone in again. Thus, unless the Hag happens to put your main damage dealer in the pot, it is usually preferable to simply focus on damaging the Hag. With a well-chosen party, it is entirely possible to defeat the Hag before even one hero gets boiled down to Death's Door. The best heroes for the job are those who can deal high damage to the back ranks, even if they themselves are forced to move forward.  Ripostes can also be useful, as the Hag frequently hits the entire party with Meat Tenderizer and will often be choosing from only 3 targets. If a hero does get boiled down to 0 HP, you will need to be ready to heal them immediately, but it's impossible for this to be 100% consistent. The only way to truly avoid risking a death is to kill the Hag as fast as possible. 
+
+[[Aegis Scale|Aegis Scales]] will not prevent a hero from being thrown into the pot, but they will block the first hit a hero at Death's Door would have received after exiting the pot, giving you a bit more time to heal them. Since Into The Pot! is the first skill the Hag will use, you can activate the Scales on all four heroes before entering the boss's room, as being put in the pot will not remove the buff.
+
+When the Hag is slain, the pot will immediately release whoever is trapped and end the fight.
+
+==Team Selection==
+===Preferred Heroes===
+*[[Abomination]] - The highest base damage against Rank 3 with [[Abomination#Rage|Rage]]. Very unlikely to be moved out of position if he starts the battle in Position 1. Make sure he's in rank 2 for most of the preceding dungeon, though. 
+*[[Arbalest]]/[[Musketeer]] - With Marking support from other party members, she can deal very high damage to the Hag. While she can't attack from the frontlines after leaving the Pot, the fight should usually be over before she takes her next action. In the case the fight lasts longer, she can instantly recover with just a single action by moving backwards. 
+*[[Hellion]] - [[Hellion#If_it_Bleeds|If It Bleeds]] deals incredible damage to Hag from pretty much any position, which allows Hellion to constantly deal damage. [[Hellion#Iron_Swan|Iron Swan]] deals more immediate damage, so a good rule of thumb is to use [[Hellion#If_it_Bleeds|If It Bleeds]] on round 1 and [[Hellion#Iron_Swan|Iron Swan]] afterwards, since after the first round there will typically not be enough time left in the fight for the damage to catch up to Iron Swan. Hellion provides a consistent and high source of damage, which is extremely helpful for bursting Hag down.
+*[[Highwayman]] - Both [[Highwayman#Duelist's Advance|Duelist's Advance]] and [[Highwayman#Pistol_Shot|Pistol Shot]] can deal good damage against the Hag. His Riposte triggers frequently, since only 3 heroes can be targeted and the Hag often attacks the entire party with Meat Tenderizer. [[Highwayman#Pistol_Shot|Pistol Shot]] also deals a bit of extra damage against Marked Targets, which is a nice small bonus for Mark teams. He has to start in Rank 4 though, since the Hag will throw someone into the pot and he will move forward, for a total of 2 spaces forward. To still be able to [[Highwayman#Pistol_Shot|Pistol Shot]] after that, he has to start in Rank 4. If the Highwayman does end up in Rank 1, he can use [[Highwayman#Point_Blank_Shot|Point Blank Shot]] to reposition himself and free an ally from the pot at the same time, although this is not desirable.
+*[[Houndmaster]] - Can deal huge damage against the Hag with [[Houndmaster#Hound's Rush|Hound's Rush]], especially after using a Dog Treat, and provide support with his Mark. His Guard isn't great for saving Heroes that exited the pot, since the Hag can bypass his Guard with Meat Tenderizer, but it's better than letting that Hero sit on Death's Door without any defenses. Because he is relatively fast, his Guard can also be used before someone gets thrown into the pot to prevent a specific hero from being taken, and since his Guard raises his Dodge, it improves his chances of dodging the attack altogether, significantly increasing the amount of time it takes for the Hag to put someone on Death's Door. That being said, it's usually better to just have him attack. Unless he is in position 2, he also keeps his damage no matter which hero gets potted.
+*[[Occultist]] - Occultist brings a source of healing to fall back on if something goes horribly wrong (albeit not the most consistent one), but more importantly is able to mark Hag for other characters. This lets him meaningfully contribute to the Hag fight, while also being excellent in the preceding dungeon.
+
+===Reasonable Choices===
+*[[Bounty Hunter]] - He can Mark the Hag for other party members, deal direct damage with [[Bounty_Hunter#Finish Him|Finish Him]], or inflict Bleed and increase the damage she receives with [[Bounty_Hunter#Caltrops|Caltrops]]. Just solid damage all around, but other heroes often simply do much more. 
+*[[Grave Robber]] - [[Grave_Robber#Lunge|Lunge]] can be used to deal massive burst damage to the Hag on the first round, and [[Grave_Robber#Thrown_Dagger|Thrown Dagger]] is a decent source of damage afterwards. Since burst damage is so good into Hag, she's a fine choice just for how good she is on round one.
+*[[Flagellant]] - [[Flagellant#Rain of Sorrows|Rain of Sorrows]] can deal respectable damage, but he still struggles to match the damage output of true damage dealers. If he gets put in the pot, he can use [[Flagellant#Redeem|Redeem]] to heal himself after getting out, but the skill is unlikely to see use otherwise, as the Hag does little damage to heroes outside the pot. [[Flagellant#Reclaim|Reclaim]] is largely ineffective for saving heroes from Death's Door because the healing happens when the character takes their next action, and in the case of someone who just exited the pot, that will not happen until the next round of combat.
+*[[Jester]] - [[Jester#slice-off|Slice Off]] offers decent damage, and so does finale. The fight isn't long enough for battle ballad to be good, though, and solo is also unlikely to find its normal amounts of value, leaving him as a mediocre midline damage engine. He is, however, very strong in the preceding Weald dungeon. 
+*[[Shieldbreaker]] - Her abundance of movement skills allows her to easily fix the positions of other heroes, and she deals OK damage to the Hag. Not the best in the dungeon leading up to her, and the damage numbers are fairly underwhelming given Hag's blight resistance is too high to use [[Shieldbreaker#Captivate|Captivate]].
+*[[Man-at-Arms]] - Like the Highwayman, he can use Riposte to get frequent counterattacks against the Hag, but his damage output is still not very high. Man-At-Arms' best quality in the Hag fight comes in how strong he is in the dungeon leading up to her, giving you a lot more leeway in the non-Hag parts of the dungeon. Bellow also remains a strong ability, although since it does not affect the damage output of the pot it is far from at its best. He's likely to end up using a lot of [[Man-at-Arms#crush|Crush]], which is pretty mediocre.
+
+===Discouraged Heroes===
+*[[Antiquarian]] - Very low offensive power. Her Dodge buffs take too long to ramp up to reliably dodge "Into the Pot!" and do not affect anyone in the pot, and [[Antiquarian#protect-me|Protect Me]] is useless, so her best qualities have no effect in this fight.
+*[[Vestal]] - Very low offensive power, and if she gets put in the pot, she will be left unable to use her healing skills after being dumped out in Position 1. She is the best at outhealing the Hag's damage and getting someone back to high HP after they exit the pot, but that is very rarely useful, since Hag's damage is unlikely to threaten anything and simply preventing someone from exiting the pot while the fight is still ongoing by doing more damage is more useful.
+*[[Plague Doctor]] - Due to the Hag's high blight resistance, the Plague Doctor struggles to consistently damage the Hag. This mostly forces her into using [[Plague_Doctor#Emboldening Vapors|Emboldening Vapors]] to help the team's damage output, and the fight isn't long enough for this to pay off compared to any other damage dealer.
+*[[Crusader]] - His only way of hitting the Hag is [[Crusader#Holy Lance|Holy Lance]], and with the Hag constantly trying to throw heroes into the pot, it can be difficult to keep him in the back ranks. If he's only able to use one [[Crusader#Holy Lance|Holy Lance]], he's going to contribute very very little.
+
+===Niche===
+*[[Leper]] - The Leper is generally discouraged due to his lack of reach. However, he is incredibly effective, possibly the best, in one niche: soloing the Hag. As a solo hero he cannot be kidnapped, and with sufficient PROT, he can reduce incoming damage to the point where the Hag's attacks barely affect him, allowing him to slowly whittle down the Hag with [[Leper#Intimidate|Intimidate]], occasionally healing with [[Leper#Solemnity|Solemnity]] as necessary.
+
+==Trophy==
+After completing the Hag's champion quest, she will drop her ladle as a [[Trinkets|Trophy]].
+{{TrinketsTable|
+{{Trinkets/Unique/Hag}}
+}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Into The Pot!
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=102.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Put targeted hero into the [[Cauldron]]*<br/>
+per_turn_damage 8.75%
+|attack1self=No Effect
+|attack2name=Meat Tenderizer
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=87.5
+|attack2crit=6
+|attack2damage=2-4
+|attack2effect=No Effect
+|attack2self=No Effect
+|attack3name=Season to Perfection**
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=102.5
+|attack3crit=0
+|attack3damage=1
+|attack3effect=[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -10 ACC, -25% DMG<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=No Effect
+|attack4name=Taste the Stew**
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4.
+|attack4acc=102.5
+|attack4crit=0
+|attack4damage=1
+|attack4effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack4self=[[File:Skill_attribute_heal.png|20px]] Heal 6
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Into The Pot!
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=108.75
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Put targeted hero into the [[Cauldron]]*<br/>
+per_turn_damage 8.75%
+|attack1self=No Effect
+|attack2name=Meat Tenderizer 
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=93.75
+|attack2crit=12
+|attack2damage=3-5
+|attack2effect=No Effect
+|attack2self=No Effect
+|attack3name=Season to Perfection**
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=108.75
+|attack3crit=0
+|attack3damage=1-2
+|attack3effect=[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -10 ACC, -25% DMG<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=No Effect
+|attack4name=Taste the Stew**
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4.
+|attack4acc=108.75
+|attack4crit=0
+|attack4damage=2
+|attack4effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack4self=[[File:Skill_attribute_heal.png|20px]] Heal 10
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Into The Pot!
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=122.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Put targeted hero into the [[Cauldron]]*<br/>
+per_turn_damage 8.75%
+|attack1self=No Effect
+|attack2name=Meat Tenderizer 
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=107.5
+|attack2crit=14
+|attack2damage=4-7
+|attack2effect=No Effect
+|attack2self=No Effect
+|attack3name=Season to Perfection**
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=122.5
+|attack3crit=0
+|attack3damage=1-3
+|attack3effect=[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -10 ACC, -25% DMG<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=No Effect
+|attack4name=Taste the Stew**
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4.
+|attack4acc=122.5
+|attack4crit=0
+|attack4damage=2
+|attack4effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack4self=[[File:Skill_attribute_heal.png|20px]] Heal 14
+}}
+</tabber>
+<nowiki>*</nowiki> <sub>While in the cauldron, a hero cannot attack and will take damage each turn.</sub>
+
+<nowiki>**</nowiki> <sub>Used only if a hero is in the pot.</sub>
+
+==Video==
+
+{{#ev:youtube|hdsm9UAUlH0|250|left|The Wizened Hag boss fight}}
+<div style="clear: both;"></div>
+
+==Gallery==
+<gallery>
+Hag.gif|Hag's combat animation
+Hag_Sprite.png|Taste the Stew
+Hag_spell.png|Into the Pot!
+Hag season.png|Season to Perfection
+Hag tenderize.png|Meat Tenderizer
+Hag defend.png|Defending
+</gallery>
+
+== Related Enemies ==
+===Weald===
+*[[Fungal Scratcher]]
+*[[Fungal Artillery]]
+*[[Crone]]
+*[[Unclean Giant]]
+*[[Hateful Virago]]
+*[[Necrotic Fungus]]
+===Bosses===
+*[[Cauldron]]
+
+{{BossesNav}}
+[[Category:Human]]

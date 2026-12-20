@@ -1,0 +1,458 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Flagellant (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Flagellant
+| image = [[File:The Flagellant.png|350px]]
+| maxhp = 22
+| maxhpperrank = 4
+| dodge = 0
+| dodgeperrank = 5
+| protection = 0
+| speed = 6
+| speed2 = 6
+| speed3 = 8
+| speed4 = 8
+| speed5 = 9
+| accuracy = 0
+| criticalhit = 2
+| criticalhit2 = 3
+| criticalhit3 = 4
+| criticalhit4 = 5
+| criticalhit5 = 6
+| damage = 3-6
+| damage2 = 4-7
+| damage3 = 4-8
+| damage4 = 5-10
+| damage5 = 5-11
+| stun = 50
+| blight = 30
+| disease = 40
+| deathblow = 73
+| mov = 50
+| bleed = 65
+| debuff = 30
+| trap = 0
+| religious = Yes
+| forward = 3
+| backward = 1
+| provisions = None
+| critbonus = +20% <span class="bleed">Bleed</span> Skill Chance
+}}
+</div>
+{{quote|There is power in the Blood, for those with the fortitude to pay the price.|[[The Ancestor]]}}
+
+{{CC-DLC}} The '''Flagellant''' is one of the playable [[Heroes (Darkest Dungeon)|Heroes]] in ''[[Darkest Dungeon]]'', exclusive to {{CC-DLC|-}} DLC.
+
+The Flagellant has one of the strongest [[bleed]]s and [[Health#Healing|healing]] skills especially while he's at low health.
+He is placed in ranks 1-2 where he can use his attacks, but all his supporting skills can be used at any rank.
+
+__TOC__
+==Unique Attributes==
+*He will refuse to embark with another Flagellant in the party, as "the burden of suffering cannot be shared."
+*As his name suggests, he will only use the [[Abbey|Penance Hall]] for Stress Relief. This will always heal 100 stress, or 90 if "The Town is Abuzz!" [[Town Events|Town Event]] is active. He also cannot gain any negative Quirks that restrict him to other town activities for Stress Relief unless he interacts with certain curios that will give him them, i.e. [[Curio#Warrens_Curios|Moonshine Barrel]].
+*The only [[Affliction]] the Flagellant can receive is Rapturous, which gives +25% DMG, +3 SPD, and -20 DODGE. While Rapturous, the Flagellant will often randomly attack enemies, other party members, or even himself, among other effects. He can never obtain a Virtue, and will always become Rapturous upon reaching 100 stress.
+**However, if he dies in the {{CoM-DLC|[[Farmstead]]}}, he will be Refracted instead.
+*When the Flagellant falls below 40% HP, he receives a buff for +20% DMG and +7% CRIT. He will also become able to use his emergency heal skills (Redeem and Exsanguinate) if they're enabled during the battle.
+*When the Flagellant reaches [[Death's Door]], every other member of the party is healed for 10% of their max HP, and the Flagellant obtains a buff for +5 ACC, +20% DMG, +2 SPD, and +20% Stun, Bleed, Blight, and Debuff Resist. Additionally, he will also never gain ''Death's Door'' Recovery debuffs.
+** However, he will still get Recovery debuffs from [[Heart attack]]s.
+* In total, if the Flagellant is '''<u>both</u>''' at Death's Door and [[Affliction|Rapturous]], he receives a grand total of: +65% DMG, +7 CRT, +5 SPD, +20% Stun/Bleed/Blight/Debuff resistance, and a -20 DODGE.
+*Should the Flagellant [[death|die]], he will [[stun]] (125% base) all enemies as his last act, and heal the remaining party members for 10 HP.
+
+== Combat Skills==
+{{quote|The Flagellant belongs to an extremist faction within the church, and is generally regarded with a toxic mixture of fear, awe and disgust. The power he draws from martyrdom is as effective as it is unsettling - in one moment he is a fountain of healing renewal, and the next, a conduit of terrible wrath. His full potential is realized only on the brink of madness... or death.|[[Guild]]}}
+
+Note: New Flagellants will always come with the Punish skill.
+
+"Exhaustion" debuffs (From ''Exsanguinate'' and ''Redeem'') cannot be cleared by Medicinal Herbs.
+
+(All buffs and debuffs last for 3 rounds unless otherwise specified.) 
+
+{{heroability
+|name=Punish
+|image=Flagellant.ability.one.png ‎
+|heal=
+|range=Melee
+|rank=12
+|target=12
+|value=100%
+|accuracy=95
+|crit=5%
+|effect=<span class="bleed">Bleed</span> (100% base) 4 pts/rd for 3 rds<br>-20% <span class="bleed">Bleed</span> Resist (100% base, 3 rds)
+|self=
+|valuelv2=100%
+|accuracylv2=100
+|critlv2=6%
+|effectlv2=<span class="bleed">Bleed</span> (110% base) 4 pts/rd for 3 rds<br>-23% <span class="bleed">Bleed</span> Resist (110% base, 3 rds)
+|selflv2=
+|valuelv3=100%
+|accuracylv3=105
+|critlv3=7%
+|effectlv3=<span class="bleed">Bleed</span> (120% base) 5 pts/rd for 3 rds<br>-26% <span class="bleed">Bleed</span> Resist (120% base, 3 rds)
+|selflv3=
+|valuelv4=100%
+|accuracylv4=110
+|critlv4=8%
+|effectlv4=<span class="bleed">Bleed</span> (130% base) 5 pts/rd for 3 rds<br>-30% <span class="bleed">Bleed</span> Resist (130% base, 3 rds)
+|selflv4=
+|valuelv5=100%
+|accuracylv5=115
+|critlv5=9%
+|effectlv5=<span class="bleed">Bleed</span> (140% base) 6 pts/rd for 3 rds<br>-33% <span class="bleed">Bleed</span> Resist (140% base, 3 rds)
+|selflv5=
+|sound1=[[File:Char al fl punish.wav]]
+|sound2=[[File:Char al fl punish miss.wav]]
+}}
+{{heroability
+|name=Rain of Sorrows
+|image=Flagellant.ability.two.png ‎
+|heal=
+|range=Melee
+|rank=12
+|target=3+4
+|value=-67%
+|accuracy=95
+|crit=2%
+|effect=<span class="bleed">Bleed</span> (100% base) 3 pts/rd for 3 rds<br>-20% <span class="bleed">Bleed</span> Resist (100% base, 3 rds)
+|self=
+|valuelv2=-67%
+|accuracylv2=100
+|critlv2=3%
+|effectlv2=<span class="bleed">Bleed</span> (110% base) 3 pts/rd for 3 rds<br>-23% <span class="bleed">Bleed</span> Resist (110% base, 3 rds)
+|selflv2=
+|valuelv3=-67%
+|accuracylv3=105
+|critlv3=4%
+|effectlv3=<span class="bleed">Bleed</span> (120% base) 4 pts/rd for 3 rds<br>-26% <span class="bleed">Bleed</span> Resist (120% base, 3 rds)
+|selflv3=
+|valuelv4=-67%
+|accuracylv4=110
+|critlv4=5%
+|effectlv4=<span class="bleed">Bleed</span> (130% base) 4 pts/rd for 3 rds<br>-30% <span class="bleed">Bleed</span> Resist (130% base, 3 rds)
+|selflv4=
+|valuelv5=-67%
+|accuracylv5=115
+|critlv5=6%
+|effectlv5=<span class="bleed">Bleed</span> (140% base) 5 pts/rd for 3 rds<br>-33% <span class="bleed">Bleed</span> Resist (140% base, 3 rds)
+|selflv5=
+|sound1=[[File:Char al fl rainofsorrows.wav]]
+|sound2=[[File:Char al fl rainofsorrows miss.wav]]
+}}
+{{heroability
+|name=Exsanguinate
+|image=Flagellant.ability.three.png 
+|heal=
+|range=melee
+|rank=12
+|target=12
+|Limit=3 Uses per Battle<br>Only usable below 40% HP
+|value=100%
+|accuracy=90
+|crit=3%
+|effect=<span class="bleed">Bleed</span> (100% base)<br>5 pts/rd for 3 rds
+|self=<span class="heal">Heal</span> 35% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|valuelv2=100%
+|accuracylv2=95
+|critlv2=4%
+|effectlv2=<span class="bleed">Bleed</span> (110% base)<br>6 pts/rd for 3 rds
+|selflv2=<span class="heal">Heal</span> 39% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|valuelv3=100%
+|accuracylv3=100
+|critlv3=5%
+|effectlv3=<span class="bleed">Bleed</span> (120% base)<br>7 pts/rd for 3 rds
+|selflv3=<span class="heal">Heal</span> 42% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|valuelv4=100%
+|accuracylv4=105
+|critlv4=6%
+|effectlv4=<span class="bleed">Bleed</span> (130% base)<br>8 pts/rd for 3 rds
+|selflv4=<span class="heal">Heal</span> 46% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|valuelv5=100%
+|accuracylv5=110
+|critlv5=7%
+|effectlv5=<span class="bleed">Bleed</span> (140% base)<br>9 pts/rd for 3 rds
+|selflv5=<span class="heal">Heal</span> 50% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|sound1=[[File:Char al fl exsanguinate.wav]]
+|sound2=[[File:Char al fl exsanguinate miss.wav]]
+}}
+{{heroability
+|name=Reclaim
+|image=Flagellant.ability.four.png 
+|heal=yes
+|range=
+|rank=1234
+|target=1234
+|value=2 pts/rd for 2 rds
+|accuracy=
+|crit=
+|effect=
+|self=<span class="bleed">Bleed</span> (120% base)<br>3 pts/rd for 3 rds
+|valuelv2=2 pts/rd for 3 rds
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=<span class="bleed">Bleed</span> (130% base)<br>3 pts/rd for 3 rds
+|valuelv3=3 pts/rd for 2 rds
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=<span class="bleed">Bleed</span> (140% base)<br>4 pts/rd for 3 rds
+|valuelv4=3 pts/rd for 3 rds
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=<span class="bleed">Bleed</span> (150% base)<br>4 pts/rd for 3 rds
+|valuelv5=4 pts/rd for 3 rds
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=<span class="bleed">Bleed</span> (160% base)<br>5 pts/rd for 3 rds
+|sound1=[[File:Char al fl reclaim.wav]]
+}}
+{{heroability
+|name=Redeem
+|image=Flagellant.ability.five.png 
+|heal=yes
+|range=
+|rank=1234
+|target=1234
+|Limit=2 Uses per Battle<br>Only usable below 40% HP
+|value=33%<br>max HP
+|accuracy=
+|crit=
+|effect=
+|self=<span class="heal">Heal</span> 35% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|valuelv2=35%<br>max HP
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=<span class="heal">Heal</span> 39% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|valuelv3=37.5%<br>max HP
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=<span class="heal">Heal</span> 42% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|valuelv4=40%<br>max HP
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=<span class="heal">Heal</span> 46% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|valuelv5=43%<br>max HP
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=<span class="heal">Heal</span> 50% max HP<br>-25% <span class="heal">Healing</span> Skills<br>-25% <span class="heal">Healing</span> Received<br>-3 SPD<br>(3 rds)
+|sound1=[[File:Char al fl redeem.wav]]
+}}
+{{heroability
+|name=Endure
+|image=Flagellant.ability.six.png 
+|heal=buff
+|range=
+|rank=1234
+|target=1234
+|value=
+|accuracy=
+|crit=
+|effect=-10 '''Stress'''
+|self=+10 '''Stress'''<br>+1 SPD (4 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=-11 '''Stress'''
+|selflv2=+9 '''Stress'''<br>+1 SPD (4 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=-12 '''Stress'''
+|selflv3=+8 '''Stress'''<br>+2 SPD (4 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=-13 '''Stress'''
+|selflv4=+7 '''Stress'''<br>+2 SPD (4 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=-14 '''Stress'''
+|selflv5=+6 '''Stress'''<br>+3 SPD (4 rds)
+|sound1=[[File:Char al fl endure.wav]]
+}}
+{{heroability
+|name=Suffer
+|image=Flagellant.ability.seven.png 
+|heal=buff
+|range=
+|rank=1234
+|target=1234
+|value=
+|accuracy=
+|crit=
+|effect=Clear <span class="mark">Marked</span> Target<br>Transfer <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|self=<span class="mark">Mark</span> Self (2 rds)<br>Receive <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>-20% '''Stress''' (4 rds)<br>+6% <span class="death">Death Blow</span> Resist (4 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=Clear <span class="mark">Marked</span> Target<br>Transfer <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|selflv2=<span class="mark">Mark</span> Self (2 rds)<br>Receive <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>-25% '''Stress''' (4 rds)<br>+7% <span class="death">Death Blow</span> Resist (4 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=Clear <span class="mark">Marked</span> Target<br>Transfer <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|selflv3=<span class="mark"">Mark</span> Self (2 rds)<br>Receive <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>-30% '''Stress''' (4 rds)<br>+8% <span class="death">Death Blow</span> Resist (4 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=Clear <span class="mark">Marked</span> Target<br>Transfer <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|selflv4=<span class="mark">Mark</span> Self (2 rds)<br>Receive <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>-35% '''Stress''' (4 rds)<br>+9% <span class="death">Death Blow</span> Resist (4 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=Clear <span class="mark">Marked</span> Target<br>Transfer <span class="blight">Blight</span>/<span class="bleed">Bleed</span>
+|selflv5=<span class="mark">Mark</span> Self (2 rds)<br>Receive <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>-40% '''Stress''' (4 rds)<br>+10% <span class="death">Death Blow</span> Resist (4 rds)
+|sound1=[[File:Char al fl suffer.wav]]
+}}
+
+==Camping Skills==
+{{quote|Eschewing the company of others, the Flagellant turns his back to the fire, denying himself the comforts of its warmth. Instead, he whips himself mercilessly - this is a man locked in perpetual battle with his own flesh and blood.|[[Survivalist]]}}
+
+Unlike other heroes, the Flagellant only has unique [[camping skills]], giving him a total of 4. All of his camping skills target himself, either healing his health, his stress, or even raising his stress to bring him to his Rapturous state faster.
+
+{| class="wikitable" float:right; width:400px"
+! colspan="6" class="tabletitle" style="font-size:10pt;font-weight:bold; width:300px" |<big>Lash's Anger</big>
+|-
+| rowspan="3" width="74px" style="text-align:center;" |[[File:Camp_skill_lash_anger.png|center]]
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Time Cost'''
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Target'''
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Description'''
+|-
+| class="tablebg" style="text-align:center;" |'''1'''
+| class="tablebg" style="text-align:center;" |Self
+| colspan="3" width="400px" class="tablebg" style="text-align:center;" | +40 '''Stress'''
+|-
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Bark'''
+| colspan="5" |''"I have been chosen to suffer, so suffer I must!"''
+|-
+! colspan="6" class="tabletitle" style="font-size:10pt;font-weight:bold; width:300px" |<big>Lash's Solace</big>
+|-
+| rowspan="3" width="74px" style="text-align:center;" |[[File:Camp skill lash solace.png|center]]
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Time Cost'''
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Target'''
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Description'''
+|-
+| class="tablebg" style="text-align:center;" |3
+| class="tablebg" style="text-align:center;" |Self
+| colspan="3" width="400px" class="tablebg" style="text-align:center;" | -50 '''Stress'''
+|-
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Bark'''
+| colspan="5" |''"I find comfort in the pain..."''
+|-
+! colspan="6" class="tabletitle" style="font-size:10pt;font-weight:bold; width:300px" |<big>Lash's Kiss</big>
+|-
+| rowspan="3" width="74px" style="text-align:center;" |[[File:Camp_skill_lash_kiss.png|center]]
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Time Cost'''
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Target'''
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Description'''
+|-
+| class="tablebg" style="text-align:center;" |3
+| class="tablebg" style="text-align:center;" |Self
+| colspan="3" width="400px" class="tablebg" style="text-align:center;" |<span class="heal">Heal</span> 33% HP<br>Remove <span class="bleed">Bleeding</span><br>Remove <span class="blight">Blight</span><br>+3 SPD (4 Battles)
+|-
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Bark'''
+| colspan="5" | ''"A lover's kiss!"''
+|-
+! colspan="6" class="tabletitle" style="font-size:10pt;font-weight:bold; width:300px" |<big>Lash's Cure</big>
+|-
+| rowspan="3" width="74px" style="text-align:center;" |[[File:Camp skill lash cure.png|center]]
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Time Cost'''
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Target'''
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" |'''Description'''
+|-
+| class="tablebg" style="text-align:center;" |2
+| class="tablebg" style="text-align:center;" |Self
+| colspan="3" width="400px" class="tablebg" style="text-align:center;" |Remove <span class="disease">Disease</span>
+|-
+! class="accent1tablecell" style="font-size:9pt;font-weight:normal" | '''Bark'''
+| colspan="5" |''"Let all foulness be purged from my sacred flesh!"''
+|}
+
+==Equipment==
+{{quote|The Flagellant relishes the scars and abrasions that cover his body - drawing incomprehensible resilience from the tearing of his own flesh. His flail, a particularly cruel and merciless weapon, drips with his enemies' blood... and his own.|[[Blacksmith]]}}
+{{Template:EquipmentInfoBox
+| weapon = Flail
+| imagelv1w = [[File:Flag_weapon_0.png]]
+| imagelv2w = [[File:Flag_weapon_1.png]]
+| imagelv3w = [[File:Flag_weapon_2.png]]
+| imagel4vw = [[File:Flag_weapon_3.png]]
+| imagelv5w = [[File:Flag_weapon_4.png]]
+| namelv1w = Hand-Fashioned Flail
+| namelv2w = Initiate's Flail
+| namelv3w = Suffering Flail
+| namelv4w = Bloodthirsty Flail
+| namelv5w = '''''The Burden'''''
+| DMG1 = 3-6
+| DMG2 = 4-7
+| DMG3 = 4-8
+| DMG4 = 5-10
+| DMG5 = 5-11
+| CRT1 = 2.0%
+| CRT2 = 3.0%
+| CRT3 = 4.0%
+| CRT4 = 5.0%
+| CRT5 = 6.0%
+| SPD1 = 6
+| SPD2 = 6
+| SPD3 = 8
+| SPD4 = 8
+| SPD5 = 9
+| armor = Flesh
+| imagelv1a = [[File:Flag_armour_0.png]]
+| imagelv2a = [[File:Flag_armour_1.png]]	
+| imagelv3a = [[File:Flag_armour_2.png]]
+| imagelv4a = [[File:Flag_armour_3.png]]
+| imagelv5a = [[File:Flag_armour_4.png]]
+| namelv1a = Sinner's Flesh
+| namelv2a = Lacerated Flesh
+| namelv3a = Scarred Flesh
+| namelv4a = Martyr's Flesh
+| namelv5a = '''''The Testament''''' 
+| DODGE1 = 0
+| DODGE2 = 5
+| DODGE3 = 10
+| DODGE4 = 15
+| DODGE5 = 20
+| HP1 = 22
+| HP2 = 26
+| HP3 = 30
+| HP4 = 34
+| HP5 = 38
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Flagellant has seven; 2 uncommon, 2 Crimson Court and 1 common, rare and very rare. His normal trinkets are hoods and collars, and his Crimson Court trinkets are teeth and glass due to a beating he received from a drunken patron while begging for money.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Flagellant}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Flagellant}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Flagellant}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Altar of Light}}
+}}
+
+==Trivia==
+*The Flagellant shares his name with a [[Quirk]] that makes heroes only use the Penance Chamber for Stress Relief. Naturally, he can only relieve stress in the Penance Chamber.
+**Moreover, the achievement for recruiting a Flagellant for the first time, "[[Achievements (Darkest Dungeon)#The Flesh is Willing|The Flesh is Willing]]", shares its name with an attack that the [[Necromancer]] uses during his boss fight.
+*The predetermined name for the Flagellant is Damian, which is most likely named after a saint of the same name who introduced flagellation to the Catholic Church.
+*He is currently the only playable character to have a modified Death Blow resistance. The Flagellant has an innate 73% passive chance to resist fatality while others have a 67% chance.
+* No backer heroes exist within this class, because backer heroes are Kickstarter users suggestions before the original game was released; the other three are the [[Musketeer]], the [[Antiquarian]] and the [[Shieldbreaker]].
+*The line "Blood for the burden! Bones for the Light!" is most likely a reference to followers of Khorne, the Chaos god of hate, rage, violence, and bloodshed from Warhammer and their battlecry; "Blood for the Blood God, skulls for the Skull Throne!" The Flagellant himself may be a reference to Flagellants from Warhammer Fantasy, as both use "weaponized suffering," against their enemies.
+* The Crimson Court trinket Chipped Tooth, together with the quote "We're all falling apart", may possibly be a reference to a scene from the film Fight Club, where a protagonist (who found release in abusing his body) is disturbed to see his loosened tooth fall out. His companion Tyler Durden then quips: "Hey, even the Mona Lisa is falling apart", prompting the hero to flick the tooth away.
+<br>
+{{HeroesNav}}
+{{DLCNav}}
+[[Category: Heroes]]

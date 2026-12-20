@@ -1,0 +1,661 @@
+hero,dungeon,enemy_pool,level,best_stun_skill,stun_skill_chance,avg_stun_land_pct,pct_enemies_stun_lands_50plus,best_blight_skill,blight_skill_chance,avg_blight_land_pct,pct_enemies_blight_lands_50plus,best_bleed_skill,bleed_skill_chance,avg_bleed_land_pct,pct_enemies_bleed_lands_50plus,type_bonus_vs,pct_enemies_of_bonus_type
+Abomination,Ruins,native only,Apprentice,Manacles,90,72,100,Beast's Bile,100,90,100,,,,,,
+Abomination,Ruins,native only,Veteran,Manacles,110,56,71,Beast's Bile,120,84,86,,,,,,
+Abomination,Ruins,native only,Champion,Manacles,130,53,71,Beast's Bile,140,83,100,,,,,,
+Abomination,Ruins,native + wandering,Apprentice,Manacles,90,63,86,Beast's Bile,100,83,100,,,,,,
+Abomination,Ruins,native + wandering,Veteran,Manacles,110,56,67,Beast's Bile,120,79,95,,,,,,
+Abomination,Ruins,native + wandering,Champion,Manacles,130,54,76,Beast's Bile,140,77,100,,,,,,
+Abomination,Weald,native only,Apprentice,Manacles,90,53,60,Beast's Bile,100,40,0,,,,,,
+Abomination,Weald,native only,Veteran,Manacles,110,43,44,Beast's Bile,120,37,11,,,,,,
+Abomination,Weald,native only,Champion,Manacles,130,39,44,Beast's Bile,140,36,22,,,,,,
+Abomination,Weald,native + wandering,Apprentice,Manacles,90,57,73,Beast's Bile,100,67,67,,,,,,
+Abomination,Weald,native + wandering,Veteran,Manacles,110,51,57,Beast's Bile,120,61,65,,,,,,
+Abomination,Weald,native + wandering,Champion,Manacles,130,49,65,Beast's Bile,140,60,70,,,,,,
+Abomination,Warrens,native only,Apprentice,Manacles,90,69,80,Beast's Bile,100,44,60,,,,,,
+Abomination,Warrens,native only,Veteran,Manacles,110,52,50,Beast's Bile,120,34,38,,,,,,
+Abomination,Warrens,native only,Champion,Manacles,130,52,50,Beast's Bile,140,35,38,,,,,,
+Abomination,Warrens,native + wandering,Apprentice,Manacles,90,62,80,Beast's Bile,100,68,87,,,,,,
+Abomination,Warrens,native + wandering,Veteran,Manacles,110,55,59,Beast's Bile,120,61,77,,,,,,
+Abomination,Warrens,native + wandering,Champion,Manacles,130,54,68,Beast's Bile,140,60,77,,,,,,
+Abomination,Cove,native only,Apprentice,Manacles,90,58,50,Beast's Bile,100,88,100,,,,,,
+Abomination,Cove,native only,Veteran,Manacles,110,48,38,Beast's Bile,120,85,100,,,,,,
+Abomination,Cove,native only,Champion,Manacles,130,46,38,Beast's Bile,140,84,100,,,,,,
+Abomination,Cove,native + wandering,Apprentice,Manacles,90,58,69,Beast's Bile,100,83,100,,,,,,
+Abomination,Cove,native + wandering,Veteran,Manacles,110,53,55,Beast's Bile,120,79,100,,,,,,
+Abomination,Cove,native + wandering,Champion,Manacles,130,52,64,Beast's Bile,140,78,100,,,,,,
+Abomination,Courtyard,native only,Apprentice,Manacles,90,45,57,Beast's Bile,100,57,86,,,,,,
+Abomination,Courtyard,native only,Veteran,Manacles,110,44,44,Beast's Bile,120,53,78,,,,,,
+Abomination,Courtyard,native only,Champion,Manacles,130,40,22,Beast's Bile,140,49,78,,,,,,
+Abomination,Farmstead,native only,Apprentice,Manacles,90,42,40,Beast's Bile,100,71,100,,,,,,
+Abomination,Farmstead,native only,Veteran,Manacles,110,35,33,Beast's Bile,120,59,83,,,,,,
+Abomination,Farmstead,native only,Champion,Manacles,130,32,33,Beast's Bile,140,56,50,,,,,,
+Abomination,Darkest Dungeon,native only,Apprentice,Manacles,90,13,0,Beast's Bile,100,25,9,,,,,,
+Abomination,Darkest Dungeon,native only,Veteran,Manacles,110,31,9,Beast's Bile,120,45,45,,,,,,
+Abomination,Darkest Dungeon,native only,Champion,Manacles,130,51,64,Beast's Bile,140,65,82,,,,,,
+Antiquarian,Ruins,native only,Apprentice,,,,,Festering Vapours,100,90,100,,,,,,
+Antiquarian,Ruins,native only,Veteran,,,,,Festering Vapours,120,84,86,,,,,,
+Antiquarian,Ruins,native only,Champion,,,,,Festering Vapours,140,83,100,,,,,,
+Antiquarian,Ruins,native + wandering,Apprentice,,,,,Festering Vapours,100,83,100,,,,,,
+Antiquarian,Ruins,native + wandering,Veteran,,,,,Festering Vapours,120,79,95,,,,,,
+Antiquarian,Ruins,native + wandering,Champion,,,,,Festering Vapours,140,77,100,,,,,,
+Antiquarian,Weald,native only,Apprentice,,,,,Festering Vapours,100,40,0,,,,,,
+Antiquarian,Weald,native only,Veteran,,,,,Festering Vapours,120,37,11,,,,,,
+Antiquarian,Weald,native only,Champion,,,,,Festering Vapours,140,36,22,,,,,,
+Antiquarian,Weald,native + wandering,Apprentice,,,,,Festering Vapours,100,67,67,,,,,,
+Antiquarian,Weald,native + wandering,Veteran,,,,,Festering Vapours,120,61,65,,,,,,
+Antiquarian,Weald,native + wandering,Champion,,,,,Festering Vapours,140,60,70,,,,,,
+Antiquarian,Warrens,native only,Apprentice,,,,,Festering Vapours,100,44,60,,,,,,
+Antiquarian,Warrens,native only,Veteran,,,,,Festering Vapours,120,34,38,,,,,,
+Antiquarian,Warrens,native only,Champion,,,,,Festering Vapours,140,35,38,,,,,,
+Antiquarian,Warrens,native + wandering,Apprentice,,,,,Festering Vapours,100,68,87,,,,,,
+Antiquarian,Warrens,native + wandering,Veteran,,,,,Festering Vapours,120,61,77,,,,,,
+Antiquarian,Warrens,native + wandering,Champion,,,,,Festering Vapours,140,60,77,,,,,,
+Antiquarian,Cove,native only,Apprentice,,,,,Festering Vapours,100,88,100,,,,,,
+Antiquarian,Cove,native only,Veteran,,,,,Festering Vapours,120,85,100,,,,,,
+Antiquarian,Cove,native only,Champion,,,,,Festering Vapours,140,84,100,,,,,,
+Antiquarian,Cove,native + wandering,Apprentice,,,,,Festering Vapours,100,83,100,,,,,,
+Antiquarian,Cove,native + wandering,Veteran,,,,,Festering Vapours,120,79,100,,,,,,
+Antiquarian,Cove,native + wandering,Champion,,,,,Festering Vapours,140,78,100,,,,,,
+Antiquarian,Courtyard,native only,Apprentice,,,,,Festering Vapours,100,57,86,,,,,,
+Antiquarian,Courtyard,native only,Veteran,,,,,Festering Vapours,120,53,78,,,,,,
+Antiquarian,Courtyard,native only,Champion,,,,,Festering Vapours,140,49,78,,,,,,
+Antiquarian,Farmstead,native only,Apprentice,,,,,Festering Vapours,100,71,100,,,,,,
+Antiquarian,Farmstead,native only,Veteran,,,,,Festering Vapours,120,59,83,,,,,,
+Antiquarian,Farmstead,native only,Champion,,,,,Festering Vapours,140,56,50,,,,,,
+Antiquarian,Darkest Dungeon,native only,Apprentice,,,,,Festering Vapours,100,25,9,,,,,,
+Antiquarian,Darkest Dungeon,native only,Veteran,,,,,Festering Vapours,120,45,45,,,,,,
+Antiquarian,Darkest Dungeon,native only,Champion,,,,,Festering Vapours,140,65,82,,,,,,
+Arbalest,Ruins,native only,Apprentice,,,,,,,,,,,,,,
+Arbalest,Ruins,native only,Veteran,,,,,,,,,,,,,,
+Arbalest,Ruins,native only,Champion,,,,,,,,,,,,,,
+Arbalest,Ruins,native + wandering,Apprentice,,,,,,,,,,,,,,
+Arbalest,Ruins,native + wandering,Veteran,,,,,,,,,,,,,,
+Arbalest,Ruins,native + wandering,Champion,,,,,,,,,,,,,,
+Arbalest,Weald,native only,Apprentice,,,,,,,,,,,,,,
+Arbalest,Weald,native only,Veteran,,,,,,,,,,,,,,
+Arbalest,Weald,native only,Champion,,,,,,,,,,,,,,
+Arbalest,Weald,native + wandering,Apprentice,,,,,,,,,,,,,,
+Arbalest,Weald,native + wandering,Veteran,,,,,,,,,,,,,,
+Arbalest,Weald,native + wandering,Champion,,,,,,,,,,,,,,
+Arbalest,Warrens,native only,Apprentice,,,,,,,,,,,,,,
+Arbalest,Warrens,native only,Veteran,,,,,,,,,,,,,,
+Arbalest,Warrens,native only,Champion,,,,,,,,,,,,,,
+Arbalest,Warrens,native + wandering,Apprentice,,,,,,,,,,,,,,
+Arbalest,Warrens,native + wandering,Veteran,,,,,,,,,,,,,,
+Arbalest,Warrens,native + wandering,Champion,,,,,,,,,,,,,,
+Arbalest,Cove,native only,Apprentice,,,,,,,,,,,,,,
+Arbalest,Cove,native only,Veteran,,,,,,,,,,,,,,
+Arbalest,Cove,native only,Champion,,,,,,,,,,,,,,
+Arbalest,Cove,native + wandering,Apprentice,,,,,,,,,,,,,,
+Arbalest,Cove,native + wandering,Veteran,,,,,,,,,,,,,,
+Arbalest,Cove,native + wandering,Champion,,,,,,,,,,,,,,
+Arbalest,Courtyard,native only,Apprentice,,,,,,,,,,,,,,
+Arbalest,Courtyard,native only,Veteran,,,,,,,,,,,,,,
+Arbalest,Courtyard,native only,Champion,,,,,,,,,,,,,,
+Arbalest,Farmstead,native only,Apprentice,,,,,,,,,,,,,,
+Arbalest,Farmstead,native only,Veteran,,,,,,,,,,,,,,
+Arbalest,Farmstead,native only,Champion,,,,,,,,,,,,,,
+Arbalest,Darkest Dungeon,native only,Apprentice,,,,,,,,,,,,,,
+Arbalest,Darkest Dungeon,native only,Veteran,,,,,,,,,,,,,,
+Arbalest,Darkest Dungeon,native only,Champion,,,,,,,,,,,,,,
+Bounty Hunter,Ruins,native only,Apprentice,Flashbang,110,92,100,,,,,Caltrops,100,0,0,Human,0
+Bounty Hunter,Ruins,native only,Veteran,Flashbang,130,74,86,,,,,Caltrops,120,0,0,Human,0
+Bounty Hunter,Ruins,native only,Champion,Flashbang,150,70,86,,,,,Caltrops,140,0,0,Human,0
+Bounty Hunter,Ruins,native + wandering,Apprentice,Flashbang,110,82,93,,,,,Caltrops,100,51,64,Human,38
+Bounty Hunter,Ruins,native + wandering,Veteran,Flashbang,130,75,90,,,,,Caltrops,120,43,57,Human,38
+Bounty Hunter,Ruins,native + wandering,Champion,Flashbang,150,73,90,,,,,Caltrops,140,42,57,Human,38
+Bounty Hunter,Weald,native only,Apprentice,Flashbang,110,73,80,,,,,Caltrops,100,64,60,Human,56
+Bounty Hunter,Weald,native only,Veteran,Flashbang,130,58,67,,,,,Caltrops,120,61,56,Human,56
+Bounty Hunter,Weald,native only,Champion,Flashbang,150,55,67,,,,,Caltrops,140,62,78,Human,56
+Bounty Hunter,Weald,native + wandering,Apprentice,Flashbang,110,76,87,,,,,Caltrops,100,69,80,Human,57
+Bounty Hunter,Weald,native + wandering,Veteran,Flashbang,130,69,83,,,,,Caltrops,120,63,74,Human,57
+Bounty Hunter,Weald,native + wandering,Champion,Flashbang,150,67,83,,,,,Caltrops,140,63,83,Human,57
+Bounty Hunter,Warrens,native only,Apprentice,Flashbang,110,89,100,,,,,Caltrops,100,70,80,Human,62
+Bounty Hunter,Warrens,native only,Veteran,Flashbang,130,72,75,,,,,Caltrops,120,66,75,Human,62
+Bounty Hunter,Warrens,native only,Champion,Flashbang,150,72,88,,,,,Caltrops,140,66,75,Human,62
+Bounty Hunter,Warrens,native + wandering,Apprentice,Flashbang,110,82,93,,,,,Caltrops,100,71,87,Human,59
+Bounty Hunter,Warrens,native + wandering,Veteran,Flashbang,130,74,86,,,,,Caltrops,120,65,82,Human,59
+Bounty Hunter,Warrens,native + wandering,Champion,Flashbang,150,73,91,,,,,Caltrops,140,64,82,Human,59
+Bounty Hunter,Cove,native only,Apprentice,Flashbang,110,78,100,,,,,Caltrops,100,55,83,Human,0
+Bounty Hunter,Cove,native only,Veteran,Flashbang,130,68,88,,,,,Caltrops,120,46,62,Human,0
+Bounty Hunter,Cove,native only,Champion,Flashbang,150,66,88,,,,,Caltrops,140,42,25,Human,0
+Bounty Hunter,Cove,native + wandering,Apprentice,Flashbang,110,78,94,,,,,Caltrops,100,65,88,Human,36
+Bounty Hunter,Cove,native + wandering,Veteran,Flashbang,130,72,91,,,,,Caltrops,120,58,77,Human,36
+Bounty Hunter,Cove,native + wandering,Champion,Flashbang,150,71,91,,,,,Caltrops,140,56,64,Human,36
+Bounty Hunter,Courtyard,native only,Apprentice,Flashbang,110,64,86,,,,,Caltrops,100,72,86,Human,0
+Bounty Hunter,Courtyard,native only,Veteran,Flashbang,130,63,89,,,,,Caltrops,120,69,78,Human,0
+Bounty Hunter,Courtyard,native only,Champion,Flashbang,150,58,89,,,,,Caltrops,140,65,78,Human,0
+Bounty Hunter,Farmstead,native only,Apprentice,Flashbang,110,58,80,,,,,Caltrops,100,48,60,Human,33
+Bounty Hunter,Farmstead,native only,Veteran,Flashbang,130,50,67,,,,,Caltrops,120,43,50,Human,33
+Bounty Hunter,Farmstead,native only,Champion,Flashbang,150,46,50,,,,,Caltrops,140,44,50,Human,33
+Bounty Hunter,Darkest Dungeon,native only,Apprentice,Flashbang,110,31,9,,,,,Caltrops,100,24,9,Human,27
+Bounty Hunter,Darkest Dungeon,native only,Veteran,Flashbang,130,51,64,,,,,Caltrops,120,39,64,Human,27
+Bounty Hunter,Darkest Dungeon,native only,Champion,Flashbang,150,70,100,,,,,Caltrops,140,56,73,Human,27
+Crusader,Ruins,native only,Apprentice,Stunning Blow,100,82,100,,,,,,,,,Unholy,100
+Crusader,Ruins,native only,Veteran,Stunning Blow,120,65,86,,,,,,,,,Unholy,100
+Crusader,Ruins,native only,Champion,Stunning Blow,140,61,86,,,,,,,,,Unholy,100
+Crusader,Ruins,native + wandering,Apprentice,Stunning Blow,100,72,93,,,,,,,,,Unholy,48
+Crusader,Ruins,native + wandering,Veteran,Stunning Blow,120,65,81,,,,,,,,,Unholy,48
+Crusader,Ruins,native + wandering,Champion,Stunning Blow,140,63,81,,,,,,,,,Unholy,48
+Crusader,Weald,native only,Apprentice,Stunning Blow,100,63,80,,,,,,,,,Unholy,0
+Crusader,Weald,native only,Veteran,Stunning Blow,120,51,67,,,,,,,,,Unholy,0
+Crusader,Weald,native only,Champion,Stunning Blow,140,47,56,,,,,,,,,Unholy,0
+Crusader,Weald,native + wandering,Apprentice,Stunning Blow,100,66,87,,,,,,,,,Unholy,13
+Crusader,Weald,native + wandering,Veteran,Stunning Blow,120,60,74,,,,,,,,,Unholy,13
+Crusader,Weald,native + wandering,Champion,Stunning Blow,140,58,70,,,,,,,,,Unholy,13
+Crusader,Warrens,native only,Apprentice,Stunning Blow,100,79,100,,,,,,,,,Unholy,0
+Crusader,Warrens,native only,Veteran,Stunning Blow,120,62,75,,,,,,,,,Unholy,0
+Crusader,Warrens,native only,Champion,Stunning Blow,140,62,75,,,,,,,,,Unholy,0
+Crusader,Warrens,native + wandering,Apprentice,Stunning Blow,100,72,93,,,,,,,,,Unholy,14
+Crusader,Warrens,native + wandering,Veteran,Stunning Blow,120,64,77,,,,,,,,,Unholy,14
+Crusader,Warrens,native + wandering,Champion,Stunning Blow,140,64,77,,,,,,,,,Unholy,14
+Crusader,Cove,native only,Apprentice,Stunning Blow,100,68,100,,,,,,,,,Unholy,25
+Crusader,Cove,native only,Veteran,Stunning Blow,120,58,88,,,,,,,,,Unholy,25
+Crusader,Cove,native only,Champion,Stunning Blow,140,56,50,,,,,,,,,Unholy,25
+Crusader,Cove,native + wandering,Apprentice,Stunning Blow,100,68,94,,,,,,,,,Unholy,23
+Crusader,Cove,native + wandering,Veteran,Stunning Blow,120,62,82,,,,,,,,,Unholy,23
+Crusader,Cove,native + wandering,Champion,Stunning Blow,140,61,68,,,,,,,,,Unholy,23
+Crusader,Courtyard,native only,Apprentice,Stunning Blow,100,54,86,,,,,,,,,Unholy,11
+Crusader,Courtyard,native only,Veteran,Stunning Blow,120,53,89,,,,,,,,,Unholy,11
+Crusader,Courtyard,native only,Champion,Stunning Blow,140,49,67,,,,,,,,,Unholy,11
+Crusader,Farmstead,native only,Apprentice,Stunning Blow,100,50,60,,,,,,,,,Unholy,0
+Crusader,Farmstead,native only,Veteran,Stunning Blow,120,42,50,,,,,,,,,Unholy,0
+Crusader,Farmstead,native only,Champion,Stunning Blow,140,38,33,,,,,,,,,Unholy,0
+Crusader,Darkest Dungeon,native only,Apprentice,Stunning Blow,100,21,9,,,,,,,,,Unholy,9
+Crusader,Darkest Dungeon,native only,Veteran,Stunning Blow,120,41,9,,,,,,,,,Unholy,9
+Crusader,Darkest Dungeon,native only,Champion,Stunning Blow,140,61,64,,,,,,,,,Unholy,9
+Duelist,Ruins,native only,Apprentice,The Boot,100,82,100,,,,,,,,,,
+Duelist,Ruins,native only,Veteran,The Boot,120,65,86,,,,,,,,,,
+Duelist,Ruins,native only,Champion,The Boot,140,61,86,,,,,,,,,,
+Duelist,Ruins,native + wandering,Apprentice,The Boot,100,72,93,,,,,,,,,,
+Duelist,Ruins,native + wandering,Veteran,The Boot,120,65,81,,,,,,,,,,
+Duelist,Ruins,native + wandering,Champion,The Boot,140,63,81,,,,,,,,,,
+Duelist,Weald,native only,Apprentice,The Boot,100,63,80,,,,,,,,,,
+Duelist,Weald,native only,Veteran,The Boot,120,51,67,,,,,,,,,,
+Duelist,Weald,native only,Champion,The Boot,140,47,56,,,,,,,,,,
+Duelist,Weald,native + wandering,Apprentice,The Boot,100,66,87,,,,,,,,,,
+Duelist,Weald,native + wandering,Veteran,The Boot,120,60,74,,,,,,,,,,
+Duelist,Weald,native + wandering,Champion,The Boot,140,58,70,,,,,,,,,,
+Duelist,Warrens,native only,Apprentice,The Boot,100,79,100,,,,,,,,,,
+Duelist,Warrens,native only,Veteran,The Boot,120,62,75,,,,,,,,,,
+Duelist,Warrens,native only,Champion,The Boot,140,62,75,,,,,,,,,,
+Duelist,Warrens,native + wandering,Apprentice,The Boot,100,72,93,,,,,,,,,,
+Duelist,Warrens,native + wandering,Veteran,The Boot,120,64,77,,,,,,,,,,
+Duelist,Warrens,native + wandering,Champion,The Boot,140,64,77,,,,,,,,,,
+Duelist,Cove,native only,Apprentice,The Boot,100,68,100,,,,,,,,,,
+Duelist,Cove,native only,Veteran,The Boot,120,58,88,,,,,,,,,,
+Duelist,Cove,native only,Champion,The Boot,140,56,50,,,,,,,,,,
+Duelist,Cove,native + wandering,Apprentice,The Boot,100,68,94,,,,,,,,,,
+Duelist,Cove,native + wandering,Veteran,The Boot,120,62,82,,,,,,,,,,
+Duelist,Cove,native + wandering,Champion,The Boot,140,61,68,,,,,,,,,,
+Duelist,Courtyard,native only,Apprentice,The Boot,100,54,86,,,,,,,,,,
+Duelist,Courtyard,native only,Veteran,The Boot,120,53,89,,,,,,,,,,
+Duelist,Courtyard,native only,Champion,The Boot,140,49,67,,,,,,,,,,
+Duelist,Farmstead,native only,Apprentice,The Boot,100,50,60,,,,,,,,,,
+Duelist,Farmstead,native only,Veteran,The Boot,120,42,50,,,,,,,,,,
+Duelist,Farmstead,native only,Champion,The Boot,140,38,33,,,,,,,,,,
+Duelist,Darkest Dungeon,native only,Apprentice,The Boot,100,21,9,,,,,,,,,,
+Duelist,Darkest Dungeon,native only,Veteran,The Boot,120,41,9,,,,,,,,,,
+Duelist,Darkest Dungeon,native only,Champion,The Boot,140,61,64,,,,,,,,,,
+Flagellant,Ruins,native only,Apprentice,,,,,,,,,Rain of Sorrows,100,0,0,,
+Flagellant,Ruins,native only,Veteran,,,,,,,,,Rain of Sorrows,120,0,0,,
+Flagellant,Ruins,native only,Champion,,,,,,,,,Rain of Sorrows,140,0,0,,
+Flagellant,Ruins,native + wandering,Apprentice,,,,,,,,,Rain of Sorrows,100,51,64,,
+Flagellant,Ruins,native + wandering,Veteran,,,,,,,,,Rain of Sorrows,120,43,57,,
+Flagellant,Ruins,native + wandering,Champion,,,,,,,,,Rain of Sorrows,140,42,57,,
+Flagellant,Weald,native only,Apprentice,,,,,,,,,Rain of Sorrows,100,64,60,,
+Flagellant,Weald,native only,Veteran,,,,,,,,,Rain of Sorrows,120,61,56,,
+Flagellant,Weald,native only,Champion,,,,,,,,,Rain of Sorrows,140,62,78,,
+Flagellant,Weald,native + wandering,Apprentice,,,,,,,,,Rain of Sorrows,100,69,80,,
+Flagellant,Weald,native + wandering,Veteran,,,,,,,,,Rain of Sorrows,120,63,74,,
+Flagellant,Weald,native + wandering,Champion,,,,,,,,,Rain of Sorrows,140,63,83,,
+Flagellant,Warrens,native only,Apprentice,,,,,,,,,Rain of Sorrows,100,70,80,,
+Flagellant,Warrens,native only,Veteran,,,,,,,,,Rain of Sorrows,120,66,75,,
+Flagellant,Warrens,native only,Champion,,,,,,,,,Rain of Sorrows,140,66,75,,
+Flagellant,Warrens,native + wandering,Apprentice,,,,,,,,,Rain of Sorrows,100,71,87,,
+Flagellant,Warrens,native + wandering,Veteran,,,,,,,,,Rain of Sorrows,120,65,82,,
+Flagellant,Warrens,native + wandering,Champion,,,,,,,,,Rain of Sorrows,140,64,82,,
+Flagellant,Cove,native only,Apprentice,,,,,,,,,Rain of Sorrows,100,55,83,,
+Flagellant,Cove,native only,Veteran,,,,,,,,,Rain of Sorrows,120,46,62,,
+Flagellant,Cove,native only,Champion,,,,,,,,,Rain of Sorrows,140,42,25,,
+Flagellant,Cove,native + wandering,Apprentice,,,,,,,,,Rain of Sorrows,100,65,88,,
+Flagellant,Cove,native + wandering,Veteran,,,,,,,,,Rain of Sorrows,120,58,77,,
+Flagellant,Cove,native + wandering,Champion,,,,,,,,,Rain of Sorrows,140,56,64,,
+Flagellant,Courtyard,native only,Apprentice,,,,,,,,,Rain of Sorrows,100,72,86,,
+Flagellant,Courtyard,native only,Veteran,,,,,,,,,Rain of Sorrows,120,69,78,,
+Flagellant,Courtyard,native only,Champion,,,,,,,,,Rain of Sorrows,140,65,78,,
+Flagellant,Farmstead,native only,Apprentice,,,,,,,,,Rain of Sorrows,100,48,60,,
+Flagellant,Farmstead,native only,Veteran,,,,,,,,,Rain of Sorrows,120,43,50,,
+Flagellant,Farmstead,native only,Champion,,,,,,,,,Rain of Sorrows,140,44,50,,
+Flagellant,Darkest Dungeon,native only,Apprentice,,,,,,,,,Rain of Sorrows,100,24,9,,
+Flagellant,Darkest Dungeon,native only,Veteran,,,,,,,,,Rain of Sorrows,120,39,64,,
+Flagellant,Darkest Dungeon,native only,Champion,,,,,,,,,Rain of Sorrows,140,56,73,,
+Grave Robber,Ruins,native only,Apprentice,,,,,Poison Dart,100,90,100,,,,,,
+Grave Robber,Ruins,native only,Veteran,,,,,Poison Dart,120,84,86,,,,,,
+Grave Robber,Ruins,native only,Champion,,,,,Poison Dart,140,83,100,,,,,,
+Grave Robber,Ruins,native + wandering,Apprentice,,,,,Poison Dart,100,83,100,,,,,,
+Grave Robber,Ruins,native + wandering,Veteran,,,,,Poison Dart,120,79,95,,,,,,
+Grave Robber,Ruins,native + wandering,Champion,,,,,Poison Dart,140,77,100,,,,,,
+Grave Robber,Weald,native only,Apprentice,,,,,Poison Dart,100,40,0,,,,,,
+Grave Robber,Weald,native only,Veteran,,,,,Poison Dart,120,37,11,,,,,,
+Grave Robber,Weald,native only,Champion,,,,,Poison Dart,140,36,22,,,,,,
+Grave Robber,Weald,native + wandering,Apprentice,,,,,Poison Dart,100,67,67,,,,,,
+Grave Robber,Weald,native + wandering,Veteran,,,,,Poison Dart,120,61,65,,,,,,
+Grave Robber,Weald,native + wandering,Champion,,,,,Poison Dart,140,60,70,,,,,,
+Grave Robber,Warrens,native only,Apprentice,,,,,Poison Dart,100,44,60,,,,,,
+Grave Robber,Warrens,native only,Veteran,,,,,Poison Dart,120,34,38,,,,,,
+Grave Robber,Warrens,native only,Champion,,,,,Poison Dart,140,35,38,,,,,,
+Grave Robber,Warrens,native + wandering,Apprentice,,,,,Poison Dart,100,68,87,,,,,,
+Grave Robber,Warrens,native + wandering,Veteran,,,,,Poison Dart,120,61,77,,,,,,
+Grave Robber,Warrens,native + wandering,Champion,,,,,Poison Dart,140,60,77,,,,,,
+Grave Robber,Cove,native only,Apprentice,,,,,Poison Dart,100,88,100,,,,,,
+Grave Robber,Cove,native only,Veteran,,,,,Poison Dart,120,85,100,,,,,,
+Grave Robber,Cove,native only,Champion,,,,,Poison Dart,140,84,100,,,,,,
+Grave Robber,Cove,native + wandering,Apprentice,,,,,Poison Dart,100,83,100,,,,,,
+Grave Robber,Cove,native + wandering,Veteran,,,,,Poison Dart,120,79,100,,,,,,
+Grave Robber,Cove,native + wandering,Champion,,,,,Poison Dart,140,78,100,,,,,,
+Grave Robber,Courtyard,native only,Apprentice,,,,,Poison Dart,100,57,86,,,,,,
+Grave Robber,Courtyard,native only,Veteran,,,,,Poison Dart,120,53,78,,,,,,
+Grave Robber,Courtyard,native only,Champion,,,,,Poison Dart,140,49,78,,,,,,
+Grave Robber,Farmstead,native only,Apprentice,,,,,Poison Dart,100,71,100,,,,,,
+Grave Robber,Farmstead,native only,Veteran,,,,,Poison Dart,120,59,83,,,,,,
+Grave Robber,Farmstead,native only,Champion,,,,,Poison Dart,140,56,50,,,,,,
+Grave Robber,Darkest Dungeon,native only,Apprentice,,,,,Poison Dart,100,25,9,,,,,,
+Grave Robber,Darkest Dungeon,native only,Veteran,,,,,Poison Dart,120,45,45,,,,,,
+Grave Robber,Darkest Dungeon,native only,Champion,,,,,Poison Dart,140,65,82,,,,,,
+Hellion,Ruins,native only,Apprentice,Barbaric YAWP!,110,92,100,,,,,If It Bleeds,100,0,0,,
+Hellion,Ruins,native only,Veteran,Barbaric YAWP!,130,74,86,,,,,If It Bleeds,120,0,0,,
+Hellion,Ruins,native only,Champion,Barbaric YAWP!,150,70,86,,,,,If It Bleeds,140,0,0,,
+Hellion,Ruins,native + wandering,Apprentice,Barbaric YAWP!,110,82,93,,,,,If It Bleeds,100,51,64,,
+Hellion,Ruins,native + wandering,Veteran,Barbaric YAWP!,130,75,90,,,,,If It Bleeds,120,43,57,,
+Hellion,Ruins,native + wandering,Champion,Barbaric YAWP!,150,73,90,,,,,If It Bleeds,140,42,57,,
+Hellion,Weald,native only,Apprentice,Barbaric YAWP!,110,73,80,,,,,If It Bleeds,100,64,60,,
+Hellion,Weald,native only,Veteran,Barbaric YAWP!,130,58,67,,,,,If It Bleeds,120,61,56,,
+Hellion,Weald,native only,Champion,Barbaric YAWP!,150,55,67,,,,,If It Bleeds,140,62,78,,
+Hellion,Weald,native + wandering,Apprentice,Barbaric YAWP!,110,76,87,,,,,If It Bleeds,100,69,80,,
+Hellion,Weald,native + wandering,Veteran,Barbaric YAWP!,130,69,83,,,,,If It Bleeds,120,63,74,,
+Hellion,Weald,native + wandering,Champion,Barbaric YAWP!,150,67,83,,,,,If It Bleeds,140,63,83,,
+Hellion,Warrens,native only,Apprentice,Barbaric YAWP!,110,89,100,,,,,If It Bleeds,100,70,80,,
+Hellion,Warrens,native only,Veteran,Barbaric YAWP!,130,72,75,,,,,If It Bleeds,120,66,75,,
+Hellion,Warrens,native only,Champion,Barbaric YAWP!,150,72,88,,,,,If It Bleeds,140,66,75,,
+Hellion,Warrens,native + wandering,Apprentice,Barbaric YAWP!,110,82,93,,,,,If It Bleeds,100,71,87,,
+Hellion,Warrens,native + wandering,Veteran,Barbaric YAWP!,130,74,86,,,,,If It Bleeds,120,65,82,,
+Hellion,Warrens,native + wandering,Champion,Barbaric YAWP!,150,73,91,,,,,If It Bleeds,140,64,82,,
+Hellion,Cove,native only,Apprentice,Barbaric YAWP!,110,78,100,,,,,If It Bleeds,100,55,83,,
+Hellion,Cove,native only,Veteran,Barbaric YAWP!,130,68,88,,,,,If It Bleeds,120,46,62,,
+Hellion,Cove,native only,Champion,Barbaric YAWP!,150,66,88,,,,,If It Bleeds,140,42,25,,
+Hellion,Cove,native + wandering,Apprentice,Barbaric YAWP!,110,78,94,,,,,If It Bleeds,100,65,88,,
+Hellion,Cove,native + wandering,Veteran,Barbaric YAWP!,130,72,91,,,,,If It Bleeds,120,58,77,,
+Hellion,Cove,native + wandering,Champion,Barbaric YAWP!,150,71,91,,,,,If It Bleeds,140,56,64,,
+Hellion,Courtyard,native only,Apprentice,Barbaric YAWP!,110,64,86,,,,,If It Bleeds,100,72,86,,
+Hellion,Courtyard,native only,Veteran,Barbaric YAWP!,130,63,89,,,,,If It Bleeds,120,69,78,,
+Hellion,Courtyard,native only,Champion,Barbaric YAWP!,150,58,89,,,,,If It Bleeds,140,65,78,,
+Hellion,Farmstead,native only,Apprentice,Barbaric YAWP!,110,58,80,,,,,If It Bleeds,100,48,60,,
+Hellion,Farmstead,native only,Veteran,Barbaric YAWP!,130,50,67,,,,,If It Bleeds,120,43,50,,
+Hellion,Farmstead,native only,Champion,Barbaric YAWP!,150,46,50,,,,,If It Bleeds,140,44,50,,
+Hellion,Darkest Dungeon,native only,Apprentice,Barbaric YAWP!,110,31,9,,,,,If It Bleeds,100,24,9,,
+Hellion,Darkest Dungeon,native only,Veteran,Barbaric YAWP!,130,51,64,,,,,If It Bleeds,120,39,64,,
+Hellion,Darkest Dungeon,native only,Champion,Barbaric YAWP!,150,70,100,,,,,If It Bleeds,140,56,73,,
+Highwayman,Ruins,native only,Apprentice,,,,,,,,,Open Vein,100,0,0,,
+Highwayman,Ruins,native only,Veteran,,,,,,,,,Open Vein,120,0,0,,
+Highwayman,Ruins,native only,Champion,,,,,,,,,Open Vein,140,0,0,,
+Highwayman,Ruins,native + wandering,Apprentice,,,,,,,,,Open Vein,100,51,64,,
+Highwayman,Ruins,native + wandering,Veteran,,,,,,,,,Open Vein,120,43,57,,
+Highwayman,Ruins,native + wandering,Champion,,,,,,,,,Open Vein,140,42,57,,
+Highwayman,Weald,native only,Apprentice,,,,,,,,,Open Vein,100,64,60,,
+Highwayman,Weald,native only,Veteran,,,,,,,,,Open Vein,120,61,56,,
+Highwayman,Weald,native only,Champion,,,,,,,,,Open Vein,140,62,78,,
+Highwayman,Weald,native + wandering,Apprentice,,,,,,,,,Open Vein,100,69,80,,
+Highwayman,Weald,native + wandering,Veteran,,,,,,,,,Open Vein,120,63,74,,
+Highwayman,Weald,native + wandering,Champion,,,,,,,,,Open Vein,140,63,83,,
+Highwayman,Warrens,native only,Apprentice,,,,,,,,,Open Vein,100,70,80,,
+Highwayman,Warrens,native only,Veteran,,,,,,,,,Open Vein,120,66,75,,
+Highwayman,Warrens,native only,Champion,,,,,,,,,Open Vein,140,66,75,,
+Highwayman,Warrens,native + wandering,Apprentice,,,,,,,,,Open Vein,100,71,87,,
+Highwayman,Warrens,native + wandering,Veteran,,,,,,,,,Open Vein,120,65,82,,
+Highwayman,Warrens,native + wandering,Champion,,,,,,,,,Open Vein,140,64,82,,
+Highwayman,Cove,native only,Apprentice,,,,,,,,,Open Vein,100,55,83,,
+Highwayman,Cove,native only,Veteran,,,,,,,,,Open Vein,120,46,62,,
+Highwayman,Cove,native only,Champion,,,,,,,,,Open Vein,140,42,25,,
+Highwayman,Cove,native + wandering,Apprentice,,,,,,,,,Open Vein,100,65,88,,
+Highwayman,Cove,native + wandering,Veteran,,,,,,,,,Open Vein,120,58,77,,
+Highwayman,Cove,native + wandering,Champion,,,,,,,,,Open Vein,140,56,64,,
+Highwayman,Courtyard,native only,Apprentice,,,,,,,,,Open Vein,100,72,86,,
+Highwayman,Courtyard,native only,Veteran,,,,,,,,,Open Vein,120,69,78,,
+Highwayman,Courtyard,native only,Champion,,,,,,,,,Open Vein,140,65,78,,
+Highwayman,Farmstead,native only,Apprentice,,,,,,,,,Open Vein,100,48,60,,
+Highwayman,Farmstead,native only,Veteran,,,,,,,,,Open Vein,120,43,50,,
+Highwayman,Farmstead,native only,Champion,,,,,,,,,Open Vein,140,44,50,,
+Highwayman,Darkest Dungeon,native only,Apprentice,,,,,,,,,Open Vein,100,24,9,,
+Highwayman,Darkest Dungeon,native only,Veteran,,,,,,,,,Open Vein,120,39,64,,
+Highwayman,Darkest Dungeon,native only,Champion,,,,,,,,,Open Vein,140,56,73,,
+Houndmaster,Ruins,native only,Apprentice,Blackjack,110,92,100,,,,,Hound's Harry,110,0,0,Beast,0
+Houndmaster,Ruins,native only,Veteran,Blackjack,130,74,86,,,,,Hound's Harry,130,0,0,Beast,0
+Houndmaster,Ruins,native only,Champion,Blackjack,150,70,86,,,,,Hound's Harry,150,0,0,Beast,0
+Houndmaster,Ruins,native + wandering,Apprentice,Blackjack,110,82,93,,,,,Hound's Harry,110,57,64,Beast,14
+Houndmaster,Ruins,native + wandering,Veteran,Blackjack,130,75,90,,,,,Hound's Harry,130,49,57,Beast,14
+Houndmaster,Ruins,native + wandering,Champion,Blackjack,150,73,90,,,,,Hound's Harry,150,48,57,Beast,14
+Houndmaster,Weald,native only,Apprentice,Blackjack,110,73,80,,,,,Hound's Harry,110,74,100,Beast,22
+Houndmaster,Weald,native only,Veteran,Blackjack,130,58,67,,,,,Hound's Harry,130,71,78,Beast,22
+Houndmaster,Weald,native only,Champion,Blackjack,150,55,67,,,,,Hound's Harry,150,72,78,Beast,22
+Houndmaster,Weald,native + wandering,Apprentice,Blackjack,110,76,87,,,,,Hound's Harry,110,78,93,Beast,22
+Houndmaster,Weald,native + wandering,Veteran,Blackjack,130,69,83,,,,,Hound's Harry,130,72,83,Beast,22
+Houndmaster,Weald,native + wandering,Champion,Blackjack,150,67,83,,,,,Hound's Harry,150,72,83,Beast,22
+Houndmaster,Warrens,native only,Apprentice,Blackjack,110,89,100,,,,,Hound's Harry,110,80,100,Beast,100
+Houndmaster,Warrens,native only,Veteran,Blackjack,130,72,75,,,,,Hound's Harry,130,76,100,Beast,100
+Houndmaster,Warrens,native only,Champion,Blackjack,150,72,88,,,,,Hound's Harry,150,76,88,Beast,100
+Houndmaster,Warrens,native + wandering,Apprentice,Blackjack,110,82,93,,,,,Hound's Harry,110,80,93,Beast,50
+Houndmaster,Warrens,native + wandering,Veteran,Blackjack,130,74,86,,,,,Hound's Harry,130,74,91,Beast,50
+Houndmaster,Warrens,native + wandering,Champion,Blackjack,150,73,91,,,,,Hound's Harry,150,73,86,Beast,50
+Houndmaster,Cove,native only,Apprentice,Blackjack,110,78,100,,,,,Hound's Harry,110,65,100,Beast,0
+Houndmaster,Cove,native only,Veteran,Blackjack,130,68,88,,,,,Hound's Harry,130,55,88,Beast,0
+Houndmaster,Cove,native only,Champion,Blackjack,150,66,88,,,,,Hound's Harry,150,52,75,Beast,0
+Houndmaster,Cove,native + wandering,Apprentice,Blackjack,110,78,94,,,,,Hound's Harry,110,74,94,Beast,14
+Houndmaster,Cove,native + wandering,Veteran,Blackjack,130,72,91,,,,,Hound's Harry,130,67,86,Beast,14
+Houndmaster,Cove,native + wandering,Champion,Blackjack,150,71,91,,,,,Hound's Harry,150,65,82,Beast,14
+Houndmaster,Courtyard,native only,Apprentice,Blackjack,110,64,86,,,,,Hound's Harry,110,82,100,Beast,56
+Houndmaster,Courtyard,native only,Veteran,Blackjack,130,63,89,,,,,Hound's Harry,130,79,100,Beast,56
+Houndmaster,Courtyard,native only,Champion,Blackjack,150,58,89,,,,,Hound's Harry,150,75,89,Beast,56
+Houndmaster,Farmstead,native only,Apprentice,Blackjack,110,58,80,,,,,Hound's Harry,110,56,60,Beast,17
+Houndmaster,Farmstead,native only,Veteran,Blackjack,130,50,67,,,,,Hound's Harry,130,52,50,Beast,17
+Houndmaster,Farmstead,native only,Champion,Blackjack,150,46,50,,,,,Hound's Harry,150,52,67,Beast,17
+Houndmaster,Darkest Dungeon,native only,Apprentice,Blackjack,110,31,9,,,,,Hound's Harry,110,31,9,Beast,55
+Houndmaster,Darkest Dungeon,native only,Veteran,Blackjack,130,51,64,,,,,Hound's Harry,130,47,64,Beast,55
+Houndmaster,Darkest Dungeon,native only,Champion,Blackjack,150,70,100,,,,,Hound's Harry,150,64,73,Beast,55
+Jester,Ruins,native only,Apprentice,,,,,,,,,Slice Off,100,0,0,,
+Jester,Ruins,native only,Veteran,,,,,,,,,Slice Off,120,0,0,,
+Jester,Ruins,native only,Champion,,,,,,,,,Slice Off,140,0,0,,
+Jester,Ruins,native + wandering,Apprentice,,,,,,,,,Slice Off,100,51,64,,
+Jester,Ruins,native + wandering,Veteran,,,,,,,,,Slice Off,120,43,57,,
+Jester,Ruins,native + wandering,Champion,,,,,,,,,Slice Off,140,42,57,,
+Jester,Weald,native only,Apprentice,,,,,,,,,Slice Off,100,64,60,,
+Jester,Weald,native only,Veteran,,,,,,,,,Slice Off,120,61,56,,
+Jester,Weald,native only,Champion,,,,,,,,,Slice Off,140,62,78,,
+Jester,Weald,native + wandering,Apprentice,,,,,,,,,Slice Off,100,69,80,,
+Jester,Weald,native + wandering,Veteran,,,,,,,,,Slice Off,120,63,74,,
+Jester,Weald,native + wandering,Champion,,,,,,,,,Slice Off,140,63,83,,
+Jester,Warrens,native only,Apprentice,,,,,,,,,Slice Off,100,70,80,,
+Jester,Warrens,native only,Veteran,,,,,,,,,Slice Off,120,66,75,,
+Jester,Warrens,native only,Champion,,,,,,,,,Slice Off,140,66,75,,
+Jester,Warrens,native + wandering,Apprentice,,,,,,,,,Slice Off,100,71,87,,
+Jester,Warrens,native + wandering,Veteran,,,,,,,,,Slice Off,120,65,82,,
+Jester,Warrens,native + wandering,Champion,,,,,,,,,Slice Off,140,64,82,,
+Jester,Cove,native only,Apprentice,,,,,,,,,Slice Off,100,55,83,,
+Jester,Cove,native only,Veteran,,,,,,,,,Slice Off,120,46,62,,
+Jester,Cove,native only,Champion,,,,,,,,,Slice Off,140,42,25,,
+Jester,Cove,native + wandering,Apprentice,,,,,,,,,Slice Off,100,65,88,,
+Jester,Cove,native + wandering,Veteran,,,,,,,,,Slice Off,120,58,77,,
+Jester,Cove,native + wandering,Champion,,,,,,,,,Slice Off,140,56,64,,
+Jester,Courtyard,native only,Apprentice,,,,,,,,,Slice Off,100,72,86,,
+Jester,Courtyard,native only,Veteran,,,,,,,,,Slice Off,120,69,78,,
+Jester,Courtyard,native only,Champion,,,,,,,,,Slice Off,140,65,78,,
+Jester,Farmstead,native only,Apprentice,,,,,,,,,Slice Off,100,48,60,,
+Jester,Farmstead,native only,Veteran,,,,,,,,,Slice Off,120,43,50,,
+Jester,Farmstead,native only,Champion,,,,,,,,,Slice Off,140,44,50,,
+Jester,Darkest Dungeon,native only,Apprentice,,,,,,,,,Slice Off,100,24,9,,
+Jester,Darkest Dungeon,native only,Veteran,,,,,,,,,Slice Off,120,39,64,,
+Jester,Darkest Dungeon,native only,Champion,,,,,,,,,Slice Off,140,56,73,,
+Leper,Ruins,native only,Apprentice,,,,,,,,,,,,,,
+Leper,Ruins,native only,Veteran,,,,,,,,,,,,,,
+Leper,Ruins,native only,Champion,,,,,,,,,,,,,,
+Leper,Ruins,native + wandering,Apprentice,,,,,,,,,,,,,,
+Leper,Ruins,native + wandering,Veteran,,,,,,,,,,,,,,
+Leper,Ruins,native + wandering,Champion,,,,,,,,,,,,,,
+Leper,Weald,native only,Apprentice,,,,,,,,,,,,,,
+Leper,Weald,native only,Veteran,,,,,,,,,,,,,,
+Leper,Weald,native only,Champion,,,,,,,,,,,,,,
+Leper,Weald,native + wandering,Apprentice,,,,,,,,,,,,,,
+Leper,Weald,native + wandering,Veteran,,,,,,,,,,,,,,
+Leper,Weald,native + wandering,Champion,,,,,,,,,,,,,,
+Leper,Warrens,native only,Apprentice,,,,,,,,,,,,,,
+Leper,Warrens,native only,Veteran,,,,,,,,,,,,,,
+Leper,Warrens,native only,Champion,,,,,,,,,,,,,,
+Leper,Warrens,native + wandering,Apprentice,,,,,,,,,,,,,,
+Leper,Warrens,native + wandering,Veteran,,,,,,,,,,,,,,
+Leper,Warrens,native + wandering,Champion,,,,,,,,,,,,,,
+Leper,Cove,native only,Apprentice,,,,,,,,,,,,,,
+Leper,Cove,native only,Veteran,,,,,,,,,,,,,,
+Leper,Cove,native only,Champion,,,,,,,,,,,,,,
+Leper,Cove,native + wandering,Apprentice,,,,,,,,,,,,,,
+Leper,Cove,native + wandering,Veteran,,,,,,,,,,,,,,
+Leper,Cove,native + wandering,Champion,,,,,,,,,,,,,,
+Leper,Courtyard,native only,Apprentice,,,,,,,,,,,,,,
+Leper,Courtyard,native only,Veteran,,,,,,,,,,,,,,
+Leper,Courtyard,native only,Champion,,,,,,,,,,,,,,
+Leper,Farmstead,native only,Apprentice,,,,,,,,,,,,,,
+Leper,Farmstead,native only,Veteran,,,,,,,,,,,,,,
+Leper,Farmstead,native only,Champion,,,,,,,,,,,,,,
+Leper,Darkest Dungeon,native only,Apprentice,,,,,,,,,,,,,,
+Leper,Darkest Dungeon,native only,Veteran,,,,,,,,,,,,,,
+Leper,Darkest Dungeon,native only,Champion,,,,,,,,,,,,,,
+Man-at-Arms,Ruins,native only,Apprentice,Rampart,100,82,100,,,,,,,,,,
+Man-at-Arms,Ruins,native only,Veteran,Rampart,120,65,86,,,,,,,,,,
+Man-at-Arms,Ruins,native only,Champion,Rampart,140,61,86,,,,,,,,,,
+Man-at-Arms,Ruins,native + wandering,Apprentice,Rampart,100,72,93,,,,,,,,,,
+Man-at-Arms,Ruins,native + wandering,Veteran,Rampart,120,65,81,,,,,,,,,,
+Man-at-Arms,Ruins,native + wandering,Champion,Rampart,140,63,81,,,,,,,,,,
+Man-at-Arms,Weald,native only,Apprentice,Rampart,100,63,80,,,,,,,,,,
+Man-at-Arms,Weald,native only,Veteran,Rampart,120,51,67,,,,,,,,,,
+Man-at-Arms,Weald,native only,Champion,Rampart,140,47,56,,,,,,,,,,
+Man-at-Arms,Weald,native + wandering,Apprentice,Rampart,100,66,87,,,,,,,,,,
+Man-at-Arms,Weald,native + wandering,Veteran,Rampart,120,60,74,,,,,,,,,,
+Man-at-Arms,Weald,native + wandering,Champion,Rampart,140,58,70,,,,,,,,,,
+Man-at-Arms,Warrens,native only,Apprentice,Rampart,100,79,100,,,,,,,,,,
+Man-at-Arms,Warrens,native only,Veteran,Rampart,120,62,75,,,,,,,,,,
+Man-at-Arms,Warrens,native only,Champion,Rampart,140,62,75,,,,,,,,,,
+Man-at-Arms,Warrens,native + wandering,Apprentice,Rampart,100,72,93,,,,,,,,,,
+Man-at-Arms,Warrens,native + wandering,Veteran,Rampart,120,64,77,,,,,,,,,,
+Man-at-Arms,Warrens,native + wandering,Champion,Rampart,140,64,77,,,,,,,,,,
+Man-at-Arms,Cove,native only,Apprentice,Rampart,100,68,100,,,,,,,,,,
+Man-at-Arms,Cove,native only,Veteran,Rampart,120,58,88,,,,,,,,,,
+Man-at-Arms,Cove,native only,Champion,Rampart,140,56,50,,,,,,,,,,
+Man-at-Arms,Cove,native + wandering,Apprentice,Rampart,100,68,94,,,,,,,,,,
+Man-at-Arms,Cove,native + wandering,Veteran,Rampart,120,62,82,,,,,,,,,,
+Man-at-Arms,Cove,native + wandering,Champion,Rampart,140,61,68,,,,,,,,,,
+Man-at-Arms,Courtyard,native only,Apprentice,Rampart,100,54,86,,,,,,,,,,
+Man-at-Arms,Courtyard,native only,Veteran,Rampart,120,53,89,,,,,,,,,,
+Man-at-Arms,Courtyard,native only,Champion,Rampart,140,49,67,,,,,,,,,,
+Man-at-Arms,Farmstead,native only,Apprentice,Rampart,100,50,60,,,,,,,,,,
+Man-at-Arms,Farmstead,native only,Veteran,Rampart,120,42,50,,,,,,,,,,
+Man-at-Arms,Farmstead,native only,Champion,Rampart,140,38,33,,,,,,,,,,
+Man-at-Arms,Darkest Dungeon,native only,Apprentice,Rampart,100,21,9,,,,,,,,,,
+Man-at-Arms,Darkest Dungeon,native only,Veteran,Rampart,120,41,9,,,,,,,,,,
+Man-at-Arms,Darkest Dungeon,native only,Champion,Rampart,140,61,64,,,,,,,,,,
+Musketeer,Ruins,native only,Apprentice,,,,,,,,,,,,,,
+Musketeer,Ruins,native only,Veteran,,,,,,,,,,,,,,
+Musketeer,Ruins,native only,Champion,,,,,,,,,,,,,,
+Musketeer,Ruins,native + wandering,Apprentice,,,,,,,,,,,,,,
+Musketeer,Ruins,native + wandering,Veteran,,,,,,,,,,,,,,
+Musketeer,Ruins,native + wandering,Champion,,,,,,,,,,,,,,
+Musketeer,Weald,native only,Apprentice,,,,,,,,,,,,,,
+Musketeer,Weald,native only,Veteran,,,,,,,,,,,,,,
+Musketeer,Weald,native only,Champion,,,,,,,,,,,,,,
+Musketeer,Weald,native + wandering,Apprentice,,,,,,,,,,,,,,
+Musketeer,Weald,native + wandering,Veteran,,,,,,,,,,,,,,
+Musketeer,Weald,native + wandering,Champion,,,,,,,,,,,,,,
+Musketeer,Warrens,native only,Apprentice,,,,,,,,,,,,,,
+Musketeer,Warrens,native only,Veteran,,,,,,,,,,,,,,
+Musketeer,Warrens,native only,Champion,,,,,,,,,,,,,,
+Musketeer,Warrens,native + wandering,Apprentice,,,,,,,,,,,,,,
+Musketeer,Warrens,native + wandering,Veteran,,,,,,,,,,,,,,
+Musketeer,Warrens,native + wandering,Champion,,,,,,,,,,,,,,
+Musketeer,Cove,native only,Apprentice,,,,,,,,,,,,,,
+Musketeer,Cove,native only,Veteran,,,,,,,,,,,,,,
+Musketeer,Cove,native only,Champion,,,,,,,,,,,,,,
+Musketeer,Cove,native + wandering,Apprentice,,,,,,,,,,,,,,
+Musketeer,Cove,native + wandering,Veteran,,,,,,,,,,,,,,
+Musketeer,Cove,native + wandering,Champion,,,,,,,,,,,,,,
+Musketeer,Courtyard,native only,Apprentice,,,,,,,,,,,,,,
+Musketeer,Courtyard,native only,Veteran,,,,,,,,,,,,,,
+Musketeer,Courtyard,native only,Champion,,,,,,,,,,,,,,
+Musketeer,Farmstead,native only,Apprentice,,,,,,,,,,,,,,
+Musketeer,Farmstead,native only,Veteran,,,,,,,,,,,,,,
+Musketeer,Farmstead,native only,Champion,,,,,,,,,,,,,,
+Musketeer,Darkest Dungeon,native only,Apprentice,,,,,,,,,,,,,,
+Musketeer,Darkest Dungeon,native only,Veteran,,,,,,,,,,,,,,
+Musketeer,Darkest Dungeon,native only,Champion,,,,,,,,,,,,,,
+Occultist,Ruins,native only,Apprentice,Hands from the Abyss,110,92,100,,,,,,,,,Eldritch,0
+Occultist,Ruins,native only,Veteran,Hands from the Abyss,130,74,86,,,,,,,,,Eldritch,0
+Occultist,Ruins,native only,Champion,Hands from the Abyss,150,70,86,,,,,,,,,Eldritch,0
+Occultist,Ruins,native + wandering,Apprentice,Hands from the Abyss,110,82,93,,,,,,,,,Eldritch,0
+Occultist,Ruins,native + wandering,Veteran,Hands from the Abyss,130,75,90,,,,,,,,,Eldritch,0
+Occultist,Ruins,native + wandering,Champion,Hands from the Abyss,150,73,90,,,,,,,,,Eldritch,0
+Occultist,Weald,native only,Apprentice,Hands from the Abyss,110,73,80,,,,,,,,,Eldritch,56
+Occultist,Weald,native only,Veteran,Hands from the Abyss,130,58,67,,,,,,,,,Eldritch,56
+Occultist,Weald,native only,Champion,Hands from the Abyss,150,55,67,,,,,,,,,Eldritch,56
+Occultist,Weald,native + wandering,Apprentice,Hands from the Abyss,110,76,87,,,,,,,,,Eldritch,22
+Occultist,Weald,native + wandering,Veteran,Hands from the Abyss,130,69,83,,,,,,,,,Eldritch,22
+Occultist,Weald,native + wandering,Champion,Hands from the Abyss,150,67,83,,,,,,,,,Eldritch,22
+Occultist,Warrens,native only,Apprentice,Hands from the Abyss,110,89,100,,,,,,,,,Eldritch,0
+Occultist,Warrens,native only,Veteran,Hands from the Abyss,130,72,75,,,,,,,,,Eldritch,0
+Occultist,Warrens,native only,Champion,Hands from the Abyss,150,72,88,,,,,,,,,Eldritch,0
+Occultist,Warrens,native + wandering,Apprentice,Hands from the Abyss,110,82,93,,,,,,,,,Eldritch,0
+Occultist,Warrens,native + wandering,Veteran,Hands from the Abyss,130,74,86,,,,,,,,,Eldritch,0
+Occultist,Warrens,native + wandering,Champion,Hands from the Abyss,150,73,91,,,,,,,,,Eldritch,0
+Occultist,Cove,native only,Apprentice,Hands from the Abyss,110,78,100,,,,,,,,,Eldritch,88
+Occultist,Cove,native only,Veteran,Hands from the Abyss,130,68,88,,,,,,,,,Eldritch,88
+Occultist,Cove,native only,Champion,Hands from the Abyss,150,66,88,,,,,,,,,Eldritch,88
+Occultist,Cove,native + wandering,Apprentice,Hands from the Abyss,110,78,94,,,,,,,,,Eldritch,32
+Occultist,Cove,native + wandering,Veteran,Hands from the Abyss,130,72,91,,,,,,,,,Eldritch,32
+Occultist,Cove,native + wandering,Champion,Hands from the Abyss,150,71,91,,,,,,,,,Eldritch,32
+Occultist,Courtyard,native only,Apprentice,Hands from the Abyss,110,64,86,,,,,,,,,Eldritch,0
+Occultist,Courtyard,native only,Veteran,Hands from the Abyss,130,63,89,,,,,,,,,Eldritch,0
+Occultist,Courtyard,native only,Champion,Hands from the Abyss,150,58,89,,,,,,,,,Eldritch,0
+Occultist,Farmstead,native only,Apprentice,Hands from the Abyss,110,58,80,,,,,,,,,Eldritch,0
+Occultist,Farmstead,native only,Veteran,Hands from the Abyss,130,50,67,,,,,,,,,Eldritch,0
+Occultist,Farmstead,native only,Champion,Hands from the Abyss,150,46,50,,,,,,,,,Eldritch,0
+Occultist,Darkest Dungeon,native only,Apprentice,Hands from the Abyss,110,31,9,,,,,,,,,Eldritch,73
+Occultist,Darkest Dungeon,native only,Veteran,Hands from the Abyss,130,51,64,,,,,,,,,Eldritch,73
+Occultist,Darkest Dungeon,native only,Champion,Hands from the Abyss,150,70,100,,,,,,,,,Eldritch,73
+Plague Doctor,Ruins,native only,Apprentice,Disorienting Blast,100,82,100,Plague Grenade,100,90,100,Incision,100,0,0,,
+Plague Doctor,Ruins,native only,Veteran,Disorienting Blast,120,65,86,Plague Grenade,120,84,86,Incision,120,0,0,,
+Plague Doctor,Ruins,native only,Champion,Disorienting Blast,140,61,86,Plague Grenade,140,83,100,Incision,140,0,0,,
+Plague Doctor,Ruins,native + wandering,Apprentice,Disorienting Blast,100,72,93,Plague Grenade,100,83,100,Incision,100,51,64,,
+Plague Doctor,Ruins,native + wandering,Veteran,Disorienting Blast,120,65,81,Plague Grenade,120,79,95,Incision,120,43,57,,
+Plague Doctor,Ruins,native + wandering,Champion,Disorienting Blast,140,63,81,Plague Grenade,140,77,100,Incision,140,42,57,,
+Plague Doctor,Weald,native only,Apprentice,Disorienting Blast,100,63,80,Plague Grenade,100,40,0,Incision,100,64,60,,
+Plague Doctor,Weald,native only,Veteran,Disorienting Blast,120,51,67,Plague Grenade,120,37,11,Incision,120,61,56,,
+Plague Doctor,Weald,native only,Champion,Disorienting Blast,140,47,56,Plague Grenade,140,36,22,Incision,140,62,78,,
+Plague Doctor,Weald,native + wandering,Apprentice,Disorienting Blast,100,66,87,Plague Grenade,100,67,67,Incision,100,69,80,,
+Plague Doctor,Weald,native + wandering,Veteran,Disorienting Blast,120,60,74,Plague Grenade,120,61,65,Incision,120,63,74,,
+Plague Doctor,Weald,native + wandering,Champion,Disorienting Blast,140,58,70,Plague Grenade,140,60,70,Incision,140,63,83,,
+Plague Doctor,Warrens,native only,Apprentice,Disorienting Blast,100,79,100,Plague Grenade,100,44,60,Incision,100,70,80,,
+Plague Doctor,Warrens,native only,Veteran,Disorienting Blast,120,62,75,Plague Grenade,120,34,38,Incision,120,66,75,,
+Plague Doctor,Warrens,native only,Champion,Disorienting Blast,140,62,75,Plague Grenade,140,35,38,Incision,140,66,75,,
+Plague Doctor,Warrens,native + wandering,Apprentice,Disorienting Blast,100,72,93,Plague Grenade,100,68,87,Incision,100,71,87,,
+Plague Doctor,Warrens,native + wandering,Veteran,Disorienting Blast,120,64,77,Plague Grenade,120,61,77,Incision,120,65,82,,
+Plague Doctor,Warrens,native + wandering,Champion,Disorienting Blast,140,64,77,Plague Grenade,140,60,77,Incision,140,64,82,,
+Plague Doctor,Cove,native only,Apprentice,Disorienting Blast,100,68,100,Plague Grenade,100,88,100,Incision,100,55,83,,
+Plague Doctor,Cove,native only,Veteran,Disorienting Blast,120,58,88,Plague Grenade,120,85,100,Incision,120,46,62,,
+Plague Doctor,Cove,native only,Champion,Disorienting Blast,140,56,50,Plague Grenade,140,84,100,Incision,140,42,25,,
+Plague Doctor,Cove,native + wandering,Apprentice,Disorienting Blast,100,68,94,Plague Grenade,100,83,100,Incision,100,65,88,,
+Plague Doctor,Cove,native + wandering,Veteran,Disorienting Blast,120,62,82,Plague Grenade,120,79,100,Incision,120,58,77,,
+Plague Doctor,Cove,native + wandering,Champion,Disorienting Blast,140,61,68,Plague Grenade,140,78,100,Incision,140,56,64,,
+Plague Doctor,Courtyard,native only,Apprentice,Disorienting Blast,100,54,86,Plague Grenade,100,57,86,Incision,100,72,86,,
+Plague Doctor,Courtyard,native only,Veteran,Disorienting Blast,120,53,89,Plague Grenade,120,53,78,Incision,120,69,78,,
+Plague Doctor,Courtyard,native only,Champion,Disorienting Blast,140,49,67,Plague Grenade,140,49,78,Incision,140,65,78,,
+Plague Doctor,Farmstead,native only,Apprentice,Disorienting Blast,100,50,60,Plague Grenade,100,71,100,Incision,100,48,60,,
+Plague Doctor,Farmstead,native only,Veteran,Disorienting Blast,120,42,50,Plague Grenade,120,59,83,Incision,120,43,50,,
+Plague Doctor,Farmstead,native only,Champion,Disorienting Blast,140,38,33,Plague Grenade,140,56,50,Incision,140,44,50,,
+Plague Doctor,Darkest Dungeon,native only,Apprentice,Disorienting Blast,100,21,9,Plague Grenade,100,25,9,Incision,100,24,9,,
+Plague Doctor,Darkest Dungeon,native only,Veteran,Disorienting Blast,120,41,9,Plague Grenade,120,45,45,Incision,120,39,64,,
+Plague Doctor,Darkest Dungeon,native only,Champion,Disorienting Blast,140,61,64,Plague Grenade,140,65,82,Incision,140,56,73,,
+Runaway,Ruins,native only,Apprentice,,,,,,,,,,,,,,
+Runaway,Ruins,native only,Veteran,,,,,,,,,,,,,,
+Runaway,Ruins,native only,Champion,,,,,,,,,,,,,,
+Runaway,Ruins,native + wandering,Apprentice,,,,,,,,,,,,,,
+Runaway,Ruins,native + wandering,Veteran,,,,,,,,,,,,,,
+Runaway,Ruins,native + wandering,Champion,,,,,,,,,,,,,,
+Runaway,Weald,native only,Apprentice,,,,,,,,,,,,,,
+Runaway,Weald,native only,Veteran,,,,,,,,,,,,,,
+Runaway,Weald,native only,Champion,,,,,,,,,,,,,,
+Runaway,Weald,native + wandering,Apprentice,,,,,,,,,,,,,,
+Runaway,Weald,native + wandering,Veteran,,,,,,,,,,,,,,
+Runaway,Weald,native + wandering,Champion,,,,,,,,,,,,,,
+Runaway,Warrens,native only,Apprentice,,,,,,,,,,,,,,
+Runaway,Warrens,native only,Veteran,,,,,,,,,,,,,,
+Runaway,Warrens,native only,Champion,,,,,,,,,,,,,,
+Runaway,Warrens,native + wandering,Apprentice,,,,,,,,,,,,,,
+Runaway,Warrens,native + wandering,Veteran,,,,,,,,,,,,,,
+Runaway,Warrens,native + wandering,Champion,,,,,,,,,,,,,,
+Runaway,Cove,native only,Apprentice,,,,,,,,,,,,,,
+Runaway,Cove,native only,Veteran,,,,,,,,,,,,,,
+Runaway,Cove,native only,Champion,,,,,,,,,,,,,,
+Runaway,Cove,native + wandering,Apprentice,,,,,,,,,,,,,,
+Runaway,Cove,native + wandering,Veteran,,,,,,,,,,,,,,
+Runaway,Cove,native + wandering,Champion,,,,,,,,,,,,,,
+Runaway,Courtyard,native only,Apprentice,,,,,,,,,,,,,,
+Runaway,Courtyard,native only,Veteran,,,,,,,,,,,,,,
+Runaway,Courtyard,native only,Champion,,,,,,,,,,,,,,
+Runaway,Farmstead,native only,Apprentice,,,,,,,,,,,,,,
+Runaway,Farmstead,native only,Veteran,,,,,,,,,,,,,,
+Runaway,Farmstead,native only,Champion,,,,,,,,,,,,,,
+Runaway,Darkest Dungeon,native only,Apprentice,,,,,,,,,,,,,,
+Runaway,Darkest Dungeon,native only,Veteran,,,,,,,,,,,,,,
+Runaway,Darkest Dungeon,native only,Champion,,,,,,,,,,,,,,
+Shieldbreaker,Ruins,native only,Apprentice,,,,,Captivate,100,90,100,,,,,,
+Shieldbreaker,Ruins,native only,Veteran,,,,,Impale,120,84,86,,,,,,
+Shieldbreaker,Ruins,native only,Champion,,,,,Impale,140,83,100,,,,,,
+Shieldbreaker,Ruins,native + wandering,Apprentice,,,,,Captivate,100,83,100,,,,,,
+Shieldbreaker,Ruins,native + wandering,Veteran,,,,,Impale,120,79,95,,,,,,
+Shieldbreaker,Ruins,native + wandering,Champion,,,,,Impale,140,77,100,,,,,,
+Shieldbreaker,Weald,native only,Apprentice,,,,,Captivate,100,40,0,,,,,,
+Shieldbreaker,Weald,native only,Veteran,,,,,Impale,120,37,11,,,,,,
+Shieldbreaker,Weald,native only,Champion,,,,,Impale,140,36,22,,,,,,
+Shieldbreaker,Weald,native + wandering,Apprentice,,,,,Captivate,100,67,67,,,,,,
+Shieldbreaker,Weald,native + wandering,Veteran,,,,,Impale,120,61,65,,,,,,
+Shieldbreaker,Weald,native + wandering,Champion,,,,,Impale,140,60,70,,,,,,
+Shieldbreaker,Warrens,native only,Apprentice,,,,,Captivate,100,44,60,,,,,,
+Shieldbreaker,Warrens,native only,Veteran,,,,,Impale,120,34,38,,,,,,
+Shieldbreaker,Warrens,native only,Champion,,,,,Impale,140,35,38,,,,,,
+Shieldbreaker,Warrens,native + wandering,Apprentice,,,,,Captivate,100,68,87,,,,,,
+Shieldbreaker,Warrens,native + wandering,Veteran,,,,,Impale,120,61,77,,,,,,
+Shieldbreaker,Warrens,native + wandering,Champion,,,,,Impale,140,60,77,,,,,,
+Shieldbreaker,Cove,native only,Apprentice,,,,,Captivate,100,88,100,,,,,,
+Shieldbreaker,Cove,native only,Veteran,,,,,Impale,120,85,100,,,,,,
+Shieldbreaker,Cove,native only,Champion,,,,,Impale,140,84,100,,,,,,
+Shieldbreaker,Cove,native + wandering,Apprentice,,,,,Captivate,100,83,100,,,,,,
+Shieldbreaker,Cove,native + wandering,Veteran,,,,,Impale,120,79,100,,,,,,
+Shieldbreaker,Cove,native + wandering,Champion,,,,,Impale,140,78,100,,,,,,
+Shieldbreaker,Courtyard,native only,Apprentice,,,,,Captivate,100,57,86,,,,,,
+Shieldbreaker,Courtyard,native only,Veteran,,,,,Impale,120,53,78,,,,,,
+Shieldbreaker,Courtyard,native only,Champion,,,,,Impale,140,49,78,,,,,,
+Shieldbreaker,Farmstead,native only,Apprentice,,,,,Captivate,100,71,100,,,,,,
+Shieldbreaker,Farmstead,native only,Veteran,,,,,Impale,120,59,83,,,,,,
+Shieldbreaker,Farmstead,native only,Champion,,,,,Impale,140,56,50,,,,,,
+Shieldbreaker,Darkest Dungeon,native only,Apprentice,,,,,Captivate,100,25,9,,,,,,
+Shieldbreaker,Darkest Dungeon,native only,Veteran,,,,,Impale,120,45,45,,,,,,
+Shieldbreaker,Darkest Dungeon,native only,Champion,,,,,Impale,140,65,82,,,,,,
+Vestal,Ruins,native only,Apprentice,Dazzling Light,100,82,100,,,,,,,,,Unholy,100
+Vestal,Ruins,native only,Veteran,Dazzling Light,120,65,86,,,,,,,,,Unholy,100
+Vestal,Ruins,native only,Champion,Dazzling Light,140,61,86,,,,,,,,,Unholy,100
+Vestal,Ruins,native + wandering,Apprentice,Dazzling Light,100,72,93,,,,,,,,,Unholy,48
+Vestal,Ruins,native + wandering,Veteran,Dazzling Light,120,65,81,,,,,,,,,Unholy,48
+Vestal,Ruins,native + wandering,Champion,Dazzling Light,140,63,81,,,,,,,,,Unholy,48
+Vestal,Weald,native only,Apprentice,Dazzling Light,100,63,80,,,,,,,,,Unholy,0
+Vestal,Weald,native only,Veteran,Dazzling Light,120,51,67,,,,,,,,,Unholy,0
+Vestal,Weald,native only,Champion,Dazzling Light,140,47,56,,,,,,,,,Unholy,0
+Vestal,Weald,native + wandering,Apprentice,Dazzling Light,100,66,87,,,,,,,,,Unholy,13
+Vestal,Weald,native + wandering,Veteran,Dazzling Light,120,60,74,,,,,,,,,Unholy,13
+Vestal,Weald,native + wandering,Champion,Dazzling Light,140,58,70,,,,,,,,,Unholy,13
+Vestal,Warrens,native only,Apprentice,Dazzling Light,100,79,100,,,,,,,,,Unholy,0
+Vestal,Warrens,native only,Veteran,Dazzling Light,120,62,75,,,,,,,,,Unholy,0
+Vestal,Warrens,native only,Champion,Dazzling Light,140,62,75,,,,,,,,,Unholy,0
+Vestal,Warrens,native + wandering,Apprentice,Dazzling Light,100,72,93,,,,,,,,,Unholy,14
+Vestal,Warrens,native + wandering,Veteran,Dazzling Light,120,64,77,,,,,,,,,Unholy,14
+Vestal,Warrens,native + wandering,Champion,Dazzling Light,140,64,77,,,,,,,,,Unholy,14
+Vestal,Cove,native only,Apprentice,Dazzling Light,100,68,100,,,,,,,,,Unholy,25
+Vestal,Cove,native only,Veteran,Dazzling Light,120,58,88,,,,,,,,,Unholy,25
+Vestal,Cove,native only,Champion,Dazzling Light,140,56,50,,,,,,,,,Unholy,25
+Vestal,Cove,native + wandering,Apprentice,Dazzling Light,100,68,94,,,,,,,,,Unholy,23
+Vestal,Cove,native + wandering,Veteran,Dazzling Light,120,62,82,,,,,,,,,Unholy,23
+Vestal,Cove,native + wandering,Champion,Dazzling Light,140,61,68,,,,,,,,,Unholy,23
+Vestal,Courtyard,native only,Apprentice,Dazzling Light,100,54,86,,,,,,,,,Unholy,11
+Vestal,Courtyard,native only,Veteran,Dazzling Light,120,53,89,,,,,,,,,Unholy,11
+Vestal,Courtyard,native only,Champion,Dazzling Light,140,49,67,,,,,,,,,Unholy,11
+Vestal,Farmstead,native only,Apprentice,Dazzling Light,100,50,60,,,,,,,,,Unholy,0
+Vestal,Farmstead,native only,Veteran,Dazzling Light,120,42,50,,,,,,,,,Unholy,0
+Vestal,Farmstead,native only,Champion,Dazzling Light,140,38,33,,,,,,,,,Unholy,0
+Vestal,Darkest Dungeon,native only,Apprentice,Dazzling Light,100,21,9,,,,,,,,,Unholy,9
+Vestal,Darkest Dungeon,native only,Veteran,Dazzling Light,120,41,9,,,,,,,,,Unholy,9
+Vestal,Darkest Dungeon,native only,Champion,Dazzling Light,140,61,64,,,,,,,,,Unholy,9

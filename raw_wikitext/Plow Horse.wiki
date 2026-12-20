@@ -1,0 +1,194 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Plow Horse
+| image = [[File:Plowhorse.png|260px]]
+| turns = {{turn}}
+| enemyclass = [[Enemy Type|Husk]]/[[Enemy Type|Beast]]
+| size = 2
+| varA = Plow Horse
+| varB = Plow Horse
+| varC = Plow Horse
+| hpA = 20
+| hpB = 28
+| hpC = 36
+| dodgeA = 5
+| dodgeB = 13.75
+| dodgeC = 25
+| protectionA = 15
+| protectionB = 15
+| protectionC = 15
+| speedA = 7
+| speedB = 8
+| speedC = 9
+| stun = 50
+| blight = 20
+| bleed = 20
+| debuff = 40
+| mov = 60
+}}</div>
+
+The '''Plow Horse''' is a [[Enemy_Type#Husk|Husk]]/[[Enemy_Type#Beast|Beast]] enemy found only in the [[Farmstead]]. It is very similar to the [[Swinetaur]], but with much less damaging moves and lower health, and relying on [[stealth]] in addition to positioning.
+
+__TOC__
+== Behavior ==
+Plow Horses have a 2x chance to use ''Rearing Strike'', a 1x chance to use ''Bestial Scream'', and a 4x chance to use ''Paw The Ground''. It can only use ''Paw the Ground'' when above 35% health, and will '''always''' use ''Trample'' on its next opportunity, regardless of if it is still stealthed or not. Conversely, it cannot use ''Trample'' without using ''Paw The Ground'' beforehand.
+
+''Rearing Strike'' has a cooldown of 1 turn, meaning it cannot be used twice in a row, and a standard [[mark|marked]] targeting bias of 2x/3x/4x.
+
+==Strategy==
+Plow Horses, while not very damaging, can cause some chaos during battle with ''Trample'' by shuffling the party. It may be difficult to defeat it quickly before it has a chance to use ''Trample'', and the disruptive ability of a full-party shuffle means it should be a priority target before it even uses '''Paw the Ground'''. 
+
+The best strategy is to [[stun]] the Plow Horse before it even gets a chance to stealth itself, while using a high damage character like the [[Leper]] to finish it off. Its 15% [[Protection|PROT]] may be a nuisance in this regard, but its health is comparatively not that high.
+
+If the Plow Horse does get an opportunity to use ''Paw The Ground'', it may be better to use powerful AoE abilities to attack it, especially if it was already damaged beforehand; otherwise destealth and focus with multiple heroes in an attempt to kill it before it uses ''Trample''. The [[Shieldbreaker|Shieldbreaker's]] ''Expose''{{excl|dlc=sb|size=small}} skill is great for dealing with Plow Horses, as it does decent damage, destealths, and gives a good debuff (+Crits Received) that helps other heroes deal more damage to it.
+
+If the Plow Horse can be damaged to below a third of its health before it acts, it will be unable to use ''Paw The Ground'', reducing its potential damage significantly by leaving it with only ''Rearing Strike'' and ''Bestial Scream''.
+
+''Rearing Strike'' is a [[bleed]]/stun ability that has a minor chance to target both frontline heroes, but its damage is low. It's most dangerous when both the bleed ''and'' stun land, as this is multiple turns of unavoidable bleed damage unless it's cured with the [[Plague Doctor|Plague Doctor's]] ''Battlefield Medicine'' before the hero acts. The ability thankfully cannot be used twice in a row, meaning it will likely be forced to use ''Bestial Scream'' if its health is low enough to be unable to use ''Paw The Ground''.
+
+''Bestial Scream'' is by far the Plow Horse's weakest skill, dealing only 8 [[stress]], with no damage or other effects.
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Paw The Ground
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=
+|attack1self={{EnemyEffect|back|val=4}}<br>{{EnemyEffect|stealth|dur=2}}
+|attack2name=Trample*
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1+2+3+4
+|attack2acc=92.5
+|attack2crit=4
+|attack2damage=2-4 vs Rank 1<br>2-4 vs Rank 2<br>2-3 vs Rank 3<br>2-3 vs Rank 4
+|attack2effect={{EnemyEffect|shufflep|p=80}}
+|attack2self={{EnemyEffect|forward|val=4}}<br/>{{EnemyEffect|destealth}}
+|attack3name=Rearing Strike
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2
+|attack3acc=87.5
+|attack3crit=4
+|attack3damage=3-7
+|attack3effect={{EnemyEffect|stun|p=100}}<br/>{{EnemyEffect|bleed|p=100|val=1|dur=3}}
+|attack3self=
+|attack4name=Bestial Scream
+|attack4type=Ranged
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=102.5
+|attack4crit=0
+|attack4damage=0
+|attack4effect={{EnemyEffect|stress|val=8}}
+|attack4self=
+}}
+
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Paw The Ground
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=
+|attack1self={{EnemyEffect|back|val=4}}<br>{{EnemyEffect|stealth|dur=2}}
+|attack2name=Trample*
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1+2+3+4
+|attack2acc=98.75
+|attack2crit=10
+|attack2damage=3-5 vs Rank 1<br>3-5 vs Rank 2<br>3-4 vs Rank 3<br>2-3 vs Rank 4
+|attack2effect={{EnemyEffect|shufflep|p=90}}
+|attack2self={{EnemyEffect|forward|val=4}}<br/>{{EnemyEffect|destealth}}
+|attack3name=Rearing Strike
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2<br>25% +1 target
+|attack3acc=93.75
+|attack3crit=9
+|attack3damage=5-9
+|attack3effect={{EnemyEffect|stun|p=120}}<br/>{{EnemyEffect|bleed|p=120|val=2|dur=3}}
+|attack3self=
+|attack4name=Bestial Scream
+|attack4type=Ranged
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=108.75
+|attack4crit=0
+|attack4damage=0
+|attack4effect={{EnemyEffect|stress|val=8}}
+|attack4self=
+}}
+|-|
+Endless =
+{{monsterabilities
+|level=4
+|attack1name=Paw The Ground
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=
+|attack1self={{EnemyEffect|back|val=4}}<br>{{EnemyEffect|stealth|dur=2}}
+|attack2name=Trample*
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1+2+3+4
+|attack2acc=110
+|attack2crit=12
+|attack2damage=4-7 vs Rank 1<br>4-6 vs Rank 2<br>3-5 vs Rank 3<br>2-4 vs Rank 4
+|attack2effect={{EnemyEffect|shufflep|p=100}}
+|attack2self={{EnemyEffect|forward|val=4}}<br/>{{EnemyEffect|destealth}}
+|attack3name=Rearing Strike
+|attack3type=Melee
+|attack3req=1,2,3,4
+|attack3tar=1,2<br>33% +1 target
+|attack3acc=105
+|attack3crit=9
+|attack3damage=5-9
+|attack3effect={{EnemyEffect|stun|p=140}}<br/>{{EnemyEffect|bleed|p=140|val=3|dur=3}}
+|attack3self=
+|attack4name=Bestial Scream
+|attack4type=Ranged
+|attack4req=1,2,3,4
+|attack4tar=1,2,3,4
+|attack4acc=120
+|attack4crit=0
+|attack4damage=0
+|attack4effect={{EnemyEffect|stress|val=8}}
+|attack4self=
+}}
+</tabber></div>
+<nowiki>*</nowiki> <sub>Always used after ''Paw The Ground''.</sub>
+
+==Gallery==
+<gallery>Plow-horse-optimized.gif|Plow Horse's combat animation
+Plow-horse-pawning-optimized.gif|Plow Horse pawning animation
+Plowhorse_trample.png|Plow Horse using ''Trample''
+Plowhorse_stomp.png|Plow Horse using ''Rearing Strike''
+Plowhorse_scream.png|Plow Horse using ''Bestial Scream''
+Plowhorse.png|Plow Horse defending or using ''Paw The Ground''
+Plowhorse_dead.png|Plow Horse's corpse
+</gallery>
+
+==Trivia==
+*''Trample'' is programmed to remove the Plow Horse's stealth, despite the fact that the stealth gained from ''Paw the Ground'' only lasts for effectively one round, meaning it will always run after it uses ''Trample''.
+*The Plow Horse is the only region-specific [[Size|large]] enemy in the game that can appear on [[Expedition#Difficulty|Apprentice missions]].
+
+{{EnemyNav}}
+[[Category:Husk]][[Category:Beast]]

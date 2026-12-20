@@ -1,0 +1,109 @@
+[[Resolve Level]] governs the overall strength of [[heroes]], increasing their resistances and allowing for improvements on their abilities and equipment.
+
+Level 0: Seeker
+Level 1: Apprentice
+Level 2: Adventurer
+Level 3: Veteran
+Level 4: Master
+Level 5: Champion
+Level 6: Legend
+
+== Effects and Drawbacks ==
+Each resolve level increases [[Heroes|hero]] chance to disarm [[trap|traps]] and resistances to [[stun]], [[blight]], [[bleeding|bleed]], [[move]] and [[debuff]] by 10%. Resolve level also unlocks access to stronger equipment to be purchased at the [[Blacksmith]] and higher level abilities to be acquired at the [[Guild]].
+
+In Darkest (normal) and Stygian Difficulty campaigns, heroes will join expeditions when their resolve level is equal to or one greater than the expedition's level. Apprentice expeditions can be considered Level 1, suitable for resolve level 1 and 2 heroes, Veteran expeditions can be considered level 3, appropriate for resolve level 3 and 4 heroes, and Champion difficulty expeditions can be considered level 5, suitable for resolve level 5 and 6 heroes. If a hero's current resolve level exceeds the quest difficulty by 2 or more, they will refuse to be added to the party and will not embark on the quest. In Radiant campaigns, these rules are relaxed; resolve level 3 and 4 heroes can join an Apprentice expedition, and resolve level 5 and 6 heroes can join a Veteran expedition. If the [[Town Events|Helping Hand event]] is in effect, all heroes will be willing to partake in quests of any difficulty. 
+
+If a hero's resolve level is too low for an expedition, that hero gets additional stress on entering the dungeon (20 stress for every level of difference) and will take more stress damage than normal (+25% stress for every level of difference). While selecting heroes for a quest, any party member that's too low-level for the quest will warn the player of that penalty by expressing concern for their safety. Resolve level 0 heroes will always have this stress penalty on their first expedition, but will level up to resolve level 1 after any successfully completed expedition.
+
+Additionally, the prices for stress relief activities or [[disease]] and [[quirk]] treatment at the [[Sanitarium]] in the [[Hamlet]] will increase with resolve levels (with prices being different between resolve levels 0-2, 3-4 and 5-6)
+
+== Gaining Resolve Experience ==
+[[File:Victory_Screen_Resolve.png|thumb|300px|A newly leveled [[Occultist]] and [[Leper]]]]
+[[Heroes]] will gain experience when successfully completing an expedition. Retreating from an expedition will never grant any experience to the surviving heroes, regardless of the amount of [[enemies]] slain or objectives partly completed.
+
+Expeditions will reward higher amounts of Resolve Experience depending on their difficulty and length. Likewise, different Resolve Levels require increasing amounts of experience in order to pass on to the next level.
+
+{| class="wikitable" align="center" width="50%"
+|+ Resolve Experience gained
+|-
+! 
+![[The Shrieker|Shrieker]] Quest!! class="accentbg" | Short Expedition !! class="accentbg"| Medium Expedition !! class="accentbg"| Long Expedition !! class="accentbg"| Boss Expedition
+|-
+! width="40%" style="background-color:green;color:white;"| Apprentice difficulty
+|1 XP
+| width="20%" style="text-align:right;" | 2 XP
+| width="20%" style="text-align:right;" | 3 XP
+| width="20%" style="text-align:right;" | 4 XP
+| width="20%" style="text-align:right;" | 4 XP
+|-
+! width="40%" style="background-color:orange;color:white;"| Veteran difficulty
+|2 XP
+| width="20%" style="text-align:right;" | 4 XP
+| width="20%" style="text-align:right;" | 6 XP
+| width="20%" style="text-align:right;" | 8 XP
+| width="20%" style="text-align:right;" | 8 XP
+|-
+! width="40%" style="background-color:red;color:white;"| Champion difficulty
+|4 XP
+| width="20%" style="text-align:right;" | 8 XP
+| width="20%" style="text-align:right;" | 12 XP
+| width="20%" style="text-align:right;" | 16 XP
+| width="20%" style="text-align:right;" | 16 XP
+|}
+The [[Old Road]] gives 2 XP, the expedition of [[Wolves at the Door]] and all four quests in the [[Darkest Dungeon (location)|Darkest Dungeon]] all reward with 16 XP.
+
+For the [[Courtyard]] expeditions, the first one gives 4 XP,  The [[Baron]] gives 8 XP, The [[Viscount]] gives 12 XP and The [[Countess]] gives 16 XP. Others are the same as general rule.
+
+For the [[Farmstead]] expeditions, the first one gives 2 XP,  The [[Miller]] gives 6 XP. For the Endless Harvest quest, it depends on the waves survived, the leave before finishing the first wave gives none, finishing the first meter on the top right gives 8 XP, the second gives 12 XP, the third gives 16 XP and the fourth and on all give 20 XP.
+{| class="wikitable" align="center" width="50%"
+|+ Resolve Experience to level up
+! rowspan="2"| Experience needed by mode
+!
+! colspan="6" class="accentbg"|Level
+|-
+!
+! width="10%" class="accent1tablecell"| 1
+! width="10%" class="accent1tablecell"| 2
+! width="10%" class="accent1tablecell"| 3
+! width="10%" class="accent1tablecell"| 4
+! width="10%" class="accent1tablecell"| 5
+! width="10%" class="accent1tablecell"| 6
+|-
+! rowspan="2" width="30%" class="tabletitle"| [[File:Radiant_save.png|50px|Radiant Mode]]
+! width="10%" class="accent1tablecell"| total
+| width="10%" style="text-align:right;" | 2
+| width="10%" style="text-align:right;" | 7
+| width="10%" style="text-align:right;" | 13
+| width="10%" style="text-align:right;" | 21
+| width="10%" style="text-align:right;" | 29
+| width="10%" style="text-align:right;" | 40
+|-
+! width="10%" class="accent1tablecell"| per lvl
+| width="10%" style="text-align:right;" | +2
+| width="10%" style="text-align:right;" | +5
+| width="10%" style="text-align:right;" | +6
+| width="10%" style="text-align:right;" | +8
+| width="10%" style="text-align:right;" | +8
+| width="10%" style="text-align:right;" | +11
+|-
+|colspan="8" class="accent1tablecell"|
+|-
+! rowspan="2" width="30%" class="tabletitle"| [[File:Darkest_save.png|50px|Darkest Mode]][[File:Stygian_save.png|50px|Stygian Mode]]
+! width="10%" class="accent1tablecell"| total
+| width="10%" style="text-align:right;" | 2
+| width="10%" style="text-align:right;" | 8
+| width="10%" style="text-align:right;" | 14
+| width="10%" style="text-align:right;" | 24
+| width="10%" style="text-align:right;" | 36
+| width="10%" style="text-align:right;" | 48
+|-
+! width="10%" class="accent1tablecell"| per lvl
+| width="10%" style="text-align:right;" | +2
+| width="10%" style="text-align:right;" | +6
+| width="10%" style="text-align:right;" | +6
+| width="10%" style="text-align:right;" | +10
+| width="10%" style="text-align:right;" | +12
+| width="10%" style="text-align:right;" | +12
+|}
+
+[[Category:Gameplay]]

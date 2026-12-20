@@ -1,0 +1,297 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Esquire
+| image = 
+<tabber>
+Thirsty =
+[[File:Esquire.png|296px]]
+|-|
+Bloodlust =
+[[File:Esquire Monster.png|300px]]
+</tabber>
+| turns = [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy Type|Bloodsucker]]
+| size = [[Size|Average]]
+| varA = Esquire
+| varB = Esquire
+| varC = Esquire
+| hpA = 16
+| hpB = 23
+| hpC = 33
+| hpD = 
+| hpE = 
+| hpF = 
+| NG+ = Bloodmoon
+| dodgeA = 4
+| dodgeB = 13
+| dodgeC = 27
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 2
+| speedB = 3
+| speedC = 4
+| stunA = 40%
+| stunB = 60%
+| stunC = 85%
+| blightA = 40%
+| blightB = 60%
+| blightC = 85%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 65%
+| debuffA = 10%
+| debuffB = 30%
+| debuffC = 55%
+| movA = 35%
+| movB = 55%
+| movC = 80%
+}}
+</div>
+
+The Esquire is one of the more dangerous Bloodsucker-type enemies found in the [[Courtyard]].
+
+__TOC__
+== Behavior and Strategy ==
+They are able to deal significant area-of-effect damage to the entire party using Skewering Repartee (or Piercing Foreleg if it has already used The Thirst). One of their major weaknesses is that they must be in rank 3 or 4 to use these dangerous abilities, whereas they are far less threatening in the frontline. Since they often spawn in the back, they tend to be a priority target. Fortunately, they have no PROT, average resists, and only a modest health pool.
+{{clear}}
+
+==Abilities==
+===Thirsty Form===
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Rib Cracker
+|attack1type=Ranged
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=82.5
+|attack1crit=4
+|attack1damage=3-5
+|attack1effect=[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -2 SPD<br/>[[File:Poptext_move.png|20px]] 90% [[Move|Push]] 1
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+|attack2name=The Thirst
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=92.5
+|attack2crit=2
+|attack2damage=2-5
+|attack2effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br>[[File:tray_afflicted.png|20px]] 85% [[Stress]] +8
+|attack2self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -4 SPD, -20 ACC<br/>[[File:Skill_attribute_heal.png|20px]] Heal 6<br/>[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust*<br>[[File:Poptext_move.png|20px]] [[Move|Forward]] 4<br/>[[File:Poptext_riposte.png|20px|Riposte]] Clear [[Riposte]]*
+|attack3name=Skewering Repartee
+|attack3type=Melee
+|attack3req=3, 4
+|attack3tar=1+2+3+4
+|attack3acc=87.5
+|attack3crit=4
+|attack3damage=4-8, (-75% DMG vs rank 4, -40% DMG vs rank 3, -20% DMG vs rank 2)
+|attack3effect= [[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2
+|attack3self=[[File:Poptext_riposte.png|20px]] Activate [[Riposte]] (-85% DMG, -3% CRIT)<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+}} 
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Rib Cracker
+|attack1type=Ranged
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=88.75
+|attack1crit=8
+|attack1damage=4-6
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -2 SPD<br/>[[File:Poptext_move.png|20px]] 110% [[Move|Push]] 1
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+|attack2name=The Thirst
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=98.75
+|attack2crit=6
+|attack2damage=2-6
+|attack2effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br>[[File:tray_afflicted.png|20px]] 85% [[Stress]] +8
+|attack2self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -3 SPD, -18 ACC<br/>[[File:Skill_attribute_heal.png|20px]] Heal 8<br/>[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust*<br>
+[[File:Poptext_move.png|20px]] [[Move|Forward]] 4<br/>[[File:Poptext_riposte.png|20px|Riposte]] Clear Riposte*
+|attack3name=Skewering Repartee
+|attack3type=Melee
+|attack3req=3, 4.
+|attack3tar=1+2+3+4
+|attack3acc=93.75
+|attack3crit=8
+|attack3damage=6-10, (-75% DMG vs rank 4, -40% DMG vs rank 3, -20% DMG vs rank 2)
+|attack3effect= [[File:Poptext_bleed.png|20px|Bleed]] 120% [[Bleed]] 3
+|attack3self=[[File:Poptext_riposte.png|20px]] Activate Riposte (-75% DMG, -2% CRIT<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Rib Cracker
+|attack1type=Ranged
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=102.5
+|attack1crit=9
+|attack1damage=6-10
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -2 SPD<br/>[[File:Poptext_move.png|20px]] 130% [[Move|Push]] 2
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+|attack2name=The Thirst
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=112.5
+|attack2crit=7
+|attack2damage=3-9
+|attack2effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br>[[File:tray_afflicted.png|20px]] 85% [[Stress]] +8
+|attack2self=[[File:Poptext_debuff.png|20px]] [[Debuff]]: -2 SPD, -15 ACC<br/>[[File:Skill_attribute_heal.png|20px]] Heal 10<br/>[[File:Panel_monster_newmove.png|20px]] Change form to Bloodlust*<br>
+[[File:Poptext_move.png|20px]] [[Move|Forward]] 4<br/>[[File:Poptext_riposte.png|20px|Riposte]] Clear Riposte*
+|attack3name=Skewering Repartee
+|attack3type=Melee
+|attack3req=3, 4.
+|attack3tar=1+2+3+4
+|attack3acc=107.5
+|attack3crit=9
+|attack3damage=8-16, (-75% DMG vs rank 4, -40% DMG vs rank 3, -20% DMG vs rank 2)
+|attack3effect=[[File:Poptext_bleed.png|20px|Bleed]] 140% [[Bleed]] 3
+|attack3self=[[File:Poptext_riposte.png|20px]] Activate Riposte (-65% DMG, -1% CRIT)<br/>[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+}}
+</tabber>
+<sub>*Unlike other self effects, the transformation and the "clear riposte" effects require a successful hit.</sub>
+
+===Bloodlust Form===
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Needling Execration
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=82.5
+|attack1crit=6
+|attack1damage=2-6
+|attack1effect=[[File:Poptext_bleed.png|20px|Bleed]] 100% [[Bleed]] 1<br> [[File:Poptext_tagged.png|20px|Mark]] [[Mark]] Target<br>[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +8
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack2name=Piercing Foreleg
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=87.5
+|attack2crit=2
+|attack2damage=6-10 (-80% DMG vs rank 4, -65% DMG vs rank 3, -30% DMG vs rank 2)
+|attack2effect=[[File:Poptext_bleed.png|20px|Bleed]] 100% [[Bleed]] 1<br>
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+|attack3name=The Thirst
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=82.5
+|attack3crit=2
+|attack3damage=3-7
+|attack3effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack3self=[[File:Skill_attribute_heal.png|20px]] Heal 6<br>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -20 ACC, -4 SPD<br>
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Needling Execration
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=88.7
+|attack1crit=11
+|attack1damage=3-7
+|attack1effect=[[File:Poptext_bleed.png|20px|Bleed]] 120% [[Bleed]] 3<br> [[File:Poptext_tagged.png|20px|Mark]] [[Mark]] Target<br>[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +10
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack2name=Piercing Foreleg
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=93.7
+|attack2crit=6
+|attack2damage=7-14 (-80% DMG vs rank 4, -65% DMG vs rank 3, -30% DMG vs rank 2)
+|attack2effect=[[File:Poptext_bleed.png|20px|Bleed]] 120% [[Bleed]] 3<br>
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+|attack3name=The Thirst
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=88.7
+|attack3crit=7
+|attack3damage=4-9
+|attack3effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack3self=[[File:Skill_attribute_heal.png|20px]] Heal 8<br>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -18 ACC, -3 SPD<br>
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Needling Execration
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=102.5
+|attack1crit=12
+|attack1damage=5-11
+|attack1effect=[[File:Poptext_bleed.png|20px|Bleed]] 140% [[Bleed]] 4<br> [[File:Poptext_tagged.png|20px|Mark]] [[Mark]] Target<br>[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +12
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack2name=Piercing Foreleg
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=107.5
+|attack2crit=7
+|attack2damage=11-21 (-80% DMG vs rank 4, -65% DMG vs rank 3, -30% DMG vs rank 2)
+|attack2effect=[[File:Poptext_bleed.png|20px|Bleed]] 140% [[Bleed]] 3<br>
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 2
+|attack3name=The Thirst
+|attack3type=Melee
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=102.5
+|attack3crit=8
+|attack3damage=7-14
+|attack3effect=[[File:vampire_passive.png|20px]] 45% [[Disease]]: [[Crimson Curse]]<br>[[File:Tray_afflicted.png|20px]] 85% [[Stress]] +12
+|attack3self=[[File:Skill_attribute_heal.png|20px]] Heal 10<br>[[File:Poptext_debuff.png|20px]] [[Debuff]]: -15 ACC, -2 SPD<br>
+}}
+
+</tabber>
+
+==Related Enemies==
+===All Areas===
+* [[Supplicant]]
+* [[Sycophant]]
+* [[Gatekeeper]]
+* [[Chevalier]]
+===The Courtyard===
+* [[Manservant]]
+<!--* [[Esquire]]-->
+* [[Courtesan]]
+===Bosses===
+* [[Crocodilian]]
+* [[Baron]]
+* [[Viscount]]
+* [[Countess]]
+* [[Garden Guardian]]
+==Gallery==
+<gallery>
+Esquire.gif|Esquire's combat animation
+Esquire idle thirsty.png|Idle stance, in Thirsty Form
+Esquire.png|Esquire using ''Rib Cracker''
+Esquire Sword.png|Esquire using ''Skewering Repartee''
+Esquire Feed.png|Esquire using ''The Thirst'' in Thirsty Form
+Esquire-full.gif|Esquire Bloodlust Form's combat animation 
+Esquire idle bloodlust.png|Idle stance, in Bloodlust Form
+Esquire Monster.png|Esquire using ''The Thirst'' in Bloodlust Form
+Esquire Leg.png|Esquire using ''Piercing Foreleg''
+Esquire Charge.png|Esquire using ''Needling Execration''
+Esquire Defend.png|Esquire defending in Thirsty Form
+Esquire Monster Defend.png|Esquire defending in Bloodlust Form
+Esquire Dead.png|Esquire's corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Bloodsucker]]

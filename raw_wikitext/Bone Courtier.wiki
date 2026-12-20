@@ -1,0 +1,161 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Bone Courtier
+| image = [[File:Bone_Courtier.png|150px]]
+| enemyclass = [[Enemy_Type|Unholy]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Bone<br/>Courtier
+| varB = Bone<br/>Noble
+| varC = Bone<br/>Royalty
+| hpA = 10
+| hpB = 15
+| hpC = 21
+| hpD = 12
+| hpE = 18
+| hpF = 26
+| dodgeA = 12.5%
+| dodgeB = 21.25%
+| dodgeC = 35%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 8
+| speedB = 9
+| speedC = 10
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 10%
+| movB = 30%
+| movC = 55% 
+}}
+</div>
+
+'''Bone Courtier''' is an [[Enemy_Type|Unholy]] enemy found in the [[Ruins]], and one of the first enemies encountered that specialize in dealing {{Stress}} [[Stress]] damage. Though ill-suited for combat, their signature Tempting Goblet is a well-known source of stress in the earlier stages of the game.
+
+__TOC__
+== Behavior and strategy ==
+Bone Courtier always appears at the back of an [[Enemy_Type|Unholy]] party. As long as he is in ranks 3 and 4, he continuously uses Tempting Goblet: a ranged attack that can hit any rank of the player's party that deals low health damage, while inflicting heavy [[stress]]. Since stress damage is harder to heal than health, leaving the Bone Courtier free to act will endanger the rest of the mission with the threat of [[afflictions|affliction]], especially if encountered early in longer expeditions; as such, he should be focused down as quickly as possible. His relatively high speed means it's not uncommon for him to attack first, making him an even bigger nuisance to deal with  especially if you have slower heroes.
+
+As all skeletal monsters, Bone Courtier is virtually immune to [[bleeding]], but not to [[blight]]: his low HP makes him a good target for blight attacks, if there is no faster way of dealing with him. His resistance to [[stun]] is also very low, and most unholy enemies are not particularly tough, so stunning him can be an effective method to keep him at bay while the front ranks protecting him are being decimated, if there is no option to attack him first.
+
+Another effective course of action against him is exploiting his low move resistance to place him in the front ranks of the enemy formation, thus impeding him from using his Tempting Goblet: when in the front ranks, the Bone Courtier will instead attack with Knife in the Dark; a weak melee ability that causes no stress and has limited damage potential. Unlike other "desperation attacks" of ranged enemies forced to the front, Knife in the Dark will not move the Courtier back, so landing a single move attack will usually render him close to useless for the rest of the fight. He can then be either focused down or left as the last enemy while now more dangerous foes are brought down with higher priority. It's important to note that if currently in the second rank of the formation, the Courtier can still be able to toss his Goblet, though the Knife attack can also be randomly selected. If bringing him to the absolute front is not viable, he should be focused down even when in second position. Shuffle or pull skills such as the [[Bounty Hunter]] or the [[Occultist]] are optimal for moving him to the front, while this can also be attained by a [[Plague Doctor]] equipped with Disorienting Blast, who can also stun him together with another foe in front of him.
+
+==Loot==
+Bone Royalty (Champion level Bone Courtiers) have a very low chance(about 4% chance) to drop the unique ''Tempting Goblet'' [[trinket]]:
+{{TrinketsTable|
+{{Trinkets/Unique/Bone Courtier}}
+}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Tempting Goblet
+|attack1type=Ranged
+|attack1req=2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=92.5
+|attack1crit=0
+|attack1damage=2-4
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15
+|attack1self=No Effect
+|attack2name=Knife in The Dark
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=62.5
+|attack2crit=6
+|attack2damage=2-4
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Tempting Goblet
+|attack1type=Ranged
+|attack1req=2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=98.75
+|attack1crit=4
+|attack1damage=3-5
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -5% CRT
+|attack1self=No Effect
+|attack2name=Knife in The Dark
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=68.75
+|attack2crit=11
+|attack2damage=3-5
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Tempting Goblet
+|attack1type=Ranged
+|attack1req=2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=112.5
+|attack1crit=7
+|attack1damage=4-8
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -5% CRT
+|attack1self=No Effect
+|attack2name=Knife in The Dark
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=82.5
+|attack2crit=12
+|attack2damage=4-8
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+</tabber>
+
+==Related Enemies==
+===All Areas===
+*[[Bone Rabble]]
+
+===Ruins===
+*[[Bone Soldier]]
+*[[Bone Arbalist]]
+*[[Bone Defender]]
+*[[Bone Captain]]
+*[[Bone Spearman]]
+*[[Bone Bearer]]
+
+===Boss===
+*[[Necromancer]]
+
+==Gallery==
+<gallery>
+Bone-courtier.gif|Bone Courtier's combat animation
+Bone Courtier.png|Bone Courtier using ''"Tempting Goblet"''
+Courtier Dagger.png|Bone Courtier using ''"Knife in the Dark"''
+Courtier Defend.png|Bone Courtier defending
+Courtier Dead.png|Bone Courtier's corpse.
+</gallery>
+
+== Trivia ==
+* The Bone Courtier is regarded as one of the most iconic enemies in ''[[Darkest Dungeon]]'', due largely to its distinctive design and appearance early in the game.
+* "Knife in the Dark" is the name of one of the chapters in J.R.R. Tolkien's "The Fellowship of the Ring".
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]

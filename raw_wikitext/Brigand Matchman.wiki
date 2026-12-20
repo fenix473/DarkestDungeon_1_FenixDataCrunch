@@ -1,0 +1,148 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Brigand Matchman
+| image = [[File:Brigand_Fuseman.png|150px]]
+| enemyclass = [[Enemy_Type|Human]]
+| size = [[Size|Small]] (1)
+| turns = [[File:Turnticker.png|20px]]
+| varA = Brigand<br/>Matchman
+| varB = Brigand<br/>Fuseman
+| varC = Brigand<br/>Pyro
+| hpA = 8
+| hpB = 12
+| hpC = 16
+| hpD = 10
+| hpE = 15
+| hpF = 20
+| dodgeA = 12.5%
+| dodgeB = 21.25%
+| dodgeC = 35%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = −20
+| speedB = −19
+| speedC = −18
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 10%
+| bleedB = 30%
+| bleedC = 55%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}
+</div>
+
+One of the members of the infamous "Brigands Brigade", the Brigand Matchman is arguably the weakest among their ranks, but also the deadliest. He alone can operate the terrible [[Brigand Pounder|Brigand Cannon]], unleashing thundering blasts of fire and death that can easily decimate even the healthiest of parties. 
+
+__TOC__
+== Behavior ==
+
+The Brigand Matchman is a special enemy found only during the [[Brigand Pounder]] boss fight and usually spawns on the third or fourth rank. The Matchman has low health, low resistances to status effects, and ludicrously low speed (He will always act last on a given turn). However, if he is allowed to act, he will activate the Pounder and allow it to use its devastating attack. As such, he should be considered the highest priority target during the fight and eliminated before he is allowed to act. Additionally, if he is felled, the Pounder will always summon a new Matchman at the beginning of the next turn.
+
+Once the Pounder is destroyed, the Matchman and all Brigands will die with it, ending the battle.
+
+{{clear}}
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Fire in the Hole!
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=6
+|attack1damage=0
+|attack1effect=No Effect
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+|attack2name=Hot Shot
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=77.5
+|attack2crit=2
+|attack2damage=1
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Fire in the Hole!
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=11
+|attack1damage=0
+|attack1effect=No Effect
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+|attack2name=Hot Shot
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=83.75
+|attack2crit=2
+|attack2damage=1-2
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Fire in the Hole!
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=12
+|attack1damage=0
+|attack1effect=No Effect
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+|attack2name=Hot Shot
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=97.5
+|attack2crit=2
+|attack2damage=1-3
+|attack2effect=No Effect
+|attack2self=No Effect
+}}
+</tabber>
+
+== Gallery ==
+<gallery>
+Brigand-matchman.gif|Brigand Matchman's combat animation
+</gallery>
+
+== Related Enemies ==
+===All Areas===
+*[[Brigand Cutthroat]]
+*[[Brigand Fusilier]]
+*[[Brigand Bloodletter]]
+*[[Brigand Raider]]
+*[[Brigand Hunter]]
+===Bosses===
+*[[Brigand Pounder]]
+*[[Brigand Vvulf]]
+*[[Barrel O' Bombs]]
+
+==Trivia==
+*The Matchman's Hot Shot attack would only be used in previous builds of the game when he wouldn't immediately die with the Pounder's destruction. 
+
+[[Category:Bosses]]
+[[Category:Enemies]]
+[[Category: Human]]

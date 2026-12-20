@@ -1,0 +1,195 @@
+{{CourtyardTabs/MorbidEntertainment}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Baron
+| image = [[File:Baron.png|300px]]
+| turns = [[File:Turnticker.png|20px]] [[File:Turnticker.png|20px]] [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy_Type|Bloodsucker]]
+| size = [[Size|Average]] (1)
+| hpA = 233
+| hpB =280
+| NG+ = Bloodmoon
+| dodgeA = 22
+| protectionA = 10%
+| speedA = 10
+| stunA = 87%
+| blightA = 85%
+| bleedA = 55%
+| debuffA = 60%
+| movA = 85%
+}}
+</div>
+{{Quote|They would arrive in teeming hordes, adorned in powdered wigs and pretension - seeking to slake their thirst on wine and indecency. As intoxication invariably took hold, innocuous frivolities would escalate to ever more disturbing diversions. Orchestrating the hideous affair was a hunchedbacked fiend who seemed to delight in proportion to the suffering he caused. I could have stopped him, I suppose, but I was a slave to my own appetites, and restraint would have rendered me a hypocrite.
+[[File:Narration_courtyard_loading_01.wav|60px]]|The Ancestor.}}
+
+The '''Baron''' is a [[bosses (Darkest Dungeon)|boss]] that appears in the [[Courtyard]] mission [[Morbid Entertainment]]. As this quest is only offered at the veteran level and Baron does not appear in [[Endless|Endless Harvest]], there is only one version of the Baron. The Baron drops a [[Blueprint]] and a [[Trinkets_(Darkest_Dungeon)#Trinket_Sets|Set Trinket]] when killed.
+
+__TOC__
+
+==Behaviour==
+The Baron fight consists of three phases, or "Acts".
+
+The Baron spawns alongside three '''Pulsating Eggs'''. When combat begins, he will immediately use "The Show Begins" to spawn a fourth egg and hide himself inside, then shuffle all the eggs.
+
+Whenever a Pulsating Egg is present, the party '''cannot use any healing skills'''. Each egg can be destroyed by a single damaging attack, revealing either a [[Sycophant]] or [[Supplicant]] inside. An enemy will not act on the round it is revealed, but will begin to attack the next round. Pulsating Eggs have a number of unique interactions:
+* A revealed enemy will not take any damage or have {{Mark|-}} applied from the attack that destroys the egg..
+* However, it can still be effected by {{Bleed|-}}, {{Blight|-}}, {{Move|-}}, or {{Stun|-}} from the attack.
+* It is possible to {{Mark|-}} an egg, but only if the marking skill does not destroy the egg. If a marked egg is destroyed, the {{Mark}} will transfer to the revealed enemy.
+There are certain other interactions that still [[#Unknown/Unconfirmed Interactions with Pulsating Eggs|need to be clarified or confirmed]].
+
+The Baron himself is hidden inside one of the eggs. As with the other enemies, he cannot act on the round he is revealed but will begin to attack the party the following round. He inflicts fairly high damage and [[stress]], with three actions per round and attacks that can hit the entire party. It is not advised to stall and ignore the eggs: when the Baron is still hidden, spending a round without destroying a Pulsating Egg will cause him to use "Guests of Honor", immediately opening all the eggs, revealing himself and all hidden enemies.
+
+If the Baron is below 66% of his maximum health at the beginning of a round, he will use "The Second Act", de-spawning all current enemies, spawning four new Pulsating Eggs, and hiding himself inside a random one. The mechanics of the second act are similar to the first, but the eggs may now contain [[Esquire]]s. Once he is below 33% of his maximum health at the beginning of a round, he will use "The Third Act". This act is much like the first and second, only the eggs may now contain [[Chevalier]]s.
+
+== Abilities ==
+{{monsterabilities
+|level=2
+|attack1name=The Show Begins 
+|attack1type=Support
+|attack1req=1, 2, 3, 4
+|attack1tar=None
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Hides in one of the [[Baron#Pulsating_Egg|Pulsating Eggs]] and creates additional one
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Shuffle]]
+|attack2name=The Second Act
+|attack2type=Support
+|attack2req=1, 2, 3, 4
+|attack2tar=None
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=Spawns 4 [[Baron#Pulsating_Egg|Pulsating Eggs]] and hides in one of them
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Shuffle]]
+|attack3name=The Third Act
+|attack3type=support
+|attack3req=1, 2, 3, 4
+|attack3tar=None
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=Spawns 4 [[Baron#Pulsating_Egg|Pulsating Eggs]] and hides in one of them
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Shuffle]]
+|attack4name=Crowd Pleaser
+|attack4type=Melee
+|attack4req=1, 2, 3, 4
+|attack4tar=1+2+3+4
+|attack4acc=93.75
+|attack4crit=6
+|attack4damage=5-6, -85% DMG vs rank 4, -67% DMG vs rank 3, -33% DMG vs rank 2
+|attack4effect=
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 3
+|attack5name=Necessary Discipline
+|attack5type=Melee
+|attack5req=1, 2, 3, 4
+|attack5tar=2, 3, 4
+|attack5acc=103.75
+|attack5crit=12
+|attack5damage=5-11
+|attack5effect=[[File:Tray afflicted.png|20px]] 95% [[Stress]] +20<br/>[[File:Poptext bleed.png|20px]] 120% [[Bleed]] 4<br/>[[File:Poptext move.png|20px]] 120% [[Move|Pull]] 1<br/>[[File:Poptext_horror.png|20px]] [[Horror]] 4
+|attack5self=[[File:Poptext move.png|20px]] [[Move|Back]] 2
+|attack6name=The Thirst
+|attack6type=Melee
+|attack6req=1, 2, 3, 4.
+|attack6tar=1, 2, 3, 4
+|attack6acc=103.75
+|attack6crit=6
+|attack6damage=5-9
+|attack6effect=
+|attack6self=[[File:Skill_attribute_heal.png|20px]] Heal 18<br/>[[File:Poptext_debuff.png|20px]]: [[Debuff]]: -23% Bleed resist, -15% ACC<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +3 SPD
+[[File:Poptext move.png|20px]] [[Move|Forward]] 3
+|attack7name=Forced Enthusiasm
+|attack7type=Ranged
+|attack7req=1, 2, 3, 4
+|attack7tar=1, 2, 3, 4 (allies).
+|attack7acc=0
+|attack7crit=0
+|attack7damage=0
+|attack7effect=
+|attack7self=[[File:Poptext_buff.png|20px]] [[Buff]]: +10% DMG, +4 SPD, +3% CRT
+|attack8name=Guests of Honor 
+|attack8type=Support
+|attack8req=1, 2, 3, 4
+|attack8tar=1, 2, 3, 4 (allies)
+|attack8acc=0
+|attack8crit=0
+|attack8damage=0
+|attack8effect=Ruptures all existing [[Baron#Pulsating_Egg|Pulsating Eggs]], releasing all enemies hiding inside
+|attack8self=[[File:Poptext_move.png|20px]] [[Move|Shuffle]]
+}}
+
+==Trophy==
+{{TrinketsTable|
+{{Trinkets/Unique/Baron}}
+}}
+
+==Strategy==
+
+When the battle begins, the party is in no immediate threat as the Baron and all minions will be hidden in eggs until attacked. However, the party must break at least one egg every round or the Baron will break them all at once, which is best avoided. This safe phase can be used to apply buffs which would otherwise come at the cost of spending a turn dealing minimal or no damage, such as [[Highwayman_(Darkest_Dungeon)#Tracking_Shot|Tracking Shot]].
+
+On Darkest and Radiant difficulty, the Baron will use ''The Second Act'' and ''The Third Act'' at 153 and 76 health or less, respectively. On Stygian/Bloodmoon difficulty, this will occur at or below 184 and 92 health instead. If the Baron is approaching these health thresholds, it may be worth breaking the remaining eggs in order to regain access to healing moves before the next phase begins. However, this is a risk that should be weighed carefully as the Baron and any spawned minions may deal significantly more damage than the team can heal.
+
+The Baron's many actions per turn increase the value of {{Riposte|-}}, {{Bleed|-}}, and {{Blight|-}} while decreasing the value of {{Debuff|-}}s, {{Burn|-}}, and {{Mark|-}}. ''Crowd Pleaser'' targets the entire party, meaning it can be riposted by multiple heroes at once for significant damage. Regardless of using a composition built around riposte or not, having high DODGE can help to reduce the damage and harmful effects that the Baron rapidly applies.
+
+=== Heroes ===
+==== Preferred ====
+
+* [[Antiquarian]]: '''Invigorating Vapors''' can prevent a significant amount of damage through boosting DODGE. 
+* [[Duelist]]: Has the highest {{Riposte|-}} potential of any hero and has naturally high DODGE. '''Coup de Grâce''' is of note for allowing her to break as many eggs as she wants as free actions during her turn. '''Feint''' can reduce the Baron's PROT while simultaneously reducing his accuracy against her and increasing the power of her riposte. Use of '''Again!''' when camping can allow for duplicating powerful camp buffs such as the Man-at-Arms's '''Tactics'''.
+* [[Flagellant]]: The Baron's has mediocre {{Bleed|-}} resistance and his three actions per turn mean that most bleeds will tick down completely every round. Flagellant's powerful multi-target burst heal from '''Redeem''' allows him to take effective advantage of a narrow opportunity for healing after breaking all eggs but before starting the next phase.
+* [[Grave Robber]]: Powerful on high-DODGE teams as she has a high base level of DODGE which can be further boosted with '''Toxins Trickery'''. Has powerful damage and position-independence from '''Lunge''' and '''Shadow Fade'''.
+* [[Highwayman]]: Makes strong use of {{Riposte|-}} and can also inflict respectable damage from and towards any rank. '''Tracking Shot''' gets good value in this fight due to its length, opportunity to set it up on round 1, and synergizing with riposte.
+* [[Jester]]: The Jester can use '''Battle Ballad''' in the downtime before the Baron is revealed to boost the team's ability to burst him down when he does appear. Otherwise, the two available uses of '''Solo''' can be used when the Baron is revealed in the first and second phases, and '''Finale''' can be saved to burst through the third phase quickly. Jester's {{Bleed|-}} attacks can also be effective. Jester's very high natural DODGE stat works well in a composition focused on maximizing DODGE.
+* [[Man-at-Arms]]: While his {{Riposte|-}} is not as powerful as Highwayman's or Duelist's, Man-At-Arms can also support the team's DODGE by using '''Bolster''' on round 1 and '''Tactics''' during camp before the fight. '''Defender''' can be useful to protect a hero who has taken dangerous amounts of damage.
+
+==== Reasonable Choices ====
+
+* [[Bounty Hunter]]: Taking advantage of his damage bonuses against {{Mark|-}} and {{Stun|-}} is somewhat difficult due to the Baron acting three times per round, but Bounty Hunter's base damage is still respectable and he has a {{Bleed|-}} option from '''Caltrops'''.
+* [[Crusader]]: Offers respectable damage from any rank. 
+* [[Hellion]]: Somewhat higher damage but more strict positioning requirements than Crusader make her more vulnerable to disruption.
+* [[Houndmaster]]: Able to attack any rank from any rank other than rank 1. Naturally high DODGE helps his survivability, and '''Guard Dog''' can further accentuate this while also protecting another hero.
+* [[Leper]]: His high base damage can make him a powerful candidate for buffs from other party members (or his own '''Revenge''') in order to burst through the phases quickly. However, Leper is vulnerable to being disrupted by other heroes being pulled forwards from ''Necessary Discipline'', which also moves the Baron backwards out of position of the Leper's most powerful attacks. 
+* [[Plague Doctor]]: '''Emboldening Vapors''' can be used twice to buff a more powerful hero's damage for the duration of the battle. The Baron has fairly high {{blight|-}} resistance, so '''Incision''' may be preferred over her blight attacks. Otherwise, she can reduce the Baron's damage output by frequently using '''Disorienting Blast''' to stun him.
+
+====Discouraged Heroes====
+
+* [[Abomination]]: '''Transform''' heals a small amount of damage when used in human form, which classifies it as a healing move and prevents its use while the eggs remain. As such, taking advantage of Abomination's high damage in beast form can be cumbersome, and the limit of one transformation into beast form per battle limits its usefulness in this long fight.
+* [[Arbalest]]/[[Musketeer]]: Baron's three actions per turn make taking advantage of a {{Mark|-}} difficult, and Baron has many attacks that move him into rank 1 where the Arbalest cannot hit him anyways.
+* [[Occultist]]: Baron's three actions per turn make Occultist's {{Debuff|-}}s and {{Mark|-}} wear off quickly, and the healing restriction from the eggs limits makes the inconsistency of '''Wyrd Reconstruction''' dangerous. In most cases, Occultist will likely use '''Hands from the Abyss''' every turn to reduce the Baron's action rate, but his own lack of health or strong DODGE is a liability.
+* [[Runaway (Darkest Dungeon)|Runaway]]: Baron's three actions per turn mean that {{Burn|-}} ticks down before it can be stacked, limiting Runaway's damage potential. Additionally, '''Controlled Burn''' and wildfire spread can unintentionally spread fire to eggs and break them before intended. Even if multiple Runaways are used to stack burn on the Baron, the beginning of each phase clears all statuses on him. 
+* [[Shieldbreaker]]: Her damage is not standout enough to justify her fragility in this long fight that restricts healing opportunities.
+* [[Vestal]]: The presence of the Pulsating Eggs locks out the only thing that Vestal is useful for and she is not notably durable or dodgy.
+
+==Unknown/Unconfirmed Interactions with Pulsating Eggs==
+
+Certain interactions with Pulsating Eggs still need to be clarified or confirmed. Please add them to the list in the [[#The Baron|section above]] once you have confirmation.
+* A stun that destroys an egg ''can'' stun the enemy inside, but it may not always work. This was tested using [[Vestal (Darkest Dungeon)|Vestal]]'s ''Dazzling Light'' to destroy three eggs. They each revealed:
+** [[Supplicant]] - 170% Stun Resist / Not Stunned, obvious pop-up with Resist.
+** [[Sycophant]] - 35% Stun Resist / Not Stunned, but no Resist pop-up either.
+** Sycophant - 35% Stun Resist / Successful Stun.
+* In the game files, the eggs are coded to have only 1 hp. However, occasionally an egg will not be destroyed by a damaging attack. See this video for an example: <ref>See 39:42 in the following video: https://www.youtube.com/watch?v=91BB1odUad0&t=39m42s</ref>. This happens when the damage dealt by an attack is low enough to be reduced to 0 by PROT on the enemy inside the egg.
+* While it has extremely high stun and debuff resistances, it is possible in theory to stun or debuff an egg without opening it (using the ''Crystalline Fang'' or various debuff trinkets). It would not transfer to the enemy inside the egg anyway because breaking the egg shifts phases.
+
+==Gallery==
+<gallery>
+Baron.gif|Baron's combat animation
+Baron.png|Using The Show Begins/The Second Act/The Third Act
+Baron arm.png|Using Crowd Pleaser
+Baron maw.png|Using The Thirst
+Baron tentacles.png|Using Necessary Discipline
+Baron defend.png|Defending
+Pulsating-egg-optimized.gif|Pulsating Egg's combat animation
+</gallery>
+
+== Trivia ==
+* The Baron is voiced by Youtuber/Streamer [[https://www.youtube.com/@BaerTaffy|Baertaffy]], who has produced many videos on ''Darkest Dungeon''. Baertaffy is also the voice of [[The Fanatic]] and the [[Viscount]].
+* There are several [[Esquire|Esquires]] and [[Courtesan|Courtesans]] visible in the background during the fight. They are cheering on The Baron and will laugh when an egg is broken and does not contain the Baron or when a party member gets hit, and they will jeer whenever the egg containing The Baron is broken.
+* The achievement for killing the Baron , ''[[Achievements (Darkest Dungeon)#Les Jeux Sont Faits|Les Jeux Sont Faits]]'', is a French phrase meaning "all bets are in", "the chips are down" or, literally, "the games are made". Most commonly used in casino roulette as the wheel is set into motion.
+
+{{BossesNav}}
+
+==References==
+<references/>
+
+[[Category:Bloodsucker]][[Category:Crimson Court Enemies]]

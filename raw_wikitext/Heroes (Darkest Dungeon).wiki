@@ -1,0 +1,1246 @@
+{{HeroesTabs}}
+'''Heroes''', or '''adventurers''', are the playable characters in ''[[Darkest Dungeon]]''. Each hero belongs to a specific [[#Classes|class]]: there are currently 20 different classes, 15 in the base game and 5 from [[DLC]]s. Every hero of a particular class has the same base stats and can learn the same skills.
+
+==Mechanics==
+Characters are available to be recruited free of charge through the [[Stage Coach]], where they are generated with a random name, class, and [[#Quirks|quirks]]. Initially only 8 heroes may be recruited. This number may be increased with stagecoach upgrades.
+
+In addition to the randomly-generated heroes, [[Backer heroes|pre-made heroes]] are also available.
+
+===Stats and Resistances===
+{{Main|Combat Mechanics (Darkest Dungeon)}}
+Units in ''Darkest Dungeon'' all have a similar set of stats (HP, ACC, CRIT, DMG, DODGE, PROT, and SPD), and resistances to status effects. Heroes of a given class all have the same base stats, which are then modified by many different mechanics, including their [[Resolve Level]] and equipment.
+
+===Stress===
+{{Main|Stress (Darkest Dungeon)}}
+A hero will gain [[Stress (Darkest Dungeon)|stress]] when adventuring and fighting enemies. Higher levels of stress can cause a hero to become [[Affliction|afflicted]], which severely affects their performance during an expedition, including disobeying orders and attacking their teammates. Extreme amounts of stress may also cause a [[Status effects#Heart attack|heart attack]], possibly killing the hero immediately.
+
+Unlike health, stress is not immediately healed after completing a quest and must be reduced in other ways. Certain combat and camping skills can reduce stress during an expedition. In the [[Hamlet]], the [[Abbey]] and [[Tavern]] offer a number of stress-relief activities that cost [[gold]]. A hero who remains idle in the Hamlet for a week will also reduce their stress by a very small amount.
+
+===Level===
+{{Main|Resolve Level}}
+A hero will gain experience after completing an [[expedition]], which can cause them to increase in level. This will increase their resistances and unlock further levels of skills and equipment for purchase.
+
+Increasing in level may also prevent a hero from going to a lower-level expedition. For example, a Champion hero (levels 5-6) cannot normally participate in an Apprentice (levels 0-2) expedition.
+
+===Skills===
+A hero may learn and upgrade '''combat skills''' and '''camping skills'''. All heroes of the same character class will have access to the same skills. When recruited, a hero will have a subset of their skills unlocked.
+
+Each combat skill has five levels, and a skill may be upgraded once the hero reaches the appropriate resolve level. Combat skills are unlocked and upgraded at the [[Guild]]. Most heroes can equip up to four combat skills at a time, and these skills can swapped whenever the hero is not in combat.
+
+Camping skills are unlocked at the [[Survivalist]]. Unlike combat skills, camping skills only have one level and no further upgrades.
+
+===Equipment===
+Heroes have three kinds of equipment, [[Trinkets (Darkest Dungeon)|trinkets]], [[Weapons]], and [[Armor]].
+
+Each hero can equip up to two trinkets. These can have a wide variety of effects, both positive and negative. Many trinkets are restricted to a certain class.
+
+Heroes also have weapons and armor, which respectively determine their offensive and defensive stats. Weapons and armor may be upgraded at the [[Blacksmith]] once a hero reaches a certain resolve level.
+
+===Quirks===
+{{Main|Quirks (Darkest Dungeon)}}
+A '''quirk''' is a (semi-)permanent attribute of hero. There are both positive and negative quirks, and a hero may have up to five of each. Heroes commonly gain quirks while completing an expedition or interacting with [[curios]]. Quirks may be treated at the [[Sanitarium]].
+
+===Diseases===
+{{Main|Disease (Darkest Dungeon)}}
+'''Diseases''', like quirks, are semi-permanent attributes of a hero. Unlike quirks, diseases are almost exclusively negative. A hero may have up to three diseases. A large number of enemy attacks inflict disease. Heroes also have a chance to gain a random disease after completing an expedition.
+
+Like quirks, diseases can be treated in the Sanitarium. There are also a few camping skills that remove disease.
+
+===Death's Door===
+{{Main|Death's Door (Darkest Dungeon)}}
+A hero with 0 HP will not die immediately but will enter a state called '''death's door'''. While in this state, any further damage has a chance to kill them.
+
+The death of a hero is (mostly) permanent. All their equipped [[Trinkets (Darkest Dungeon)|trinkets]] will be dropped and can be picked up by surviving heroes if they win the current battle. In higher [[Game Modes|difficulty levels]], too many heroes dying will cause the campaign to be lost. 
+
+The only way a dead hero can return is via a rare [[Town Events|town event]] called ''From Beyond''. A resurrected hero will retain their Resolve Level and Quirks. However, they will only have four random abilities at level 1, and no equipment upgrades.
+
+==Classes==
+<!--
+this section is extremely bloated. we should greatly shorten the hero descriptions, make them less redundant, and/or move them to hero pages themselves:
+* remove the analysis (or move to strategy pages)
+* remove the awful "lore"
+* make the language more factual and encyclopaedic. for example, deleting language like "what makes this hero class special...", "on the dark side", "by no means a fighter", and so on.
+-->
+
+=== [[Abomination|Abomination]] ===
+[[File:Abomination Combo.png|link=Abomination|300px|thumbnail|left|The Abomination shifts himself into a fearsome and monstrous beast, dealing high damage but increasing his allies' stress.]]
+[[File:Abomination_portrait_roster.png|85px|link=Abomination]]
+{{Quote|Tortured and reclusive... this man is more dangerous than he seems...|[[The Ancestor]]|recruiting the Abomination}}
+{{clear}}
+Introduced in the Inhuman Bondage update, the Abomination is a powerful and versatile shape-shifting fighter. He can cause blight and stun (while also dealing non-negligible damage) from the second or third ranks and heal his own stress and health in human form. But what makes this hero class very special is that he can also transform into beast form to deal a good amount of damage from the front ranks.
+
+Another unique feature of this class is the fact that all his abilities are available from his base level and always active. Which ones are available depends on his current form.
+
+On the dark side, using transformation into beast form inflicts a respectable amount of stress on all the party members, which is not compensated for by the stress heal when transforming back into human form. Nevertheless, a party can be built to cope with these disadvantages, typically including one or two decent stress healers.
+
+=== [[Antiquarian]] ===
+[[File:Antiquarian.png|link=Antiquarian|300px|thumbnail|left|The Antiquarian makes up for her lack of combat prowess with an eye for treasure.]]
+[[File:Antiquarian_portrait_roster.png|85px|link=Antiquarian]]
+{{Quote|She searches where others will not go... and sees what others will not see.|[[The Ancestor]]|recruiting the Antiquarian}}
+{{clear}}
+Introduced in a post-launch update, the Antiquarian is by no means a fighter, possessing the worst base stats in the game. Offensively, her '''Nervous Stab''' is mediocre for dealing damage, and '''Festering Vapours''' deals middling Blight damage, although it does make the enemy more vulnerable to future Blight applications. Despite the lack of damage, she is not a particularly powerful support either. '''Flashpowder''' merely reduces a single enemy's accuracy without dealing damage, '''Invigorating Vapours''' gives her allies a simple dodge boost (it's similar to [[Man-at-Arms]]'s '''Bolster''', except '''Invigorating Vapours''' can be used multiple times on a single fight), and while '''Fortifying Vapours''' is a reliable heal, it heals for very little.
+
+The Antiquarian is good at self-preservation, however. She has good dodge, and while her starting health is the lowest, it grows very well. Additionally, '''Get Down!''' gives herself a large dodge and speed boost and '''Protect Me!''' forces another ally to guard her while giving them a very good defensive boost in return.
+
+While the Antiquarian is a liability in combat, she makes up for it with her ability to detect treasure. Having an Antiquarian in your party increases the amount of gold you can stack in each inventory slot, allowing you to carry more loot out of the dungeon. Furthermore, she can find Antiques when she is searching for loot or whenever a battle is won, which can be traded in for even more gold.
+
+Her camping skills are nothing to be scoffed at, either. She can use '''Trinket Scrounge''' to outright find a trinket or '''Resupply''' to gain multiple supply items. '''Strange Powders''' grants an ally respectable resistances to everything, and '''Curious Incantation''' further improves her self-preservation with a huge stress damage reduction.
+
+=== [[Arbalest]] ===
+[[File:Arbalest.png|link=Arbalest|300px|thumbnail|left|The Arbalest wields a powerful crossbow into battle.]]
+[[File:Arbalest_portrait_roster.png|85px|link=Arbalest]]
+{{Quote|Shoot, bandage and pillage: the dancing steps of war.|[[The Ancestor]]|recruiting the Arbalest}}
+{{clear}}
+One of the two new Hero Classes introduced in the Fiends & Frenzy patch, the Arbalest carries a heavy crossbow with which she is able to snipe high priority targets from afar. As a downside, she is only really effective from the 3rd and 4th ranks.
+
+She can Mark a target with '''Sniper's Mark''', which boosts the damage and critical chance on '''Sniper Shot'''. Like every other hero benefiting from marks, the Arbalest doesn't need to be the one who marked the target to deal extra damage, so she works very well with the Bounty Hunter, the Occultist, and the Houndmaster.
+
+The Arbalest has multiple utility skills that can be used in an advantageous situation, such as her heal, '''Battlefield Bandage''', which also increases the potency of other healing effects on the target. Because of this, she works especially well with other healing and self-healing classes. A notable ability in her arsenal is '''Blindfire''', which is the only attack she can use from the front and increases her speed temporarily - however, you cannot choose which enemy you will shoot. Her '''Bola''' and '''Suppressing Fire''' area-of-effect abilities are also invaluable, wreaking havoc on entire enemy parties. Her '''Rallying Flare''' has the unique property of clearing marks and stun.
+
+The Arbalest is an exceptionally effective hero for dealing high damage from the back ranks. She can also be an effective support addition to many team compositions.
+
+=== [[Bounty Hunter]] ===
+[[File:BountyHunter.png|link=Bounty Hunter|300px|thumbnail|left|The Bounty Hunter is equipped with an axe and a variety of tools to hunt down his foes.]]
+[[File:bounty_hunter_portrait_roster.png|85px|link=Bounty Hunter]]
+{{Quote|The thrill of the hunt... The promise of payment...|[[The Ancestor]]|recruiting the Bounty Hunter}}
+{{clear}}
+Boasting both powerful crowd control and damaging abilities, his job is to wreak havoc on your enemies' formation and is able to deal a good amount of single-target damage under proper conditions. He is a great support character who can serve on all fronts, due to the versatility of his skills that he can use no matter where he is placed in the party formation. As he wears only light armor, he isn't a class meant for tanking. He also lacks any area-of-effect skills, which is unusual for high-damage classes.
+
+For the most effective use of this class, team them up with heavy hitters or people who can stun or mark targets for him. The power that is given to his damage when marked/stunned targets get hit with '''Collect Bounty''' or '''Finish Him''' makes it a breeze to kill targets. Crusaders, Lepers, and Hellions can get their blades into the back row troops he reels in with his grappling hook. Meanwhile, Plague Doctors, Grave Robbers, and Occultists can stun and target enemies to maximize his damage potential and push/disorient pesky melee enemies away from the front to capitalize on frail ranged units in the back-line. Houndmasters can synergize with him as well, stunning and marking targets for him as well as using the Bounty Hunter's marks.
+
+=== [[Crusader]] ===
+[[File:Crusader.png|300px|link=Crusader|thumbnail|left|The Crusader is a heavily armoured warrior of faith, as pious as he is dangerous.]]
+[[File:crusader_portrait_roster.png|link=Crusader|85px]]
+{{Quote|A mighty sword-hand anchored by a holy purpose. A zealous warrior.|[[The Ancestor]]|recruiting the Crusader}}
+{{clear}}
+One of the first characters you get in-game, the crusader is one of the game's tank classes, designed for the basic task of both taking hits and dealing high damage to the enemy. He is a front-line combatant with minor support skills that can come in handy, but not be relied on. He is a character that should usually be found either in the first or second row, however he can work in some dance parties by utilising his Holy Lance in the third row. He is best supported with healer types like Vestals or Occultists and those who can provide much valued range attacks to deal with those he cannot reach, such as Grave Robbers or Highwaymen.
+
+The Crusader has a distinct edge against unholy enemies thanks to his '''Smite''' skill, having at the minimum a +15% damage against them (which can later be upgraded to a max of +35% damage), making him a good choice for going into the [[Ruins]]. The Crusader also possesses some crowd control, with '''Stunning Blow''' to deal a reliable stun and '''Zealous Accusation''' to damage the front row enemies. Should the Crusader be pushed back, he can use '''Holy Lance''' to move him back to the front, which has an added effect of being able to hit the back row enemies.
+
+Meanwhile, his '''Bulwark of Faith''' will ensure that most enemy damage thrown his way does barely a scratch on him. For a party on the brink, he can use his modest '''Battle Heal''' and '''Inspiring Cry''' to keep the front line from collapsing, the fearful from snapping, and the darkness from taking hold.
+
+At Camp Sites, the Crusader has access to multiple anti-stress skills that both console the shaken and harden them against coming horrors. His '''Zealous Speech''' costs time, but rallies the entire group (himself included!) with moderate stress heals and extra resistance to further pressure. The power of his example can make an adventurer shaken by mortal fear '''Stand Tall''', shedding any Death's Door Recovery debuffs in addition to another stress heal. If he starts wavering before his flock, he can either use '''Unshakable Leader''' to steel himself with a sizable stress resistance bonus or embark on a '''Zealous Vigil''' to protect the camp for the night, drawing strength from his duty. If he has already started showing the cracks of [[Affliction]], the fairly major stress cure is almost doubled to a whopping -40 stress base value. The Crusader is one of the only classes that has a reasonable chance of bouncing back from broken spirits before the quest's end, assuming they're not too far gone to help themselves at camp.
+
+A fantastic unit in the game for dueling it out with the worst and keeping those who would die safe. While he may lack range, he more than makes up for it with his sturdiness, utility, and accurate, strong strikes.
+
+At the beginning of the game, you start with a Crusader named Reynauld. Note that he has the pesky Kleptomaniac quirk - removing this should be a priority as soon as the sanitarium is unlocked.
+
+=== [[Grave Robber]] ===
+[[File:Grave Robber.png|link=Grave Robber|300px|thumbnail|left|The Grave Robber has numerous throwing daggers and other tricks at her disposal to face any sort of monster.]]
+[[File:grave_robber_portrait_roster.png|85px|link=Grave Robber]]
+{{Quote|To those with the keen eye, gold gleams like a dagger's point.|[[The Ancestor]]|recruiting the Grave Robber}}
+{{clear}}
+The Grave Robber has an odd niche in the available class roster due to her versatility. Her mix of melee and range skills enable her to be a part of any line-up, and ensure that she has at least one available skill no matter where she is placed position-wise. While she doesn't deal as much damage as the Highwayman, who has a similar role to her, she makes up for it by being independent, with access to a variety of self-buffs and high precision strikes. She can toss daggers and poison darts into the back-line, increasing her accuracy to ensure successive hits to evasive enemies. She can indirectly correct party formations with her "Lunge" and "Shadow Fade", all while contributing to the party's survival with a high critical strike and increasing her own ability to avoid damage with a Dodge buff. If you simply need direct damage to do the job, a "Pick To the Face" can be just what you need to pick off that Cultist Acolyte. She also has the highest trap disarm chance of any hero. To be as nimble as she needs to be, she only wears light armor, which makes her a high roller on dodge chance to evade hits that would easily bring her to Death's Door.
+
+To use her to the best of her abilities, she prefers a party line-up whose roles aren't as solidified in one position in the formation. Lepers, Hellions and Arbalest may be a bad choice if you pick the Graverobber, other classes that move a lot, like shieldbreakers or highwaymen, will usually be a good pick. If used in the back, she can simply toss daggers and poison darts to be a sniper towards the back-lines, and attack weakened melee units with a "Pick To The Face". The poison darts are particularly notable - the ability is one of the very few hero abilities that inflicts blight. These are ideal against high PROT bleed-resistant enemies found in the Ruins and the Cove.
+
+"Lunge" and "Shadow fade" can be used a few times every battle to make her move to the front and back, giving her stealth and high damage. Shall you use other heroes that move forward, you may fix this problem, and enable several uses of "Lunge skill".
+
+=== [[Hellion]] ===
+[[File:Hellion.png|link=Hellion|300px|thumbnail|left|The fearsome Hellion brings a mighty halberd into battle, reaching out to spill the blood of enemies in any position.]]
+[[File:hellion_portrait_roster.png|85px|link=Hellion]]
+{{Quote|Barbaric rage and unrelenting savagery make for a powerful ally.|[[The Ancestor]]|recruiting the Hellion}}
+{{clear}}
+The Hellion is a front-line class with a good balance of damage and durability with a versatile set of abilities for maiming enemies wherever they are positioned and for sustaining herself, although they are not without costs. Her versatility is only matched by her ferocity.
+
+One of the Hellion's unique features is that she has some very powerful abilities at her disposal, but as a downside they debuff her after use. She can use '''Breakthrough''' for excellent AoE damage from any position, '''Bleed Out''' to maim and bleed the front-most enemy, and '''Barbaric YAWP!''' is one of the very few abilities that can stun more than one enemy at once. All these abilities apply a debuff on the Hellion that reduces her damage and dodge, reducing her effectiveness in long battles and crippling her when overused, this "exhaust" debuff may not be removed with medicinal herbs, however, you can use Adrenaline Rush to somewhat remedy this side effect.
+
+As for her non-debilitating abilities, she can use her '''Wicked Hack''' to take down the front-rank enemies, '''If It Bleeds''' to bleed out the middle rank enemies, and '''Iron Swan''' to pick off the annoying support hostile at the furthest back slot. '''Adrenaline Rush''' buffs up her damage to help counter her exhaustion and heals herself just enough to escape Death's Door.
+
+In the camp, she retains the same double-edged nature she brings to battles. '''Battle Trance''' gives her a strong damage boost in the front, but lowers it if she isn't. '''Revel''' gives the entire party a large Stress reduction, but leaves them reeling in the coming battles. '''Reject the Gods''' relieves a huge amount of her own stress, but stresses out the others, especially religious ones. Her only camping ability without downsides is '''Sharpen Spear''', which gives her a respectable boost to her crit chance.
+
+=== [[Highwayman]] ===
+[[File:Hwyman.png|300px|link=Highwayman|thumbnail|left|Armed with a gun and a sharp knife, the agile Highwayman can dispose of any foe.]]
+[[File:highwayman_portrait_roster.png|85px|link=Highwayman]]
+{{Quote|Elusive, evasive, persistent. Righteous traits for a rogue.|[[The Ancestor]]|recruiting the Highwayman}}
+{{clear}}
+The Highwayman is an offensive class that can dish out damage from any position. Wherever the foe might force him to move or however many there are, he can cause them misery, and often in exactly the flavor you happen to need.
+
+From the back, he can pick off foes with his '''Pistol Shot''', and move forward with '''Duelist's Advance''', which sets up a '''Riposte''', retaliating the damage inflicted on him. In the middle, he can perform a '''Wicked Slice''' on an enemy, use '''Open Vein''' to bleed them out, or damage multiple enemies with '''Grapeshot Blast''', finishing off weakened enemies and softening up others. At the front, he can use a '''Point Blank Shot''' to deal a huge amount of burst damage, while pushing him and the enemy back. To add to this, the Highwayman can use '''Tracking Shot''' to deal minor damage while buffing his offensive stats for the next several turns.
+
+The price he pays for the flexibility of his killing techniques is having almost nothing beyond raw damage and simply not being as durable as other, more specialized damage dealing characters. He notably lacks a stunning skill, which can sometimes be more important than a damage skill. What he offers is the fact that he can be dropped into almost any team, that could be facing almost any enemy, and you know you will be seeing a return from him.
+
+At the beginning of the game, you start with a highwayman named Dismas.
+
+=== [[Houndmaster]] ===
+[[File:Hound Master.png|link=Houndmaster|300px|thumbnail|left|The Houndmaster is accompanied by his loyal hound, capable of inflicting grievous wounds on enemies, and reassuring friends.]]
+[[File:hound_master_portrait_roster.png|85px|link=Houndmaster]]
+{{Quote|A lawman and his faithful beast. A bond forged by battle and bloodshed.|[[The Ancestor]]|recruiting the Houndmaster}}
+{{clear}}
+Added during the Corpse & Hound update, the Houndmaster brings forth a variety of skills that can be used to support allies and wound enemies. His two main attacks, '''Hound's Rush''' and '''Hound's Harry''', both inflict bleed. This means that the Houndmaster is far more effective in the Weald and the Warrens - the two areas where enemies are the most susceptible to bleed. If you bring your Houndmaster to the Ruins, he will be somewhat less effective, but only against the Undead common to that area. Additionally, many Eldritch in the Cove are resistant to bleeds. However, he can still be a force to be reckoned with in both of those zones. Lastly, his Main Attack - '''Hound's Rush''' will deal additional damage to Beasts - this damage modifier increases as the skill level itself does- and marked enemies, making him particularly suited to the Warrens, or against Beast bosses.
+
+The Houndmaster also has a variety of support abilities. '''Target Whistle''' marks the target and lowers its PROT - one of only two abilities in the game to do so - making it invaluable against certain high PROT enemies. '''Cry Havoc''' allows you to relieve some stress from your party, while '''Guard Dog''' protects teammates while increasing the Houndmaster's Dodge. '''Lick Wounds''' makes a quick self-heal in a pinch while '''Blackjack''' stuns enemies so they can't attack your allies.
+
+The Houndmaster has another special trick up his sleeve: the Dog Treat. Twice per dungeon run, he can use a free dog treat to give himself an ENORMOUS self-buff for several rounds of a fight. This makes the Houndmaster ideal for bosses and random miniboss encounters, particularly those that can bleed or are considered beasts.
+
+With his marking synergy, he can work well with the Arbalest, Occultist and Bounty Hunter. His versatility will allow you to take him in several compositions, working as a damage dealer, support or stunner.
+
+=== [[Jester]] ===
+[[File:Jester.png|link=Jester|300px|thumbnail|left|Nobody jumps around the battlefield quite like the Jester, alternating the notes of his lute with the blood symphony of his dirk and sickle.]]
+[[File:jester_portrait_roster.png|85px|link=Jester]]
+{{Quote|He will be laughing still... at the end.|[[The Ancestor]]|recruiting the Jester}}
+{{clear}}
+The Jester is a mix of support abilities and damage abilities. He can be difficult to use, having a variety of strict positional requirements for his abilities. He has movement abilities that allow him to move either forwards or backwards, allowing him to change what abilities are available. Though he can only use his backward moving skill ('''Finale''') once per battle. Because of this, he is best used with a "dancing party," or a party that can move or reposition themselves. The Jester also possesses the strongest Stress healing ability among all heroes, and has a buffing skill that affects all his party members. When properly used, he can be both a devastating damage dealer and a powerful support character. He works well with high damage characters like the Leper, but his movement skills can disrupt party formations.
+
+If tasked with dealing damage, he can be placed in the middle of the party for some devastating bleed attacks. '''Harvest''' hits both the second and third enemy positions and makes them bleed. '''Slice Off''' is similar to Harvest, only it deals more damage and bleed damage at the cost of only hitting a single target. The Jester possesses one of the strongest melee attacks in the game, with '''Finale'''. This skill is buffed by all the Jester's abilities, and can be used to finish off high-health targets at the end of an encounter. This attack can only be used in the front two positions and can only be used once per encounter; upon usage, the Jester is debuffed heavily for the rest of the encounter. '''Dirk Stab''' moves the Jester forwards and bypasses guard, and allows the Jester to move forward to use '''Finale'''. '''Solo''' is a self-buffing skill that dramatically buffs both the Jester and '''Finale''', while also moving the Jester to the first position.
+
+The Jester has two unique support abilities that he performs from the back by playing a tune on his lute. '''Battle Ballad''' is an incredibly powerful party-wide buff that increases the whole party's accuracy, speed, and critical chance. This is a very useful ability for heroes like the Hellion, Highwayman, and the Leper. '''Inspiring Tune''' is an extremely powerful stress heal which provides a stress resist buff, making him one of the best Stress healers in the game. This heal is strong enough to potentially remove afflictions on expeditions. Usually, these support abilities must be used in conjunction with other abilities in order to take full advantage of them.
+
+=== [[Leper]] ===
+[[File:Leper.png|link=Leper|250px|thumbnail|left|Afflicted by a mortal disease, the Leper dedicates what life he has left to the service of faith and to purging the world from abominations.]]
+[[File:leper_portrait_roster.png|85px|link=Leper]]
+{{Quote|This man understands that adversity and existence are one and the same.|[[The Ancestor]]|recruiting the Leper}}
+{{clear}}
+An incredibly heavy damage taker and giver, the Leper is an initially awkward but potentially game-winning character. The Leper is capable of delivering a brutal amount of damage while withstanding whatever is thrown at him, but is held back by his low accuracy and is only effective on and against the front two ranks. He has both the highest base damage and the highest base health of any hero.
+
+The Leper can '''Chop''' one enemy or '''Hew''' two enemies to wound and kill whatever's in front on him, or he can '''Intimidate''' them to reduce their damage and PROT. He can also use '''Purge''' to knock back an enemy all the way to the back while removing any corpses on the battlefield.
+
+The Leper also possesses self-buffs to increase his key strengths. '''Withstand''' gives him Protection and grants him status effect resistances, while '''Solemnity''' heals himself and reduces his stress. '''Revenge''' grants the Leper a large damage, crit, and accuracy boost, at the cost of lowering his defenses.
+
+He operates much better when equipped with the right trinkets and supported by classes such as the Man-at-Arms, who can boost his accuracy. His needs to be on the front line and inability to hit the enemy's back line means he benefits greatly from the presence of classes such as the Grave Robber, the Occultist, and the Bounty Hunter, who can variously move backwards, drag vulnerable troops to the front, and mark them for him to dispatch with extreme prejudice. Dropped into any party, the Leper is a frustrating and clumsy ally; properly supported in the end game, he can pulverize any foe.
+
+=== [[Man-at-Arms]] ===
+[[File:Man-At-Arms.png|link=Man-at-Arms|300px|thumbnail|left|A battle-hardened Veteran, the Man-at-Arms is a valuable asset to any combat squad.]]
+[[File:Man-at-arms portrait roster.png|85px|link=Man-at-Arms]]
+{{Quote|The raw strength of youth may be spent, but his eyes hold the secrets of a hundred campaigns.|[[The Ancestor]]|recruiting the Man-at-Arms}}
+{{clear}}
+A new Hero Class introduced in the Fiends & Frenzy update, along with the Arbalest. The Man-at-Arms is a front-line defensive class with a focus on survivability. He can attack with a good range and moderate damage, but really shines with his support skills. He has the ability to protect a teammate with '''Defender''', redirecting an attack targeted at a vulnerable ally towards him and increasing his own protection. He can buff all allies with either '''Command''' to give them bonus accuracy and critical strike chance, or '''Bolster''' them to boost their dodge and reduce stress taken. Additionally, he can '''Bellow''' to reduce the enemy team's dodge and speed, giving your team the upper hand in turn order, and knock back and stun an enemy while moving himself forward with '''Rampart'''. The Man-at-Arms is also flexible in terms of position and can perform well anywhere.
+
+Unlike the Crusader or Hellion, the Man-at-Arms is rather unimpressive on the offense, but is still capable of dealing good damage thanks to '''Retribution'''. Retribution Marks himself and activates Riposte, countering any attacks attempted at him with a solid smack of his shield. Riposte obviously works well with Guard, but it is also especially effective against enemies with an area-of-effect attack, as he will counter those attacks too. Back-row enemies that love to abuse area-of-effect attacks such as Fusiliers are easy picking against a prepared Man-at-Arms. Finally, it's worth noting that unlike his fellow front-liners the Leper and Crusader, the Man-at-Arms' mace can reach into the third row of enemies.
+
+In the Camp, the Man-at-Arms has some of the most powerful combat buffs in the game. He can provide huge damage, accuracy, and crit buffs to himself and his teammates, or increase their dodge chances.
+
+=== [[Musketeer]] ===
+[[File:Musketeer.jpg|link=Musketeer|left|thumb|347x347px|alt=|''A competitive sharpshooter with little practical experience, the Musketeer excels when enemies remain at a distance.'']]
+[[File:Musketeer portrait.png|85px|link=Musketeer]]
+{{Quote|A champion markswoman - keen for a new kind of challenge|[[The Ancestor]]|on recruiting the Musketeer}}{{Clear}}
+The Musketeer is a free DLC hero that was released on June 19th, 2018, she functions identically to the [[Arbalest]]. Even though the Musketeer is, essentially, a re-skin of the Arbalest, she has her own trinkets, lore, and visuals. The musketeer's strengths lay within her high base accuracy and her focus on ranged combat where she has a steady opportunity to deal damage to the opponent's backline. However, keep in mind that the Musketeer's base damage is moderately low, this could be offset by applying a mark to the opponents, or by picking specific trinkets such as the Wrathful Hat. Furthermore, she is one of the more sturdy backline characters, as her base health is higher than most backline heroes. Additionally due to her skills "Patch Up" and "Rallying Flare", she could be a good choice for support.
+
+=== [[Occultist]] ===
+[[File:Occultist.png|link=Occultist|300px|thumbnail|left|The Occultist is the living proof that the dark arts can be used to expunge darkness itself.]]
+[[File:occultist_portrait_roster.png|85px|link=Occultist]]
+{{Quote|To fight the abyss, one must know it...|[[The Ancestor]]|recruiting the Occultist}}
+{{clear}}
+The Occultist is a support class who specializes in using powerful debuff spells on the enemy while healing allies. He has low health, deals low damage, and occasionally his powers may backfire, but when his Eldritch curses work, they work well. With his '''Vulnerability Hex''', he softens up enemies for your heavy hitters to take down; the fact that the Hex marks the target makes him an excellent ally of the Bounty Hunter, Arbalest, and Houndmaster. What's more, his '''Weakening Curse''' can quickly nullify even the hardest-hitting enemy. A few stacks of Weakening Curse will entirely nullify the attacks of any enemy, making it deal 0 damage!
+
+With '''Daemon's Pull''', he can attack back line units, wrenching individuals to the front where your warriors can reach them while clearing corpses. '''Sacrificial Stab''' and '''Abyssal Artillery''' lets him deal damage in the front or in the back, and are massively more effective on Eldritch enemies, making him a decent damage-dealer against those. Near the front, he can use '''Hands From Below''', a spell that sacrifices light in order to hit an enemy with accurate stun.
+
+His '''Wyrd Reconstruction''' will allow him to heal a single ally from any position, however,  he may heal for 0 and make the hero bleed, or maybe crit for 40. In practice, Wyrd Reconstruction is quite a strong heal, specially with heal skills buffing trinkets, but it's unreliable, you should always consider taking secondary healing skills, like the Arbalest's Battlefield Bandage, or heroes with self healing skills, to offset the chance of several unlucky heals, this will also help when several heroes are in low health, as the Occultist may only heal a single Ally per turn.
+
+Worth noting is that although the Occultist has a low attack and most of his attacks have damage penalties on top, they do all have a high critical chance. Given any kind of critical boost through trinkets or effects, the Occultist has a good chance of inflicting heavy damage and increasing morale, particularly with his one physical attack, '''Sacrificial Stab''', which has the significant critical chance base of 10%. His bonus damage to Eldritch can also be very effective in The Cove.
+
+In camp, he fully lives up to his reputation of offering extremely powerful help to himself or his allies, at a significant penalty. He can heal and remove mortality debuff from an ally at the cost of all your torchlight; he can hugely reduce his own stress at the cost of everybody else's; he can increase his own stress to boost an ally's damage by 20%; and he has the cheapest ambush prevention at the cost of inflicting stress on his allies.
+
+All in all, the Occultist is a highly specialized character that can easily fail a party not set up to get the most out of him. Supporting the right characters and using his dark powers carefully, however, he is an extremely powerful ally.
+
+=== [[Plague Doctor]] ===
+[[File:PlagueDoc.png|link=Plague Doctor|300px|thumbnail|left|In the hands of a Plague Doctor, medicines and concoctions are not only a tool against maladies, but also fearsome weapons against any foe.]]
+[[File:plague_doctor_portrait_roster.png|85px|link=Plague Doctor]]
+{{Quote|What better laboratory than the blood-soaked battlefield?|[[The Ancestor]]|recruiting the Plague Doctor}}
+{{clear}}
+The Plague Doctor is a powerful support class specialized in blight damage and dealing with the enemy's own damage over time effects. From the rear, she can blight enemies with '''Noxious Blast''' or '''Plague Grenade''', stun both enemies in the back line with the very powerful '''Blinding Gas''', and cure both herself and allies of blight and bleed while healing them with '''Battlefield Medicine'''. Closer to the front, she may use '''Incision''' to deal melee damage and bleed enemies. From any position, she may increase the damage of an ally using '''Emboldening Vapors''', or shuffle the position of an enemy while stunning them and clearing corpses using '''Disorienting Blast'''.
+
+The Plague Doctor is useful when stunning strong back line enemies, buying more time for your team to wreck the enemy front. Or she can straight-out murder the back line on her own with plague grenades. She is also quite handy preventing your heroes from sustaining too much damage from bleed or blight, which is especially useful for nullifying the dreaded [[Uca Crusher]]'s Arterial Pinch. In fact, the Plague Doctor is an extremely good choice for the Cove, due to both Battlefield Medicine and her plethora of blight skills, which cut straight through the armored horrors found there. She is not so effective in the Weald and the Warrens, where enemies are more blight-resistant, but her bleed attack is an acceptable fallback and curing is still useful, you can also try using blight skills buffing trinkets.
+
+True to medieval doctors, the Plague Doctor may use '''Leeches''' during camping to heal and cure an ally of poison and disease. With her '''Experimental Vapours''', she may heal a great amount of life from an ally, providing a buff to future heals. '''The Cure''' lets her cure her own diseases, or she can '''Self-Medicate''' to relieve stress and buff her accuracy.
+
+The Plague Doctor will always be one of the first two heroes available in the Stage Coach, along with the Vestal.
+
+=== [[Vestal]] ===
+[[File:Vestal.png|link=Vestal|300px|thumbnail|left|A pious woman, the Vestal is determined to bring faith on the battlefield as a weapon against corruption.]]
+[[File:vestal_portrait_roster.png|85px|link=Vestal]]
+{{Quote|A sister of battle. Pious and unrelenting.|[[The Ancestor]]|recruiting the Vestal}}
+{{clear}}
+Darkest Dungeon's most effective healing class, the Vestal is a versatile and initially crucial support character. Attacks such as '''Hand of Light''' and '''Mace Bash''' means she is not helpless if dragged to the front, but her specialty is hanging back and aiding her team with heals and her blinding '''Illumination''' and '''Dazzling Light''' abilities. Early on, these heals are absolutely essential to keep your combat classes up and running.
+
+Although her utility may seem to fall off in the more difficult dungeons, she nevertheless is the most effective healer available. This makes her exceptionally useful for difficult boss fights such as the Shambler. She's also excellent in long dungeons, where she can serve as a consistent source of healing and light generation. She is a nice addition to a party adventuring in the Cove as well, as she can help combat the high damage of the Pelagic Groupers.
+
+In the camp, she may be able to heal potential heroes who have gone through death's door by 50% of their max HP and protect from nighttime attacks with '''Sanctuary''', she can proceed to medium stress healing if the heroes are pious. She can '''Bless''' a hero to grant them accuracy buffs.
+
+The Vestal will always be one of the first two heroes available in the Stage Coach, along with the Plague Doctor.
+
+== DLC Exclusive Heroes ==
+=== [[Flagellant]] ===
+<small>[[File:MiniScrollpip.png]] Available in [[The Crimson Court (DLC)|The Crimson Court]]</small>
+[[File:The Flagellant.png|link=Flagellant|400px|thumbnail|left|The Flagellant's single minded devotion to the light has led him to worship pain, and all the benefits it brings him.]]
+[[File:Flagellant_portrait_roster.png|85px|link=Flagellant]]
+{{Quote|Awash in blood and delusion, he bears the burden of a thousand lifetimes.|[[The Ancestor]]|recruiting the Flagellant}}
+{{clear}}
+The Flagellant is an unorthodox front-line hero who requires some abuse to reach his full potential. He possesses offensive skills like '''Punish''' and '''Rain of Sorrows''' which focus on bleeding, as well as strong supportive skills that harm himself in return. '''Reclaim''' heals an ally over time while bleeding himself, '''Endure''' greatly reduces an ally's stress while stressing himself out, and '''Suffer''' transfers an ally's bleed, blight, and Marked to himself while gaining protection.
+
+The Flagellant's abilities are respectable on their own, but they only become more powerful as his body and mind are abused to their limit. His most powerful skills cannot be used until he has less than half health. '''Exsanguinate''' deals heavy damage and bleed while healing a ''percentage'' of his health, while '''Redeem''' heals a large amount of health to himself and an ally, although these skills greatly debuff himself.
+
+On top of these powerful skills, he also gains passive bonuses the closer he is to breaking. When afflicted from stress, the Flagellant becomes Rapturous, gaining a damage and crit boost at the cost of dodge. His attacks become more powerful when his health gets dangerously low, and reaching Death's Door only empowers him, and its normal penalties become buffs instead. But should he fall in battle, his martyrdom heals the entire party and stuns all enemies.
+
+His camping skills are also very different from other heroes. He does not have access to generic camping skills and has his own unique set of skills that only affect himself. He can use '''Lash's Anger''' to stress himself out or '''Lash's Solace''' to greatly relieve it, '''Lash's Kiss''' to heal and hasten himself, and '''Lash's Cure''' to cure his own disease. In the Hamlet, the Flagellant can only use Flagellate to relieve his own stress, regardless of perks.
+
+=== [[Shieldbreaker]] ===
+<small>[[File:MiniScrollpip.png]] Available in The Shieldbreaker DLC</small>
+[[File:The Shieldbreaker.png|link=Shieldbreaker|400px|thumbnail|left|The Shieldbreaker gracefully moves about the battlefield to keep herself out of danger while she swiftly decimates the enemy defenses.]]
+[[File:Shieldbreaker portrait roster.png|85px|link=Shieldbreaker]]
+{{Quote|Shifting, swaying — she mesmerizes her prey before the final strike.|[[The Ancestor]]|recruiting the Shieldbreaker}}
+{{clear}}
+The Shieldbreaker is a versatile combatant, equipped with multiple tools to break through enemies' defenses: she can completely ignore armor with '''Pierce''', cancel guards and pull enemies on the front with '''Puncture''', and reveal stealth with '''Expose'''. '''Pierce''' is notably the only melee attack (aside from the Jester's '''Finale''') that can reach all positions and usable from any rank except 4th. Her high speed, damage and crit chance makes her a very effective fighter, even if the enemies have high defenses. It is also a highly mobile class: except for '''Captivate''', which deals blight damage with bonus damage against marked enemies, all her attacks are accompanied by some sort of movement. Her blight attacks, '''Adder's Kiss''', '''Impale''' and '''Captivate''', can deal high upfront damage on top of DoT, unlike most of blight skills, which deal very little damage, while the DoT effect itself is very strong. '''Expose''' applies a special debuff that increases the crit chance of attacks landed on the enemy affected by it.
+
+The Shieldbreaker has very little health for a front line class, but she can improve her survivability with her buff skill, '''Serpent Sway''', which gives her additional speed and an Aegis effect for two blocks. Aegis completely nullifies all raw damage taken by the Shieldbreaker, however, it bypasses all additional effects, such as stress or debuffs. Aegis blocks do not stack, and are limited only for 2 blocks per hero.
+
+The unfortunate series of events forced the Shieldbreaker to cut her hand in order to survive, and now the images of the past haunt her on the respite site. Should you camp with her, there will be a chance to encounter the snakes from her nightmares. Her own camping skills can be helpful against these foes: '''Snake Eyes''' allows her allies to ignore 15% protection, '''Snakeskin''' grants extra health and protection to the Shieldbreaker, while '''Adder's Embrace''' increases her chance to blight enemies and improves her naturally low blight resist. Defeating the snakes will reward you with consumable Aegis scales, a unique trinket for the Shieldbreaker, and a piece of her backstory, as well as quest-long buffs for the entire party. After completing 7 flashbacks and collecting all trinkets, the Shieldbreaker will overcome her trauma and have a restful sleep for the rest of the campaign.
+
+===[[Duelist (Darkest Dungeon)|Duelist]]===
+The [[Duelist (Darkest Dungeon)|Duelist]] is a hero exclusive to {{FE-DLC|-}} DLC.
+
+===[[Runaway (Darkest Dungeon)|Runaway]]===
+The [[Runaway (Darkest Dungeon)|Runaway]] is a hero exclusive to {{FE-DLC|-}} DLC.
+
+==Comparison Table==
+Below is a table comparing all base level character stats, status effects, buffs/healing, and resistances. <font color="lime">Green</font color> letters signify that hero has higher or the highest stats than in a given field, while <font color="red">Red</font color> letters show a character has very low stats compared to others.
+<div style="overflow-x: auto;">
+{| class="wikitable sortable mw-collapsible mw-collapsed"
+! class="tabletitle" style="text-align:center; width:300px; font-weight:bold;" colspan="4"|Comparison Table
+|-
+!Class
+!Max HP
+!DODGE
+!SPD
+!CRT
+!DMG
+!Crit Bonus<br>Buff
+!class=unsortable|Status<br>Attacks
+!class=unsortable|Positive<br>Effect
+!Heal<br>Target
+!Stress<br>Heal
+!class=unsortable|Negative<br>Effect
+!Resist<br>[[File:Poptext_stun.png|20px]]
+!Resist<br>[[File:Poptext_poison.png|20px]]
+!Resist<br>[[File:Poptext_bleed.png|20px]]
+!Resist<br>[[File:Poptext_debuff.png|20px]]
+!Resist<br>[[File:Poptext_move.png|20px]]
+!Resist<br>[[File:Poptext_disease.png|20px]]
+!Resist<br>[[File:Tray_trap_disarm.png|20px]]
+!Corpse<br>Clear
+!Prevent<br>Ambush
+!Reli-<br>gious
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Abomination_portrait_roster.png|50px|link=Abomination]]
+| style="text-align:center"| 26
+| style="text-align:center"| 7.5
+| style="text-align:center"| <font color="lime">7
+| style="text-align:center"| <font color="red">2
+| style="text-align:center"| <font color="lime">6-11
+| style="text-align:center"| {{BuffEffect|stat|dmg|val=20}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_poison.png|20px|2]]<br>[[File:Poptext_debuff.png|20px|-Blight resist, -DODGE/SPD]][[File:Poptext_move.png|20px|Knockback 2]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP]][[File:Tray_virtued.png|20px|Stress -2, -7]]<br>[[File:Poptext_buff.png|20px|+SPD/Blight resist/DMG, +DMG to skill Rake]]
+| style="text-align:center"| Self
+| style="text-align:center"| Self
+| style="text-align:center"| [[File:Tray_afflicted.png|20px|Stress other heroes, Stress self in Beast form]][[File:Poptext_debuff.png|20px|-SPD]]
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="lime">60%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Antiquarian_portrait_roster.png|50px|link=Antiquarian]]
+| style="text-align:center"| <font color="red">17
+| style="text-align:center"| 10
+| style="text-align:center"| 5
+| style="text-align:center"| <font color="red">1
+| style="text-align:center"| <font color="red">3-5
+| style="text-align:center"| {{BuffEffect|stat|dodge|val=10}}
+| style="text-align:center"| [[File:Poptext_poison.png|20px|1]] [[File:Poptext_debuff.png|20px|-Blight resist, -ACC]]<br>[[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP (weak)]][[File:Poptext_guard.png|20px|Force guard, +DODGE/PROT]]<br>[[File:Poptext_buff.png|20px|+DODGE/SPD/Blight skill chance, +Blight/Bleed resist, +DODGE]]
+| style="text-align:center"| Any
+| style="text-align:center"| -
+| style="text-align:center"| [[File:Poptext_tagged.png|20px|Mark Ally]]
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Arbalest_portrait_roster.png|50px|link=Arbalest]]
+| style="text-align:center"| 27
+| style="text-align:center"| <font color="red">0
+| style="text-align:center"| 3
+| style="text-align:center"| <font color="lime">6
+| style="text-align:center"| 4-8
+| style="text-align:center"| {{BuffEffect|stat|dmg|val=33|cond=vs|cval=mark}}
+| style="text-align:center"| [[File:Poptext_debuff.png|20px|-ACC/CRIT, -DODGE]][[File:Poptext_move.png|20px|Knockback 1]]<br>[[File:Poptext_tagged.png|20px]][[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP, Clear Stun/Mark]][[File:Poptext_buff.png|20px|+Healing Received]]<br>[[File:Tagdamage.png|20px|+DMG/CRIT vs Marked]]<br>[[File:Indicator.png|20px|Torch +3]][[File:Tray_virtued.png|20px|Stress -1]]
+| style="text-align:center"| Any
+| style="text-align:center"| Random
+| style="text-align:center"| -
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Bounty_hunter_portrait_roster.png|50px|link=Bounty_Hunter]]
+| style="text-align:center"| 25
+| style="text-align:center"| 5
+| style="text-align:center"| 5
+| style="text-align:center"| 4
+| style="text-align:center"| 5-10
+| style="text-align:center"| {{BuffEffect|stat|dmg|val=33|cond=vs|cval=mark}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_bleed.png|20px|2]]<br>[[File:Poptext_debuff.png|20px|-PROT, -SPD/DMG Received]]<br>[[File:Poptext_move.png|20px|Knockback 2, Pull 2, Shuffle]][[File:Poptext_tagged.png|20px]]
+| style="text-align:center"| [[File:Tagdamage.png|20px|+DMG vs Marked/Human, Stunned]][[File:Poptext_buff.png|20px|+SPD]]
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="lime">40%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Crusader_portrait_roster.png|50px|link=Crusader]]
+| style="text-align:center"| <font color="lime">33
+| style="text-align:center"| 5
+| style="text-align:center"| <font color="red">1
+| style="text-align:center"| 3
+| style="text-align:center"| <font color="lime">6-12
+| style="text-align:center"| {{BuffEffect|stat|prot|val=15}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP (strength depends on skill)]][[File:Tray_virtued.png|20px|Stress -5]]<br>[[File:Poptext_buff.png|20px|+PROT]]<br>[[File:Tagdamage.png|20px|+DMG vs Unholy]][[File:Indicator.png|20px|Torch +5, +20]]
+| style="text-align:center"| Any
+| style="text-align:center"| Any
+| style="text-align:center"| [[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Grave_robber_portrait_roster.png|50px|link=Grave_Robber]]
+| style="text-align:center"| <font color="red">20
+| style="text-align:center"| 10
+| style="text-align:center"| <font color="lime">8
+| style="text-align:center"| <font color="lime">6
+| style="text-align:center"| 4-8
+| style="text-align:center"| {{BuffEffect|stat|dodge|val=10}}
+| style="text-align:center"| [[File:Poptext_poison.png|20px|2]][[File:Poptext_debuff.png|20px|-Bleed resist, -Blight resist]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|Cure Only]][[File:Poptext_buff.png|20px|DODGE/SPD, ACC, DODGE/DMG/CRIT]]<br>[[File:Tagdamage.png|20px|+DMG vs Marked/Blighted]][[File:Tray stealth.png|20px|Stealth]]
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 50%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="lime">50%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Hellion_portrait_roster.png|50px|link=Hellion]]
+| style="text-align:center"| 26
+| style="text-align:center"| 10
+| style="text-align:center"| 4
+| style="text-align:center"| 5
+| style="text-align:center"| <font color="lime">6-12
+| style="text-align:center"| {{BuffEffect|stat|dmg|val=33|cond=vs|cval=bleed}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_bleed.png|20px|2, 3]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP/Cure]][[File:Poptext_buff.png|20px|+DMG/ACC]]
+| style="text-align:center"| Self
+| style="text-align:center"| -
+| style="text-align:center"| [[File:Poptext_debuff.png|20px|-DMG/SPD]]
+| style="text-align:center"| 40%
+| style="text-align:center"| 40%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 20%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Highwayman_portrait_roster.png|50px|link=Highwayman]]
+| style="text-align:center"| 23
+| style="text-align:center"| 10
+| style="text-align:center"| 5
+| style="text-align:center"| 5
+| style="text-align:center"| 5-10
+| style="text-align:center"| {{BuffEffect|stat|spd|val=2}}
+| style="text-align:center"| [[File:Poptext_bleed.png|20px|2]][[File:Poptext_move.png|20px|Knockback 1]]<br>[[File:Poptext_debuff.png|20px|-Bleed resist/SPD, +Crits Received]][[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center"| [[File:Poptext_buff.png|20px|+DMG/CRIT/ACC]][[File:Poptext_riposte.png|20px|Riposte: +CRIT]]<br>[[File:Tagdamage.png|20px|+DMG vs Marked]]
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="lime">40%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Hound_master_portrait_roster.png|50px|link=Houndmaster]]
+| style="text-align:center"| <font color="red">21
+| style="text-align:center"| 10
+| style="text-align:center"| 5
+| style="text-align:center"| 4
+| style="text-align:center"| <font color="red">4-7
+| style="text-align:center"| {{BuffEffect|skill|bleed|val=20}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_bleed.png|20px|1]]<br>[[File:Poptext_debuff.png|20px|-PROT]][[File:Poptext_tagged.png|20px]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP]][[File:Tray_virtued.png|20px|Stress -2]]<br>[[File:Poptext_guard.png|20px|+DODGE]][[File:Tagdamage.png|20px|+DMG vs Marked/Beast]]
+| style="text-align:center"| Self
+| style="text-align:center"| Random
+| style="text-align:center"| -
+| style="text-align:center"| 40%
+| style="text-align:center"| 40%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="lime">40%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Jester_portrait_roster.png|50px|link=Jester]]
+| style="text-align:center"| <font color="red">19
+| style="text-align:center"| <font color="lime">15
+| style="text-align:center"| <font color="lime">7
+| style="text-align:center"| 4
+| style="text-align:center"| <font color="red">4-7
+| style="text-align:center"| {{BuffEffect|skill|stressheal|val=40}}
+| style="text-align:center"| [[File:Poptext_bleed.png|20px|2, 3]]
+| style="text-align:center"| [[File:Tray_virtued.png|20px|Stress -8]][[File:Poptext_buff.png|20px|+SPD/ACC/CRIT, -Stress, +DODGE/SPD, +DMG/CRIT to skill Finale]]
+| style="text-align:center"| -
+| style="text-align:center"| Any
+| style="text-align:center"| [[File:Poptext_debuff.png|20px|-DODGE/-SPD/+Stress]][[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Leper_portrait_roster.png|50px|link=Leper]]
+| style="text-align:center"| <font color="lime">35
+| style="text-align:center"| <font color="red">0
+| style="text-align:center"| <font color="red">2
+| style="text-align:center"| <font color="red">1
+| style="text-align:center"| <font color="lime">8-16
+| style="text-align:center"| {{BuffEffect|stat|acc|val=10}}
+| style="text-align:center"| [[File:Poptext_debuff.png|20px|-DMG/SPD]][[File:Poptext_move.png|20px|Knockback 3]]<br>[[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP]][[File:Tray_virtued.png|20px|Stress -5]]<br>[[File:Poptext_buff.png|20px|+DMG/CRIT/ACC, +SPD, +ACC, +PROT/Bleed/Blight/Debuff/Move resist]]
+| style="text-align:center"| Self
+| style="text-align:center"| Self
+| style="text-align:center"| [[File:Poptext_debuff.png|20px|-DODGE/+DMG Received]][[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center"| <font color="lime">60%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="lime">50%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Man-at-arms_portrait_roster.png|50px|link=Man-at-Arms]]
+| style="text-align:center"| <font color="lime">31
+| style="text-align:center"| 5
+| style="text-align:center"| 3
+| style="text-align:center"| <font color="red">2
+| style="text-align:center"| 5-9
+| style="text-align:center"| {{BuffEffect|rec|stress|val=-33}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_debuff.png|20px|-DODGE/SPD/Crits Received while Marked]]<br>[[File:Poptext_move.png|20px|Knockback 1]]
+| style="text-align:center"| [[File:Poptext_buff.png|20px|+ACC/CRIT/DMG while Guarded, +DODGE/-Stress]][[File:Poptext_guard.png|20px|+PROT]]<br>[[File:Poptext_riposte.png|20px|Riposte: +DMG]]
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| [[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Occultist_portrait_roster.png|50px|link=Occultist]]
+| style="text-align:center"| <font color="red">19
+| style="text-align:center"| 10
+| style="text-align:center"| 6
+| style="text-align:center"| <font color="lime">6
+| style="text-align:center"| <font color="red">4-7
+| style="text-align:center"| {{BuffEffect|skill|heal|val=25}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_debuff.png|20px|-DMG/PROT, -DODGE]]<br>[[File:Poptext_move.png|20px|Pull 2]][[File:Poptext_tagged.png|20px]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP (Powerful, but random)]][[File:Tagdamage.png|20px|+DMG vs Eldritch]]
+| style="text-align:center"| Any
+| style="text-align:center"| -
+| style="text-align:center"| [[File:Poptext_bleed.png|20px|1]]
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="lime">60%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Plague_doctor_portrait_roster.png|50px|link=Plague_Doctor]]
+| style="text-align:center"| <font color="red">22
+| style="text-align:center"| <font color="red">0
+| style="text-align:center"| <font color="lime">7
+| style="text-align:center"| <font color="red">2
+| style="text-align:center"| <font color="red">4-7
+| style="text-align:center"| {{BuffEffect|skill|blight|val=20}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_poison.png|20px|4, 5]]<br>[[File:Poptext_debuff.png|20px|-ACC]]<br>[[File:Poptext_bleed.png|20px|2]][[File:Poptext_move.png|20px|Shuffle]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP (weak)/Cure]][[File:Poptext_buff.png|20px|+DMG/SPD]]
+| style="text-align:center"| Any
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="lime">60%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 50%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| <font color="lime">50%
+| style="text-align:center"| 20%
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Vestal_portrait_roster.png|50px|link=Vestal]]
+| style="text-align:center"| 24
+| style="text-align:center"| <font color="red">0
+| style="text-align:center"| 4
+| style="text-align:center"| <font color="red">1
+| style="text-align:center"| 4-8
+| style="text-align:center"| {{BuffEffect|skill|heal|val=25}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_debuff.png|20px|-DODGE]]<br>[[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP (strength varies on skill)]][[File:Tagdamage.png|20px|+DMG vs Unholy]]<br>[[File:Indicator.png|20px|Torch +5, +6]][[File:Poptext_buff.png|20px|+DMG/ACC]]
+| style="text-align:center"| Any, All<br>or Self
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Flagellant_portrait_roster.png|50px|link=Flagellant]]
+| style="text-align:center"| <font color="red">22
+| style="text-align:center"| <font color="red">0
+| style="text-align:center"| 6
+| style="text-align:center"| <font color="red">2
+| style="text-align:center"| <font color="red">3-6
+| style="text-align:center"| {{BuffEffect|skill|bleed|val=20}}
+| style="text-align:center"| [[File:Poptext_bleed.png|20px|3, 4, 5]][[File:Poptext_debuff.png|20px|-Bleed Resist]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP (% of MAX HP), cure ally, clear Mark]][[File:Tray_virtued.png|20px|Stress -10]]<br>[[File:Tray dot hp heal.png|20px|2 regen]][[File:Poptext_buff.png|20px|-Stress/+Death Blow Resist, +SPD]]
+| style="text-align:center"| Any and<br>Self
+| style="text-align:center"| Any<br>(not self)
+| style="text-align:center"| [[File:Poptext_bleed.png|20px|transfers other hero's bleed to self]][[File:Poptext_poison.png|20px|transfers other hero's blight to self]]<br>[[File:Tray_afflicted.png|20px|Stress self after stress healing ally]]<br>[[File:Poptext_debuff.png|20px|-Healing skills/-Healing received/-SPD]][[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center"| 50%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="lime">65%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="lime">50%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="red">0%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Shieldbreaker_portrait_roster.png|50px|link=Shieldbreaker]]
+| style="text-align:center"| <font color="red">20
+| style="text-align:center"| 8
+| style="text-align:center"| 5
+| style="text-align:center"| <font color="lime">6
+| style="text-align:center"| 5-10
+| style="text-align:center"| {{BuffEffect|stat|prot|val=15}}
+| style="text-align:center"| [[File:Poptext_move.png|20px|Pull 2]][[File:Poptext_debuff.png|20px|-SPD/+Crits Received, -SPD/Can't be Guarded]]<br>[[File:Poptext_poison.png|20px|3]][[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center"| [[File:Tagdamage.png|20px|+DMG vs Marked]][[File:Poptext_health_damage_block.png|20px|2 Blocks]]<br>[[File:Poptext_buff.png|20px|+SPD]]
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| 50%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="lime">50%
+| style="text-align:center"| 30%
+| style="text-align:center"| 20%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Duelist_portrait_roster.png|50px|link=Duelist (Darkest Dungeon)]]
+| style="text-align:center"| <font color="red">21
+| style="text-align:center"| 5
+| style="text-align:center"| 6
+| style="text-align:center"| 5
+| style="text-align:center"| 5-7
+| style="text-align:center"| {{BuffEffect|stat|dodge|val=10}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_debuff.png|20px|-ACC vs Marked/-PROT]]<br>[[File:Poptext_move.png|20px|Knockback 1]]
+| style="text-align:center"| [[File:Poptext_buff.png|20px|+DODGE until next dodge, +SPD/ACC/Attacks usable in any position]][[File:Poptext_riposte.png|20px|Riposte: +CRIT, +DMG]]<br>[[File:Tagdamage.png|20px|+CRIT vs Stunned]]
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| [[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 40%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">10%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:runaway_portrait_roster.png|50px|link=Runaway (Darkest Dungeon)]]
+| style="text-align:center"| <font color="red">22
+| style="text-align:center"| 5
+| style="text-align:center"| 5
+| style="text-align:center"| 4
+| style="text-align:center"| <font color="red">4-7
+| style="text-align:center"| {{BuffEffect|stat|spd|val=2}}
+| style="text-align:center"| [[File:Poptext_burn.png|20px|2, 4, 7]][[File:Poptext_debuff.png|20px|-Burn Decay, Apply Controlled Burn]]<br>[[File:Poptext_move.png|20px|Pull 1]][[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center"| [[File:Tagdamage.png|20px|+DMG vs Burning]][[File:Poptext_buff.png|20px|+ACC/CRIT vs Burning]]<br>[[File:Indicator.png|20px|Torch +4, +6]]<br>[[File:Tray stealth.png|20px|Stealth if not in Position 1 or 2]][[File:Tray dot hp heal.png|20px|2 regen while stealthed]]
+| style="text-align:center"| Self
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 40%
+| style="text-align:center"| 40%
+| style="text-align:center"| <font color="red">20%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="red">'''No'''
+|}
+'''This is the table with the character stats at level 6.'''
+{| class="wikitable sortable mw-collapsible mw-collapsed"
+! colspan="4" class="tabletitle" style="text-align:center; width:300px; font-weight:bold;" |Comparison Table
+|-
+!Class
+!Max HP
+!DODGE
+!SPD
+!CRT
+!DMG
+!Crit Bonus<br>Buff
+!class=unsortable|Status<br>Attacks
+!class=unsortable|Positive<br>Effect
+!Heal<br>Target
+!Stress<br>Heal
+!class=unsortable|Negative<br>Effect
+!Resist<br>[[File:Poptext_stun.png|20px]]
+!Resist<br>[[File:Poptext_poison.png|20px]]
+!Resist<br>[[File:Poptext_bleed.png|20px]]
+!Resist<br>[[File:Poptext_debuff.png|20px]]
+!Resist<br>[[File:Poptext_move.png|20px]]
+!Resist<br>[[File:Poptext_disease.png|20px]]
+!Resist<br>[[File:Tray_trap_disarm.png|20px]]
+!Corpse<br>Clear
+!Prevent<br>Ambush
+!Reli-<br>gious
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Abomination_portrait_roster.png|50px|link=Abomination]]
+| style="text-align:center" |46
+| style="text-align:center" |27.5
+| style="text-align:center" | <font color="lime">9
+| style="text-align:center" | <font color="red">6
+| style="text-align:center" | <font color="lime">11-20
+| style="text-align:center" |{{BuffEffect|stat|dmg|val=20}}
+| style="text-align:center" | [[File:Poptext_stun.png|20px]][[File:Poptext_poison.png|20px|5]]<br>[[File:Poptext_debuff.png|20px|-Blight resist, -DODGE/SPD]][[File:Poptext_move.png|20px|Knockback 2]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP]][[File:Tray_virtued.png|20px|Stress -2, -10]]<br>[[File:Poptext_buff.png|20px|+SPD/Blight resist/DMG, +DMG to skill Rake]]
+| style="text-align:center" | Self
+| style="text-align:center" | Self
+| style="text-align:center" | [[File:Tray_afflicted.png|20px|Stress other heroes, Stress self in Beast form]]
+| style="text-align:center" | 100%
+| style="text-align:center" | <font color="lime">120%
+| style="text-align:center" | 90%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | 100%
+| style="text-align:center" | <font color="red">20%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Antiquarian_portrait_roster.png|50px|link=Antiquarian]]
+| style="text-align:center" | <font color="red">29
+| style="text-align:center" |30
+| style="text-align:center" |7
+| style="text-align:center" | <font color="red">5
+| style="text-align:center" | <font color="red">5-9
+| style="text-align:center" |{{BuffEffect|stat|dodge|val=10}}
+| style="text-align:center" | [[File:Poptext_poison.png|20px|4]] [[File:Poptext_debuff.png|20px|-Blight resist, -ACC]]<br>[[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP (weak)]][[File:Poptext_guard.png|20px|Force guard, +DODGE/PROT]]<br>[[File:Poptext_buff.png|20px|+DODGE/SPD/Blight skill chance, +Blight/Bleed resist, +DODGE]]
+| style="text-align:center" | Any
+| style="text-align:center" | -
+| style="text-align:center" | [[File:Poptext_tagged.png|20px|Mark Ally]]
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | <font color="red">20%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Arbalest_portrait_roster.png|50px|link=Arbalest]]
+| style="text-align:center" |47
+| style="text-align:center" | <font color="red">20
+| style="text-align:center" |5
+| style="text-align:center" | <font color="lime">10
+| style="text-align:center" |7-14
+| style="text-align:center" |{{BuffEffect|stat|dmg|val=33|cond=vs|cval=mark}}
+| style="text-align:center" | [[File:Poptext_debuff.png|20px|-ACC/CRIT, -DODGE]][[File:Poptext_move.png|20px|Knockback 1]]<br>[[File:Poptext_tagged.png|20px]][[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP, Clear Stun/Mark]][[File:Poptext_buff.png|20px|+Heals Received]]<br>[[File:Tagdamage.png|20px|+DMG/CRIT vs Marked]]<br>[[File:Indicator.png|20px|Torch +7]][[File:Tray_virtued.png|20px|Stress -3]]
+| style="text-align:center" |Any
+| style="text-align:center" |Random
+| style="text-align:center" | -
+| style="text-align:center" | 100%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | 30%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Bounty_hunter_portrait_roster.png|50px|link=Bounty_Hunter]]
+| style="text-align:center" |45
+| style="text-align:center" |25
+| style="text-align:center" |7
+| style="text-align:center" |8
+| style="text-align:center" |8-16
+| style="text-align:center" |{{BuffEffect|stat|dmg|val=33|cond=vs|cval=mark}}
+| style="text-align:center" | [[File:Poptext_stun.png|20px]][[File:Poptext_bleed.png|20px|4]]<br>[[File:Poptext_debuff.png|20px|-PROT, -SPD/DMG Received]]<br>[[File:Poptext_move.png|20px|Knockback 2, Pull 2, Shuffle]][[File:Poptext_tagged.png|20px]]
+| style="text-align:center" | [[File:Tagdamage.png|20px|+DMG vs Marked/Human, Stunned]][[File:Poptext_buff.png|20px|+SPD]]
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | 100%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | <font color="red">20%
+| style="text-align:center" | <font color="lime">100%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Crusader_portrait_roster.png|50px|link=Crusader]]
+| style="text-align:center" | <font color="lime">61
+| style="text-align:center" |25
+| style="text-align:center" | <font color="red">3
+| style="text-align:center" |7
+| style="text-align:center" | <font color="lime">10-19
+| style="text-align:center" |{{BuffEffect|stat|prot|val=15}}
+| style="text-align:center" | [[File:Poptext_stun.png|20px]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP (strength depends on skill)]][[File:Tray_virtued.png|20px|Stress -8]]<br>[[File:Poptext_buff.png|20px|+PROT]]<br>[[File:Tagdamage.png|20px|+DMG vs Unholy]][[File:Indicator.png|20px|Torch +10, +20]]
+| style="text-align:center" | Any
+| style="text-align:center" | Any
+| style="text-align:center" | [[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center" | 100%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | 30%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Grave_robber_portrait_roster.png|50px|link=Grave_Robber]]
+| style="text-align:center" | <font color="red">36
+| style="text-align:center" |30
+| style="text-align:center" | <font color="lime">10
+| style="text-align:center" | <font color="lime">10
+| style="text-align:center" |7-14
+| style="text-align:center" |{{BuffEffect|stat|dodge|val=10}}
+| style="text-align:center"| [[File:Poptext_poison.png|20px|4]][[File:Poptext_debuff.png|20px|-Bleed resist, -Blight resist]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|Cure Only]][[File:Poptext_buff.png|20px|DODGE/SPD, ACC, DODGE/DMG/CRIT]]<br>[[File:Tagdamage.png|20px|+DMG vs Marked/Blighted]][[File:Tray stealth.png|20px|Stealth]]
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | 110%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | 30%
+| style="text-align:center" | <font color="lime">110%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Hellion_portrait_roster.png|50px|link=Hellion]]
+| style="text-align:center" |46
+| style="text-align:center" |30
+| style="text-align:center" |6
+| style="text-align:center" |9
+| style="text-align:center" |<font color="lime">10-19
+| style="text-align:center" |{{BuffEffect|stat|dmg|val=33|cond=vs|cval=bleed}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_bleed.png|20px|4, 5]]
+| style="text-align:center"| [[File:Skill_attribute_heal.png|20px|HP/Cure]][[File:Poptext_buff.png|20px|+DMG/ACC]]
+| style="text-align:center"| Self
+| style="text-align:center"| -
+| style="text-align:center"| [[File:Poptext_debuff.png|20px|-DMG/SPD]]
+| style="text-align:center" | 100%
+| style="text-align:center" | 100%
+| style="text-align:center" | 100%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | 30%
+| style="text-align:center" | 80%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Highwayman_portrait_roster.png|50px|link=Highwayman]]
+| style="text-align:center" |43
+| style="text-align:center" |30
+| style="text-align:center" |7
+| style="text-align:center" |9
+| style="text-align:center" |9-16
+| style="text-align:center" |{{BuffEffect|stat|spd|val=2}}
+| style="text-align:center" | [[File:Poptext_bleed.png|20px|4]][[File:Poptext_move.png|20px|Knockback 1]]<br>[[File:Poptext_debuff.png|20px|-Bleed resist/SPD, +Crits Received]][[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center" | [[File:Poptext_buff.png|20px|+DMG/CRIT/ACC]][[File:Poptext_riposte.png|20px|Riposte: +CRIT]]<br>[[File:Tagdamage.png|20px|+DMG vs Marked]]
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 30%
+| style="text-align:center" | <font color="lime">100%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Hound_master_portrait_roster.png|50px|link=Houndmaster]]
+| style="text-align:center" | <font color="red">37
+| style="text-align:center" |30
+| style="text-align:center" |7
+| style="text-align:center" |8
+| style="text-align:center" | <font color="red">7-13
+| style="text-align:center" |{{BuffEffect|skill|bleed|val=20}}
+| style="text-align:center" | [[File:Poptext_stun.png|20px]][[File:Poptext_bleed.png|20px|2, 3]]<br>[[File:Poptext_debuff.png|20px|-PROT]][[File:Poptext_tagged.png|20px]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP]][[File:Tray_virtued.png|20px|Stress -6]]<br>[[File:Poptext_guard.png|20px|+DODGE]][[File:Tagdamage.png|20px|+DMG vs Marked/Beast]]
+| style="text-align:center" | Self
+| style="text-align:center" | Random
+| style="text-align:center" | -
+| style="text-align:center" | 100%
+| style="text-align:center" | 100%
+| style="text-align:center" | 100%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | 30%
+| style="text-align:center" | <font color="lime">100%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Jester_portrait_roster.png|50px|link=Jester]]
+| style="text-align:center" | <font color="red">35
+| style="text-align:center" | <font color="lime">35
+| style="text-align:center" | <font color="lime">9
+| style="text-align:center" |8
+| style="text-align:center" | <font color="red">7-13
+| style="text-align:center" |{{BuffEffect|skill|stressheal|val=40}}
+| style="text-align:center" | [[File:Poptext_bleed.png|20px|4, 5]]
+| style="text-align:center" | [[File:Tray_virtued.png|20px|Stress -12]][[File:Poptext_buff.png|20px|+SPD/ACC/CRIT, -Stress, +DODGE/SPD, +DMG/CRIT to skill Finale]]
+| style="text-align:center" | -
+| style="text-align:center" | Any
+| style="text-align:center" | [[File:Poptext_debuff.png|20px|-DODGE/-SPD/+Stress]][[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | 100%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | <font color="red">20%
+| style="text-align:center" | 90%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Leper_portrait_roster.png|50px|link=Leper]]
+| style="text-align:center" | <font color="lime">63
+| style="text-align:center" | <font color="red">20
+| style="text-align:center" | <font color="red">4
+| style="text-align:center" | <font color="red">5
+| style="text-align:center" | <font color="lime">13-26
+| style="text-align:center" |{{BuffEffect|stat|acc|val=10}}
+| style="text-align:center" | [[File:Poptext_debuff.png|20px|-DMG/SPD]][[File:Poptext_move.png|20px|Knockback 3]]<br>[[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP]][[File:Tray_virtued.png|20px|Stress -7]]<br>[[File:Poptext_buff.png|20px|+DMG/CRIT/ACC, +SPD, +ACC, +PROT/Bleed/Blight/Debuff/Move resist]]
+| style="text-align:center" | Self
+| style="text-align:center" | Self
+| style="text-align:center" | [[File:Poptext_debuff.png|20px|-DODGE/+DMG Received]][[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center" | <font color="lime">120%
+| style="text-align:center" | 100%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | 100%
+| style="text-align:center" | <font color="lime">110%
+| style="text-align:center" | <font color="red">20%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | <font color="lime">'''Yes'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Man-at-arms_portrait_roster.png|50px|link=Man-at-Arms]]
+| style="text-align:center" | <font color="lime">55
+| style="text-align:center" |25
+| style="text-align:center" |5
+| style="text-align:center" | <font color="red">6
+| style="text-align:center" |8-14
+| style="text-align:center" |{{BuffEffect|rec|stress|val=-33}}
+| style="text-align:center" | [[File:Poptext_stun.png|20px]][[File:Poptext_debuff.png|20px|-DODGE/SPD/Crits Received while Marked]]<br>[[File:Poptext_move.png|20px|Knockback 1]]
+| style="text-align:center" | [[File:Poptext_buff.png|20px|+ACC/CRIT/DMG while Guarded, +DODGE/-Stress]][[File:Poptext_guard.png|20px|+PROT]]<br>[[File:Poptext_riposte.png|20px|Riposte: +DMG]]
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | [[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center" | 100%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | 30%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Occultist_portrait_roster.png|50px|link=Occultist]]
+| style="text-align:center" | <font color="red">35
+| style="text-align:center" |30
+| style="text-align:center" |8
+| style="text-align:center" | <font color="lime">10
+| style="text-align:center" | <font color="red">7-13
+| style="text-align:center" |{{BuffEffect|skill|heal|val=25}}
+| style="text-align:center" | [[File:Poptext_stun.png|20px]][[File:Poptext_debuff.png|20px|-DMG/PROT, -DODGE]]<br>[[File:Poptext_move.png|20px|Pull 2]][[File:Poptext_tagged.png|20px]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP (Powerful, but random)]][[File:Tagdamage.png|20px|+DMG vs Eldritch]]
+| style="text-align:center" | Any
+| style="text-align:center" | -
+| style="text-align:center" | [[File:Poptext_bleed.png|20px|3]]
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | 90%
+| style="text-align:center" | 100%
+| style="text-align:center" | <font color="lime">120%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | 40%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | <font color="lime">'''Yes'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Plague_doctor_portrait_roster.png|50px|link=Plague_Doctor]]
+| style="text-align:center" | <font color="red">38
+| style="text-align:center" | <font color="red">20
+| style="text-align:center" | <font color="lime">9
+| style="text-align:center" | <font color="red">6
+| style="text-align:center" | <font color="red">7-13
+| style="text-align:center" |{{BuffEffect|skill|blight|val=20}}
+| style="text-align:center" | [[File:Poptext_stun.png|20px]][[File:Poptext_poison.png|20px|6, 7]]<br>[[File:Poptext_debuff.png|20px|-ACC]]<br>[[File:Poptext_bleed.png|20px|4]][[File:Poptext_move.png|20px|Shuffle]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP (weak)/Cure]][[File:Poptext_buff.png|20px|+DMG/SPD]]
+| style="text-align:center" | Any
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | <font color="lime">120%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | 110%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | <font color="lime">50%
+| style="text-align:center" | 80%
+| style="text-align:center" | <font color="lime">'''Yes'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Vestal_portrait_roster.png|50px|link=Vestal]]
+| style="text-align:center" |44
+| style="text-align:center" | <font color="red">20
+| style="text-align:center" |6
+| style="text-align:center" | <font color="red">5
+| style="text-align:center" |7-14
+| style="text-align:center" |{{BuffEffect|skill|heal|val=25}}
+| style="text-align:center" | [[File:Poptext_stun.png|20px]][[File:Poptext_debuff.png|20px|-DODGE]]<br>[[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP (strength varies on skill)]][[File:Tagdamage.png|20px|+DMG vs Unholy]]<br>[[File:Indicator.png|20px|Torch +5, +10]][[File:Poptext_buff.png|20px|+DMG/ACC]]
+| style="text-align:center" | Any, All<br>or Self
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | 30%
+| style="text-align:center" | <font color="red">70%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Flagellant_portrait_roster.png|50px|link=Flagellant]]
+| style="text-align:center" | <font color="red">38
+| style="text-align:center" | <font color="red">20
+| style="text-align:center" | <font color="lime">9
+| style="text-align:center" | <font color="red">6
+| style="text-align:center" | <font color="red">5-11
+| style="text-align:center" |{{BuffEffect|skill|bleed|val=20}}
+| style="text-align:center" | [[File:Poptext_bleed.png|20px|5, 6, 9]][[File:Poptext_debuff.png|20px|-Bleed Resist]]
+| style="text-align:center" | [[File:Skill_attribute_heal.png|20px|HP (% of MAX HP), cure ally, clear Mark]][[File:Tray_virtued.png|20px|Stress -14]]<br>[[File:Tray dot hp heal.png|20px|4 regen]][[File:Poptext_buff.png|20px|-Stress/+Death Blow Resist, +SPD]]
+| style="text-align:center" | Any and<br>Self
+| style="text-align:center" | Any<br>(not self)
+| style="text-align:center" | [[File:Poptext_bleed.png|20px|transfers other hero's bleed to self]][[File:Poptext_poison.png|20px|transfers other hero's blight to self]]<br>[[File:Tray_afflicted.png|20px|Stress self after stress healing ally]]<br>[[File:Poptext_debuff.png|20px|-Healing skills/-Healing received/-SPD]][[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center" | 110%
+| style="text-align:center" | 90%
+| style="text-align:center" | <font color="lime">125%
+| style="text-align:center" | 90%
+| style="text-align:center" | <font color="lime">110%
+| style="text-align:center" | 40%
+| style="text-align:center" | <font color="red">60%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="lime">'''Yes'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Shieldbreaker_portrait_roster.png|50px|link=Shieldbreaker]]
+| style="text-align:center" | <font color="red">36
+| style="text-align:center" |28
+| style="text-align:center" | <font color="lime">9
+| style="text-align:center" | <font color="lime">10
+| style="text-align:center" |9-18
+| style="text-align:center" |{{BuffEffect|stat|prot|val=15}}
+| style="text-align:center" | [[File:Poptext_move.png|20px|Pull 2]][[File:Poptext_debuff.png|20px|-SPD/+Crits Received, -SPD/Can't be Guarded]]<br>[[File:Poptext_poison.png|20px|2, 5]][[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center" | [[File:Tagdamage.png|20px|+DMG vs Marked]][[File:Poptext_health_damage_block.png|20px|2 Blocks]]<br>[[File:Poptext_buff.png|20px|+SPD]]
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | -
+| style="text-align:center" | 110%
+| style="text-align:center" | <font color="red">80%
+| style="text-align:center" | 90%
+| style="text-align:center" | 90%
+| style="text-align:center" | <font color="lime">110%
+| style="text-align:center" | 30%
+| style="text-align:center" | 80%
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+| style="text-align:center" | <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:Duelist_portrait_roster.png|50px|link=Duelist (Darkest Dungeon)]]
+| style="text-align:center"| <font color="red">37
+| style="text-align:center"| 25
+| style="text-align:center"| 8
+| style="text-align:center"| 9
+| style="text-align:center"| 8-13
+| style="text-align:center"| {{BuffEffect|stat|dodge|val=10}}
+| style="text-align:center"| [[File:Poptext_stun.png|20px]][[File:Poptext_debuff.png|20px|-ACC vs Marked/-PROT]]<br>[[File:Poptext_move.png|20px|Knockback 1]]
+| style="text-align:center"| [[File:Poptext_buff.png|20px|+DODGE until next dodge, +SPD/ACC/Attacks usable in any position]][[File:Poptext_riposte.png|20px|Riposte: +CRIT, +DMG]]<br>[[File:Tagdamage.png|20px|+CRIT vs Stunned]]
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| [[File:Poptext_tagged.png|20px|Mark Self]]
+| style="text-align:center"| 90%
+| style="text-align:center"| 90%
+| style="text-align:center"| 90%
+| style="text-align:center"| 100%
+| style="text-align:center"| 90%
+| style="text-align:center"| 30%
+| style="text-align:center"| <font color="red">70%
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+| style="text-align:center"| <font color="red">'''No'''
+|-
+| class="darkiconcell" style="text-align:left;font-size:9pt;font-weight:normal" | [[File:runaway_portrait_roster.png|50px|link=Runaway (Darkest Dungeon)]]
+| style="text-align:center"| <font color="red">38
+| style="text-align:center"| 25
+| style="text-align:center"| 7
+| style="text-align:center"| 8
+| style="text-align:center"| <font color="red">7-13
+| style="text-align:center"| {{BuffEffect|stat|spd|val=2}}
+| style="text-align:center"| [[File:Poptext_burn.png|20px|4, 5, 9]][[File:Poptext_debuff.png|20px|-Burn Decay, Apply Controlled Burn]]<br>[[File:Poptext_move.png|20px|Pull 1]][[File:Tray stealth.png|20px|De-stealth]]
+| style="text-align:center"| [[File:Tagdamage.png|20px|+DMG vs Burning]][[File:Poptext_buff.png|20px|+ACC/CRIT vs Burning]]<br>[[File:Indicator.png|20px|Torch +6]]<br>[[File:Tray stealth.png|20px|Stealth if not in Position 1 or 2]][[File:Tray dot hp heal.png|20px|5 regen while stealthed]]
+| style="text-align:center"| Self
+| style="text-align:center"| -
+| style="text-align:center"| -
+| style="text-align:center"| <font color="red">80%
+| style="text-align:center"| 100%
+| style="text-align:center"| 100%
+| style="text-align:center"| <font color="red">80%
+| style="text-align:center"| 90%
+| style="text-align:center"| 30%
+| style="text-align:center"| 90%
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="lime">'''Yes'''
+| style="text-align:center"| <font color="red">'''No'''
+|}
+
+==Achievements==
+{{Achievements
+|-
+| The first of many has fallen...
+|-
+| More than a weary traveler...
+|-
+| A killer of striking force and wit...
+|-
+| A true champion emerges...
+|-
+| A veritable crowd...
+}}
+
+==Gallery==
+<gallery>
+File:EarlyHeroConcepts.jpg|Early concept art of various heroes.
+</gallery>
+
+{{HeroesNav}}
+[[Category:Gameplay]]

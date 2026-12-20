@@ -1,0 +1,126 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfoboxBig
+| name = Large Carrion Eater
+| image = [[File:Carrion_Big.png|300px]]
+| enemyclass = [[Enemy_Type|Beast]]
+| size = [[Size|Large]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Large<br/>Carrion<br/>Eater
+| varB = Large<br/>Corpse<br/>Eater
+| varC = Large<br/>Flesh<br/>Eater
+| hpA = 33
+| hpB = 52
+| hpC = 72
+| hpD = 40
+| hpE = 63
+| hpF = 87
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 21.25%
+| protectionA = 15%
+| protectionB = 15%
+| protectionC = 15%
+| speedA = 1
+| speedB = 2
+| speedC = 3
+| stunA = 50%
+| stunB = 70%
+| stunC = 90%
+| blightA = 100%
+| blightB = 120%
+| blightC = 140%
+| bleedA = 60%
+| bleedB = 80%
+| bleedC = 100%
+| debuffA = 40%
+| debuffB = 60%
+| debuffC = 80%
+| movA = 75%
+| movB = 95%
+| movC = 115% 
+}}
+</div>
+
+'''Large Carrion Eaters''', '''Large Corpse Eaters''' and '''Large Flesh Eaters''' are enemies that appear in [[Expedition|Veteran-level or tougher]] expeditions in the [[Warrens]]. They are greatly different from the original [[Carrion Eater]]s, sprouting extra eyes, tentacles, and even a nested mouth, and are [[size]] 2.
+
+Large Carrion Eaters, like their smaller brethren, gravitate to and attack any prey that has been marked by those fighting with them. Large Carrion Eaters are perfectly capable of marking prey on their own, weakening their targets before devouring them.
+
+With the [[Crimson Court DLC]] installed, Large Carrion Eaters can also be found in the Courtyard. Unlike the numerous Bloodsuckers that inhabit the place, these creatures are incapable of transmitting the [[Crimson Curse]].
+
+__TOC__
+== Behavior ==
+The Large Carrion Eater is a champion [[Enemy Type#Beast|Beast]] [[Enemy Type|type]] that appears within the [[Warrens]] and the [[Courtyard]]. While they cannot attack the very back or spread Blight and Disease like their smaller cousins, they are much stronger and capable of weakening their targets with debuffs.
+
+''Tentacle Devour'' is similar to the [[Carrion Eater|Carrion Eater's]] ''Munch'' attack, dealing moderate damage that is doubled against Marked targets. However, instead of Blight and Disease, the victim of this attack will suffer a debuff to their CRT stat, reducing their damage output and chance of Stress reduction. 
+
+''Weaken Prey'' is the Large Carrion Eater's weaker, but more debilitating attack. Hitting either hero in the first two ranks, it deals low-medium damage, Marks the victim, and has a high chance of inflicting ''two'' debuffs; one reduces DMG, while the other reduces DMG and ACC.
+
+Large Carrion Eaters are strongly attracted to marked targets, and critical hits from ''Devour'' on marked targets are extremely dangerous in Champion level quests, capable of hitting for 60 damage and reaching most of your team.
+{{clear}}
+
+==Abilities==
+This enemy does not appear in Apprentice level dungeons.
+
+<tabber>
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Weaken Prey
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=93.75
+|attack1crit=12
+|attack1damage=3-5
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -10 ACC, -25% DMG<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -15% DMG<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=No Effect
+|attack2name=Tentacle Devour
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3.
+|attack2acc=93.75
+|attack2crit=16
+|attack2damage=7-15, [[File:tagdamage.png|20px]] +100% DMG vs [[Mark]]
+|attack2effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -5% CRT
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Weaken Prey
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3.
+|attack1acc=107.5
+|attack1crit=14
+|attack1damage=4-7
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -10 ACC, -25% DMG<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -15% DMG<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=No Effect
+|attack2name=Tentacle Devour
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3.
+|attack2acc=107.5
+|attack2crit=19
+|attack2damage=10-20, [[File:tagdamage.png|20px]] +100% DMG vs [[Mark]]
+|attack2effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -7% CRT
+|attack2self=No Effect
+}}
+</tabber>
+
+== Trivia ==
+* Due to their absence from Apprentice-level dungeons, Large Carrion Eaters are not found in the game; only their stronger versions, Large Corpse Eaters and Large Flesh Eaters.
+* The Large Carrion Eater is the only enemy in the game that inflicts two different Debuff effects with one attack, one debuffing DMG and ACC, and the other debuffing just DMG.
+
+== Gallery ==
+<gallery>
+Carrion-eater-large.gif|Large Carrion Eater's combat animation
+Carrion_Big.png|Using Weaken Prey/Tentacle Devour
+Carrion_big_defend.png|Defending
+Carrion_big_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Beast]]
+[[Category:Enemies]]

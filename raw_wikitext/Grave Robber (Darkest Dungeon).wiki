@@ -1,0 +1,409 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Grave Robber (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Grave Robber
+| image = [[File:Grave Robber.png|250px]]
+| maxhp = 20
+| maxhpperrank = 4
+| dodge = 10
+| dodgeperrank = 5
+| protection = 0
+| speed = 8
+| speed2 = 8
+| speed3 = 9
+| speed4 = 9
+| speed5 = 10
+| accuracy = 0
+| criticalhit = 6
+| criticalhit2 = 7
+| criticalhit3 = 8
+| criticalhit4 = 9
+| criticalhit5 = 10
+| damage = 4-8
+| damage2 = 5-10
+| damage3 = 6-11
+| damage4 = 6-13
+| damage5 = 7-14
+| stun = 20
+| blight = 50
+| disease = 30
+| deathblow = 67
+| mov = 20
+| bleed = 30
+| debuff = 30
+| trap = 50
+| forward = 2
+| backward = 2
+| provisions = Shovel
+| critbonus = +10 DODGE
+}}
+</div>
+{{quote|To those with a keen eye, gold gleams like a dagger's point.|[[The Ancestor]]}}
+
+The '''Grave Robber''' is one of the playable [[Heroes]] in ''[[Darkest Dungeon]]''.
+
+__TOC__
+
+==Combat Skills==
+{{quote|The Grave Robber is a versatile and nimble combatant, moving back and forth through the ranks with ease. She strikes without warning and retreats to the shadows, continuing her assault at range. If her throwing daggers and poison darts aren't getting the job done, she can return to the melee, buffed and slinging her pickaxe!|[[Guild]]}}
+Note: New Grave Robbers will always come with the Shadow Fade skill.
+
+(All buffs and debuffs last for 3 rounds unless otherwise specified.)
+
+{{Heroability
+| name=Pick to the Face
+| image=grave_robber.ability.one.png
+| heal=
+| range=melee
+| rank=123
+| target=12
+| value=-15%
+| accuracy=90
+| crit=1%
+| effect=Armor Piercing
+| self=
+| valuelv2=-15%
+| accuracylv2=95
+| critlv2=2%
+| effectlv2=Armor Piercing
+| selflv2=
+| valuelv3=-15%
+| accuracylv3=100
+| critlv3=3%
+| effectlv3=Armor Piercing
+| selflv3=
+| valuelv4=-15%
+| accuracylv4=105
+| critlv4=4%
+| effectlv4=Armor Piercing
+| selflv4=
+| valuelv5=-15%
+| accuracylv5=110
+| critlv5=5%
+| effectlv5=Armor Piercing
+| selflv5=
+|sound1=[[File:Char al grv pick.wav]]
+}}
+{{Heroability
+| name=Lunge
+| image=grave_robber.ability.two.png
+| heal=
+| range=meele
+| rank=34
+| target=123
+| value=+40%
+| accuracy=95
+| crit=8%
+| effect=+20% DMG vs <span class="blight">Blighted</span>
+| self=<span class="forward">Forward</span> 2
+| valuelv2=+40%
+| accuracylv2=100
+| critlv2=9%
+| effectlv2=+23% DMG vs <span class="blight">Blighted</span>
+| selflv2=<span class="forward">Forward</span> 2
+| valuelv3=+40%
+| accuracylv3=105
+| critlv3=10%
+| effectlv3=+26% DMG vs <span class="blight">Blighted</span>
+| selflv3=<span class="forward">Forward</span> 2
+| valuelv4=+40%
+| accuracylv4=110
+| critlv4=11%
+| effectlv4=+29% DMG vs <span class="blight">Blighted</span>
+| selflv4=<span class="forward">Forward</span> 2
+| valuelv5=+40%
+| accuracylv5=115
+| critlv5=12%
+| effectlv5=+33% DMG vs <span class="blight">Blighted</span>
+| selflv5=<span class="forward">Forward</span> 2
+|sound1=[[File:Char al grv lunge.wav]]
+}}
+{{Heroability
+| name=Flashing Daggers
+| image=grave_robber.ability.three.png
+| heal=
+| range=ranged
+| rank=234
+| target=2+3
+| value=-33%
+| accuracy=90
+| crit=-5%
+| effect=-20% <span class="bleed">Bleed</span> Resist (100% base, 3 rds)
+| self=
+| valuelv2=-33%
+| accuracylv2=95
+| critlv2=-4%
+| effectlv2= -23% <span class="bleed">Bleed</span> Resist (110% base, 3 rds)
+| selflv2=
+| valuelv3=-33%
+| accuracylv3=100
+| critlv3=-3%
+| effectlv3= -26% <span class="bleed">Bleed</span> Resist (120% base, 3 rds)
+| selflv3=
+| valuelv4=-33%
+| accuracylv4=105
+| critlv4=-2%
+| effectlv4= -30% <span class="bleed">Bleed</span> Resist (130% base, 3 rds)
+| selflv4=
+| valuelv5=-33%
+| accuracylv5=110
+| critlv5=-1%
+| effectlv5=-33% <span class="bleed">Bleed</span> Resist (140% base, 3 rds)
+| selflv5=
+|sound1=[[File:Char al grv flashingdagg.wav]]
+|sound2=[[File:Char al grv flashingdagg miss.wav]]
+}}
+{{Heroability
+| name=Shadow Fade
+| image=grave_robber.ability.four.png
+| heal=buff
+| range=meele
+| rank=12
+| target=self
+| value=
+| accuracy=
+| crit=
+| effect=
+| self=<span class="back">Back</span> 2<br><span class="stealth">Stealth</span> (2 rds)<br>+80% DMG (2 rds)<br>+4% CRIT (2 rds)<br>+10 DODGE (4 rds)
+| valuelv2=
+| accuracylv2=
+| critlv2=
+| effectlv2=
+| selflv2=<span class="back">Back</span> 2<br><span class="stealth">Stealth</span> (2 rds)<br>+85% DMG (2 rds)<br>+5% CRIT (2 rds)<br>+11 DODGE (4 rds)
+| valuelv3=
+| accuracylv3=
+| critlv3=
+| effectlv3=
+| selflv3=<span class="back">Back</span> 2<br><span class="stealth">Stealth</span> (2 rds)<br>+90% DMG (2 rds)<br>+6% CRIT (2 rds)<br>+12 DODGE(4 rds)
+| valuelv4=
+| accuracylv4=
+| critlv4=
+| effectlv4=
+| selflv4=<span class="back">Back</span> 2<br><span class="stealth">Stealth</span> (2 rds)<br>+95% DMG (2 rds)<br>+7% CRIT (2 rds)<br>+13 DODGE (4 rds)
+| valuelv5=
+| accuracylv5=
+| critlv5=
+| effectlv5=
+| selflv5=<span class="back">Back</span> 2<br><span class="stealth">Stealth</span> (2 rds)<br>+100% DMG (2 rds)<br>+8% CRIT (2 rds)<br>+15 DODGE (4 rds)
+|sound1=[[File:Char al grv shadowfade.wav]]
+|sound2=[[File:Char al grv shadowfade miss.wav]]
+}}
+{{Heroability
+| name=Thrown Dagger
+| image=grave_robber.ability.five.png
+| heal=
+| range=ranged
+| rank=234
+| target=234
+| value=-10%
+| accuracy=90
+| crit=8%
+| effect=+25% DMG vs <span class="mark">Marked</span><br>+20% DMG vs <span class="blight>Blighted</span>
+| self=+5 ACC (4 rds)
+| valuelv2=-10%
+| accuracylv2=95
+| critlv2=9%
+| effectlv2=+28% DMG vs <span class="mark">Marked</span><br>+23% DMG vs <span class="blight">Blighted</span>
+| selflv2=+6 ACC (4 rds)
+| valuelv3=-10%
+| accuracylv3=100
+| critlv3=10%
+| effectlv3=+32% DMG vs <span class="mark">Marked</span><br>+26% DMG vs <span class="blight">Blighted</span>
+| selflv3=+7 ACC (4 rds)
+| valuelv4=-10%
+| accuracylv4=105
+| critlv4=11%
+| effectlv4=+36% DMG vs <span class="mark">Marked</span><br>+29% DMG vs <span class="blight">Blighted</span>
+| selflv4=+8 ACC (4 rds)
+| valuelv5=-10%
+| accuracylv5=110
+| critlv5=12%
+| effectlv5=+40% DMG vs <span class="mark">Marked</span><br>+33% DMG vs <span class="blight">Blighted</span>
+| selflv5=+10 ACC (4 rds)
+|sound1=[[File:Char al grv throwndagg.wav]]
+}}
+{{Heroability
+| name=Poison Dart
+| image=grave_robber.ability.six.png
+| heal=
+| range=ranged
+| rank=234
+| target=1234
+| value=-60%
+| accuracy=95
+| crit=7.5%
+| effect=<span class="blight">Blight</span> (100% base) 2 pts/rd for 4 rds<br>-20% <span class="blight">Blight</span> Resist (100% base, 3 rds)
+| self=
+| valuelv2=-60%
+| accuracylv2=100
+| critlv2=8.5%
+| effectlv2=<span class="blight">Blight</span> (110% base) 3 pts/rd for 4 rds<br>-23% <span class="blight">Blight</span> Resist (110% base, 3 rds)
+| selflv2=
+| valuelv3=-60%
+| accuracylv3=105
+| critlv3=9.5%
+| effectlv3=<span class="blight">Blight</span> (120% base) 3 pts/rd for 4 rds<br>-26% <span class="blight">Blight</span> Resist (120% base, 3 rds)
+| selflv3=
+| valuelv4=-60%
+| accuracylv4=110
+| critlv4=10.5%
+| effectlv4=<span class="blight">Blight</span> (130% base) 3 pts/rd for 4 rds<br>-30% <span class="blight">Blight</span> Resist (130% base, 3 rds)
+| selflv4=
+| valuelv5=-60%
+| accuracylv5=115
+| critlv5=11.5%
+| effectlv5=<span class="blight">Blight</span> (140% base) 4 pts/rd for 4 rds<br>-33% <span class="blight">Blight</span> Resist (140% base, 3 rds)
+| selflv5=
+|sound1=[[File:Char al grv poisondart.wav]]
+}}
+{{Heroability
+| name=Toxin Trickery
+| image=grave_robber.ability.seven.png
+| heal=buff
+| range=
+| rank=1234
+| target=self
+| value=-
+| accuracy=
+| crit=
+| effect=
+| self=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+9 DODGE<br>+2 SPD<br>(1 Battle)
+| valuelv2=-
+| accuracylv2=
+| critlv2=
+| effectlv2=
+| selflv2=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+10 DODGE<br>+2 SPD<br>(1 Battle)
+| valuelv3=-
+| accuracylv3=
+| critlv3=
+| effectlv3=
+| selflv3=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+11 DODGE<br>+3 SPD<br>(1 Battle)
+| valuelv4=-
+| accuracylv4=
+| critlv4=
+| effectlv4=
+| selflv4=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+12 DODGE<br>+3 SPD<br>(1 Battle)
+| valuelv5=-
+| accuracylv5=
+| critlv5=
+| effectlv5=
+| selflv5=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+13 DODGE<br>+4 SPD<br>(1 Battle)
+|sound1=[[File:Char al grv toxintrick.wav]]
+|Limit=1 Use per Battle}}
+
+==Camping Skills==
+{{quote|The Grave Robber is restless, and prefers to wander while the party camps, always on the lookout for trinkets and baubles. She may reluctantly confess to pilfering an item in the Hamlet prior to departure, or entertain those with a similarly morbid sense of humor with a biting and ironic wit.|[[Survivalist]]}}
+{{CampSkills
+| info = The Grave Robber's camping skills are each distinct from each other, giving her a fair bit of utility. She can increase scouting chance, heal [[Disease]]s, resupply the party with an item, or attempt to heal stress (but that can backfire).
+| name1=Snuff Box
+| barkE =It pains me to say, but I find your skills... adequate."''<br>''"Lordy me, you're well proportioned!"''<br>''"Chin up, deary. Your fashion sense alone could fell an army.
+| barkW =Lucky thing for you I have dabbled in crochet!"''<br>''"There, all patched up. That'll be five pence."''<br>''"If you perchance to snuff it, may I have your ring?
+| barkP =Think of the treasure, sweethearts! All gleam and gold!"''<br>''"It's just another graveyard. I've plundered hundreds."''<br>''"You all look a fright. Pat yourselves down... Better.
+| image1=Ability_Forage.png
+| timecost1=3
+| target1=Self<br>One Companion
+| description1=Self: Remove <span class="disease">Disease</span><br>One Companion: Remove <span class="disease">Disease</span>
+| bark1 =A little sniff makes the day just that much better.
+| name2=Gallows Humor
+| image2=Ability_Gallows_Humor.png
+| timecost2=4
+| target2=Self<br>All Companions
+| description2=Self: -25 '''Stress'''
+All Companions:<br>-20 '''Stress''' (75% chance)<br>+10 '''Stress''' (25% chance)
+| bark2 =How many adventurers does it take to die in a pit?
+| name3=Night Moves
+| image3=Ability_Night_Moves.png
+| timecost3=2
+| target3=Self
+| description3=+20% <span class="scouting">Scouting</span> Chance (4 Battles)
+| bark3 =I shall wander in the night. Don't wait up.
+| name4=Pilfer
+| image4=Ability_Pilfer.png
+| timecost4=1
+| target4=Self
+| description4=Produces a random supply item
+| bark4 =I... borrowed... this while we were in town.
+|sound1=[[File:Camp skill forage.wav]]
+|sound2=[[File:Camp skill gallowshumour.wav]]
+|sound3=[[File:Camp skill nightsteps.wav]]
+|sound4=[[File:Camp skill pilfer.wav]]
+}}
+
+==Equipment==
+{{quote|A light coat is all the Graverobber will wear, she favours mobility and dexterity over protection. Concealed within her garment are razor sharp throwing daggers, and buckled to her back - a pickaxe!|[[Blacksmith]]}}
+{{Template:EquipmentInfoBox
+| weapon = Pick & Knives
+| imagelv1w = [[File:Eqp_weapon_0gr (1).png]]
+| imagelv2w = [[File:Eqp_weapon_0gr (2).png]]
+| imagelv3w = [[File:Eqp_weapon_0gr (3).png]]
+| imagel4vw = [[File:Eqp_weapon_0gr (4).png]]
+| imagelv5w = [[File:Eqp_weapon_0gr (5).png]]
+| namelv1w = Stolen Pick and Knives
+| namelv2w = Reliable Pick and Knives
+| namelv3w = Balanced Pick and Knives
+| namelv4w = Exceptional Pick and Knives
+| namelv5w = '''''The Razor's Edge'''''
+| DMG1 = 4-8
+| DMG2 = 5-10
+| DMG3 = 6-11
+| DMG4 = 6-13
+| DMG5 = 7-14
+| CRT1 = 6.0%
+| CRT2 = 7.0%
+| CRT3 = 8.0%
+| CRT4 = 9.0%
+| CRT5 = 10.0%
+| SPD1 = 8
+| SPD2 = 8
+| SPD3 = 9
+| SPD4 = 9
+| SPD5 = 10
+| armor = Pilfered Jacket
+| imagelv1a = [[File:Eqp_armour_0gr.png]]
+| imagelv2a = [[File:Eqp_armour_1gr.png]]
+| imagelv3a = [[File:Eqp_armour_2gr.png]]
+| imagelv4a = [[File:Eqp_armour_3gr.png]]
+| imagelv5a = [[File:Eqp_armour_4gr.png]]
+| namelv1a = Pilfered Jacket
+| namelv2a = Patched Jacket
+| namelv3a = Fine Jacket
+| namelv4a = Formal Jacket
+| namelv5a = '''''Shadowlace'''''
+| DODGE1 = 10
+| DODGE2 = 15
+| DODGE3 = 20
+| DODGE4 = 25
+| DODGE5 = 30
+| HP1 = 20
+| HP2 = 24
+| HP3 = 28
+| HP4 = 32
+| HP5 = 36
+}}
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Grave Robber has seven; 2 common, 2 Crimson Court, and 1 uncommon, rare, and very rare. In the base game, her lower level trinkets are satchels and her high level trinkets are talismans. The Color of Madness DLC adds a tonic, while The Crimson Court DLC adds a letter opener and absinthe, a highly alcoholic drink that was illegal in many western countries for parts of the 20th century.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Grave Robber}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Grave Robber}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Grave Robber}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/House of the Yellow Hand}}
+}}
+
+== Trivia ==
+* The Grave Robber and the [[Highwayman]] share many similarities, such as both being evasive, hard-hitting classes, a similar skill set, and being the only classes to share a unique camping skill, that being Gallows Humor.
+* Previously, when Grave Robber was using her skill "Shadow Fade" when dealing the last attack in the encounter, a glitch could be encountered where Grave Robber's texture does not return on her place and she remains invisible. The team were starting to slowly turn back without stepping animations and they couldn't move forward. This may be a reason why "Shadow Fade" deals no damage now. However, the developers never mentioned that glitch in their patch notes, and the glitch was probably fixed by an accident once the developers decided that gas attacks should deal no damage at all.
+* Several of the Grave Robber's barks suggest that she is of high society, particularly her line "I was a Lady once. Now, little more than a burglar." (spoken upon being afflicted with [[Hopeless]]). Additionally, when she uses the camping skill Wound Care, she mentions she knows a little about crocheting.
+** Her comic reveals that she was a member of a once wealthy family (implied to be ruined by her husband/father) who had to resort to grave robbing. According to the [[Grave Robber (Darkest Dungeon II)|Grave Robber]]'s backstory in [[Darkest Dungeon II]], she poisoned her husband to escape his abuse and take full advantage of his fortune.
+* The Razor's Edge is a reference to the AC/DC album of the same name.
+* The predetermined name of the Grave Robber is Audrey, a reference to the wife of the game's creative director and artist, Chris Bourassa.
+
+{{HeroesNav}}

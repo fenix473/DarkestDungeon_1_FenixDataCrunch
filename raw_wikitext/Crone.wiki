@@ -1,0 +1,145 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfoboxBig
+| name = Crone
+| image = [[File:Crone.png|250px]]
+| enemyclass = [[Enemy_Type|Human]]
+| size = [[Size|Average]]
+| stealthB = Yes
+| stealthC = Yes
+| turns= [[File:Turnticker.png|20px]]
+| varA = Crone
+| varB = Tenacious<br/>Crone
+| varC = Blighted<br/>Crone
+| hpA = 13
+| hpB = 19
+| hpC = 27
+| hpD = 16
+| hpE = 23
+| hpF = 33
+| dodgeA = 20%
+| dodgeB = 28.75%
+| dodgeC = 42.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 8
+| speedB = 9
+| speedC = 10
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 40%
+| blightB = 60%
+| blightC = 85%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 65%
+| debuffA = 40%
+| debuffB = 60%
+| debuffC = 85%
+| movA = 10%
+| movB = 30%
+| movC = 55%
+}}
+</div>
+
+Sinister agents of the [[Hag]], the Crones are women that joined of the Coven of Witches that resides within the [[Weald]]. Utilizing a curious mixture of herbs and other unsavory ingredients, these women operate by debuffing heroes for their allies to strike, inflicting stress while dimming the torch, or poisoning heroes themselves with the same blight that permeates the woods.
+
+__TOC__
+== Behavior ==
+Crones are [[Enemy_Type|Human]] enemy support units that appear in the [[Weald]]. These enemies can target two heroes at once with Curse of Vulnerability - reducing [[Accuracy|ACC]] and [[Dodge|DODGE]] - and Embrace the Dark, a similar spell to [[Cultist Acolyte|Cultist's]] Stressful Incantation. If forced to the front they use Fetid Censer, which inflicts [[blight]] on the front two ranks.
+
+Curse of Vulnerability increases enemy's chances of landing one of their lethal attacks on the [[Heroes]], and even worse so, the Crone will target two members of your party with it at once. She should be prioritized first in any battle. Since the Crone currently starts every battle in [[stealth]], consider bringing de-stealthing abilities, debuffs notably [[Occultist]]'s Vulnerability Hex (reduces the Crone's DODGE), or AoE abilities.
+{{clear}}
+
+== Abilities ==
+This enemy does not appear in Apprentice level dungeons.
+
+<tabber>
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Curse of Vulnerability
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 60% +1 Target.
+|attack1acc=88.75
+|attack1crit=6
+|attack1damage=1-2
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -7 ACC, -15 DODGE<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=No Effect
+|attack2name=Fetid Censer
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1+2.
+|attack2acc=88.75
+|attack2crit=11
+|attack2damage=2-3
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3<br/>[[File:Poptext_disease.png|20px]] 7% [[Disease]] (any)
+|attack2self=No Effect
+|attack3name=Embrace the Dark
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4, 50% +1 Target.
+|attack3acc=88.75
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Campfire_flame_invert.png|20px]] [[Light Meter|Torch]] -10
+|attack3self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Curse of Vulnerability
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 75% +1 Target.
+|attack1acc=102.5
+|attack1crit=7
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -10 ACC, -20 DODGE<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack1self=No Effect
+|attack2name=Fetid Censer
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1+2.
+|attack2acc=102.5
+|attack2crit=12
+|attack2damage=3-5
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Poptext_poison.png|20px]] 140% [[Blight]] 4<br/>[[File:Poptext_disease.png|20px]] 9% [[Disease]] (any)
+|attack2self=No Effect
+|attack3name=Embrace the Dark
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4, 60% +1 Target.
+|attack3acc=102.5
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10<br/>[[File:Campfire_flame_invert.png|20px]] [[Light Meter|Torch]] -10
+|attack3self=No Effect
+}}
+</tabber>
+
+== Related Enemies ==
+===Weald===
+*[[Fungal Scratcher]]
+*[[Fungal Artillery]]
+*[[Unclean Giant]]
+*[[Hateful Virago]]
+*[[Necrotic Fungus]]
+===Bosses===
+*[[Hag]]
+*[[Cauldron]]
+
+== Gallery ==
+<gallery>
+Crone.gif|Crone's combat animation
+Crone.png|Using Fetid Censer
+Crone spell.png|Using Curse of Vulnerability/ Embrace the Dark
+Crone defend.png|Defending
+Crone dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Human]]

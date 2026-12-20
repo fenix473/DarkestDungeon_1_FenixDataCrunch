@@ -1,0 +1,63 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Malignant Growth
+| image = [[File:Malignant Growth.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 42
+| hpB = 51
+| dodgeA = 18.75%
+| protectionA = 0%
+| speedA = 4
+| stunA = 72.5%
+| blightA = 77.5%
+| bleedA = 197.5%
+| debuffA = 47.5%
+| movA = 148%
+}}
+</div>
+
+Malignant Growth is a part of the [[Enemy_Type|Eldritch]] interior of the [[Darkest Dungeon (location)|Darkest Dungeon]].
+
+__TOC__
+== Behavior ==
+The Malignant Growth always occupies the first rank, using either Daze the Mind, with a high chance to [[stun]] a [[Heroes|Hero]], or Maul the Flesh, a high damage [[bleed]] inflicting ability. While being quite dangerous, it is recommended to deal with other threats first.
+The Malignant Growth will prioritize targets who have the lowest resistance for the attack they are using (lowest Stun Resistance if using Daze the Mind and lowest Bleed Resistance for Maul the Flesh).
+{{clear}}
+
+== Abilities ==
+{{monsterabilities
+|level=4
+|attack1name=Maul the Flesh
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=103.75
+|attack1crit=10
+|attack1damage=8-15
+|attack1effect=[[File:Poptext_bleed.png|20px]] 150% [[Bleed]] 4
+|attack1self=No Effect
+|attack2name=Daze the Mind
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2.
+|attack2acc=113.75
+|attack2crit=7
+|attack2damage=4-9
+|attack2effect=[[File:Poptext_stun.png|20px]] 150% [[Stun]]
+|attack2self=No Effect
+}}
+
+== Gallery ==
+<gallery>
+Totem-malignant-growth.gif|Malignant Growth's combat animation
+Totem_attack_melee.png|Attacking
+Malignant_Growth.png|Defending
+Totem dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]
+[[Category:Darkest Dungeon Enemies]]

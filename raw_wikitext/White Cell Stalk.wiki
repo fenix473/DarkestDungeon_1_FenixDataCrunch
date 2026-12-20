@@ -1,0 +1,100 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = White Cell Stalk
+| image = [[File:White_Cell_Stalk.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 25
+| hpB = 30
+| dodgeA = 38.75%
+| protectionA = 0%
+| speedA = 8
+| stunA = 72.5%
+| blightA = 67.5%
+| bleedA = 87.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+The White Cell Stalk is encountered alongside the [[Mammoth Cyst]] during the third quest in the [[Darkest Dungeon (location)|Darkest Dungeon]]. It plays a support role for the Cyst, displacing party members, healing, and [[buff|buffing]] when its health gets low. It has one particularly nasty trick up its sleeve: a ''Teleport'' ability which sends the party into a random dead-end room on the map. 
+
+__TOC__
+== Behavior ==
+Obviously, the main threat here is the ''Teleport'' ability — while it causes no damage to your heroes in and of itself, it still causes you to lose time and stack up [[Stress]] and Health damage as you are forced to fight your way back to where you started. However, ''Teleport'' will not reset the battle you were beamed away from: if you return to fight the Cyst and Stalk again, they'll be at the same health they were when you left.
+
+''Teleport'' will never be used on the Stalk's first turn: it has a -100000000.0 chance modifier. Each round thereafter, the chance of it using said skill will increase by 7.0, stacking up on the next rounds with a base chance of 4.0 (that means, for instance, that at round 3 there will be a 4+ (2*7)=18.0% chance for the Stalk to Teleport your heroes away from the fight). You can reset the timer by killing the Stalk - although the Mammoth Cyst will summon in a replacement, it will help buy you some time.
+
+Both ''Displace'' and ''Reconstitute'' have, on any given turn, a chance of 25% of being used. However should either of the monsters's HP value be under 50%, there will be an added 50% probability of it using ''Reconstitute''. Likewise, if the Mammoth Cyst is on low health, the Stalk becomes 10 times more likely to target it with ''Reconstitute''.
+
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Reconstitute
+|attack1type=Support
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:Poptext_buff.png|20px]] [[Buff]]: +15% PROT, +3 SPD<br/>[[File:Skill_attribute_heal.png|20px]] Heal 8-18
+|attack1self=No Effect
+|attack2name=Teleport
+|attack2type=Teleport
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=123.75
+|attack2crit=0
+|attack2damage=0
+|attack2effect=Teleport
+|attack2self=No Effect
+|attack3name=Displace
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=113.75
+|attack3crit=0
+|attack3damage=1-3
+|attack3effect=[[File:Poptext_move.png|20px]] 100% [[Move|Shuffle]] target<br/>[[File:Poptext_debuff.png|20px]] 150% [[Debuff]]: -5 SPD
+|attack3self=No Effect
+}}
+== Gallery ==
+<gallery>
+White-cell-stalk.gif|White Cell Stalk's combat animation
+</gallery>
+
+== Trivia ==
+*The White Cell Stalk's attack Displace, upon missing, fails to play a sound due to not finding a corresponding ID. [https://i.imgur.com/vuWeWYb.png Source].
+
+== Related Enemies ==
+===The Darkest Dungeon===
+*[[Ascended Brawler]]
+*[[Ascended Witch]]
+*[[Rapturous Cultist]]
+*[[Cultist Priest]]
+*[[Malignant Growth]]
+*[[Defensive Growth]]
+*[[Flesh Hound]]
+*[[Polyp]]
+*[[Templar Gladiator]]
+*[[Templar Sniper]]
+*[[Antibody]]
+
+===Bosses===
+*[[Shuffling Horror]]
+*[[Templar Impaler]]
+*[[Templar Warlord]]
+*[[Mammoth Cyst]]
+*[[Ancestor]]
+*[[Perfect Reflection]]
+*[[Imperfect Reflection]]
+*[[Absolute Nothingness]]
+*[[Gestating Heart]]
+*[[Heart of Darkness]]
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]
+[[Category:Beast]]
+[[Category:Darkest Dungeon Enemies]]

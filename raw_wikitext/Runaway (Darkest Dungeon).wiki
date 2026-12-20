@@ -1,0 +1,511 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Runaway (disambiguation)}}
+{{HeroTabs}}
+<div class="floatright">{{CharacterInfobox
+| name = Runaway
+<!-- a temporary placeholder image, we should update Runaway (Darkest Dungeon)-infobox.png with a better version if possible -->
+| image = [[File:Runaway_heroic.png|300px]]
+
+| maxhp = 22
+| maxhpperrank = 4
+
+| dodge = 5
+| dodgeperrank = 5
+
+| speed = 5
+| speed2 = 5
+| speed3 = 6
+| speed4 = 6
+| speed5 = 7
+
+| criticalhit = 4
+| criticalhit2 = 5
+| criticalhit3 = 5
+| criticalhit4 = 7
+| criticalhit5 = 8
+
+| damage = 4-7
+| damage2 = 5-8
+| damage3 = 6-10
+| damage4 = 6-11
+| damage5 = 7-13
+
+| stun = 20
+| blight = 40
+| bleed = 40
+| disease = 30
+| mov = 30
+| debuff = 20
+| deathblow = 67
+| trap = 30
+
+| forward = 2
+| backward = 1
+
+| critbonus = +2 [[SPD]]
+
+| provisions = [[Torch]]
+}}</div>
+{{quote|Nothing remains... save a burning will to survive.|[[The Ancestor]]}}
+The '''Runaway''' is a [[Heroes (Darkest Dungeon)|hero]] in ''Darkest Dungeon'' exclusive to {{FE-DLC|-}} DLC.<ref>Steam store page: https://store.steampowered.com/app/4964110/Darkest_Dungeon_The_Fires_Edge/</ref> She specialises in dealing {{Burn|-}}, a [[Damage over Time (Darkest Dungeon)|damage-over-time effect]] that, notably, cannot be resisted. She is also quite self-sufficient and has a number of skills and trinkets that support her allies. Most builds place her in {{Rank|ally|.oo.}} the middle ranks, where she can use most of her abilities and damage most enemy ranks.
+
+Enabling the Runaway will increase the [[Stage_Coach#Hero_Barracks|hero roster size]] by 1.
+
+__TOC__
+
+==Combat Skills==
+{{quote
+| A lonely vagabond, the Runaway wields fire as both weapon and shield. Her burns linger and spread, consuming those who would do her harm. She is nimble and resourceful, leaving the battlefield ablaze before slipping away into the shadows.
+| [[Guild]]
+}}
+
+{{heroability
+|name=Searing Strike
+|image=Runaway (Darkest Dungeon)-runaway.ability.one.png
+|heal=
+|range=melee
+|rank=12
+|target=123
+
+|value=+0%
+|accuracy=85
+|crit=2%
+|effect={{Burn}} 3<br>+15% DMG vs Burning
+|self=
+
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=3%
+|effectlv2={{Burn}} 3<br>+20% DMG vs Burning
+|selflv2=
+
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=4%
+|effectlv3={{Burn}} 4<br>+25% DMG vs Burning
+|selflv3=
+
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=5%
+|effectlv4={{Burn}} 4<br>+30% DMG vs Burning
+|selflv4=
+
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=6%
+|effectlv5={{Burn}} 5<br>+35% DMG vs Burning
+|selflv5=
+
+|sound1=
+}}
+
+{{heroability
+|name=Firefly
+|image=Runaway (Darkest Dungeon)-runaway.ability.two.png
+|heal=
+|range=ranged
+|rank=34
+|target=234
+
+|value=-75%
+|accuracy=85
+|crit=3%
+|effect={{Burn}} 7<br>Debuff: -50% Burn Decay (100% base, 1 rd)<br>Torch +4
+|self=
+
+|valuelv2=-75%
+|accuracylv2=90
+|critlv2=4%
+|effectlv2={{Burn}} 7<br>Debuff: -50% Burn Decay (110% base, 1 rd)<br>Torch +4
+|selflv2=
+
+|valuelv3=-75%
+|accuracylv3=95
+|critlv3=5%
+|effectlv3={{Burn}} 8<br>Debuff: -50% Burn Decay (120% base, 1 rd)<br>Torch +5
+|selflv3=
+
+|valuelv4=-75%
+|accuracylv4=100
+|critlv4=6%
+|effectlv4={{Burn}} 8<br>Debuff: -50% Burn Decay (130% base, 1 rd)<br>Torch +5
+|selflv4=
+
+|valuelv5=-75%
+|accuracylv5=105
+|critlv5=7%
+|effectlv5={{Burn}} 9<br>Debuff: -50% Burn Decay (140% base, 1 rd)<br>Torch +6
+|selflv5=
+
+|sound1=
+}}
+
+{{heroability
+|name=Run and Hide
+|image=Runaway (Darkest Dungeon)-runaway.ability.three.png
+|heal=buff
+|range=ranged
+|rank=1234
+|target=self
+
+|value=
+|accuracy=
+|crit=
+|effect=
+|self={{Move|back|2}}<br>{{Stealth|-}} (4 rds)<br>Cannot be Stealthed while in Position 1 or 2<br>While Stealthed: Heal 2 pts/rd for 2 rds
+
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2={{Move|back|2}}<br>{{Stealth|-}} (4 rds)<br>Cannot be Stealthed while in Position 1 or 2<br>While Stealthed: Heal 3 pts/rd for 2 rds
+
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3={{Move|back|2}}<br>{{Stealth|-}} (4 rds)<br>Cannot be Stealthed while in Position 1 or 2<br>While Stealthed: Heal 3 pts/rd for 3 rds
+
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4={{Move|back|2}}<br>{{Stealth|-}} (4 rds)<br>Cannot be Stealthed while in Position 1 or 2<br>While Stealthed: Heal 4 pts/rd for 3 rds
+
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5={{Move|back|2}}<br>{{Stealth|-}} (4 rds)<br>Cannot be Stealthed while in Position 1 or 2<br>While Stealthed: Heal 5 pts/rd for 3 rds
+
+|sound1=
+}}
+
+{{heroability
+|name=Ransack
+|image=Runaway (Darkest Dungeon)-runaway.ability.four.png
+|heal=
+|range=melee
+|rank=1234
+|target=1234
+
+|value=-10%
+|accuracy=85
+|crit=2%
+|effect={{Move|pull|1}} (100% base)<br>+10 ACC while Stealthed<br>Clear all [[Corpse (Darkest Dungeon)|Corpse]]s
+|self={{Move|forward|1}}
+
+|valuelv2=-10%
+|accuracylv2=90
+|critlv2=3%
+|effectlv2={{Move|pull|1}} (110% base)<br>+10 ACC while Stealthed<br>Clear all [[Corpse (Darkest Dungeon)|Corpse]]s
+|selflv2={{Move|forward|1}}
+
+|valuelv3=-10%
+|accuracylv3=95
+|critlv3=4%
+|effectlv3={{Move|pull|1}} (120% base)<br>+10 ACC while Stealthed<br>Clear all [[Corpse (Darkest Dungeon)|Corpse]]s
+|selflv3={{Move|forward|1}}
+
+|valuelv4=-10%
+|accuracylv4=100
+|critlv4=5%
+|effectlv4={{Move|pull|1}} (130% base)<br>+10 ACC while Stealthed<br>Clear all [[Corpse (Darkest Dungeon)|Corpse]]s
+|selflv4={{Move|forward|1}}
+
+|valuelv5=-10%
+|accuracylv5=105
+|critlv5=6%
+|effectlv5={{Move|pull|1}} (140% base)<br>+10 ACC while Stealthed<br>Clear all [[Corpse (Darkest Dungeon)|Corpse]]s
+|selflv5={{Move|forward|1}}
+
+|sound1=
+}}
+
+{{heroability
+|name=Hearthlight
+|image=Runaway (Darkest Dungeon)-runaway.ability.five.png
+|heal=
+|range=ranged
+|rank=1234
+|target=1+2+3+4
+
+|value=-100%
+|accuracy=100
+|crit=
+|effect=Bypass {{Stealth|-}}<br>Remove Stealth<br>Torch +6
+|self=All Heroes:
+* +5 ACC
+* +10% CRIT versus Burning
+
+|valuelv2=-100%
+|accuracylv2=105
+|critlv2=
+|effectlv2=Bypass {{Stealth|-}}<br>Remove Stealth<br>Torch +6
+|selflv2=All Heroes:
+* +6 ACC
+* +11% CRIT versus Burning
+
+|valuelv3=-100%
+|accuracylv3=110
+|critlv3=
+|effectlv3=Bypass {{Stealth|-}}<br>Remove Stealth<br>Torch +7
+|selflv3=All Heroes:
+* +7 ACC
+* +12% CRIT versus Burning
+
+|valuelv4=-100%
+|accuracylv4=115
+|critlv4=
+|effectlv4=Bypass {{Stealth|-}}<br>Remove Stealth<br>Torch +7
+|selflv4=All Heroes:
+* +8 ACC
+* +13% CRIT versus Burning
+
+|valuelv5=-100%
+|accuracylv5=120
+|critlv5=
+|effectlv5=Bypass {{Stealth|-}}<br>Remove Stealth<br>Torch +8
+|selflv5=All Heroes:
+* +10 ACC
+* +14% CRIT versus Burning
+
+|sound1=
+}}
+
+{{heroability
+|name=Controlled Burn
+|image=Runaway (Darkest Dungeon)-runaway.ability.six.png
+|heal=
+|range=ranged
+|rank=123
+|target=123
+
+|value=-100%
+|accuracy=95
+|crit=
+|effect={{Burn}} 6<br>Torch +6<br>Apply [[#Controlled Burn Debuff|Controlled Burn Debuff]] (2) to enemy rank
+|self=
+
+|valuelv2=-100%
+|accuracylv2=100
+|critlv2=
+|effectlv2={{Burn}} 6<br>Torch +6<br>Apply [[#Controlled Burn Debuff|Controlled Burn Debuff]] (2) to enemy rank
+|selflv2=
+
+|valuelv3=-100%
+|accuracylv3=105
+|critlv3=
+|effectlv3={{Burn}} 6<br>Torch +6<br>Apply [[#Controlled Burn Debuff|Controlled Burn Debuff]] (3) to enemy rank
+|selflv3=
+
+|valuelv4=-100%
+|accuracylv4=110
+|critlv4=
+|effectlv4={{Burn}} 6<br>Torch +6<br>Apply [[#Controlled Burn Debuff|Controlled Burn Debuff]] (3) to enemy rank
+|selflv4=
+
+|valuelv5=-100%
+|accuracylv5=115
+|critlv5=
+|effectlv5={{Burn}} 6<br>Torch +6<br>Apply [[#Controlled Burn Debuff|Controlled Burn Debuff]] (4) to enemy rank
+|selflv5=
+
+|sound1=
+|Limit=2 Uses per Battle
+}}
+
+{{heroability
+|name=Backdraft
+|image=Runaway (Darkest Dungeon)-runaway.ability.seven.png
+|heal=
+|range=ranged
+|rank=123
+|target=12
+
+|value=-50%
+|accuracy=95
+|crit=7%
+|effect=Bypass {{Guard|-}}<br>Requires {{Burn|-}}ing Target<br>Also Deals Damage to Position Behind Target<br>On Each Target: +25% DMG per Burn Stack<br>Copy Burn from 1st Target to 2nd Target<br>Cure 1st Target Burn
+|self=
+
+|valuelv2=-50%
+|accuracylv2=100
+|critlv2=8%
+|effectlv2=Bypass {{Guard|-}}<br>Requires {{Burn|-}}ing Target<br>Also Deals Damage to Position Behind Target<br>On Each Target: +25% DMG per Burn Stack<br>Copy Burn from 1st Target to 2nd Target<br>Cure 1st Target Burn
+|selflv2=
+
+|valuelv3=-50%
+|accuracylv3=105
+|critlv3=9%
+|effectlv3=Bypass {{Guard|-}}<br>Requires {{Burn|-}}ing Target<br>Also Deals Damage to Position Behind Target<br>On Each Target: +25% DMG per Burn Stack<br>Copy Burn from 1st Target to 2nd Target<br>Cure 1st Target Burn
+|selflv3=
+
+|valuelv4=-50%
+|accuracylv4=110
+|critlv4=10%
+|effectlv4=Bypass {{Guard|-}}<br>Requires {{Burn|-}}ing Target<br>Also Deals Damage to Position Behind Target<br>On Each Target: +25% DMG per Burn Stack<br>Copy Burn from 1st Target to 2nd Target<br>Cure 1st Target Burn
+|selflv4=
+
+|valuelv5=-50%
+|accuracylv5=115
+|critlv5=11%
+|effectlv5=Bypass {{Guard|-}}<br>Requires {{Burn|-}}ing Target<br>Also Deals Damage to Position Behind Target<br>On Each Target: +25% DMG per Burn Stack<br>Copy Burn from 1st Target to 2nd Target<br>Cure 1st Target Burn
+|selflv5=
+
+|sound1=
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 turns unless otherwise specified.
+* A newly recruited Runaway will always have ''[[#Searing Strike|Searing Strike]]'' unlocked and equipped.
+* The self-debuff from ''[[#Run and Hide|Run and Hide]]'' cannot be removed with [[Medicinal Herbs]].
+
+===Controlled Burn Debuff===
+The [[#Controlled Burn|Controlled Burn]] debuff is a unique modifier that applies to the targeted rank. During the next three rounds, any enemy occupying the rank will gain 3, 4, or 5 {{Burn|-}} stacks at the start of its turn, depending on the level of the skill. This may trigger multiple times in a single round, for example, if multiple enemies move through the rank.
+
+==Camping Skills==
+{{quote
+| The Runaway is in her element at the campfire. She tends the flames with practiced ease, cauterizes wounds with a steady hand, and has a knack for liberating valuables from the unwary.
+| [[Survivalist]]
+}}
+{{CampSkills
+| info =
+
+| name1 = Kindle
+| image1 = Runaway (Darkest Dungeon)-camp_skill_kindle.png
+| timecost1 = 4
+| target1 = Self
+| description1 = Produce three [[#Pile of Ash|Piles of Ash]]<br>Prevents nighttime ambush
+
+| name2 = Cauterize
+| image2 = Runaway (Darkest Dungeon)-camp_skill_cauterize.png
+| timecost2 = 3
+| target2 = One Companion
+| description2 = Remove {{Disease|-}}<br>Remove {{Bleed|-}}<br>Remove {{Blight|-}}<br>-20% {{Debuff|-}} Resist (4 Battles)
+
+| name3 = Play with Fire
+| image3 = Runaway (Darkest Dungeon)-camp_skill_play_with_fire.png
+| timecost3 = 2
+| target3 = One Companion
+| description3 = On Attack Hit: {{Burn}} 3 (4 Battles)<br>+10% DMG Taken (4 Battles)
+
+| name4 = Pick Pocket
+| image4 = Runaway (Darkest Dungeon)-camp_skill_pickpocket.png
+| timecost4 = 1
+| target4 = Self
+| description4 = Produce a [[Skeleton Key]] (3 uses)
+
+| barkE =Just a little further!"''<br>''"Keep moving!"''<br>"''Don't quit now!
+| barkW =Oddly enough, maggots are good for a wound..."''<br>''"You'll be fine..."''<br>"''Here, wrap it this way...
+| barkP =We do more when we have less."''<br>''"Never look back, never stop moving."''<br>"''I know the way, we're going to be fine.
+| bark1 =I'll stoke the fire to keep us safe...
+| bark2 =You'll have a scar, but no infection.
+| bark3 =Wait'll they get a load of me...
+| bark4 =Hm...what do we have here?
+
+| sound1=
+| sound2=
+| sound3=
+| sound4=
+}}
+
+==Equipment==
+{{quote
+| The Runaway fights with improvised fire-starting tools and a quick wit. Her garb is light and practical, suited for those who must move quickly and leave no trace behind.
+| [[Blacksmith]]
+}}
+
+{{EquipmentInfoBox
+| weapon = Poker
+
+| imagelv1w = [[File:Runaway (Darkest Dungeon)-eqp_weapon_0.png]]
+| imagelv2w = [[File:Runaway (Darkest Dungeon)-eqp_weapon_1.png]]
+| imagelv3w = [[File:Runaway (Darkest Dungeon)-eqp_weapon_2.png]]
+| imagel4vw = [[File:Runaway (Darkest Dungeon)-eqp_weapon_3.png]]
+| imagelv5w = [[File:Runaway (Darkest Dungeon)-eqp_weapon_4.png]]
+
+| namelv1w = Crude Poker
+| namelv2w = Iron Poker
+| namelv3w = Steel Poker
+| namelv4w = Sharpened Poker
+| namelv5w = '''''Fire's Edge'''''
+
+| DMG1 = 4-7
+| DMG2 = 5-8
+| DMG3 = 6-10
+| DMG4 = 6-11
+| DMG5 = 7-13
+
+| CRT1 = 4%
+| CRT2 = 5%
+| CRT3 = 6%
+| CRT4 = 7%
+| CRT5 = 8%
+
+| SPD1 = 5
+| SPD2 = 5
+| SPD3 = 6
+| SPD4 = 6
+| SPD5 = 7
+
+| armor = Rucksack
+
+| imagelv1a = [[File:Runaway (Darkest Dungeon)-eqp_armour_0.png]]
+| imagelv2a = [[File:Runaway (Darkest Dungeon)-eqp_armour_1.png]]
+| imagelv3a = [[File:Runaway (Darkest Dungeon)-eqp_armour_2.png]]
+| imagelv4a = [[File:Runaway (Darkest Dungeon)-eqp_armour_3.png]]
+| imagelv5a = [[File:Runaway (Darkest Dungeon)-eqp_armour_4.png]]
+
+| namelv1a = Tattered Sack
+| namelv2a = Patchwork Backpack
+| namelv3a = Reinforced Rucksack
+| namelv4a = Traveler's Rucksack
+| namelv5a = '''''Orphan's Vault'''''
+
+| DODGE1 = 5
+| DODGE2 = 10
+| DODGE3 = 15
+| DODGE4 = 20
+| DODGE5 = 25
+
+| HP1 = 22
+| HP2 = 26
+| HP3 = 30
+| HP4 = 34
+| HP5 = 38
+}}
+
+The Runaway has 5 trinkets exclusive to her.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Runaway}}
+}}
+
+The Pile of Ash is not technically restricted to the Runaway, but many of her other mechanics produce Piles of Ash as an effect:
+{{TrinketsTable|
+{{Trinkets/FE/Pile of Ash}}
+}}
+
+{{TrinketsTable/CC|
+{{Trinkets/CC/Runaway}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Runaway}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Outsiders Bonfire}}
+}}
+
+==Trivia==
+* The Runaway is one of a few heroes that was first released in ''[[Darkest Dungeon II]]'', then ported back to the first game.
+* The Runaway is the only hero to have an animated camping sprite.
+* Several barks while [[Paranoid]], [[Masochistic]], and [[Irrational]] suggest she lived with, and subsequently left or betrayed nuns. 
+
+{{HeroesNav}}
+{{DLCNav}}
+
+==References==
+<references/>

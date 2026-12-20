@@ -1,0 +1,236 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Pelagic Shaman
+| image = [[File:Pelagic_Shaman.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]
+| size = [[Size|Average]]
+| stealthB = Yes
+| stealthC = Yes
+| turns = [[File:Turnticker.png|20px]]
+| varA = Pelagic<br/>Shaman
+| varB = Pelagic<br/>Oracle
+| varC = Pelagic<br/>Tidemaster 
+| hpA = 12
+| hpB = 17
+| hpC = 25
+| hpD = 15
+| hpE = 21
+| hpF = 30
+| dodgeA = 7.5%
+| dodgeB = 16.25%
+| dodgeC = 30%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 10
+| speedB = 11
+| speedC = 12
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 50%
+| bleedB = 70%
+| bleedC = 95%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 65%
+| movA = 10%
+| movB = 30%
+| movC = 55% 
+}}
+</div>
+
+The '''Pelagic Shaman''' is a stress-inflicting enemy appearing in the [[Cove]]. Unlike other enemies that specialize in dealing [[Stress]] damage, like the [[Bone Courtier]] or [[Swine Drummer]], the Pelagic Shaman complements its Stress repertoire with a mixture of support spells to aid its allies, with the ability to heal and buff them. Stronger versions of the Shaman have also mastered the art of [[Stealth]], giving them a few turns of safety at the start of each fight.
+
+__TOC__
+== Behavior ==
+The Pelagic Shaman is an [[Enemy_Type|Eldritch]] type that appears in the [[Cove]].  It is the [[stress]] dealer of the Pelagic monsters and with their Stress Wave it can hit two heroes at once. It also has the ability to heal their allies with Sea Breeze, a rare ability amongst the hordes of horrors you face. They may also [[buff]] their pelagic brethren with Call of the Deep. They can't use their magic in the first position however, as they are forced to use their weak Ceremonial Cut. It focuses on causing stress and casting positive magic on its team. However, aside from a high [[Bleed]] resistance (like most other monsters in the Cove), its resistances are overall poor, making it vulnerable to DOT and debuffs.
+=== Skill Selection ===
+<tabber>
+Apprentice =
+If any monster other than the Shaman is below 70% Health, the Shaman has a 1/4 chance to select ''Sea Breeze'', a 1/4 chance to select ''Call of the Deep'' and a 2/4 chance to select ''Stress Wave''.<br>Otherwise, the Shaman has a 1/3 chance to select ''Call of the Deep'' and a 2/3 chance to select ''Stress Wave''.
+|-|
+Veteran and Champion =
+If any monster other than the Shaman is below 70% Health, the Shaman has a 1/5 chance to select ''Sea Breeze'', a 1/5 chance to select ''Call of the Deep'' and a 3/5 chance to select ''Stress Wave''.<br>Otherwise, the Shaman has a 1/4 chance to select ''Call of the Deep'' and a 3/4 chance to select ''Stress Wave''.
+|-|
+</tabber>
+If the Shaman is in Rank 1, it will always select ''Ceremonial Cut'', since that is the only skill it can use.<br>Skills which are on cooldown cannot be selected. This makes ''Stress Wave'' more common than the raw chances would suggest.
+=== Skill Targeting ===
+Unlike the majority of [[Stress]]-inducing monsters, who prefer to inflict Stress on the hero with the most Stress, the Shaman actually prefers to target the hero with the least Stress.
+
+''Note that "+100% chance" in the context of skill targeting doesn't mean that targeting will be guaranteed against that victim.<br>Consider the scenario where a skill can target four heroes - if one of these four heroes has a +100% chance to be targeted by that skill, it will amount to that hero having a 2/5 chance to be targeted, with the three other heroes each having a 1/5 chance to be targeted.''
+{| class="wikitable"
+|-
+! Stress Wave !! Call of the Deep !! Ceremonial Cut !! Sea Breeze
+|-
+| On Apprentice difficulty, +100% chance to target the hero with the least [[Stress]].<br>On Veteran difficulty, +200% chance to target the hero with the least [[Stress]].<br>On Champion difficulty, +300% chance to target the hero with the least [[Stress]].|| Always targets a random monster other than the Shaman itself. || Always targets a random hero. || Cannot target the Shaman itself.<br>Always targets the monster with the lowest Health.
+|}
+{{clear}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Stress Wave
+|attack1type=Ranged
+|attack1req=2, 3, 4.
+|attack1tar=1, 2, 3, 4, 25% +1 Target
+|attack1acc=82.5
+|attack1crit=0
+|attack1damage=1
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+|attack2name=Call of the Deep*
+|attack2type=Support
+|attack2req=2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=82.5
+|attack2crit=0
+|attack2damage=1
+|attack2effect=[[File:Poptext_buff.png|20px]] [[Buff]]: +5 ACC, +3% CRT, +25% DMG
+|attack2self=No Effect
+|attack2notes=Has a cooldown of 2 turns after use
+|attack3name=Ceremonial Cut
+|attack3type=Melee
+|attack3req=1
+|attack3tar=1, 2.
+|attack3acc=62.5
+|attack3crit=2
+|attack3damage=2-4
+|attack3effect=No Effect
+|attack3self=No Effect
+|attack4name=Sea Breeze*
+|attack4type=Support
+|attack4req=2, 3, 4.
+|attack4tar=1, 2, 3, 4 (allies).
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Skill_attribute_heal.png|20px]] Heal 6-12
+|attack4self=No Effect
+|attack4notes=Has a cooldown of 3 turns after use
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Stress Wave
+|attack1type=Ranged
+|attack1req=2, 3, 4.
+|attack1tar=1, 2, 3, 4, 30% +1 Target
+|attack1acc=88.75
+|attack1crit=0
+|attack1damage=1-2
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+|attack2name=Call of the Deep*
+|attack2type=Support
+|attack2req=2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=88.75
+|attack2crit=0
+|attack2damage=1-2
+|attack2effect=[[File:Poptext_buff.png|20px]] [[Buff]]: +7 ACC, +5% CRT, +25% DMG
+|attack2self=No Effect
+|attack2notes=Has a cooldown of 2 turns after use
+|attack3name=Ceremonial Cut
+|attack3type=Melee
+|attack3req=1
+|attack3tar=1, 2.
+|attack3acc=68.75
+|attack3crit=6
+|attack3damage=3-5
+|attack3effect=No Effect
+|attack3self=No Effect
+|attack4name=Sea Breeze*
+|attack4type=Support
+|attack4req=2, 3, 4.
+|attack4tar=1, 2, 3, 4 (allies).
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Skill_attribute_heal.png|20px]] Heal 8-14
+|attack4self=No Effect
+|attack4notes=Has a cooldown of 2 turns after use
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Stress Wave
+|attack1type=Ranged
+|attack1req=2, 3, 4.
+|attack1tar=1, 2, 3, 4, 35% +1 Target.
+|attack1acc=102.5
+|attack1crit=0
+|attack1damage=1-3
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Back]] 1
+|attack2name=Call of the Deep*
+|attack2type=Support
+|attack2req=2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=102.5
+|attack2crit=0
+|attack2damage=1-3
+|attack2effect=[[File:Poptext_buff.png|20px]] [[Buff]]: +10 ACC, +7% CRT, +25% DMG
+|attack2self=No Effect
+|attack2notes=Has a cooldown of 2 turns after use
+|attack3name=Ceremonial Cut
+|attack3type=Melee
+|attack3req=1
+|attack3tar=1, 2.
+|attack3acc=82.5
+|attack3crit=7
+|attack3damage=4-8
+|attack3effect=No Effect
+|attack3self=No Effect
+|attack4name=Sea Breeze*
+|attack4type=Support
+|attack4req=2, 3, 4.
+|attack4tar=1, 2, 3, 4 (allies).
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Skill_attribute_heal.png|20px]] Heal 10-18
+|attack4self=No Effect
+|attack4notes=Has a cooldown of 2 turns after use
+}}
+</tabber>
+<nowiki>*</nowiki><sub>Cannot target self. </sub>
+
+==Related Enemies==
+
+Cove: The Pelagics
+*[[Pelagic Grouper]]
+*[[Pelagic Guardian]]
+*[[Sea Maggot]]
+*[[Deep Stinger]]
+*[[Uca Major]]
+
+Bosses
+*[[Siren]]
+
+Cove: The Drowned
+*[[Drowned Thrall]]
+*[[Squiffy Ghast]]
+
+Bosses
+*[[Drowned Crew]]
+*[[Drowned Anchorman]]
+
+==Gallery==
+<gallery>
+Pelagic-shaman.gif|Pelagic Shaman's combat animation
+Pelagic_Shaman.png|Casting a spell
+Fishman_shaman_knife.png|Using Ceremonial Cut
+Fishman_shaman_defend.png|Defending
+Fishman_shaman_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Eldritch]]

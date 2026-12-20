@@ -1,0 +1,100 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Ascended Witch
+| image = [[File:Ascended_Witch.png|230px]]
+| enemyclass = [[Enemy_Type|Human]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 27
+| hpB = 33
+| dodgeA = 36.25%
+| protectionA = 0%
+| speedA = 9
+| stunA = 72.5%
+| blightA = 67.5%
+| bleedA = 67.5%
+| debuffA = 87.5%
+| movA = 58%
+}}
+</div>
+
+The Ascended Witch is a cultist, blessed by her [[Enemy_Type|Eldritch]] god. She utilizes the same moveset as her [[Cultist Acolyte|counterpart]], mainly causing massive [[stress]] damage and [[Mark|marking]] with Fate's Reveal, and occasionally using her [[Move|shuffling]] attacks. The main differences are that her abilities hit harder, and that she tends to focus her attacks on heroes whose stress is already high. This enemy can be encountered on the first expedition in the [[Darkest Dungeon (location)|Darkest Dungeon]].
+
+__TOC__
+== Behavior ==
+- COOLDOWNS: The Ascended Witch's "Fate's Pull/Push" cannot be used more than once every fourth turns. They are not mutually exclusive, so her using one of these skills does not prevent her from casting the other on the next turn.
+
+- PREFERENCE: She will most likely open her first turn with "Fate's Reveal" (20x greater chance). The next turn, she has a tenfold higher chance of casting "Fate's Pull".
+
+The Ascended Witch WILL NOT use "Fate's Reveal" if:
+
+· 2 or more of your heroes are MARKED.
+
+· 3 or more of your heroes are VIRTUOUS.
+
+The Ascended Witch is ten times more likely to use "Fate's Reveal" on a hero who is above 50 stress. She is also ten times more likely to use "Fate's Pull" on a marked target, pulling them into the front where the Brawlers can hit them.
+
+== Strategy ==
+Much like regular Cultist Witches, they should be your top priority: their stress attacks hit extremely hard, and their mark allows the [[Ascended Brawler|Ascended Brawlers]] to do significantly more damage with their ''Rend for the New God'' ability. Furthermore, the fact that they focus fire their stress attacks means that they can easily give someone a [[heart attack]] if left unchecked.
+
+A Plague Doctor with extra speed in form of [[trinkets]] or [[quirks]] can stun both witches on the first round, possibly allowing the rest of the party to wail on them and quickly dispatch the Ascended Witches before stress becomes unmanageable. Move skills are drastically less useful on the Witch than other monsters: she can still cast all of her skills from any rank. As common for heavy stress-hitters, stress-healing heroes such as the Crusader or Jester will also allow you to mitigate the incoming stress damage. Try your best to keep your stress low, so they won't focus-fire a hero into [[affliction]].
+
+== Abilities ==
+{{monsterabilities
+|level=4
+|attack1name=Fate's Reveal
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=103.75
+|attack1crit=0
+|attack1damage=1-3
+|attack1effect=[[File:Tray_afflicted.png|20px]] +20 [[Stress]]<br/>[[File:Campfire_flame_invert.png|20px]] [[Light Meter|Torch]] -10<br/>[[File:Poptext_tagged.png|20px]] [[Mark]]*
+|attack1self=No Effect
+|attack2name=Fate's Push
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2.
+|attack2acc=103.75
+|attack2crit=12
+|attack2damage=1-3
+|attack2effect=[[File:Poptext_move.png|20px]] 150% [[Move|Push]] 2<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +8
+|attack2self=No Effect
+|attack3name=Fate's Pull
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=3, 4.
+|attack3acc=103.75
+|attack3crit=12
+|attack3damage=1-3
+|attack3effect=[[File:Poptext_move.png|20px]] 150% [[Move|Pull]] 2<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +8
+|attack3self=No Effect
+}}
+<nowiki>*</nowiki> <sub>Lasts till the end of combat</sub>
+
+== Related Enemies ==
+===All Areas===
+<!--*[[Brigand Cutthroat]]-->
+*[[Cultist Brawler]]
+*[[Cultist Acolyte]]
+
+===The Darkest Dungeon===
+*[[Ascended Brawler]]
+*[[Rapturous Cultist]]
+*[[Cultist Priest]]
+*[[Templar Impaler]]
+*[[Templar Warlord]]
+*[[Templar Gladiator]]
+*[[Templar Sniper]]
+
+==Gallery==
+<gallery>
+Ascended-witch.gif|Ascended Witch's combat animation
+Ascended_Witch.png|Ascended Witch's attack 
+Ascended Witch Defend.png|Ascended Witch defending
+Ascended Witch Dead.png|Ascended Witch's corpse.
+</gallery>
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Human]]
+[[Category:Darkest Dungeon Enemies]]

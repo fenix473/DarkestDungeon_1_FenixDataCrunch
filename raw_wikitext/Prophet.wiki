@@ -1,0 +1,477 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Prophet
+| image = [[File:Prophet_Sprite.png|300px]]
+| enemyclass = [[Enemy_Type|Unholy]]
+| size = [[Size|Average]] (1)
+| turns = [[File:Ability_move.png|20px|"Prognostication" is used at the start of every round.]][[File:Turnticker.png|20px]][[File:Ability_move.png|20px|"Rubble of Ruin" is used at the end of every round.]]
+| varA = Sonorous<br/>Prophet
+| varB = Fulminating<br/>Prophet
+| varC = Gibbering<br/>Prophet
+| hpA = 105
+| hpB = 158
+| hpC = 215
+| hpD = 126
+| hpE = 190
+| hpF = 258
+| dodgeA = 5%
+| dodgeB = 13.75%
+| dodgeC = 27.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 100%
+| stunB = 120%
+| stunC = 140%
+| blightA = 0%
+| blightB = 20%
+| blightC = 40%
+| bleedA = 0%
+| bleedB = 20%
+| bleedC = 40%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 60%
+| movA = 300%
+| movB = 320%
+| movC = 340% 
+}}
+</div>
+
+The '''Prophet''' is a [[boss]] that appears in the [[Ruins]], and, like other bosses, has three variations (''Sonorous'', ''Fulminating'', and ''Gibbering'').
+
+==Ancestor's Memoirs: The Prophet==
+{{quote|Excavations beneath the manor were well underway, when a particularly ragged indigent arrived in the hamlet. This filthy, toothless miscreant boasted an uncanny knowledge of my ambitions and prognosticated publicly that, left unchecked, I would soon unleash doom upon the world.
+
+''This raving creature had to be silenced. But doing so proved maddeningly impossible. How had he survived the stockades, the icy waters, and the knives I delivered so enthusiastically into his back? How had he returned, time and time again, to rouse the townsfolk with his wild speculations and prophecies?''
+
+''Finally, resigned to his uncommon corporeal resilience I lured him to the dig. There, I showed him the THING and detailed the full extent of my plans. Triumphantly I watched as he tore his eyes from their sockets and ran shrieking into the shadows, wailing maniacally that the end was upon us all.''
+
+[[File:Narration_load_crypts_04.wav|60px]][[File:Narration_load_crypts_05.wav|60px]][[File:Narration_load_crypts_06.wav|60px]]|[[The Ancestor]]}}
+
+==Behavior==
+The Prophet spawns on rank 4, with [[Prophet#Pews|wooden pews]] occupying ranks 1, 2 and 3.
+
+The Prophet always begins the round with ''Prognostication'', a free action which marks one or two ranks (not heroes), and ends the round with ''Rubble of Ruin'', another free action that hits the marked ranks. ''Rubble of Ruin'' deals ''extremely'' high damage, potentially taking heroes from full health to {{DeathsDoor|-}} in a single attack. Aside from these, he has one normal action per turn, during which he will use either ''Eye on You'' or ''Fulminate''. 
+
+If a hero is heavily stressed (>50 Stress), the chance of him using ''Eye on You'' will be doubled or tripled for Veteran or Champion level dungeons, respectively.
+
+Breaking the pews will reward valuable [[Loot|Consecrated Pews]] at the end of the battle, up to 7500 gold if all three Pews are broken. After defeating the Prophet, all remaining pews will disappear along with the potential reward.
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Prognostication
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 50% +1 target.
+|attack1acc=202.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Rank Mark*
+|attack1self=No Effect
+|attack2name=Rubble of Ruin
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4, 100% +1 target.
+|attack2acc=82.5
+|attack2crit=0
+|attack2damage=11-23
+|attack2effect=Clear Rank Mark*
+|attack2self=No Effect
+|attack3name=Eye On You
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4, 50% +1 target.
+|attack3acc=92.5
+|attack3crit=2
+|attack3damage=1
+|attack3effect=[[File:Poptext_stun.png|20px]]  100% [[Stun]]<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +11
+|attack3self=No Effect
+|attack4name=Fulminate
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1+2+3+4.
+|attack4acc=82.5
+|attack4crit=6
+|attack4damage=1
+|attack4effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 1**
+|attack4self=No Effect
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Prognostication
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 55% +1 target.
+|attack1acc=208.75
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Rank Mark*
+|attack1self=No Effect
+|attack2name=Rubble of Ruin
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4, 100% +1 target.
+|attack2acc=88.75
+|attack2crit=0
+|attack2damage=15-31
+|attack2effect=Clear Rank Mark*
+|attack2self=No Effect
+|attack3name=Eye On You
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4, 70% +1 target.
+|attack3acc=98.75
+|attack3crit=6
+|attack3damage=1-2
+|attack3effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +11
+|attack3self=No Effect
+|attack4name=Fulminate
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1+2+3+4.
+|attack4acc=88.75
+|attack4crit=12
+|attack4damage=1-2
+|attack4effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 2**
+|attack4self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Prognostication
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 60% +1 target.
+|attack1acc=222.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=Rank Mark*
+|attack1self=No Effect
+|attack2name=Rubble of Ruin
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4, 100% +1 target.
+|attack2acc=102.5
+|attack2crit=0
+|attack2damage=21-42
+|attack2effect=Clear Rank Mark*
+|attack2self=No Effect
+|attack3name=Eye On You
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4, 80% +1 target.
+|attack3acc=112.5
+|attack3crit=9
+|attack3damage=1-3
+|attack3effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +11
+|attack3self=No Effect
+|attack4name=Fulminate
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1+2+3+4.
+|attack4acc=102.5
+|attack4crit=14
+|attack4damage=1-3
+|attack4effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 3
+|attack4self=No Effect
+}}
+</tabber>
+<nowiki>*</nowiki> <sub>Rank Marked marks the target's rank when the ability lands, not the targeted Hero.</sub>
+
+<nowiki>**</nowiki> <sub>The blight inflicted by Fulminate lasts 2 rounds instead of 3.</sub>
+
+==Pews==
+{|
+|- valing = "top"
+|
+{| class="wikitable charactertable;"
+! colspan="5" class="tabletitle" style=" width:180px;font-size:10pt;font-weight:bold" | Small Pew
+|-
+| colspan="5" style="text-align:center;font-size:9pt; width:300px" | [[File:Pew_Small.png|80px]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Enemy Type
+|colspan="3" style="width:150px"| [[Enemy Type#Other_types|Carpentry]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Size
+|colspan="3" style="width:150px"|[[Size|Small]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Actions per round
+|colspan="3" style="width:150px"|None
+|-
+! colspan="5" class="tabletitle" |Base Stats
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|HP
+|25
+|38
+|51
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|HP in Bloodmoon
+|30
+|46
+|62
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Dodge
+|0%
+|8.75%
+|22.5%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Protection
+|0%
+|0%
+|0%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Speed
+|0
+|1
+|2
+|- 
+! colspan="5" class="tabletitle"|Resistances 
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_stun.png|20px]] Stun
+|200%
+|220%
+|245%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_poison.png|20px]] Blight
+|200%
+|220%
+|245%
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_bleed.png|20px]] Bleed
+|200%
+|220%
+|245%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_debuff.png|20px]] Debuff
+|200%
+|220%
+|245%
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_move.png|20px]] Move 
+|300%
+|320%
+|345%
+|}
+|
+{| class="wikitable charactertable;"
+! colspan="5" class="tabletitle" style=" width:180px;font-size:10pt;font-weight:bold" | Medium Pew
+|-
+| colspan="5" style="text-align:center;font-size:9pt; width:300px" | [[File:Pew_Medium.png|80px]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Enemy Type
+|colspan="3" style="width:150px"| [[Enemy Type#Other_types|Carpentry]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Size
+|colspan="3" style="width:150px"|[[Size|Small]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Actions per round
+|colspan="3" style="width:150px"|None
+|-
+! colspan="5" class="tabletitle" |Base Stats
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|HP
+|40
+|60
+|82
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|HP in Bloodmoon
+|48
+|72
+|99
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Dodge
+|0%
+|8.75%
+|22.5%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Protection
+|0%
+|0%
+|0%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Speed
+|0
+|1
+|2
+|- 
+! colspan="5" class="tabletitle"|Resistances 
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_stun.png|20px]] Stun
+|200%
+|220%
+|245%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_poison.png|20px]] Blight
+|200%
+|220%
+|245%
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_bleed.png|20px]] Bleed
+|200%
+|220%
+|245%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_debuff.png|20px]] Debuff
+|200%
+|220%
+|245%
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_move.png|20px]] Move 
+|300%
+|320%
+|345%
+|}
+|
+{| class="wikitable charactertable;"
+! colspan="5" class="tabletitle" style=" width:180px;font-size:10pt;font-weight:bold" | Large Pew
+|-
+| colspan="5" style="text-align:center;font-size:9pt; width:300px" | [[File:Pew_Large.png|45px]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Enemy Type
+|colspan="3" style="width:150px"| [[Enemy Type#Other_types|Carpentry]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Size
+|colspan="3" style="width:150px"|[[Size|Small]]
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|Actions per round
+|colspan="3" style="width:150px"|None
+|-
+! colspan="5" class="tabletitle" |Base Stats
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|HP
+|55
+|83
+|113
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold; width:150px"|HP in Bloodmoon
+|66
+|100
+|136
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Dodge
+|0%
+|8.75%
+|22.5%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Protection
+|0%
+|0%
+|0%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|Speed
+|0
+|1
+|2
+|- 
+! colspan="5" class="tabletitle"|Resistances 
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_stun.png|20px]] Stun
+|200%
+|220%
+|245%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_poison.png|20px]] Blight
+|200%
+|220%
+|245%
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_bleed.png|20px]] Bleed
+|200%
+|220%
+|245%
+|- 
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_debuff.png|20px]] Debuff
+|200%
+|220%
+|245%
+|-
+|colspan="2" class="accent3tablecell" style="font-size:10pt;font-weight:bold"|[[File:Poptext_move.png|20px]] Move 
+|300%
+|320%
+|345%
+|}
+|}
+
+==Trophy==
+After completing the Prophet's champion quest, he will drop one of his eyes as a [[Trinkets|Trophy]].
+{{TrinketsTable|
+{{Trinkets/Unique/Prophet}}
+}}
+
+==Strategy==
+[[File:debuff-prophet.png|thumb|With enough {{Debuff|-}}s, it is possible to stall almost indefinitely against the Prophet. Currently this Prophet has -139% DMG, -15 SPD, -40% PROT, -20 ACC, and -19% CRIT. He also has 85 HP (not shown in the screenshot).]]
+[[File:debuff-prophet-2.png|thumb|A few turns later, they're almost done. Note that the party's health and stress have barely changed.]]
+The primary risk of the Prophet is ''Rubble of Ruin'', which can very quickly bring heroes to {{DeathsDoor|-}}. Without proper damage mitigation, ''Rubble of Ruin'' followed by a {{Blight|-}} or {{Stun|-}} can easily lead to one or more heroes dying.
+
+A secondary risk is the {{Stun|-}} from ''Eye on You'', which can disable multiple heroes per turn. Teams should be built with some redundancy, and {{Stun|-}} resistance is much more important than usual.
+
+For any strategy, it is recommended to bring [[Holy Water]] and [[Antivenom]] to mitigate the {{Blight|-}} from ''Fulminate''.
+
+===Debuffing===
+Because the Prophet only takes one real turn per round, debuffs are very effective against him.<ref>Example of {{Debuff|-}}ing the Prophet: https://www.youtube.com/watch?v=wnkoIicwxn8</ref> A standard party for this is the [[Arbalest (Darkest Dungeon)|Arbalest]], [[Occultist (Darkest Dungeon)|Occultist]], [[Leper (Darkest Dungeon)|Leper]], and another back-rank hero:
+* The Leper's ''Intimidate'' and the Occultist's ''Weakening Curse'', when stacked, can quickly debuff him to deal almost no damage.
+* The Arbalest's ''Suppressing Fire'' reduces his ACC and CRIT, so he should rarely hit to begin with.
+The fourth party member can be any hero that synergises with the above; for example, a Houndmaster, or a second Arbalest or [[Musketeer]] for further ACC/CRIT debuffs.
+
+When properly equipped and skilled, this party is very safe against the Prophet. They have time to not only to kill the Prophet, but also to heal, de-stress, and destroy the pews for more money.
+
+If killing the pews with this method, it is recommended to reduce them all to nearly 0 health, then kill them all at once. This keeps the Prophet in the back for ''Suppressing Fire'''s debuff.
+
+===Guard===
+A second strategy relies using {{Guard|-}} and PROT to redirect and reduce the damage of ''Rubble of Ruin''. Note that due to the way {{Guard}} works, if ''Rubble of Ruin'' targets both the guarding hero and the guarded hero, then both of them will get hit anyway.
+
+One example team using this strategy is [[Man-at-Arms]], [[Vestal]], [[Crusader]], and [[Leper]], all of whom have strong defensive skills (''Defender'', ''Bolster'', ''Bulwark of Faith'', ''Withstand'', ''Intimidate'') and camping buffs (''Pray'', ''Tactics''). The Man-at-Arms and Crusader should have PROT trinkets, ideally ''Heavy Boots'' and a ''Guardian's Shield'' for the Man-at-Arms. The Vestal will have healing trinkets. The Man-at-Arms will {{Guard|-}} the target of ''Prognostication''. In the < 1/6 chance where ''Prognostication'' targets both the Vestal and Man-at-Arms, the Vestal and Crusader should switch places so the Crusader gets hit, and he can reposition himself with ''Holy Lance'' on the next turn. The team can slowly chop through the pews supported by the Vestal's healing.
+
+===Others===
+As with most bosses in ''[[Darkest Dungeon]]'', the Prophet is susceptible to DODGE-based strategies. Also the Shieldbreaker's [[Aegis Scale|Aegis Scales]] can completely negate the damage from a single attack.
+
+==Team Selection==
+===Preferred Heroes===
+* [[Abomination]] - Can deal extreme damage when transformed. Can also solo the Prophet with the right setup.<ref>Solo Abomination example: https://youtu.be/APG0ODMXwAE</ref>
+* [[Arbalest]] - Deals great back line damage. ''Suppressing Fire'' decreases the risk of getting hit by rubble. ''Rallying Flare'' can remove {{Stun|-}}.
+* [[Crusader]] - ''Holy Lance'' can deal great back rank damage. ''Bulwark of Faith'' can mitigate damage.
+* [[Hellion]] - ''Iron Swan'' hits the back rank very hard.
+* [[Houndmaster]] - Can {{Guard|-}} heroes as part of a DODGE-based strategy. Also synergises well with {{Mark|-}} users.
+* [[Leper]] - ''Intimidate'' greatly reduces the Prophet's damage. ''Withstand'' and ''Solemnity'' give him good survivability. With the ''Intimidate'' build, the Leper should use ''Immunity Mask'' instead of an ACC trinket; there are potentially major consequences if the Leper gets stunned, but he can buff his ACC with ''Reflection'' before the boss fight.
+* [[Man-at-Arms]] - Can {{Guard|-}} heroes and boost his own PROT. Has excellent camping skills.
+* [[Occultist]] - ''Weakening Curse'' greatly reduces the Prophet's damage. ''Vial of Sand'' may be preferable to ''Demon's Cauldron'' to increase his {{Stun|-}} resistance.
+* {{SB-DLC}}[[Shieldbreaker]] - Has great reach. Can negate rubble damage by using ''Serpent Sway''. [[Aegis Scale|Aegis Scales]] can also negate damage on marked targets.
+
+===Reasonable Choices===
+* [[Antiquarian]] - High DODGE. Note that ''Flashpowder'' in this case may be even more effective than ''Invigorating Vapours'' (-15 ACC versus +10 DODGE), but requires a trinket to be reliable.
+* [[Bounty Hunter]] - While ''Caltrops'' and {{Mark|-}} can greatly increase the damage Prophet takes, he requires a lot of support to survive the Prophet to begin with. That said, he has an excellent DODGE trinket in the ''Mask of the Timeless''.
+* [[Grave Robber]] - High DODGE and reach.
+* [[Jester]] - High DODGE and ''Finale''.
+* [[Highwayman]] - While he has great reach, he doesn't have any sustain and ''Pistol Shot'' deals relatively lower damage compared to other heroes.
+* [[Plague Doctor]] - Relatively fragile, but good back rank damage. ''Ashen Distillation'' is an excellent DODGE trinket.
+* [[Vestal]] - Can heal the entire party. One niche strategy uses four Vestals to stack ''Pray'', giving each Vestal 45% PROT. With some PROT trinkets and team-wide healing, they can destroy the pews and outlast the Prophet.<ref>Quad Vestal strategy example: https://www.youtube.com/watch?v=9v4xIdJn_R8</ref>
+
+===Discouraged Choices===
+* {{CC-DLC}}[[Flagellant]] - While the Prophet is weak to {{Bleed|-}}, the Flagellant is discouraged for the [[Ruins]]. Not to mention, many of the Flagellant's best sustain abilities are of limited use and impose heavy debuffs.
+
+== Gallery ==
+<gallery>
+Prophet.gif|Prophet's combat animation
+Prophet gibber.png|Fulminate
+Prophet attack.png|Prognostication/Eye On You
+Prophet_Sprite.png|Defending
+</gallery>
+
+== Trivia ==
+* During the loading screen narration, [[The Ancestor]] describes the Prophet as a "miscreant", but the text on screen reads "degenerate". In fact the subtitles are different in other parts of this intro too.
+
+==References==
+<references/>
+
+{{BossesNav}}
+[[Category:Unholy]]

@@ -1,0 +1,162 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfoboxBig
+| name = Swinetaur
+| image = [[File:Swinetaur.png|300px]]
+| enemyclass = [[Enemy_Type|Human]]/[[Enemy_Type|Beast]]
+| size = [[Size|Large]]
+| turns = [[File:turnticker.png]]
+| varA = Swinetaur
+| varB = Hulking<br/>Swinetaur
+| varC = Swinetaur<br/>Champion
+| hpA = 45
+| hpB = 63
+| hpC = 88
+| hpD = 54
+| hpE = 76
+| hpF = 106
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 21.25%
+| protectionA = 25%
+| protectionB = 40%
+| protectionC = 40%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 75%
+| stunB = 95%
+| stunC = 115%
+| blightA = 60%
+| blightB = 80%
+| blightC = 100%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 60%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 60%
+| movA = 100%
+| movB = 120%
+| movC = 140% 
+}}
+</div>
+
+The '''Swinetaur''' is a large enemy that appears in Veteran-tier or harder expeditions in the [[Warrens]]. This amalgamation of Swinefolk and centaur operates like a jousting knight, creating distance between itself and the party before charging at them, delivering a powerful blow with its spear to either the entire party at once, or to the frontmost hero — the force from such an impact is enough to send one flying.
+
+__TOC__
+== Behavior ==
+The Swinetaur can inflict massive area of effect damage, topped off with high HP and high protection status. However, it is extremely position-dependent, as its hardest-hitting attacks require it to charge at its enemies from the back ranks. Typically, it will start by using ''Trot Retreat'' to fall back to the rear, and then following up with ''Boar Rush'' or ''Pig Spear'' the next turn. Generally, you should try to stun him if you can, then quickly kill off the other enemies and destroy their corpses. Without anything to retreat behind, the Swinetaur will be trapped in the front ranks and forced to use its comparatively-weak ''Crunching Backhand''.
+{{clear}}
+
+==Abilities==
+This enemy does not appear in Apprentice level dungeons.
+
+<tabber>
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Pig Spear
+|attack1type=Melee
+|attack1req=3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=88.75
+|attack1crit=12
+|attack1damage=4-10
+|attack1effect=No Effect
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack2name=Boar Rush
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=1, 2.
+|attack2acc=88.75
+|attack2crit=16
+|attack2damage=8-16
+|attack2effect=[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 3<br/>[[File:Poptext_stun.png|20px]] 145% [[Stun]]
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack3name=Trot Retreat
+|attack3type=Ranged
+|attack3req=1, 2.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=8.75
+|attack3crit=0
+|attack3damage=0
+|attack3effect=No Effect
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+|attack4name=Crunching Backhand
+|attack4type=Melee
+|attack4req=1.
+|attack4tar=1, 2, 3, +50% +1 target.
+|attack4acc=78.75
+|attack4crit=12
+|attack4damage=5-9
+|attack4effect=[[File:Poptext_stun.png|20px]] 80% [[Stun]]
+|attack4self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Pig Spear
+|attack1type=Melee
+|attack1req=3, 4.
+|attack1tar=1+2+3+4.
+|attack1acc=102.5
+|attack1crit=14
+|attack1damage=6-13
+|attack1effect=No Effect
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack2name=Boar Rush
+|attack2type=Melee
+|attack2req=3, 4.
+|attack2tar=1, 2.
+|attack2acc=102.5
+|attack2crit=19
+|attack2damage=11-22
+|attack2effect=[[File:Poptext_move.png|20px]] 160% [[Move|Knockback]] 3<br/>[[File:Poptext_stun.png|20px]] 165% [[Stun]]
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 2
+|attack3name=Trot Retreat
+|attack3type=Ranged
+|attack3req=1, 2.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=22.5
+|attack3crit=0
+|attack3damage=0
+|attack3effect=No Effect
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+|attack4name=Crunching Backhand
+|attack4type=Melee
+|attack4req=1.
+|attack4tar=1, 2, 3, +60% +1 target.
+|attack4acc=92.5
+|attack4crit=14
+|attack4damage=6-13
+|attack4effect=[[File:Poptext_stun.png|20px]] 95% [[Stun]]
+|attack4self=No Effect
+}}
+</tabber>
+==Related Enemies==
+===Swinefolk===
+*[[Swine Chopper]]
+*[[Swine Slasher]]
+*[[Swine Wretch]]
+*[[Swine Drummer]]
+*[[Swine Skiver]]
+===Bosses===
+*[[Swine Prince]]
+*[[Wilbur]]
+*[[Flesh]]
+
+==Gallery==
+<gallery>
+Swinetaur.gif|Swinetaur's combat animation
+Swinetaur_charge.png|Using Pig Spear/Boar Rush
+Swinetaur_backhand.png|Using Crunching Backhand
+Swinetaur.png|Defending/Using Trot Retreat
+Swinetaur_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Beast]]
+[[Category:Human]]
+[[Category:Enemies]]
+[[Category:Swine]]

@@ -1,0 +1,225 @@
+{{ResponsiveFloat|[[File:Farmstead loading2.png|thumb|300px|center|One of the loading screens for the Farmstead]]}}
+{{Quote|Some blazing malevolence from beyond the stars has crashed upon the Miller’s farm. Lands that have, in past years, yielded rich harvests are now sown with a new and terrifying seed—an unrelenting crystalline consumption that inches outward from the mill with each passing season.|Red Hook Studios<ref>https://web.archive.org/web/20180512093831/http://www.darkestdungeon.com/harvest-moon</ref>}}
+The '''Farmstead''' is a [[Locations|location]] introduced the {{CoM-DLC|-}} DLC. Uniquely amongst locations, the Farmstead consists almost entirely of combat with no exploration whatsoever.
+
+==Overview==
+A Farmstead [[expedition]] consists of '''waves''' (combat encounters) with '''rooms''' in between. [[#Combat|Combat in the Farmstead has certain unique mechanics]]; notably, new enemies will constantly respawn to replace dead enemies until about ten enemies have been killed, at which point the wave will end and the party will be teleported to the next room. Each room contains a [[#Curios|curio]] which may heal the party, or reward [[Comet Shard]]s or other loot.
+
+A wave consists of enemies from the same location. The first wave will always be Husk enemies from the Farmstead, but later waves may contain enemies from the four main dungeons ([[Ruins]], [[Weald]], [[Cove]], [[Warrens]]) as well as the [[Darkest Dungeon (location)|Darkest Dungeon]].
+
+Waves are organised into '''wave groups'''. Most wave groups consist of two to three waves followed by a [[#Bosses|boss encounter]]. At the top right of the screen, a meter shows the current wave, wave group, and number of enemies killed.
+
+===Expeditions===
+There are three expeditions to the Farmstead. The first two, at Apprentice- and Veteran-level, are a tutorial to the Farmstead's mechanics:
+* The Apprentice expedition consists of a single wave with no boss encounter. This wave is longer than usual, ending after twenty kills instead of ten.
+* The Veteran expedition consists of a single wave group, ending with a boss battle against [[The Miller]].
+
+====Endless Harvest====
+Completing the first two Farmstead expeditions will unlock the Champion-level '''Endless Harvest''', a repeatable expedition in which the party fights endless waves of enemies until they are defeated or flee. The Endless Harvest starts with the following wave groups:
+* The first wave group has no boss.
+* The second wave group ends with a boss battle against [[The Miller]].
+* The third group ends with a boss battle against [[Fracture]] / [[The Sleeper]].
+* Subsequent groups will end with an encounter with a random boss, chosen from [[#Bosses|the section below]].
+
+===Additional Notes===
+No [[Firewood]] will be given for any Farmstead expedition. However, the party may [[Camping|camp]] at the ''[[#Miller's Hearth|Miller's Hearth]]'' curio when it appears.
+
+Many normal mechanics do not exist in the Farmstead, including:
+* [[Scouting]]
+* [[Corridors]] (and {{Trap|-}}s, {{Hunger|-}}, {{Obstacle|-}}s, etc...)
+* [[Stalling]]
+* [[Night-Time Ambush]] or {{SB-DLC}} [[Shieldbreaker/Nightmares|Shieldbreaker Nightmares]]
+* Content from {{CC-DLC|-}} DLC will almost never appear:
+** [[The Blood]] drops extremely rarely in the Farmstead, so it is not advised to bring [[Crimson Curse|cursed]] heroes on long expeditions.
+** Strangely, the [[Crocodilian]] may appear as a boss even if {{CC-DLC|-}} DLC is not installed.
+
+Notably, going to the [[#Endless Harvest|Endless Harvest]] will ''not'' cause a week to pass in the [[Hamlet]]. A hero placed in the [[Sanitarium]] or [[Abbey]], for example, will not be treated or have their stress reduced after an Endless expedition. One exception to this rule is that [[expeditions]] and their objectives and rewards will still be re-rolled.<!-- TODO: double-check whether this affects town events, Vvulf, and Shrieker -->
+
+==Combat==
+Combat in the Farmstead differs from other areas. One major difference is the '''reinforcement''' mechanic: killing an enemy will cause enemies to spawn at the [[#End-of-Round Mechanics|end of the next round]], filling all available spaces. This only occurs during normal waves; there are no reinforcements in boss encounters.
+
+At the [[#End-of-Round Mechanics|end of a round]], every enemy [[corpse]] will become a [[Crystalline Aberration]]. On its turn, the Crystalline Aberration will explode, dealing heavy damage and stress, so it is a high priority to destroy it.
+
+Once ten enemies are killed (not including Crystalline Aberrations), at the [[#End-of-Round Mechanics|end of the round]] a [[Sleeper's Dream]] will spawn, which will teleport the party to the next room, ending the wave. If more than ten enemies are killed, that number will be removed from the next wave's required kills. For example, killing twelve enemies will cause the next wave to end after eight kills.
+
+A skill with a per-battle use limit will only refresh at the end of a wave group, so the party cannot use, for example, ''[[Man-at-Arms (Darkest Dungeon)#Bolster|Bolster]]'', every single wave. The only exceptions are the Abomination's ''[[Abomination (Darkest Dungeon)#Transform|Transform]]'' and the Runaway's ''[[Runaway (Darkest Dungeon)#Controlled Burn|Controlled Burn]]''. Both of these skills will refresh every single wave.
+
+The [[Light Meter]] is replaced by various [[#Lighting Effects|lighting effects]].
+
+Unlike in other areas, there is no penalty for fleeing combat.
+
+===Hero Death===
+In the Endless Harvest, death is temporary: if a [[Heroes (Darkest Dungeon)|hero]] suffers a [[Death|deathblow]], they will not die permanently but will instead become "Lost in Time and Space" and will reappear in the [[Hamlet]] after a week or two. This is functionally identical to how heroes can go missing after certain Stress Relief activities.
+
+Note, importantly, that heroes '''can''' die in the first two (Apprentice- and Veteran-level) Farmstead missions.
+
+Losing all heroes due to a party wipe will cause all [[trinkets]] and inventory items to be lost as well. Trinkets may be recovered from the [[Shrieker]], but inventory items are lost forever.
+
+A hero who "dies" will lose their [[Quirks (Darkest Dungeon)#Prismatic Quirks|Prismatic Quirks]], which will be added back to the [[Thing from the Stars]]' quirk pool.
+
+===Lighting Effects===
+In the Farmstead, the [[Light Meter]] does not exist and is replaced with one of the following '''Lighting Effects''':
+{| class="wikitable"
+! colspan="3" class="tabletitle" | '''Lighting Effects'''
+|-
+| class="tablebg" style="text-align: center;" | '''Name'''
+| class="tablebg" style="text-align: center;" | '''Hero Effects'''
+| class="tablebg" style="text-align: center;" | '''Monster Effects'''
+|-
+! class="accent1tablecell" style="text-align: left;" | [[File:Torch Miasma.png|30px]]  <span style="color: paleturquoise">Farmstead Miasma</span>
+| style="text-align: left;" |
+* -10% <span style="color: green">Healing</span> Received
+* +10% '''Stress'''
+| style="text-align: center;" | None
+|-
+! class="accent1tablecell" style="text-align: left;" | [[File:Torch Blazing.png|30px]]  <span style="color: royalBlue">Blazing</span>
+| style="text-align: left;" |
+* +20% DMG vs Marked
+* +20% <span style="color: orange">Debuff</span> Skill Chance
+| style="text-align: left;" |
+* +3 SPD
+* +10% PROT
+|-
+! class="accent1tablecell" style="text-align: left;" | [[File:Torch Haunting.png|30px]]  <span style="color: palegreen">Haunting</span>
+| style="text-align: left;" |
+* +15% <span style="color: GreenYellow">Blight</span> Skill Chance
+* +10% '''Stress'''
+| style="text-align: left;" |
+* +15% <span style="color: GreenYellow">Blight</span> Skill Chance
+* +10 DODGE
+|-
+! class="accent1tablecell" style="text-align: left;" | [[File:Torch Gleaming.png|30px]]  <span style="color: #f92e2e">Gleaming</span>
+| style="text-align: left;" |
+* +15% <span style="color: red">Bleed</span> Skill Chance
+* +15% <span style="color: green">Healing</span> Skills
+| style="text-align: left;" |
+* +15% <span style="color: red">Bleed</span> Skill Chance
+* +5% CRT
+|-
+! class="accent1tablecell" style="text-align: left;" | [[File:Torch Splender.png|30px]]  <span style="color: khaki">Splendorous</span>
+| style="text-align: left;" |
+* +5% '''Virtue''' Chance
+* +20% '''Stress''' Skills
+| style="text-align: left;" |
+* -10% <span style="color: red">Bleed</span> Resist
+* -10% <span style="color: GreenYellow">Blight</span> Resist
+|}
+
+When fighting against a wave of enemies from the Farmstead, the effect will always be ''Farmstead Miasma''. Otherwise the effect will be randomly selected at the beginning of a wave.
+
+For the purposes of [[trinkets]] and [[quirks]], the [[Light Meter]] is considered to be 100. Additionally, the {{CC-DLC|[[Cartographer's Camp]]}} has no effect in the Farmstead.
+
+===Reflections===
+Each Endless Harvest expedition also has an '''Endgame Condition''', also known as a '''Reflection''', which will activate after 200 kills and will increase combat difficulty:
+{| class="wikitable"
+! colspan="3" class="tabletitle"| '''Reflections'''
+|-
+| class="tablebg" style="text-align: center;" | '''Name'''
+| class="tablebg" style="text-align: center;" | '''Hero Effects'''
+| class="tablebg" style="text-align: center;" | '''Monster Effects'''
+|-
+! class="accent1tablecell" style="text-align: left;" | Unbearable Reflection
+| style="text-align: left;" |
+* +33% '''Stress'''
+* -33% '''Stress''' Skills
+| style="text-align: left;" |
+* +4 SPD
+|-
+! class="accent1tablecell" style="text-align: left;" | Reflection of Decay
+| style="text-align: left;" |
+* -50% <span style="color: green">Healing</span>
+| style="text-align: left;" |
+* +15% PROT
+* +25% <span style="color: yellow">Stun</span> Resist
+* +25% <span style="color: orange">Debuff</span> Resist
+|-
+! class="accent1tablecell" style="text-align: left;" | Sanguine Reflection
+| style="text-align: left;" |
+* -8% Deathblow Resist
+| style="text-align: left;" |
+* +7.5% CRT
+* +3 SPD
+|-
+! class="accent1tablecell" style="text-align: left;" | Reflection Obscura
+| style="text-align: left;" |
+* -20% '''Stress'''
+* -20% <span style="color: green">Healing</span>
+| style="text-align: left;" |
+* +10% PROT
+* +25% DMG
+|}
+
+The particular Reflection is determined at the beginning of an expedition. Reflections stack with [[#Lighting Effects|lighting effects]], potentially greatly increasing difficulty (+7 SPD or + 12.5% CRIT for monsters, for example).
+
+===End-of-Round Mechanics===
+Farmstead end-of-round mechanics occur in the following order: [[Sleeper's Dream]], then reinforcements, then [[Crystalline Aberration]]s.
+* First, the kill count is considered: if a Sleeper's Dream spawns, the wave will end and the following steps will be skipped.
+* If reinforcements spawn, then they will fill all available spaces, removing any [[Corpse]]s and preventing Crystalline Aberrations from spawning.
+* Reinforcements will not spawn on two consecutive rounds. For example, killing an enemy on round 4 will cause reinforcements to spawn at the end of round 5, and also prevent reinforcements on round 6 even if an enemy is killed on round 5.
+* Lastly, if none of the above apply, then a unique battle effect, ''Seeds of Madness'', will replace all enemy corpses with Crystalline Aberrations. Size 2 corpses will be replaced with two aberrations.
+
+Note that the [[Bone Bearer]]'s ''Unholy Rally'' and the [[Hateful Virago]]'s ''From Death Comes Life'' occur before any of the Farmstead's end-of-round mechanics, potentially preventing some reinforcements or Crystalline Aberrations from spawning.
+
+==List of Farmstead Enemies==
+{{#lst:Enemies (Darkest Dungeon)|farmstead}}
+
+===Bosses===
+{{Outdated|* A lot of other bosses may appear, including the [[Hag]], [[Drowned Crew]], [[Necromancer]], etc. We should update the list.}}<!--Comment from older version of the article: For later waves, the boss is chosen randomly from a pool, which includes the [[Thing From The Stars]], the [[Shambler]], the [[Crocodilian]] (even if Crimson Court DLC is/isn’t installed) the [[Shrieker]], the [[Collector]], the [[Swine Prince|Swine God]], the [[Flesh]], the [[Necromancer]], the [[Prophet]], the [[Hag]], the [[Brigand Pounder]], the [[Siren]], the [[Drowned Crew]], and [[Brigand Vvulf]] (only if [[Wolves at the Door]] mission is completed). Additionally, the [[Fracture]] can appear again.-->
+
+{| class="wikitable sortable mw-collapsible mw-expanded"
+! style="background:#610804; font-weight:bold;" colspan="8" |Random Bosses Pool
+|-
+! Enemy
+! HP
+! DODGE
+! PROT
+! SPD
+! Type
+! class="unsortable" width=23% | Resistances
+! class="unsortable" width=23%  | Abilities
+{{#lst:Enemies (Darkest Dungeon)|farmsteadboss1}}
+{{#lst:Enemies (Darkest Dungeon)|farmsteadboss2}}
+{{#lst:Enemies (Darkest Dungeon)|farmsteadboss3}}
+{{#lst:Enemies (Darkest Dungeon)|farmsteadboss4}}
+{{#lst:Enemies (Darkest Dungeon)|farmsteadboss5}}
+{{#lst:Enemies (Darkest Dungeon)|farmsteadboss6}}
+|}
+
+==Curios==
+{{Curios/Table|farmstead}}
+
+==Strategy==
+Party composition depends on the overall goal of the expedition. If the goal is merely to kill [[The Sleeper]] to farm [[Items#Heirlooms|Memories]], then many easily accessible compositions will work. However, surviving beyond 1000 kills will require more planning.
+
+It is not recommended to bring heroes that depend on limited-use skills, most notably the {{CC-DLC|[[Flagellant]]}}.
+
+A commonly used beginner party is [[Vestal]] / [[Jester]] / [[Shieldbreaker]] / Shieldbreaker, though this has many weaknesses and is not recommended for long expeditions. In most cases the Vestal and Jester can out-heal any damage and stress suffered, but the party is weak to certain kinds of disruption (for example, shuffle), and the heroes have low health, low damage, and few ways to mitigate enemy actions (using {{Stun|-}}, for example).
+
+A safer and more efficient composition is [[Arbalest]] / [[Jester]] / [[Houndmaster]] / [[Occultist]]. [https://www.youtube.com/watch?v=Uywhtdg76RU&list=PL9fBOVW0Qwa8JupKuDCxwdvMerGcrX36p&index=21 This video] demonstrates the party's effectiveness during the Veteran [[Miller]] expedition, as well as generally effective tactics for the Farmstead:
+* Raw damage is somewhat less important than disabling enemies, or reducing their effectiveness with {{Stun|-}}s, {{Debuff|-}}s, and DODGE.
+* Generally only one priority enemy is killed per round to reduce the number of reinforcements and [[Crystalline Aberration]]s. The main exception is when near the kill limit, it becomes better to rush kills and quickly end the wave.
+* [[Critical Hit]]s and {{Bleed}}{{Blight}} damage over time are used to prevent [[corpse]]s. Also, an enemy that is killed on a round when reinforcements spawn [[#End-of-Round Mechanics|will not spawn an aberration]].
+* Ideally only two weak enemies get to act each round. Often these are kept alive on purpose, and repeatedly {{Stun|-}}ned and {{Debuff|-}}ed.
+* Once enemies are sufficiently weakened, remaining actions are used to heal damage and stress.
+
+====Long Expeditions====
+By far the most demonstrably successful party compositions are [[Antiquarian]] / [[Man-at-Arms]] parties that heavily boost DODGE. The following have survived tens of thousands of kills in the Endless Harvest:
+* TheRealMe's "Immortal [[Plague Doctor]]" team: Plague Doctor / Antiquarian / Crusader / Man-at-Arms
+** [https://blog.naver.com/mrnohjr/224252820610 Guide]
+** [https://www.youtube.com/playlist?list=PL9fBOVW0Qwa9AQvMBMl7RqsT0R-f1_UAR YouTube playlist]
+* ThickVeinySausage's team, which inspired the above: Antiquarian / Houndmaster / Occultist / Man-at-Arms
+** [https://www.reddit.com/r/darkestdungeon/comments/16zu03o/potentially_the_end_of_endless_harvest/ Reddit discussion]
+
+See the links for more information about tactics and trinket choices.
+
+The most useful [[provisions]] for longer expeditions are [[Food]], which is required for [[Camping]] at the ''Miller's Hearth'', and [[Skeleton Key]]s, which can be used to get more supplies from the ''Stockpile''. Most other combat items are useful. There is no need to bring [[Torch]]es or [[Shovel]]s.
+
+{{Disease|-}} is a major problem on longer expeditions, and [[camping skills]] that remove disease become especially useful.
+
+====Skill Swapping====
+It is possible to swap skills at the beginning of a Farmstead battle by opening the character screen when entering a room: see [https://blog.naver.com/mrnohjr/223641123154 this page] for a demonstration. Using this trick, is possible to determine the boss or dungeon based on the [[Ancestor]]'s narration and screen background, so skills can be selected to counter the specific battle.
+
+{{LocationsNav}}
+
+==References==
+<references/>

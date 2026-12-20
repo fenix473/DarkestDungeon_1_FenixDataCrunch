@@ -1,0 +1,121 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Cultist Brawler
+| image = [[File:Cultist brawler.sprite.combat.png|150px]]
+| turns = {{turn}}
+| enemyclass = [[Enemy Type|Human]]
+| size = 1
+| stealth = No
+| varA = Cultist<br>Brawler
+| varB = Cultist<br>Gladiator
+| varC = Cultist<br>Champion
+| hpA = 15
+| hpB = 21
+| hpC = 29
+| dodge = 0
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stun = 25
+| blight = 20
+| bleed = 20
+| debuff = 15
+| mov = 25
+}}
+</div>
+The [[Cultist Brawler]] is a [[Enemy Type#Human|Human]] type enemy that can be found in any area, usually accompanied by [[Cultist Acolyte|Cultist Acolytes]], and will almost always spawn in the first and second ranks. While they aren't particularly tough nor hard-hitting, they do have a good chance to inflict [[Bleeding|Bleed]] and a debuff that makes heroes more vulnerable to incoming [[Stress]], priming the victim for the [[Cultist Acolyte|Acolytes']] ''Stressful Incantation''. They're also more dangerous to marked heroes, and the higher the difficulty, the more likely they are to take advantage of this.
+
+__TOC__
+==Behavior==
+The Brawler has two mutually exclusive attacks, making its attack pattern very predictable. It will use ''Rend for the Old Gods'' in the front two positions, and ''Stumbling Scratch'' in the back. It has a 2x/3x/4x chance depending on difficulty to prioritize [[mark|marked]] targets with ''Rend for the Old Gods'', which also deals slightly more damage against marks.
+
+==Strategy==
+Overall, these enemies are only the helping hand of their Acolyte allies and are not a major threat. Though frail compared to the more eldritch creatures, their health pool can still be quite an irritant as dispatching these foes can require the turns of two heroes, save for the killing blow of a critical strike. 
+
+If a quick kill isn't possible, there is merit in pushing them to the back ranks, forcing them to waste a turn on a much weaker attack getting back to the front lines, and possibly displacing a more fragile Acolyte to the front where your heroes' blades wait.
+{{clear}}
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Rend for the Old Gods
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1,2
+|attack1acc=72.5
+|attack1crit=12
+|attack1damage=2-4<br>{{EnemyEffect|vmark|val=50}}
+|attack1effect={{EnemyEffect|bleed|p=100|val=1|dur=3}}<br>{{EnemyEffect|debuff|p=100|val=+10% <b>Stress</b>|dur=3}}
+|attack1self={{EnemyEffect|forward|val=1}}
+|attack2name=Stumbling Scratch
+|attack2type=Melee
+|attack2req=3,4
+|attack2tar=1,2
+|attack2acc=42.5
+|attack2crit=0
+|attack2damage=2-4
+|attack2effect=
+|attack2self={{EnemyEffect|forward|val=1}}
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Rend for the Old Gods
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1,2
+|attack1acc=78.75
+|attack1crit=16
+|attack1damage=3-5<br>{{EnemyEffect|vmark|val=50}}
+|attack1effect={{EnemyEffect|bleed|p=120|val=2|dur=3}}<br>{{EnemyEffect|debuff|p=120|val=+15% <b>Stress</b>|dur=3}}
+|attack1self={{EnemyEffect|forward|val=1}}
+|attack2name=Stumbling Scratch
+|attack2type=Melee
+|attack2req=3,4
+|attack2tar=1,2
+|attack2acc=48.75
+|attack2crit=0
+|attack2damage=3-5
+|attack2effect=
+|attack2self={{EnemyEffect|forward|val=1}}
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Rend for the Old Gods
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1,2
+|attack1acc=92.5
+|attack1crit=19
+|attack1damage=4-7<br>{{EnemyEffect|vmark|val=50}}
+|attack1effect={{EnemyEffect|bleed|p=140|val=3|dur=3}}<br/>{{EnemyEffect|debuff|p=140|val=+20% <b>Stress</b>|dur=3}}
+|attack1self={{EnemyEffect|forward|val=1}}
+|attack2name=Stumbling Scratch
+|attack2type=Melee
+|attack2req=3,4
+|attack2tar=1,2
+|attack2acc=62.5
+|attack2crit=0
+|attack2damage=4-7
+|attack2effect=
+|attack2self={{EnemyEffect|forward|val=1}}
+}}
+</tabber></div>
+==Gallery==
+<gallery>
+Cultist-brawler.gif|Cultist Brawler's combat animation
+Cultist Brawler Attack.png|Cultist Brawler's attack
+Cultist Brawler.png|Cultist Brawler defending
+Cultist Brawler Dead.png|Cultist Brawler's corpse.
+</gallery>
+
+{{EnemyNav}}
+[[Category:Human]]

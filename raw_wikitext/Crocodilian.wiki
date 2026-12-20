@@ -1,0 +1,378 @@
+{{CourtyardTabs/BurnTheHives}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Crocodilian
+| image =  [[File:Crocodilian.png|300px]]
+| turns = [[File:Turnticker.png]][[File:Turnticker.png]]
+| enemyclass = [[Enemy_Type|Bloodsucker]]
+| size = [[Size|Average]] (1)
+| varA = Crocodilian
+| varB = Crocodilian
+| varC = Crocodilian
+| hpA = 109
+| hpB = 164
+| hpC = 223
+| hpD = 131
+| hpE = 197
+| hpF = 268
+| NG+ = Bloodmoon
+| dodgeA = 10
+| dodgeB = 18.75
+| dodgeC = 32.5
+| protectionA = 10%
+| protectionB = 10%
+| protectionC = 10%
+| speedA = 7
+| speedB = 8
+| speedC = 9
+| stunA = 50%
+| stunB = 70%
+| stunC = 90%
+| blightA = 80%
+| blightB = 100%
+| blightC = 120%
+| bleedA = 50%
+| bleedB = 70%
+| bleedC = 90%
+| debuffA = 75%
+| debuffB = 95%
+| debuffC = 115%
+| movA = 35%
+| movB = 55%
+| movC = 75% 
+}}
+</div>
+
+{{Quote|A hideous mutation, unnatural and abhorrent.
+[[File:Narration_cc_courtyard_crocodile.wav|60px]]|The Ancestor.}}
+
+The '''Crocodilian''' is a dangerous Bloodsucker [[Boss|mini-boss]] that appears in several {{CC-DLC|[[Courtyard]]}} missions and in the {{CoM-DLC|[[Endless Harvest]]}}.
+
+__TOC__
+
+==Description==
+The Crocodilian resembles a crocodile with insectoid legs. Unlike the rest of the [[Courtyard]], the battle with the Crocodilian takes place in a swamp or marsh filled with various [[#Vegetation|plants]].
+
+==Behavior==
+The Crocodilian appears in each of the each of the main quest expeditions to the [[Courtyard]], including the initial Apprentice-level mission. Because the Crocodilian is a mini-boss, it does not appear in the mission preview when selecting a new expedition; its location is also not marked with a skull icon on the mini-map (like a normal boss) when navigating the dungeon. This can lull players into a false sense of security: the Crocodilian is easily as dangerous, or more dangerous, than many Courtyard bosses.
+
+The Crocodilian has two standard attacks (''Teeth Rake'', ''Swarming Corruption''), two self-buff/setup actions (''Lurking Fear'', ''Submerge''), and a very powerful ultimate attack, ''Apex Predator'':
+* ''Teeth Rake'' can only be used in ranks 1-3, deals medium to high damage and {{Bleed|-}} on a single hero, and {{Move|pull}}s them forward 2 ranks.
+* ''Swarming Corruption'' can only be used in ranks 2-4, deals low to medium damage to the entire party, and {{Debuff|-}}s ACC.
+* ''Lurking Fear'' moves it to the middle ranks.
+* ''Submerge'', only usable in the middle ranks, heals it and greatly increases its DODGE.
+* Its ultimate attack, ''Apex Predator'', can only be used after ''Submerge''. ''Apex Predator'' has very high ACC and CRIT and deals a large amount of damage to multiple heroes.
+
+On the first round, the Crocodilian will always use ''Swarming Corruption'' and ''Lurking Fear''. Afterwards, it will use random skills.
+
+The Crocodilian is resistant to {{Debuff|-}}s and {{Blight|-}}, and relatively more vulnerable to {{Bleed|-}}, {{Stun|-}} and {{Move|-}}.
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Swarming Corruption
+|attack1type=ranged
+|attack1req=2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=82.5
+|attack1crit=0
+|attack1damage=1-6
+|attack1effect=[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +8<br/>[[File:Poptext_debuff.png|20px]] 100% [[Debuff]] -10 ACC
+|attack1self=
+|attack2name=Teeth Rake
+|attack2type=Melee
+|attack2req=1, 2, 3
+|attack2tar=2, 3, 4
+|attack2acc=92.5
+|attack2crit=6
+|attack2damage=4-8
+|attack2effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 2<br/>[[File:Tray_afflicted.png|20px]] 80% [[Stress]] +9<br/>[[File:Poptext_move.png|20px]] 115% [[Move|Pull]] 2
+|attack2self=
+|attack3name=Submerge
+|attack3type=Support
+|attack3req=2, 3
+|attack3tar=None
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=
+|attack3self=[[File:Skill_attribute_heal.png|20px]] Heal 12<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +35 DODGE  
+|attack4name=Lurking Fear
+|attack4type=support
+|attack4req=1, 4
+|attack4tar=None
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1 (if at rank 4)<br/>[[File:Poptext_move.png|20px]] [[Move|Back]] 1 (if at rank 1,2,3)<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +20% DMG, +10% PROT
+|attack5name=Apex Predator*
+|attack5type=
+|attack5req=1, 2, 3, 4
+|attack5tar=1, 2, 3, 4, 35% +1 target
+|attack5acc=99.5
+|attack5crit=12
+|attack5damage=11-13
+|attack5effect=
+|attack5self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Swarming Corruption
+|attack1type=ranged
+|attack1req=2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=88.75
+|attack1crit=0
+|attack1damage=2-7
+|attack1effect=[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +10<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]] -12 ACC
+|attack1self=
+|attack2name=Teeth Rake
+|attack2type=Melee
+|attack2req=1, 2, 3
+|attack2tar=2, 3, 4
+|attack2acc=98.75
+|attack2crit=12
+|attack2damage=5-11
+|attack2effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 3<br/>[[File:Tray_afflicted.png|20px]] 80% [[Stress]] +10<br/>[[File:Poptext_move.png|20px]] 135% [[Move|Pull]] 2
+|attack2self=
+|attack3name=Submerge
+|attack3type=Support
+|attack3req=2, 3
+|attack3tar=None
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=
+|attack3self=[[File:Skill_attribute_heal.png|20px]] Heal 15<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +45 DODGE 
+|attack4name=Lurking Fear
+|attack4type=support
+|attack4req=1, 4
+|attack4tar=None
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1 (if at rank 4)<br/>[[File:Poptext_move.png|20px]] [[Move|Back]] 1 (if at rank 1,2,3)<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +22% DMG, +15% PROT
+|attack5name=Apex Predator*
+|attack5type=
+|attack5req=1, 2, 3, 4
+|attack5tar=1, 2, 3, 4, 40% +2 target
+|attack5acc=105.75
+|attack5crit=16
+|attack5damage=14-18
+|attack5effect=
+|attack5self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Swarming Corruption
+|attack1type=ranged
+|attack1req=2, 3, 4
+|attack1tar=1+2+3+4
+|attack1acc=102.5
+|attack1crit=0
+|attack1damage=3-10
+|attack1effect=[[File:Tray_afflicted.png|20px]] 90% [[Stress]] +12<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]] -15 ACC
+|attack1self=
+|attack2name=Teeth Rake
+|attack2type=Melee
+|attack2req=1, 2, 3
+|attack2tar=2, 3, 4
+|attack2acc=112.5
+|attack2crit=14
+|attack2damage=7-15
+|attack2effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 4<br/>[[File:Tray_afflicted.png|20px]] 80% [[Stress]] +12<br/>[[File:Poptext_move.png|20px]] 155% [[Move|Pull]] 3
+|attack2self=
+|attack3name=Submerge
+|attack3type=Support
+|attack3req=2, 3
+|attack3tar=None
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=
+|attack3self=[[File:Skill_attribute_heal.png|20px]] Heal 18<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +55 DODGE Cures [[Bleed]]/[[Blight]]
+|attack4name=Lurking Fear
+|attack4type=support
+|attack4req=1, 4
+|attack4tar=None
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1 (if at rank 4)<br/>[[File:Poptext_move.png|20px]] [[Move|Back]] 1 (if at rank 1,2,3)<br/>[[File:Poptext_buff.png|20px]] [[Buff]]: +25% DMG, +15% PROT
+|attack5name=Apex Predator*
+|attack5type=
+|attack5req=1, 2, 3, 4
+|attack5tar=1, 2, 3, 4, 45% +2 target
+|attack5acc=119.5
+|attack5crit=19
+|attack5damage=20-24
+|attack5effect=
+|attack5self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+}}
+</tabber>
+
+===Notes===
+* ''Apex Predator'' can only be used after ''Submerge''.
+
+==Vegetation==
+The Crocodilian is always accompanied by three plants. These plants do not take any actions, but are nigh-invulnerable occupy space, preventing heroes from permanently manipulating the Crocodilian's position by clearing up spots in the formation.
+{|
+|
+{{EnemyInfobox
+| name = Bulrush
+| image =  [[File:Bulrush.png|90px]]
+| turns = None.
+| enemyclass = [[Enemy_Type|Vegetation]]
+| size = [[Size|Normal]]
+| varA = Bulrush
+| varB = Bulrush
+| varC = Bulrush
+| hpA = 100
+| hpB = 150
+| hpC = 205
+| hpD = 120
+| hpE = 180
+| hpF = 246
+| NG+ = Bloodmoon
+| dodgeA = 200
+| dodgeB = 208.75
+| dodgeC = 222.5
+| protectionA = 200%
+| protectionB = 200%
+| protectionC = 200%
+| speedA = 0
+| speedB = 0
+| speedC = 0
+| stunA = 215%
+| stunB = 235%
+| stunC = 260%
+| blightA = 200%
+| blightB = 220%
+| blightC = 245%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 200%
+| debuffB = 220%
+| debuffC = 245%
+| movA = 200%
+| movB = 220%
+| movC = 245% 
+}}
+|
+{{EnemyInfobox
+| name = Cattail
+| image =  [[File:Cattail.png|100px]]
+| turns = None.
+| enemyclass = [[Enemy_Type|Vegetation]]
+| size = [[Size|Normal]]
+| varA = Cattail
+| varB = Cattail
+| varC = Cattail
+| hpA = 100
+| hpB = 150
+| hpC = 205
+| hpD = 120
+| hpE = 180
+| hpF = 246
+| NG+ = Bloodmoon
+| dodgeA = 200
+| dodgeB = 208.75
+| dodgeC = 222.5
+| protectionA = 200%
+| protectionB = 200%
+| protectionC = 200%
+| speedA = 0
+| speedB = 0
+| speedC = 0
+| stunA = 215%
+| stunB = 235%
+| stunC = 260%
+| blightA = 200%
+| blightB = 220%
+| blightC = 245%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 200%
+| debuffB = 220%
+| debuffC = 245%
+| movA = 200%
+| movB = 220%
+| movC = 245% 
+}}
+|}
+
+==Loot==
+When defeated, it will always drop a (non-[[Shieldbreaker]]) [[Trinkets (Darkest Dungeon)#Trinket Sets|set trinket]].
+
+==Strategy==
+The biggest threat when fighting the Crocodilian is ''Apex Predator'', which is notorious for being able to bring multiple heroes to {{DeathsDoor|-}} at once. Thankfully, it requires two setup actions (''Lurking Fear'' and ''Submerge''), so most strategies involve moving the Crocodilian out of the middle ranks so that it cannot ''Submerge''.
+
+A few things are required to defeat the Crocodilian safely and consistently:
+# Preventing ''Submerge'' with {{Move|-}} or {{Stun|-}}. {{Move|pull|2}} or {{Move|knockback|2}} is usually required to move it to rank 1 or rank 4. Redundancy is important, and it is recommended to bring multiple heroes with these {{Move}}/{{Stun}} abilities, because:
+## Even with the right trinkets, {{Move}}/{{Stun}} effects can fail.
+## The Crocodilian has multiple actions per round, so if only one or two heroes have {{Move}}/{{Stun}} abilities to counter it, an unlucky turn order can prevent them from acting in time.
+# Dealing large amounts of damage to rank 1 and 4. Again redundancy is recommended; it is usually better to be able to target both front and back ranks, instead of just focusing on one.
+# Rank-flexibility. ''Teeth Rake'' can heavily disrupt the hero formation, so rank-flexible heroes are generally stronger; or at least, heroes that are less vulnerable to being {{Move|pull}}ed.
+
+An example of a standard party that counters the Crocodilian is [[Plague Doctor (Darkest Dungeon)|Plague Doctor]], [[Houndmaster (Darkest Dungeon)|Houndmaster]], [[Occultist (Darkest Dungeon)|Occultist]], and {{SB-DLC|[[Shieldbreaker (Darkest Dungeon)|Shieldbreaker]]}}:
+* The Shieldbreaker can {{Move|pull}} and deal damage.
+* The Occultist can {{Move|pull}}, {{Stun|-}}, and heal.
+* The Houndmaster will {{Guard|-}} the Plague Doctor to prevent her from being moved out of position. He can also deal damage.
+* The Plague Doctor can {{Move|shuffle}}/{{Stun|-}}, heal {{Bleed|-}}, and deal {{Blight|-}}.
+
+Lastly, a DODGE party with heavy investment in DODGE trinkets can also trivialise the encounter. One example is TheRealMe's "Immortal Plague Doctor" party, consisting of the [[Plague Doctor (Darkest Dungeon)|Plague Doctor]], [[Antiquarian (Darkest Dungeon)|Antiquarian]], [[Crusader (Darkest Dungeon)|Crusader]], and [[Man-at-Arms (Darkest Dungeon)|Man-at-Arms]]. (See also [[Farmstead#Strategy]].)
+
+==Team Selection==
+===Preferred Heroes===
+* [[Abomination]] - Deals the highest base damage when Transformed to Rank 1-3 with Rage and can reposition with Slam. Slam also allows the Abomination to push the Crocodilian into Rank 4 as a last ditch effort to prevent Apex Predator; however, this will move the Crocodilian out of the Abomination's reach. Can provide decent support even in human form, especially when equipped with Broken Key to stun the Crocodilian. 
+* [[Bounty Hunter]] - One of the strongest disruptors in the game, especially with ''Vengeful Kill List'' greatly increasing his {{Move|-}} chance. Can completely counter the Crocodilian by using a combination of Uppercut and Come Hither. Flashbang can serve as a replacement, but its random shuffle may leave the Crocodilian in the middle ranks. The Bounty Hunter provides good damage, especially when the Crocodilian is marked. He will pretty much never be out of position, since he works in any rank from 1-3, but be mindful of Uppercut, since it can only be used in ranks 1 and 2.
+* [[Crusader]] - Basically immune to shuffles and can hit the front ranks hard with Smite. Battle Heal can be used to heal anyone regardless of the Crusader's position. His low speed can also be advantageous in that it allows him to stun the Crocodilian at the very end of a turn, buying more time for other heroes to move it on the next turn.
+* {{CC-DLC|[[Flagellant]]}} - Can hit the Crocodilian with very big bleeds, especially Exsanguinate. Reclaim is a great way to counter the bleed that Teeth Rake applies; its healing over time triggers before damage over time, getting a hero off Death's Door before the bleed has a chance to deliver a Deathblow. The Flagellant can also recover fairly well from shuffles, as he can move all the way to Rank 1 in a single turn.
+* [[Grave Robber]] - Very resistant to being moved around and helps reposition your team if needed with a combination of Lunge and Shadow Fade. Lunge is also a good source of raw damage.
+* [[Highwayman]] - Very resistant to being moved since he can hit any rank from almost any rank. Point Blank shot is very inflexible, however, so it's usually better to start him in the back and have him slowly move forward with Duelist's Advance, mixing in Open Vein to bleed the Crocodilian if it happens to be at the front.
+* [[Houndmaster]] - Highly rank-flexible, with great defence (''Guard Dog''), {{Stun|-}} (''Blackjack''), and decent attack (''Hound's Rush'').
+* [[Occultist]] - Very strong {{stun|-}} (''Hands from the Abyss'') with ''Demon's Cauldron'' and/or ''Vial of Sand''. ''Daemon's Pull'' is a good {{Move|pull}}. ''Wyrd Reconstruction'' can heal from any position, though (notoriously) unreliably.
+* [[Plague Doctor]] - ''Disorienting Blast'' is somewhat unreliable, with a 2/3 chance to move the Crocodilian out of position, but even if that doesn't work, the {{Stun|-}} is still very useful. The standard Courtyard build (''Blasphemous Vial'', ''Dazzling Mirror'') greatly increases her stun chance and works very well here. ''Battlefield Medicine'' can prevent a lot of {{Bleed|-}} damage. Unfortunately she is position-dependent, so it is best to pair her with heroes that can {{Guard|-}} her or move {{Move|forward}} to restore the formation. Replacing ''Dazzling Mirror'' with {{CoM-DLC}} ''Ashen Distillation'' is also very strong in a DODGE party.
+* {{SB-DLC|[[Shieldbreaker]]}} - Puncture can be used from any position to pull the Crocodilian to the front, and unlike other pulls, Puncture even works on Rank 2. She can also block damage with Serpent Sway and deal solid damage to the Crocodilian no matter where it is.
+
+===Reasonable Choices===
+* [[Antiquarian]] - As with many other bosses, a DODGE-based strategy can trivialise the fight. Note that this requires significant investment in DODGE trinkets.
+* [[Hellion]] - Somewhat position reliant. As long as she stays in Rank 1, she can hit the Crocodilian anywhere for good damage, but she loses more and more of her kit as she gets pushed backward. Bleed Out in particular can deal massive damage, but it requires perfect positioning.
+* [[Jester]] - Battle Ballad is just good enough to warrant bringing a Jester. He provides little offense, since the only way he can hit Rank 1 is Dirk Stab. Finale is a big finisher that, when used too early, will make Jester a sitting target due to the heavy debuffs. He is also very fragile and can die very quickly to Teeth Rake. If you really can't think of anything else to put in Rank 3, bring Jester and press Battle Ballad as much as possible before he gets moved out of the back. Be mindful that Slice Off and Harvest only works when the Jester and the Crocodilian are both at Position 2 or 3.
+* [[Leper]] - Even more position reliant than the Hellion, but he can deal massive damage when he and the Crocodilian are both in the front ranks. If the Crocodilian does end up out of his reach, he can use Revenge to buff himself while he waits for another chance to strike. Intimidate can also be useful for reducing the Crocodilian's damage, but since it can only be used from Rank 1, the Leper will often be unable to use it.
+* [[Man-at-Arms]] - ''Bolster'' is very strong in a DODGE party. Optionally, with [[Shard Dust]] it can completely trivialise the fight, though the permanent {{Debuff|-}} will make longer expeditions more difficult. ''Rampart'' is a great {{Stun|-}} but cannot push the Crocodilian out of the middle ranks. ''Defender'' can be used to {{Guard|-}} heroes in a DODGE party, or to prevent back-rank heroes from being {{Move|pull}}ed out of position.
+* [[Vestal]] - Divine Comfort can get multiple people off of Death's Door, but preventing Apex Predator in the first place is usually more effective. Her stun can help in this regard, but she lacks the Trinkets to make it stick consistently. She also loses access to her heals and stun if she gets pulled to the front.
+
+===Discouraged Heroes===
+*[[Arbalest]]/[[Musketeer]] - Sniper Shot cannot hit Rank 1, which is where the Crocodilian will usually spend most of the fight. Teeth Rake's pull disables most of her kit. Even Blindfire/Sidearm is of little use, as it can and usually will target the vegetation instead of the Crocodilian.
+
+==Gallery==
+<gallery>
+Crocodilian.gif|Crocodilian's combat animation
+Crocodilian-submerged.gif|Crocodilian submerged's combat animation
+Crocodile hive.png| Crocodilian using ''Swarming Corruption''
+Crocodile bite.png| Crocodilian using ''Teeth Rake''
+Crocodile.png| Crocodilian using ''Apex Predator''
+Crocodile Defend.png| Crocodilian using ''Lurking Fear'' or defending
+Crocodile Defend Water.png| Crocodilian using ''Submerge'' or defending while submerged
+Bulrush.gif|Bulrush's combat animation
+Cattail.gif|Cattail's combat animation
+</gallery>
+
+==Trivia==
+* One of the Crocodilian's attacks is named after an H.P. Lovecraft Story called "The Lurking Fear."
+* The Crocodilian can appear as a boss in the [[Endless Harvest]]. It is the only enemy from {{CC-DLC|-}} that can be encountered there, and interestingly, the DLC doesn't even have to be enabled for it to appear. The Endless Crocodilian is defined as a separate enemy from its [[Courtyard]] equivalent, with the only difference being that the Endless version will not drop a set trinket or any other loot when killed.
+
+{{BossesNav}}
+[[Category:Bloodsucker]][[Category:Crimson Court Enemies]]

@@ -1,0 +1,408 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Hellion (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Hellion
+| image = [[File:Hellion.png|250px]]
+| maxhp = 26
+| maxhpperrank = 5
+| dodge = 10
+| dodgeperrank = 5
+| protection = 0
+| speed = 4
+| speed2 = 4
+| speed3 = 5
+| speed4 = 5
+| speed5 = 6
+| accuracy = 0
+| criticalhit = 5
+| criticalhit2 = 6
+| criticalhit3 = 7
+| criticalhit4 = 8
+| criticalhit5 = 9
+| damage = 6-12
+| damage2 = 7-14
+| damage3 = 8-16
+| damage4 = 9-17
+| damage5 = 10-19
+| stun = 40
+| blight = 40
+| disease = 30
+| deathblow = 67
+| mov = 40
+| bleed = 40
+| debuff = 30
+| trap = 20
+| backward = 0
+|critbonus=+33% DMG vs <span class="bleed">Bleeding</span>}}
+</div>
+{{quote|Barbaric rage and unrelenting savagery make for a powerful ally.|[[The Ancestor]]}}
+
+The '''Hellion''' is one of the playable [[Heroes]] in ''[[Darkest Dungeon]]''.
+
+__TOC__
+
+==Combat Skills==
+{{quote|Wild, unpredictable, and utterly ruthless, the Hellion thrills to the spilling of blood! Her massive glaive affords her impressive reach in combat, while its razor sharp edge leaves lasting wounds on enemies. Versatile and unrelenting, she can hit the back row with her blade and devastate her foes. Certain skills leave her exhausted, however, and she may occasionally need to take a turn to recharge her adrenaline before entering the fray once again.|[[Guild]]}}
+
+{{heroability
+|name=Wicked Hack
+|image=hellion wicked hack.png
+|heal=
+|range=melee
+|rank=12
+|target=12
+|value=+0%
+|accuracy=85
+|crit=4%
+|effect=
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=5%
+|effectlv2=
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=6%
+|effectlv3=
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=7%
+|effectlv4=
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=8%
+|effectlv5=
+|selflv5=
+|sound1=[[File:Char al hll wickedhack.wav]]
+}}
+{{heroability
+|name =Iron Swan
+|image =hellion iron swan.png
+|heal=
+|range=
+|rank=1
+|target=4
+|value=+0%
+|accuracy=85
+|crit=5%
+|effect=
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=6%
+|effectlv2=
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=7%
+|effectlv3=
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=8%
+|effectlv4=
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=9%
+|effectlv5=
+|selflv5=
+|sound1=[[File:Char al hll ironswan.wav]]
+|sound2=[[File:Char al hll ironswan miss.wav]]
+}}
+{{heroability
+|name = Barbaric YAWP!
+|image =hellion barbaric yawp.png
+|heal=
+|range=melee
+|rank=12
+|target=1+2
+|value=-100%
+|accuracy=95
+|crit=
+|effect=<span class="stun">Stun</span> (110% base)
+|self=-20% DMG<br>-3 SPD<br>(3 rds)
+|valuelv2=-100%
+|accuracylv2=100
+|critlv2=
+|effectlv2=<span class="stun">Stun</span> (120% base)
+|selflv2=-20% DMG<br>-3 SPD<br>(3 rds)
+|valuelv3=-100%
+|accuracylv3=105
+|critlv3=
+|effectlv3=<span class="stun">Stun</span> (130% base)
+|selflv3=-20% DMG<br>-3 SPD<br>(3 rds)
+|valuelv4=-100%
+|accuracylv4=110
+|critlv4=
+|effectlv4=<span class="stun">Stun</span> (140% base)
+|selflv4=-20% DMG<br>-3 SPD<br>(3 rds)
+|valuelv5=-100%
+|accuracylv5=115
+|critlv5=
+|effectlv5=<span class="stun">Stun</span> (150% base)
+|selflv5=-20% DMG<br>-3 SPD<br>(3 rds)
+|sound1=[[File:Char al hll barbyawp.wav]]
+|Limit=3 Uses per Battle}}
+{{heroability
+|name =If It Bleeds
+|image =hellion if it bleeds.png
+|heal=
+|range=melee
+|rank=123
+|target=23
+|value=-35%
+|accuracy=85
+|crit=0%
+|effect=<span class="bleed">Bleed</span> (100% base)<br>2 pts/rd for 3 rds
+|self=
+|valuelv2=-35%
+|accuracylv2=90
+|critlv2=1%
+|effectlv2=<span class="bleed">Bleed</span> (110% base)<br>2 pts/rd for 3 rds
+|selflv2=
+|valuelv3=-35%
+|accuracylv3=95
+|critlv3=2%
+|effectlv3=<span class="bleed">Bleed</span> (120% base)<br>3 pts/rd for 3 rds
+|selflv3=
+|valuelv4=-35%
+|accuracylv4=100
+|critlv4=3%
+|effectlv4=<span class="bleed">Bleed</span> (130% base)<br>3 pts/rd for 3 rds
+|selflv4=
+|valuelv5=-35%
+|accuracylv5=105
+|critlv5=4%
+|effectlv5=<span class="bleed">Bleed</span> (140% base)<br>4 pts/rd for 3 rds
+|selflv5=
+}}
+{{heroability
+|name =Breakthrough
+|image =hellion breakthrough.png
+|heal=
+|range=melee
+|rank=234
+|target=1+2+3
+|value=-50%
+|accuracy=85
+|crit=-1%
+|effect=
+|self=<span class="forward">Forward</span> 1<br>-10% DMG<br>-1 SPD<br>(3 rds)
+|valuelv2=-50%
+|accuracylv2=90
+|critlv2=0%
+|effectlv2=
+|selflv2=<span class="forward">Forward</span> 1<br>-10% DMG<br>-1 SPD<br>(3 rds)
+|valuelv3=-50%
+|accuracylv3=95
+|critlv3=1%
+|effectlv3=
+|selflv3=<span class="forward">Forward</span> 1<br>-10% DMG<br>-1 SPD<br>(3 rds)
+|valuelv4=-50%
+|accuracylv4=100
+|critlv4=2%
+|effectlv4=
+|selflv4=-<span class="forward">Forward</span> 1<br>-10% DMG<br>-1 SPD<br>(3 rds)
+|accuracylv5=105
+|critlv5=3%
+|effectlv5=
+|selflv5=<span class="forward">Forward</span> 1<br>-10% DMG<br>-1 SPD<br>(3 rds)
+|valuelv5=-50%
+|sound1=[[File:Char al hll breakthru.wav]]
+}}
+{{heroability
+|name =Adrenaline Rush
+|image =hellion adrenaline rush.png
+|heal=yes
+|range=
+|rank=1234
+|target=self
+|value=1
+|accuracy=
+|crit=
+|effect=
+|self=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+5 ACC<br>+20% DMG<br>(4 rds)
+|valuelv2=2
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+6 ACC<br>+22% DMG<br>(4 rds)
+|valuelv3=2
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+7 ACC<br>+24% DMG<br>(4 rds)
+|valuelv4=3
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+8 ACC<br>+26% DMG<br>(4 rds)
+|valuelv5=4
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=Cure <span class="blight">Blight</span>/<span class="bleed">Bleed</span><br>+10 ACC<br>+30% DMG<br>(4 rds)
+|sound1=[[File:Char al hll adrush.wav]]
+|sound2=[[File:Char al hll adrush miss.wav]]
+}}
+{{heroability
+|name=Bleed Out
+|image=hellion bleed out.png
+|heal=
+|range=melee
+|rank=1
+|target=1
+|value=+20%
+|accuracy=85
+|crit=6%
+|effect=<span class="bleed">Bleed</span> (100% base)<br>3 pts/rd for 3 rds
+|self=-20% DMG<br>-3 SPD<br>(3 rds)
+|valuelv2=+20%
+|accuracylv2=90
+|critlv2=7%
+|effectlv2=<span class="bleed">Bleed</span> (110% base)<br>3 pts/rd for 3 rds
+|selflv2=-20% DMG<br>-3 SPD<br>(3 rds)
+|valuelv3=+20%
+|accuracylv3=95
+|critlv3=8%
+|effectlv3=<span class="bleed">Bleed</span> (120% base)<br>4 pts/rd for 3 rds
+|selflv3=-20% DMG<br>-3 SPD<br>(3 rds)
+|valuelv4=+20%
+|accuracylv4=100
+|critlv4=9%
+|effectlv4=<span class="bleed">Bleed</span> (130% base)<br>4 pts/rd for 3 rds
+|selflv4=-20% DMG<br>-3 SPD<br>(3 rds)
+|valuelv5=+20%
+|accuracylv5=105
+|critlv5=10%
+|effectlv5=<span class="bleed">Bleed</span> (140% base)<br>5 pts/rd for 3 rds
+|selflv5=-20% DMG<br>-3 SPD<br>(3 rds)
+|sound1=[[File:Char al hll bleedout.wav]]
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* A newly recruited Hellion will always have ''[[#Wicked Hack|Wicked Hack]]'' equipped.
+* Self-[[debuff]]s from ''[[#Barbaric Yawp|Barbaric Yawp]]'', ''[[#Breakthrough|Breakthrough]]'', and ''[[#Bleed Out|Bleed Out]]'' cannot be removed by [[Medicinal Herbs]].
+
+==Camping Skills==
+{{quote|At camp, the Hellion mutters blasphemies and sharpens her blade, eager to put it to use against the enemy hordes. Raucous and untamed, she is a study in contrasts - sitting stoically preparing for battle, or pealing with the unhinged laughter of the damned.|[[Survivalist]]}}
+{{CampSkills
+| info =
+| name1 =Battle Trance
+| image1 =Camp_skill_battle_trance.png
+| timecost1 =3
+| target1 =Self
+| description1 =+25% DMG if in position 1 (4 Battles)<br>-25% DMG if not in position 1 (4 Battles)
+| name2 =Revel
+| image2 =Camp_skill_revel.png
+| timecost2 =3
+| target2 =Party
+| description2 =-5 ACC (4 Battles)<br>-2 SPD (4 Battles)<br>-20 '''Stress'''<br>-10% '''Stress''' (4 Battles)
+| name3 =Reject the Gods
+| image3 =Camp_skill_reject_the_gods.png
+| timecost3 =2
+| target3 =Self<br>All Companions
+| description3 =Self: -30 '''Stress'''<br>
+All Companions:<br>If not religious: +7 '''Stress'''<br>If religious: +15 '''Stress'''
+| name4 =Sharpen Spear
+| image4 =Camp_skill_sharpen_spear.png
+| timecost4 =3
+| target4 =Self
+| description4 =+10% CRIT (4 Battles)
+| barkE =The spirits bless you! Akh-lorga vshtar manokhr'an!"''<br>''"You have the heart of a panther. I can hear it purring..."''<br>''"Come, wrestle with me. It will lift your spirits.
+| barkW =I have packed your wounds with dung. Feel better?"''<br>''"The bones of the vanquished make excellent splints, aye?"''<br>''"That's a bad cut. Let me lick it clean.
+| barkP =Keep your weapons a'readied. This is rule number one."''<br>''"I have sharpened our steels. We could skin a turtle."''<br>''"We'll survive... if we submit to the beast inside.
+| bark1 =<chants>
+| bark2 =A jug for each of us! We live once only...time to enjoy it!
+| bark3 =I follow only the cult of battle! Trust only what you can kill!
+| bark4 =...much better.
+|sound1=[[File:Camp skill battletrance.wav]]
+|sound2=[[File:Camp skill revel.wav]]
+|sound3=[[File:Camp skill rejectthegods.wav]]
+|sound4=[[File:Camp skill sharpenspear.wav]]
+}}
+
+==Equipment==
+{{quote|Crude leather and furs may offer little protection, but the Hellion lives to bear the scars of battle proudly. Her priority is wreaking havoc with her massive glaive and bathing in the blood of her adversaries.|[[Blacksmith]]}}
+
+{{EquipmentInfoBox
+| weapon =Glaive
+| imagelv1w =[[File:Eqp_weapon_0hel_(1).png]]
+| imagelv2w =[[File:Eqp_weapon_0hel_(2).png]]
+| imagelv3w =[[File:Eqp_weapon_0hel_(3).png]]
+| imagel4vw =[[File:Eqp_weapon_0hel_(4).png]]
+| imagelv5w =[[File:Eqp_weapon_0hel_(5).png]]
+| namelv1w =Primitive Glaive
+| namelv2w =Reinforced Glaive
+| namelv3w =Resilient Glaive
+| namelv4w =Battle-Tested Glaive
+| namelv5w ='''''The Wolf's Tooth'''''
+| DMG1 =6-12
+| DMG2 =7-14
+| DMG3 =8-16
+| DMG4 =9-17
+| DMG5 =10-19
+| CRT1 =5.0%
+| CRT2 =6.0%
+| CRT3 =7.0%
+| CRT4 =8.0%
+| CRT5 =9.0%
+| SPD1 =4
+| SPD2 =4
+| SPD3 =5
+| SPD4 =5
+| SPD5 =6
+| armor =Leather and Furs
+| imagelv1a =[[File:Eqp_armour_0hel.png]]
+| imagelv2a =[[File:Eqp_armour_1hel.png]]
+| imagelv3a =[[File:Eqp_armour_2hel.png]]
+| imagelv4a =[[File:Eqp_armour_3hel.png]]
+| imagelv5a =[[File:Eqp_armour_4hel.png]]
+| namelv1a =Worn Leather, Tattered Furs
+| namelv2a =Restitched Leather and Furs
+| namelv3a =Fresh Leather and Furs
+| namelv4a =Master-Sewn Leather and Furs
+| namelv5a ='''''Wolf's Pelt'''''
+| DODGE1 =10
+| DODGE2 =15
+| DODGE3 =20
+| DODGE4 =25
+| DODGE5 =30
+| HP1 =26
+| HP2 =31
+| HP3 =36
+| HP4 =41
+| HP5 =46
+}}
+
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Hellion has seven; 2 common, 2 Crimson Court and 1 uncommon, rare and very rare. In the base game, her lower level trinkets are pendants and her high level trinkets are hairpins. The Crimson Court DLC adds war paint and the clasp around her waist, while the Color of Madness adds a halberd blade that's been half-way melted off by some celestial substance
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Hellion}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Hellion}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Hellion}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Outsiders Bonfire}}
+}}
+
+== Trivia ==
+*The predetermined name for the Hellion is Boudica, an allusion to the British Celtic Iceni tribe's queen who led an uprising against the invading roman army during the reign of Nero in AD 60 or 61, she died shortly after its failure and is regarded as a British folk hero. Celtic warriors were known for painting their faces, a practice reflected in the Hellion's appearance.
+*The name of the skill ''Barbaric Yawp'' is taken directly from the poem ''Song of Myself'' by Walt Whitman: "I sound my barbaric yawp over the roofs of the world.", which is featured in a scene of the movie ''Dead Poets Society (1989).''
+*The name of the skill ''If It Bleeds'' is from a quote from the movie ''Predator (1987)'': "If it bleeds, we can kill it!"
+*The name of the skill ''Iron Swan'' is taken from a song of the same name from the album ''Age of Winter (2006)'' by The Sword''.''
+*Based on her quotes while irrational, it is likely that she or the people from her tribe practice cannibalism.
+
+{{HeroesNav}}

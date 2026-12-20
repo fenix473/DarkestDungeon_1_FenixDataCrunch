@@ -1,0 +1,109 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Rabid Gnasher
+| image = [[File:Rabid_Gnasher.png|200px]]
+| enemyclass = [[Enemy_Type|Beast]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Rabid<br/>Gnasher
+| varB = Crazed<br/>Gnasher
+| varC = Harrying<br/>Gnasher
+| hpA = 10
+| hpB = 15
+| hpC = 21
+| hpD = 12
+| hpE = 18
+| hpF = 26
+| dodgeA = 15%
+| dodgeB = 23.75%
+| dodgeC = 37.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 8
+| speedB = 9
+| speedC = 10
+| stunA = 10%
+| stunB = 30%
+| stunC = 55%
+| blightA = 60%
+| blightB = 80%
+| blightC = 105%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 65%
+| debuffA = 10%
+| debuffB = 30%
+| debuffC = 55%
+| movA = 10%
+| movB = 30%
+| movC = 55% 
+}}
+</div>
+{{DisambigMsg|the enemy in ''[[Darkest Dungeon]]''|its appearance in the sequel|Rabid Gnasher (Darkest Dungeon II)}}
+The '''Rabid Gnasher''' is an enemy found in the [[Weald]], and will never be alone, for they hunt in menacing packs surrounding the area. Fast and agile, they rush forth and pounce on their prey, taking bites that leave them bleeding out and potentially infected with the same disease that drive their feral behaviour.
+
+Though wild ones restrict themselves to the Weald, some have been domesticated by the [[Brigand Vvulf|Brigands' leader]], used as attack dogs for his raids.
+
+__TOC__
+== Behavior ==
+The combination of high [[speed]], [[bleed]] and [[Diseases|disease]] inflicting attack make these enemies a high priority target. As said above, these hunters never appear alone and will commonly appear in pairs of two, aided by a seemingly random enemy in the back lines. Another scenario is a group of ''three'' Gnashers appearing on their own, which may prove very troublesome. Due to their considerable dodge chance, accuracy remains a serious issue in dispatching these mangy canines. Unfortunately, failure to dispatch them will result in terrible consequences, as their high [[Critical Chance|CRIT]] not only has a higher chance of inflicting bleeds and diseases, but will inflict party-wide stress as well. It should be noted that when using Rabid Rush, they will move forwards, so use the positioning of multiple Rabid Gnashers to your advantage in order to kill the Gnasher that will take its turn first; the further back a Gnasher is, the more likely it is that it will take a turn.
+{{clear}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Rabid Rush
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=82.5
+|attack1crit=16
+|attack1damage=1-3
+|attack1effect=[[File:Poptext_disease.png|20px]] 10% [[Disease]] (Rabies)<br/>[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 1
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 3
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Rabid Rush
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=88.75
+|attack1crit=21
+|attack1damage=2-4
+|attack1effect=[[File:Poptext_disease.png|20px]] 10% [[Disease]] (Rabies)<br/>[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 2
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 3
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Rabid Rush
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=102.5
+|attack1crit=22
+|attack1damage=2-6
+|attack1effect=[[File:Poptext_disease.png|20px]] 10% [[Disease]] (Rabies)<br/>[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 3
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 3
+}}
+</tabber>
+
+== Trivia ==
+It can be surmised that all Gnashers have rabies (as their name suggests) due to fact that all of them have a chance to inflict [[Disease|Rabies]]. Unlike the majority of Disease types, the stat modifiers of Rabies have both a positive and negative component: +15% Damage and -10% Accuracy. For certain party compositions, a player may sometimes find it beneficial ''not'' to remove the Rabies disease on particular specific hero classes for the bonus damage, while mitigating the accuracy penalty with trinkets or buffs. Should someone intentionally seek out the infection, these enemies are undoubtedly the easiest way to attain it.
+
+== Gallery ==
+<gallery>
+Rabid-gnasher.gif|Rabid Gnasher's combat animation
+Rabid_dog_attack.png|Attacking
+Rabid_Gnasher.png|Defending
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]][[Category:Beast]]

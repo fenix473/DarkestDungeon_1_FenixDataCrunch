@@ -1,0 +1,94 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Squiffy Ghast
+| image = [[File:Squiffy_Ghast.png|200px]]
+| enemyclass = [[Enemy_Type#Unholy|Unholy]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 53
+| hpB = 64
+| dodgeA = 32.25%
+| protectionA = 0%
+| speedA = 8
+| stunA = 110%
+| blightA = 55%
+| bleedA = 140%
+| debuffA = 55%
+| movA = 45%
+}}
+</div>
+
+{{quote|When the moon waxes terrible, aethereal harmonies begin to cascade through the hollow grottos of the Cove and out into the surrounding environs, haunting the dreams of any and all who dwell nearby with visions of mossy crevices and the unspeakable horrors of the sea. In the comfort of bright candlelight, mariners speak of briny corpses rising from the depths and taking up a barnacled bow to draw out faded memories of revelries long since past. In these melodies there is no joy or reverie to be found, only madness and death. To sing and dance along to the tune of the tottering Squiffy Ghast is to quicken the heart to bursting and forsake all attachment to wholesome, surface-dwelling life. What fate then, for those hapless souls whose ill-charted course leads them to dance forever in the aphotic shadows? |[https://www.darkestdungeon.com/radiant-update-the-squiffy-ghast/ Radiant Update Teasers]}}
+
+The '''Squiffy Ghast''' is an enemy that appears in Champion expeditions in the [[Cove]].
+
+__TOC__
+== Behavior ==
+The Squiffy Ghast starts the battle in the back ranks. He will alternate between using ''Maddening Shanty'' to move himself to the front, and then using ''Offkilter Jig'' to move himself back while inflicting heavy [[Stress]] and {{Horror|-}} on the entire party.
+
+If there are only two enemies left, he will only use ''Maddening Shanty''.
+
+''Maddening Shanty'' is guaranteed to target the [[Jester]] if one is present in the party.
+
+==Abilities==
+{{monsterabilities
+|level=3
+|attack1name=Maddening Shanty
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=87.5
+|attack1crit=0
+|attack1damage=1-3
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +8<br/>[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: +10% [[Stress]] (until camp)
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Offkilter Jig
+|attack2type=Ranged
+|attack2req=1, 2.
+|attack2tar=1+2+3+4.
+|attack2acc=87.5
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +9<br/>[[File:Poptext_horror.png]] 140% [[Horror]] 5 (4 rounds)
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Back]] 4
+}}
+
+==Related Enemies==
+===Cove: The Pelagics===
+*[[Pelagic Grouper]]
+*[[Pelagic Shaman]]
+*[[Pelagic Guardian]]
+*[[Sea Maggot]]
+*[[Deep Stinger]]
+*[[Uca Major]]
+
+===Cove: The Drowned===
+*[[Drowned Thrall]]
+
+===Bosses===
+*[[Siren]]
+*[[Drowned Crew]]
+*[[Drowned Anchorman]]
+
+==Trivia==
+* The Squiffy Ghast behaves almost like an enemy counterpart to the [[Jester]]:
+** Both play musical instruments. The Ghast's music inflicts stress while the Jester's music reduces it.
+** ''Maddening Shanty'' is the only attack in the game which is programmed to target a specific hero class, the [[Jester]], if present.
+** Both the Squiffy Ghast and the Jester have attacks that move them to the front before unleashing their most devastating moves.
+** The achievement [[Achievements (Darkest Dungeon)#Mine Goes to 11|"Mine Goes to 11"]] is awarded for killing a Squiffy Ghast with a [[Jester]]. The achievement is named after a scene from the film "This is Spın̈al Tap".
+* The Squiffy Ghast's attacks are programmed to move him forward and back 4 positions. This is despite only requiring to move 3 positions to always end up in the first and fourth positions after executing each move respectively.
+
+==Gallery==
+<gallery>
+Squiffy-ghast.gif|Squiffy Ghast's combat animation
+Squiffy_Ghast.png|Using Offkilter Kig
+Drowned_pirate_shanty.png|Using Maddening Shanty
+Drowned_pirate_defend.png|Defending
+Drowned_pirate_dead.png|Corpse
+</gallery>
+
+{{EnemyNav}}
+
+[[Category:Enemies]]
+[[Category:Unholy]]
+[[Category:Champion Enemy]]

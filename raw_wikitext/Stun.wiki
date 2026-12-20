@@ -1,0 +1,4 @@
+{{Disambig}}
+'''Stun''' and '''daze''' are status effects in the ''Darkest Dungeon'' series that prevent or delay a unit's next action:
+* {{Stun|-}} and {{Daze|-}} in ''[[Darkest Dungeon]]''.
+* {{StunToken|-}} and {{Daze2|-}} in ''[[Darkest Dungeon II]]''.

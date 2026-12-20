@@ -1,0 +1,144 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Supplicant
+| image = [[File:Supplicant.png|150px]]
+| turns = [[File:Turnticker.png|20px]]
+| enemyclass = [[Enemy Type|Bloodsucker]]
+| size = [[Size|Average]]
+| varA = Supplicant
+| varB = Supplicant
+| varC = Supplicant
+| hpA = 12
+| hpB = 17
+| hpC = 23
+| dodge = 0
+| protectionA = 20
+| protectionB = 20
+| protectionC = 20
+| speedA = 1
+| speedB = 2
+| speedC = 3
+| stun = 150
+| blight = 50
+| bleed = 15
+| debuff = 40
+| mov = 25
+}}
+</div>
+The Supplicant is a [[Enemy Type#Bloodsucker|Bloodsucker]] type enemy that is native to the [[Courtyard]], but can be found in any area when infestation is active, usually with [[Sycophant|Sycophants]]. They appear as a huge, engorged tick grabbing onto a desiccated corpse. While not particularly tough or hard-hitting, they can inflict the Crimson Curse, and can consistently modify enemy formation, which could disrupt a hero's attack.
+
+__TOC__
+== Behavior ==
+The Supplicant will usually use its weaker move, ''Gather the Blood'', if it can, since it has a much higher chance to use it over ''Predigestion'' (4x/3x/3x higher chance on Apprentice/Veteran/Champion). However, Supplicants are also often in the back ranks, pushed there either by heroes or by other enemies moving forward (e.g. an [[Esquire]] using ''Skewering Repartee''). They are also slightly more likely (2x/3x/3x) to target [[mark|marked]] heroes with any attack.
+
+==Strategy==
+The Supplicant's abilities may appear weak at first glance, but do not underestimate them—''Predigestion'', in particular, can be a powerful move, especially as it leaves you more vulnerable to [[bleed]] attacks from other Bloodsucker enemies, namely [[Chevalier|Chevaliers]] and [[Esquire|Esquires]]. The [[blight]], in the right situation may actually be useful, as it will be transferred to any [[Sycophant|Sycophants]] using ''The Thirst''.
+
+The main potential danger of Supplicants is that they move forward with every attack, displacing more important targets to the back and typically allowing them to do much more powerful moves like the [[Esquire|Esquire's]] ''Skewering Repartee''.
+
+Supplicants are fairly unique in being a non-boss enemy that is effectively immune to stuns, even with upgraded abilities and trinkets (others with this distinction, the [[Bone Bearer]] and [[Hateful Virago]], are limited to Champion difficulty). Combined with their 20% PROT, this makes the Supplicant a difficult enemy to either kill quickly or disable, and it should still be considered low priority compared to other potentially devastating Bloodsuckers.
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Gather the Blood
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1,2,3,4
+|attack1acc=77.5
+|attack1crit=0
+|attack1damage=2-5
+|attack1effect=[[File:vampire_passive.png|20px]] 31% [[Crimson Curse]]
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Predigestion
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=77.5
+|attack2crit=4
+|attack2damage=1-5
+|attack2effect=[[File:Poptext_poison.png|20px]] 100% [[Blight]] 2<br/>[[File:Poptext_debuff.png|20px]] 100% [[Debuff]]: -25% Bleed Resist
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Gather the Blood
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1,2,3,4
+|attack1acc=83.75
+|attack1crit=4
+|attack1damage=2-6
+|attack1effect=[[File:vampire_passive.png|20px]] 31% [[Crimson Curse]]
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Predigestion
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=83.75
+|attack2crit=9
+|attack2damage=2-6
+|attack2effect=[[File:Poptext_poison.png|20px]] 120% [[Blight]] 3<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -25% Bleed Resist
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Gather the Blood
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1,2,3,4
+|attack1acc=97.5
+|attack1crit=7
+|attack1damage=3-8
+|attack1effect=[[File:vampire_passive.png|20px]] 31% [[Crimson Curse]]
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 4
+|attack2name=Predigestion
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=97.5
+|attack2crit=12
+|attack2damage=2-9
+|attack2effect=[[File:Poptext_poison.png|20px]] 140% [[Blight]] 4<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -25% Bleed Resist
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+</tabber></div>
+
+==Related Enemies==
+===All Areas===
+<!--* [[Supplicant]]-->
+* [[Sycophant]]
+* [[Gatekeeper]]
+* [[Chevalier]]
+===The Courtyard===
+* [[Manservant]]
+* [[Esquire]]
+* [[Courtesan]]
+===Bosses===
+* [[Crocodilian]]
+* [[Baron]]
+* [[Viscount]]
+* [[Countess]]
+* [[Garden Guardian]]
+==Gallery==
+<gallery>
+Supplicant.gif|Supplicant's combat animation
+Supplicant Gather.png| Supplicant using ''Gather the Blood'' 
+Supplicant Bite.png| Supplicant using ''Predigestion''
+Supplicant.png| Supplicant defending
+Supplicant Dead.png| Supplicant's corpse
+
+</gallery>
+
+== Trivia ==
+* The Supplicant bears a great resemblance to Headcrab Zombies from the [[wikipedia:Half-Life (series)|''Half-Life'' series]], both of which are bodies controlled by a parasitic arthropod attached to the head (albeit the tick attached to the Supplicant is much bigger).
+* Supplicants are one of the only (non-boss) [[Enemy Type#Bloodsucker|Bloodsucker]] type enemies to not have a Bloodlust form, the others being the [[Chevalier]] and [[Gatekeeper]].
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Bloodsucker]]

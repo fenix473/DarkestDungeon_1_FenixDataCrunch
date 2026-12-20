@@ -1,0 +1,159 @@
+<div id="infobox" style="float:right; padding: 0.5em;">
+{{EnemyInfobox
+| name = Drowned/Pustulant/Bloated Thrall
+| image = [[File:Drowned_Thrall.png|150px]]
+| enemyclass = [[Enemy Type|Eldritch]]/[[Enemy Type|Unholy]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Drowned<br/>Thrall
+| varB = Pustulant<br/>Thrall
+| varC = Bloated<br/>Thrall
+| hpA = 14
+| hpB = 20
+| hpC = 29
+| hpD = 17
+| hpE = 24
+| hpF = 35
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 50%
+| stunB = 70%
+| stunC = 95%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 20%
+| bleedB = 40%
+| bleedC = 65%
+| debuffA = 10%
+| debuffB = 30%
+| debuffC = 55%
+| movA = 25%
+| movB = 45%
+| movC = 70% 
+}}
+</div>
+
+'''Drowned Thralls''' are enemies found in the [[Cove]], and are bloated, animated corpses of those lost at sea. These lumbering zombies may lack the protection of [[Fungal Scratcher|other]] [[Fungal Artillery|abominations]], but they are resilient enough to endure a good deal of punishment. Their bloated bodies are rather unstable, though, and if not dispatched quickly, the Thralls explode in a shower of gore, delivering grievous injury to the party in a frightening fashion.
+
+__TOC__
+==Behavior==
+The Drowned Thrall is an [[Enemy Type|Eldritch]]/[[Enemy Type|Unholy]] type that appears in the [[Cove]]. The Thrall will use both of its abilities in a row. The first time it acts, it will use Gargling Grab, which does respectable damage and inflicts stress. The second time it acts, it will use ''The Revenge'', self-destructing and dealing massive damage to your entire team. The Revenge is one of the most devastating abilities in the game, mirroring the [[Brigand Pounder|Brigand Pounder's]] BOOM! ability in the severity of its damage and stress - always kill the Thrall first (or at least stunlock it while you deal with other opponents), or risk a party wipe.
+
+Killing the Thrall is not usually a problem, but be especially mindful of parties containing both a Thrall and a [[Pelagic Guardian]]. If the Pelagic Guardian uses Barnacle Barrier on the Thrall, you may not be able to kill him before he explodes! One tactic is to make sure that you bring at least one stun (or a [[Shieldbreaker]] with Puncture) to the Cove so that you can break the Guard.
+{{clear}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Gargling Grab
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2.
+|attack1acc=62.5
+|attack1crit=2
+|attack1damage=5-9
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=No Effect
+|attack2name=The Revenge
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=72.5
+|attack2crit=2
+|attack2damage=5-13
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +5
+|attack2self=Reduces HP to 0
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Gargling Grab
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2.
+|attack1acc=68.75
+|attack1crit=6
+|attack1damage=6-12
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=No Effect
+|attack2name=The Revenge
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=78.75
+|attack2crit=6
+|attack2damage=7-16
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +8
+|attack2self=Reduces HP to 0
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Gargling Grab
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2.
+|attack1acc=82.5
+|attack1crit=7
+|attack1damage=9-19
+|attack1effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack1self=No Effect
+|attack2name=The Revenge
+|attack2type=Melee
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=92.5
+|attack2crit=7
+|attack2damage=11-25
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +13
+|attack2self=Reduces HP to 0
+}}
+</tabber>
+
+==Related Enemies==
+
+'''Cove: The Pelagics'''
+*[[Pelagic Grouper]]
+*[[Pelagic Shaman]]
+*[[Pelagic Guardian]]
+*[[Sea Maggot]]
+*[[Deep Stinger]]
+*[[Uca Major]]
+
+'''Bosses'''
+*[[Siren]]
+
+'''Cove: The Drowned'''
+*[[Squiffy Ghast]]
+
+'''Bosses'''
+*[[Drowned Crew]]
+*[[Drowned Anchorman]]
+
+== Gallery ==
+<gallery>
+Drowned-thrall.gif|Drowned Thrall's combat animation
+Drowned-thrall-explode-optimized.gif|''The Revenge'' animation
+Thrall_Attack.png|Drowned Thrall using ''Gargling Grab''
+Drowned_Thrall.png|Drowned Thrall defending or using ''The Revenge''
+</gallery>
+
+==Trivia==
+*In the game files Thrall's folder is named bloated_corpse.
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]
+[[Category:Eldritch]]

@@ -1,0 +1,113 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Templar Impaler
+| image = [[File:Templar_Impaler.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Large]] (2)
+| turns = [[File:Turnticker.png|20px]][[File:Turnticker.png|20px]]
+| hpA = 137
+| hpB = 165
+| dodgeA = 26.25%
+| protectionA = 0%
+| speedA = 5
+| stunA = 97.5%
+| blightA = 97.5%
+| bleedA = 67.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+The Templar Impaler is a [[Boss|miniboss]] which guards the altars in the second quest in the [[Darkest Dungeon (location)|Darkest Dungeon]]. He takes 2 actions per turn, one of which is typically a ''Revelation'' attack. His other action will be spent on one of his remaining attack abilities, all of them equally dangerous.
+
+__TOC__
+== Strategy ==
+* Bringing all 3 Talismans of the Flame is required in order to survive this fight. Your party member who is left unprotected from the devastating Revelation should be guarded by a [[Man-at-Arms|MAA]] or [[Houndmaster]]. Alternately an [[Antiquarian]] can be brought without the trinket and she can use "Protect Me" skill to make another unit guard her.
+* You'll also want to bring a lot of Antivenom - the Impaler can apply heavy blight. Similarly, Holy Water can help prevent you from being blighted in the first place.
+* When fighting the double Templars, it would be recommended to focus down the [[Templar Warlord|Warlord]] first, as it is the one with the less amount of HP.
+* If you manage to stun them after each revelation attack, you can really minimize the amount of damage they deal to almost none if the Revelation lands on a protected hero.
+* If you can displace the Impaler to the back row you will be safe from the Stinger Stab, which deals massive Blight damage. Considering their mediocre Move Resistance, this can be a pretty feasible task.
+
+== Team Selection ==
+=== Preferred Heroes ===
+* [[Man-at-Arms]] - Long-lasting Guard can defend the one vulnerable hero. ''Bolster'' is always a good inclusion for the fights.
+* [[Houndmaster]] - Can Guard the vulnerable hero. ''Hound's Rush'' does massive damage to the Templars and their companions. For the intermittent fights, relieve the party's Stress with ''Cry Havoc''
+* [[Flagellant]] - Very durable unit who can hold out through the three fights. Can bring out massive heals and provide Stress relief. You can even leave him as the one hero without the Talisman, as Eternity's Collar can raise his damage output when he's at high Stress.
+* [[Occultist]] - Bonus damage to the many Eldritch enemies in this fight. Can deliver massive heals to whoever's Guarding.
+* [[Vestal]] - There's a lot of damage going about. Reliable healing will be helpful.
+
+=== Reasonable Choices ===
+* [[Jester]] - Can spread Bleeds about the enemy formations and relieve Stress when needed.
+* [[Plague Doctor]] - ''Battlefield Medicine'' to cure any Blight your heroes take.
+* [[Leper]] - Massive raw damage speeds up the progress of the fight. Consider using ''Withstand'' to raise his Blight and Move resistances.
+* [[Antiquarian]] - If you're missing heroes who can Guard, use her to force someone to take the hits for her. However, her actual combat ability is not that strong, so you'll be in for a long fight.
+* [[Bounty Hunter]] - Use ''Planned Takedown'' to raise his damage against the large Templars. He's perfectly workable in position 3 if your frontline gets crowded.
+
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Torment
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2.
+|attack1acc=103.75
+|attack1crit=10
+|attack1damage=8-17
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Stinger Stab
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2, 3.
+|attack2acc=103.75
+|attack2crit=10
+|attack2damage=9-20
+|attack2effect=[[File:Poptext_poison.png|20px]] 150% [[Blight]] 10
+|attack2self=No Effect
+|attack3name=Body Slam
+|attack3type=Melee
+|attack3req=1, 2, 3.
+|attack3tar=1, 2, 3.
+|attack3acc=98.75
+|attack3crit=16
+|attack3damage=8-18
+|attack3effect=[[File:Poptext_move.png|20px]] 150% [[Move|Push]] 2<br/>[[File:Poptext_stun.png|20px]] 150% [[Stun]]
+|attack3self=[[FIle:Poptext_move.png|20px]] [[Move|Forward]] 1
+|attack4name=Revelation
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4.
+|attack4acc=123.75
+|attack4crit=0
+|attack4damage=16-26
+|attack4effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +40
+|attack4self=No Effect
+}}
+
+== Related Enemies ==
+===All Areas===
+<!--*[[Brigand Cutthroat]]-->
+*[[Cultist Brawler]]
+*[[Cultist Acolyte]]
+===The Darkest Dungeon===
+*[[Ascended Brawler]]
+*[[Ascended Witch]]
+*[[Rapturous Cultist]]
+*[[Cultist Priest]]
+*[[Templar Warlord]]
+*[[Templar Gladiator]]
+*[[Templar Sniper]]
+
+==Gallery==
+<gallery>
+Templar-impaler.gif|Templar Impaler's combat animation
+Templar Impaler Claw.png|Templar Impaler using Torment
+Templar Impaler Tail.png|Templar Impaler using Sting Stab
+Templar Impaler Dab.png|Templar Impaler using Body Slam
+Templar Impaler Eye.png|Templar Impaler using Revelation
+Templar Impaler Defend.png|Templar Impaler defending
+Templar Impaler Dead.png|Templar Impaler's corpse.
+</gallery>
+
+{{BossesNav}}
+[[Category:Eldritch]][[Category:Beast]]

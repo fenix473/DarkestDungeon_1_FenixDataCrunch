@@ -1,0 +1,455 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Antiquarian (disambiguation)}}
+{{HeroTabs}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Antiquarian
+| image = [[File:Antiquarian.png|300px]]
+| maxhp = 17
+| maxhpperrank = 3
+| dodge = 10
+| dodgeperrank = 5
+| protection = 0
+| speed = 5
+| speed2 = 5
+| speed3 = 6
+| speed4 = 6
+| speed5 = 7
+| accuracy = 0
+| criticalhit = 1
+| criticalhit2 = 2
+| criticalhit3 = 3
+| criticalhit4 = 4
+| criticalhit5 = 5
+| damage = 3-5
+| damage2 = 4-6
+| damage3 = 4-7
+| damage4 = 5-8
+| damage5 = 5-9
+| stun = 20
+| blight = 20
+| disease = 20
+| deathblow = 67
+| mov = 20
+| bleed = 20
+| debuff = 20
+| trap = 10
+| forward = 2
+| backward = 2
+| provisions = Skeleton Key
+| critbonus = +10 DODGE
+}}
+</div>
+{{quote|She searches where others will not go, and sees what others will not see.|[[The Ancestor]]}}
+
+The '''Antiquarian''' is one of the playable [[Heroes (Darkest Dungeon)|Heroes]] in ''[[Darkest Dungeon]]''.
+<!-- TODO: clean up a bit more -->
+While she has the weakest damage output of all heroes by far, the Antiquarian is a strong support class, being able to heal party members, increase the entire party's DODGE considerably, and deliver decent debuffs and blight, as well as use a "reverse guard" which forces an ally to defend her while also giving them powerful defensive buffs.
+
+__TOC__
+
+==Unique Attributes==
+The Antiquarian has a number of unique attributes that can help the party earn more gold during an adventure:
+* She causes unique loot to drop from [[Curios]] and battles: [[Items (Darkest Dungeon)#Loot|Minor Antiques]] (worth 500 gold each, stacking to 20) and [[Items (Darkest Dungeon)#Loot|Rare Antiques]] (worth 1250 each, stacking to 5).
+* Importantly, an antique will be looted from a curio '''only if the Antiquarian interacts with it'''.
+* A Minor Antique has a 5/6 chance of being dropped or looted, and a Rare Antique has a 1/6 chance.
+* Each Antiquarian in the party increases the maximum amount of gold in a single inventory stack by 750. One Antiquarian increases the maximum from 1750 to 2500, and four Antiquarians increase it to the maximum of 4750 gold per stack.
+
+With {{CoM-DLC|-}}, each Antiquarian in the party also increases [[Comet Shard]] earnings in the [[Farmstead]] by 15%.<!-- Q: does this also apply to shards earned from fighting the thing in regular dungeons? -->
+
+==Combat Skills==
+{{quote|A scholar, researcher, and keen archaeologist, The Antiquarian is not well suited for combat. She is, however, an expert in self-preservation - by making herself scarce in a fight, or demanding an ally protect her, she ensures her survival. If direct combat is unavoidable, The Antiquarian can use her fulminating censer to heal and invigorate allies...and to toxify attackers.|[[Guild]]}}
+
+{{heroability
+|name=Nervous Stab
+|image=Nervous Stab.png
+|heal=
+|range=melee
+|rank=1234
+|target=123
+|value=+0%
+|accuracy=85
+|crit=3%
+|effect=
+|self=
+|valuelv2=+0%
+|accuracylv2=90
+|critlv2=4%
+|effectlv2=
+|selflv2=
+|valuelv3=+0%
+|accuracylv3=95
+|critlv3=5%
+|effectlv3=
+|selflv3=
+|valuelv4=+0%
+|accuracylv4=100
+|critlv4=6%
+|effectlv4=
+|selflv4=
+|valuelv5=+0%
+|accuracylv5=105
+|critlv5=7%
+|effectlv5=
+|selflv5=
+|sound1=[[File:Char al antq krisstab.wav]]
+}}
+{{heroability
+|name=Festering Vapours
+|image=Festering Vapours.png
+|heal=
+|range=ranged
+|rank=1234
+|target=1234
+|value=-75%
+|accuracy=95
+|crit=0%
+|effect=<span class="blight">Blight</span> (100% base) 1 pt/rd for 3 rds<br>-20% <span class="blight">Blight</span> Resist (100% base, 3 rds)
+|self=
+|valuelv2=-75%
+|accuracylv2=100
+|critlv2=1%
+|effectlv2=<span class="blight">Blight</span> (110% base) 2 pt/rd for 3 rds<br>-24% <span class="blight">Blight</span> Resist (110% base, 3 rds)
+|selflv2=
+|valuelv3=-75%
+|accuracylv3=105
+|critlv3=2%
+|effectlv3=<span class="blight">Blight</span> (120% base) 2 pt/rd for 3 rds<br>-28% <span class="blight">Blight</span> Resist (120% base, 3 rds)
+|selflv3=
+|valuelv4=-75%
+|accuracylv4=110
+|critlv4=3%
+|effectlv4=<span class="blight">Blight</span> (130% base) 3 pt/rd for 3 rds<br>-32% <span class="blight">Blight</span> Resist (130% base, 3 rds)
+|selflv4=
+|valuelv5=-75%
+|accuracylv5=115
+|critlv5=4%
+|effectlv5=<span class="blight">Blight</span> (140% base) 4 pt/rd for 3 rds<br>-36% <span class="blight">Blight</span> Resist (140% base, 3 rds)
+|selflv5=
+|sound1=[[File:Char al antq festvap.wav]]
+|sound2=[[File:Char al antq festvap imp.wav]]
+}}
+{{heroability
+|name=Get Down!
+|image=Get Down.png
+|heal=buff
+|range=
+|rank=1234
+|target=self
+|value=
+|accuracy=
+|crit=
+|effect=
+|self=<span class="back">Back</span> 2<br>+10% <span class="blight">Blight</span> Skill Chance<br>+15 DODGE<br>+1 SPD<br>(4 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=<span class="back">Back</span> 2<br>+11% <span class="blight">Blight</span> Skill Chance<br>+18 DODGE<br>+2 SPD<br>(4 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=<span class="back">Back</span> 2<br>+12% <span class="blight">Blight</span> Skill Chance<br>+20 DODGE<br>+3 SPD<br>(4 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=<span class="back">Back</span> 2<br>+13% <span class="blight">Blight</span> Skill Chance (4 rds)<br>+22 DODGE (4 rds)<br>+4 SPD (4 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=<span class="back">Back</span> 2<br>+15% <span class="blight">Blight</span> Skill Chance<br>+25 DODGE<br>+5 SPD<br>(4 rds)
+|sound1=[[File:Char al antq cower.wav]]
+}}
+{{heroability
+|name=Flashpowder
+|image=Flashpowder.png
+|heal=
+|range=ranged
+|rank=1234
+|target=1234
+|value=-100%
+|accuracy=95
+|crit=
+|effect=-10 ACC (100% base, 2 rds)<br>Bypass/Remove <span class="stealth">Stealth</span>
+|self=
+|valuelv2=-100%
+|accuracylv2=100
+|critlv2=
+|effectlv2=-11 ACC (110% base, 2 rds)<br>Bypass/Remove <span class="stealth">Stealth</span>
+|selflv2=
+|valuelv3=-100%
+|accuracylv3=105
+|critlv3=
+|effectlv3=-12 ACC (120% base, 2 rds)<br>Bypass/Remove <span class="stealth">Stealth</span>
+|selflv3=
+|valuelv4=-100%
+|accuracylv4=110
+|critlv4=
+|effectlv4=-14 ACC (130% base, 2 rds)<br>Bypass/Remove <span class="stealth">Stealth</span>
+|selflv4=
+|valuelv5=-100%
+|accuracylv5=115
+|critlv5=
+|effectlv5=-15 ACC (140% base, 2 rds)<br>Bypass/Remove <span class="stealth">Stealth</span>
+|selflv5=
+|sound1=[[File:Char al antq flashpowder.wav]]
+|sound2=[[File:Char al antq flashpowder imp.wav]]
+}}
+{{heroability
+|name=Fortifying Vapours
+|image=Fortifying Vapours.png
+|heal=yes
+|range=
+|rank=34
+|target=1234
+|value=1-1
+|accuracy=
+|crit=
+|effect=+10% <span class="bleed">Bleed</span> Resist <br>+10%<span class="blight"> Blight</span> Resist<br>(3 rds)
+|self=
+|valuelv2=1-2
+|accuracylv2=
+|critlv2=
+|effectlv2=+11% <span class="bleed">Bleed</span> Resist<br>+11% <span class="blight"> Blight</span> Resist<br>(3 rds)
+|selflv2=
+|valuelv3=2-2
+|accuracylv3=
+|critlv3=
+|effectlv3=+12% <span class="bleed">Bleed</span> Resist<br>+12% <span class="blight">Blight</span> Resist<br>(3 rds)
+|selflv3=
+|valuelv4=2-3
+|accuracylv4=
+|critlv4=
+|effectlv4=+14% <span class="bleed">Bleed</span> Resist<br>+14% <span class="blight">Blight</span> Resist<br>(3 rds)
+|selflv4=
+|valuelv5=3-3
+|accuracylv5=
+|critlv5=
+|effectlv5=+15% <span class="bleed">Bleed</span> Resist<br>+15% <span class="blight">Blight</span> Resist<br>(3 rds)
+|selflv5=
+|sound1=[[File:Char al antq fortvap.wav]]
+}}
+{{heroability
+|name=Invigorating Vapours
+|image=Invigorating Vapours.png
+|heal=buff
+|range=
+|rank=34
+|target=1+2+3+4
+|value=
+|accuracy=
+|crit=
+|effect=+3 DODGE (3 rds)
+|self=
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=+5 DODGE (3 rds)
+|selflv2=
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=+7 DODGE (3 rds)
+|selflv3=
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=+9 DODGE (3 rds)
+|selflv4=
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=+10 DODGE (3 rds)
+|selflv5=
+|sound1=[[File:Char al antq invigvap.wav]]
+}}
+{{heroability
+|name=Protect Me
+|image=Protect Me.png
+|heal=buff
+|range=
+|rank=1234
+|target=1234
+|value=
+|accuracy=
+|crit=
+|effect=+4 DODGE (4 rds)<br>+10% PROT (4 rds)<br><span class="mark">Mark</span> Target (3 rds)<br>Force <span class="guard">Guard</span> by Ally (2 rds)*
+|self=
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=+5 DODGE (4 rds)<br>+13% PROT (4 rds)<br><span class="mark">Mark</span> Target (3 rds)<br>Force <span class="guard">Guard</span> by Ally (2 rds)
+|selflv2=
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=+6 DODGE (4 rds)<br>+15% PROT (4 rds)<br><span class="mark">Mark</span> Target (3 rds)<br>Force <span class="guard">Guard</span> by Ally (2 rds)
+|selflv3=
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=+7 DODGE (4 rds)<br>+18% PROT (4 rds)<br><span class="mark">Mark</span> Target (3 rds)<br>Force <span class="guard">Guard</span> by Ally (2 rds)
+|selflv4=
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=+8 DODGE (4 rds)<br>+20% PROT (4 rds)<br><span class="mark">Mark</span> Target (3 rds)<br>Force <span class="guard">Guard</span> by Ally (2 rds)
+|selflv5=
+|Limit=3 Uses per Battle
+|sound1=[[File:Char al antq protect.wav]]
+}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* A newly recruited Antiquarian will always have ''[[#Protect Me|Protect Me]]'' unlocked and equipped.
+* As with other {{Guard|-}} skills, using ''Protect Me'' will cancel any existing guard effects on both the guarding ally as well as the Antiquarian. This means that an ally cannot guard both the Antiquarian and another target at the same time. {{Buff|-}}s and other effects applied by the guarding skills will still stack for their regular duration, however.
+
+==Camping Skills==
+{{quote|A researcher never rests! The Antiquarian surveys the campsite, obtaining supply items and even trinkets that the party may have overlooked. Her peculiar utterances and strange powders have been known to put minds at ease, and strengthen corporeal hardiness.|[[Survivalist]]}}
+{{CampSkills
+| name1 = Resupply
+| image1 =Resupply.png
+| timecost1 = 1
+| target1 = Self
+| description1 = Produces a random supply item (3 uses)
+| name2 = Trinket Scrounge
+| image2 =Trinket Scrounge.png
+| timecost2 = 2
+| target2 = Self
+| description2 = Produces [[#Trinket Scrounge Probabilities|a random trinket]]
+| name3 = Strange Powders
+| image3 =Strange Powders.png
+| timecost3 = 2
+| target3 = One Companion
+| description3 = +20% <span class="bleed">Bleed</span> Resist (4 Battles)<br>+20% <span class="blight">Blight</span> Resist (4 Battles)<br>+20% <span class="move">Move</span> Resist (4 Battles)<br>+20% <span class="debuff">Debuff</span> Resist (4 Battles)<br>+20% <span class="disease">Disease</span> Resist (4 Battles)
+| name4 = Curious Incantation
+| image4 =Curious Incantation.png
+| timecost4 = 1
+| target4 = Self
+| description4 =-50% '''Stress''' (4 Battles)
+| info = The Antiquarian's camping skills are all about preparation. She can increase resistances to a companion, reduce stress she takes by half, and provide random [[Provisions]]. Her most unique camping skill is "Trinket Scrounge," which will provide a random trinket that the player may take. This skill is explained in detail after the camping skills.
+| barkE =Our will is focused and clear, they are blinded by darkness."''<br>''"We will leave here burdened with riches!"''<br>''"To vanquish evil and discover what was forgotten by history,  glorious!
+| barkW =I have assisted in many 'experiments', I know the body well."''<br>''"Bite down on this stick as I work."''<br>''"This is desert remedy made of scorpion venom.
+| barkP =Just imagine those cool, thick pieces of gold tumbling into your hands!"''<br>''"Fear is just a bedtime tale we scare ourselves with."''<br>''"Gaze into the fire and gather your inner strength!
+| bark1 =Being prepared is often about knowing where to look.
+| bark2 =I've developed an eye for spotting useful relics.
+| bark3 =I obtained this formula in the far east, and it is wondrous.
+| bark4 =The calmest of the temples prepare for hardships with this mantra.
+|sound1=[[File:Camp skill supply.wav]]
+|sound2=[[File:Camp skill trinket.wav]]
+|sound3=[[File:Camp skill strangepowders.wav]]
+|sound4=[[File:Camp skill curiousincantation.wav]]
+}}
+
+===Trinket Scrounge Probabilities===
+''[[#Trinket Scrounge|Trinket Scrounge]]'' has the following outcomes and probabilities:
+{| class="wikitable"
+! Trinket Rarity
+! Odds
+! Percentage
+|-
+| class="verycommon" | (Very) Common
+| 10/25
+| 40%
+|-
+| class="common" | Common
+| 7/25
+| 28%
+|-
+| class="uncommon" | Uncommon
+| 5/25
+| 20%
+|-
+| class="rare" | Rare
+| 2/25
+| 8%
+|-
+| class="veryrare" | Very Rare
+| 1/25
+| 4%
+|}
+
+This skill cannot generate unique trinkets, like Ancestral trinkets or the trophies dropped by the [[The Collector (Darkest Dungeon)|Collector]], the [[Madman]], and [[Bosses (Darkest Dungeon)|bosses]].
+
+==Armor and Weapons==
+{{quote|The Antiquarian wears no armor to speak of, instead relying on the power of the innumerable ancient charms and relics she has collected in her travels. Her eye for rarities is enhanced by the unsettling properties of her censer's vapours, which can offer some utility to the party in...problematic encounters.|[[Blacksmith]]}}
+{{EquipmentInfoBox
+| weapon =Censer
+| imagelv1w =[[File:AntiquarianW1.png]]
+| imagelv2w =[[File:AntiquarianW2.png]]
+| imagelv3w =[[File:AntiquarianW3.png]]
+| imagel4vw =[[File:AntiquarianW4.png]]
+| imagelv5w =[[File:AntiquarianW5.png]]
+| namelv1w =Makeshift Censer
+| namelv2w =Pungent Censer
+| namelv3w =Ordained Censer
+| namelv4w =Ceremonial Censer
+| namelv5w ='''''The Sarcophagus'''''
+| DMG1 =3-5
+| DMG2 =4-6
+| DMG3 =4-7
+| DMG4 =5-8
+| DMG5 =5-9
+| CRT1 =1.0%
+| CRT2 =2.0%
+| CRT3 =3.0%
+| CRT4 =4.0%
+| CRT5 =5.0%
+| SPD1 =5
+| SPD2 =5
+| SPD3 =6
+| SPD4 =6
+| SPD5 =7
+| armor =Pouches & Curiosities
+| imagelv1a =[[File:AntiquarianArmor0.png]]
+| imagelv2a =[[File:AntiquarianArmor1.png]]
+| imagelv3a =[[File:AntiquarianArmor2.png]]
+| imagelv4a =[[File:AntiquarianArmor3.png]]
+| imagelv5a =[[File:AntiquarianArmor4.png]]
+| namelv1a =Rucksack & Baubles
+| namelv2a =Pouches & Curiosities
+| namelv3a =Sturdy Satchel and Oddities
+| namelv4a =Expedition Pack & Relics
+| namelv5a ='''''Timurik's Bottomless Bag'''''
+| DODGE1 =10
+| DODGE2 =15
+| DODGE3 =20
+| DODGE4 =25
+| DODGE5 =30
+| HP1 =17
+| HP2 =20
+| HP3 =23
+| HP4 =26
+| HP5 =29
+}}
+
+==Trinkets==
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Antiquarian has seven; 2 uncommon, 2 Crimson Court and 1 common, rare and very rare. Unlike other heroes whose trinkets are only one or two different types of items, her trinkets all different sorts of curios and artifacts, befitting for her status as a collector. Additionally, none of the Antiquarian's unique trinkets have downsides, her already weak stats being downside enough.
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Antiquarian}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Antiquarian}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Antiquarian}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Athenaeum}}
+}}
+
+==Trivia==
+*The Antiquarian's predetermined name is Josephine (previously Katharine).
+*The Antiquarian was previously known as the Merchant during development.
+*The Antiquarian was inspired by the [[wikipedia:Silk Road|Silk Road]] as voted by Kickstarter backers.
+*The beta patch that introduced the Antiquarian coincided with International Women's Day on March 8th, 2016.
+*Some of her dialogues suggest that the white-clothed person in her comic is her deceased master — an evil sorcerer whose power, and possibly soul, are contained in the censer she wields. Additionally, her level 5 censer is called "the Sarcophagus". Her Crimson Court set also hints at this.
+*The Antiquarian returns as an [[Antiquarian (Darkest Dungeon II)|enemy]] in [[Darkest Dungeon II]], accompanied by a group of [[Pillagers]].
+*The knife used by the Antiquarian appears to be a kukri. Kukri is a type of knife commonly used in Nepal and India, which can be designed for household chores, ceremonies and combat. The Antiquarian's use of kukri, along with some elements of her attire (beads and hijab), suggest that she may be of South Asian descent.
+
+{{HeroesNav}}

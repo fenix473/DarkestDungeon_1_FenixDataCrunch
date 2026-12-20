@@ -1,0 +1,131 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Bone Rabble
+| image = [[File:Bone_Rabble.png|300px]]
+| enemyclass = [[Enemy Type|Unholy]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]] 
+| varA = Bone<br/>Rabble
+| varB = Bone<br/>Conscript
+| varC = Bone<br/>Militia
+| hpA = 8
+| hpB = 11
+| hpC = 16
+| dodge = 0
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 1
+| speedB = 2
+| speedC = 3
+| stun = 10
+| blight = 10
+| bleed = 200
+| debuff = 15
+| mov = 10
+}}
+</div>
+The Bone Rabble is a common enemy in the [[Ruins]], and an uncommon enemy everywhere else. Compared to other enemies, the Rabble is very weak. 
+
+__TOC__
+== Behavior ==
+The Bone Rabble is an [[Unholy]]-type enemy that can be found in almost any area, although it is most common in the [[Ruins]]. It is often encountered in pairs, with both individuals taking up the first two ranks.
+
+With low HP, no [[protection]], low [[speed]], very poor [[Status effects|resistances]] (save for [[bleed]]), and weak, inaccurate attacks, this enemy is by far the weakest of all Unholy enemies and should be considered a very low priority in battle. Its main purpose is to use its body (or [[corpse]]) to protect enemies in the back of the formation, although its Bump in the Night attack can reduce the victim's [[Dodge]] stat by a fairly significant amount in Veteran or Champion levels.
+{{clear}}
+
+==Abilities==
+<div class = "wikitable"><tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Bump in the Night
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1,2
+|attack1acc=62.5
+|attack1crit=2
+|attack1damage=2-5
+|attack1effect=
+|attack1self=
+|attack2name=Tic-Toc
+|attack2type=Melee
+|attack2req=4
+|attack2tar=1,2
+|attack2acc=42.5
+|attack2crit=0
+|attack2damage=2-5
+|attack2effect=
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Bump in the Night
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1,2
+|attack1acc=68.75
+|attack1crit=6
+|attack1damage=2-6
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -7 DODGE
+|attack1self=
+|attack2name=Tic-Toc
+|attack2type=Melee
+|attack2req=4
+|attack2tar=1,2
+|attack2acc=48.75
+|attack2crit=0
+|attack2damage=2-6
+|attack2effect=
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Bump in the Night
+|attack1type=Melee
+|attack1req=1,2,3
+|attack1tar=1,2
+|attack1acc=82.5
+|attack1crit=9
+|attack1damage=3-8
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -10 DODGE
+|attack1self=
+|attack2name=Tic-Toc
+|attack2type=Melee
+|attack2req=4
+|attack2tar=1,2
+|attack2acc=62.5
+|attack2crit=0
+|attack2damage=3-8
+|attack2effect=
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+</tabber></div>
+
+== Related Enemies ==
+===Ruins===
+*[[Bone Soldier]]
+*[[Bone Courtier]]
+*[[Bone Arbalist]]
+*[[Bone Defender]]
+*[[Bone Captain]]
+*[[Bone Spearman]]
+*[[Bone Bearer]]
+
+===Boss===
+*[[Necromancer]]
+
+==Gallery==
+<gallery>
+Bone-rabble.gif|Bone Rabble's combat animation
+Bone Rabble.png|Bone Rabble attacking
+Rabble Defend.png|Bone Rabble defending
+Rabble Dead.png|Bone Rabble's corpse.
+</gallery>
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]

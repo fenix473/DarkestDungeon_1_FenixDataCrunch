@@ -1,0 +1,175 @@
+{{spoiler|the final boss}}
+<div id="infobox" style="float:right; padding: 10px;">
+
+{{DD_EnemyInfobox
+| name = Ancestor (First Form)
+| image = [[File:Ancestor_Small.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Human]]
+| size = [[Size|Small]] (1)
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 5
+| hpB = 6
+| dodgeA = 23.75%
+| protectionA = 100% (shows 80% in game)
+| speedA = 12
+| stunA = 122.5%
+| blightA =247.5%
+| bleedA = 247.5%
+| debuffA = 72.5%
+| movA = 73%
+}}
+</div>
+
+{{quote|You still foolishly consider yourself an entity separate from the whole, I know better. And I. Will. Show you.|[[The Ancestor]]}}
+
+The '''Ancestor''' is both the [[The Ancestor|narrator]] of ''[[Darkest Dungeon]]'' as well as one of its final bosses.
+__forcetoc__
+== First Form ==
+=== Behavior ===
+The Ancestor has only 5 health points, but is immune to all forms of damage during this phase. He will first summon 3 [[Perfect Reflection|Perfect Reflections]] which you can deal damage to. After dealing a deathblow to any one of the Perfect Reflections, the Ancestor will summon more reflections to fill in the missing positions at the start of the next round.
+
+Sometimes the Ancestor will summon [[Imperfect Reflection|Imperfect Reflections]], and when these are killed the Ancestor will take 1 damage. Be sure to kill at least one reflection every round, because if all ranks are full on the Ancestor's turn he will use Time Heals All and heal every reflection. Once 5 Imperfect Reflections have been felled to wipe out the Ancestor's health, he will move on to his second form.
+
+To explain in detail how this phase of the Ancestor acts, here are the exact probabilities/odds:
+* He will only use '''Perfect Replication''' '''ONCE'''; afterwards, it will be either of the other two options;
+* '''Imperfect Reproduction''' starts with a 2.0 chance of being used by the Ancestor, increasing by 6.0 each round that goes by. That means that the longer the fight goes on, the more likely he is to use this skill.
+* '''Sporadic Reproduction''' has a fixed 50.0 chance of being used by the Ancestor, disregarding how many rounds have already passed.
+* '''Time Heals All''' has a mere 5.0 chance; this skill will most probably only be used if all Reflections are alive, and he cannot use either one of his other skills.
+
+=== Strategy ===
+*For the first form, killing an Imperfect Reflection will always deal 1 damage to the Ancestor. The Ancestor himself does not attack, only summons, so you'll be dealing with at most 3 attacks. If you're able to kill the Reflections quickly, your party won't suffer damage, following similar strategies when dealing with [[Collector|The Collector]].
+*Note that although the Ancestor's resistances to DoT skills is extremely high and under normal circumstances he can't be Blighted nor Bleeded, with the right Trinket and skill combination, you can pull it off. But regardless if it is achieved, the Ancestor is entirely immune to DOT effects.
+**Namely, this is possible with two Grave Robbers using Poison Darts and one of them having the Blighting Satchel+Blight Amulet combination. Although the initial chance won't suffice to cause Blight to the Ancestor, stacking the Blight Resistance Debuff will let you achieve it realistically after 2 rounds.
+
+=== Abilities ===
+{{monsterabilities
+|level=4+
+|attack1name=Perfect Replication
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4. 
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=0
+|attack1damage=0
+|attack1effect=[[File:New_game_plus_save_icon.png|20px]] Summons 3 [[Perfect Reflection|Perfect Reflections]]
+|attack1self=No Effect
+|attack2name=Imperfect Reproduction
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=[[File:New_game_plus_save_icon.png|20px]] Summons [[Imperfect Reflection|Imperfect Reflections]] or [[Perfect Reflection|Perfect Reflections]]*
+|attack2self=No Effect
+|attack3name=Sporadic Reproduction
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4 (allies).
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:New_game_plus_save_icon.png|20px]] Summons [[Imperfect Reflection|Imperfect Reflections]] or [[Perfect Reflection|Perfect Reflections]]**
+|attack3self=No Effect
+|attack4name=Time Heals All
+|attack4type=Ranged
+|attack4req=2, 3, 4.
+|attack4tar=1+2+3+4 (allies)
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Skill_attribute_heal.png|20px]] Heal 7-11
+|attack4self=No Effect
+}}
+
+<nowiki>*</nowiki> <sub>50:50 chance to summon either.<sub>
+
+<nowiki>**</nowiki> <sub>Twice as likely to summon the [[Perfect Reflection|Perfect Reflections]]
+
+== Second Form ==
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Ancestor (Second Form)
+| image = [[File:Ancestor_Big.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Human]]
+| size = [[Size|Small]]
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 252
+| hpB = 303
+| dodgeA = 15.75%
+| protectionA = 0%
+| speedA = 10
+| stunA = 72.5%
+| blightA = 67.5%
+| bleedA = 77.5%
+| debuffA = 67.5%
+| movA = 0%
+}}
+</div>
+
+{{quote|The flesh is fluid, it can be changed, reshaped, remade!|The Ancestor}}
+
+=== Behavior ===
+The Ancestor's size grows bigger and he summons 3 [[Absolute Nothingness]]. These summons function much like the [[Prophet#The Pews|Shattered Pew]] of the [[Prophet]] fight in that they simply are there to set the Ancestor's position to the back. The [[Absolute Nothingness]] have extremely high resistances and dodge, which makes them impossible to hit. However, many of this form's attacks will cause him to move about, so eventually even a team with only close-range attacks can access him and progress the fight.
+
+When killed, he will cocoon himself within a [[Gestating Heart]].
+
+=== Strategy ===
+*Although you're unable to deal damage to (or hit) Absolute Nothingness, they can still be attacked. If you have a unit with nothing fruitful to do, but you don't want to move or pass the turn, just swipe futilely at the Nothingness.
+**If you have self-sustaining units like the [[Leper]], [[Crusader]], or [[Abomination]], the moments where the Ancestor's out of their reach are the best times to self-heal.
+*In this phase, the Ancestor's resistances plummet down as depicted in the Stats Table. Therefore, in this phase you can apply DoTs to him with very high reliability and even Stun him, which, considering the Resistance chance, can also be done pretty safely and thereby prevents him from acting.
+*All in all, this part of the fight is pretty straightforward and easy, giving you ample time to recover from the last part, should you have the necessity to do so. Stunning him while healing HP/Stress can be a good idea, since the next part is set on a timer and will advance to the [[Heart of Darkness]] after 3 turns.
+
+=== Abilities ===
+{{monsterabilities
+|level=4+
+|attack1name=Refashion Them
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 100% +1 target.
+|attack1acc=113.75
+|attack1crit=12
+|attack1damage=5-14
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 5 (6 in [[Game Modes#Features of Stygian Mode|Stygian]])<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +7 (+9 in Stygian)
+|attack1self=[[File:Poptext_move.png|20px]] [[Move|Shuffle]] Self
+|attack2name=Unmake Them All
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=113.75
+|attack2crit=7
+|attack2damage=2-7
+|attack2effect=[[File:Poptext_bleed.png|20px]] 135% [[Bleed]] 3<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +7 (+9 in Stygian)
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Shuffle]] Self
+|attack3name=Embrace Futility
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1, 2, 3, 4.
+|attack3acc=113.75
+|attack3crit=0
+|attack3damage=1-3
+|attack3effect=[[File:Poptext_move.png|20px]] 150% [[Move|Shuffle]]<br/>[[File:Poptext_debuff.png|20px]] 150% [[Debuff]]: -20% DMG, -5 SPD, -10% CRT<br/>[[File:Tray_afflicted.png|20px]] [[Stress]] +18 (+20 in Stygian)
+|attack3self=No Effect
+}}
+
+==Gallery==
+<gallery>
+Ancestor-big.gif|Ancestor's combat animation
+Ancestor-imperfect-reflection.gif|Ancestor Imperfect Reflection's combat animation
+Ancestor think.png|Using Embrace Futility
+Ancestor fuse.png|Using Refashion Them/Unmake Them All
+Ancestor_Big.png|Defending
+</gallery>
+
+==Trivia==
+*Even if the ancestor in his first form is immune to all attacks, in-game, he is shown to have 80% protection. This is because protection was programmed to cap at 80%. Ancestor in reality is protected by something else.
+*Many of his quotes, such as: "Remind yourself that overconfidence is a slow and insidious killer" and "How quickly the tide turns" became internet memes.
+ 
+== See Also ==
+*[[Perfect Reflection]]
+*[[Imperfect Reflection]]
+*[[The Ancestor]], for the character in ''[[Darkest Dungeon]]''
+
+{{BossesNav}}
+[[Category:Eldritch]]
+[[Category:Human]]

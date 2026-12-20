@@ -1,0 +1,86 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Templar Gladiator
+| image = [[File:Templar_Gladiator.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Large]] (2)
+| turns = [[File:Turnticker.png|20px]]
+| hpA = 137
+| hpB = 165
+| dodgeA = 46.25%
+| protectionA = 0%
+| speedA = 5
+| stunA = 97.5%
+| blightA = 97.5%
+| bleedA = 67.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+The Templar Gladiator is a weaker version of the [[Templar Impaler]] which can be encountered on the third quest in the [[Darkest Dungeon (location)|Darkest Dungeon]]. Unlike the Impaler, it has only one action per turn, and lacks the hard-hitting ''Revelation'' ability, which makes it much easier to deal with - but its remaining abilities can still do a lot of damage if you get careless. Use [[stun|stuns]] and [[debuff|debuffs]] to keep it in check and prevent it from attacking.
+
+__TOC__
+{{clear}}
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Torment
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2.
+|attack1acc=103.75
+|attack1crit=7
+|attack1damage=8-17
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Stinger Stab
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2, 3.
+|attack2acc=103.75
+|attack2crit=7
+|attack2damage=9-20
+|attack2effect=[[File:Poptext_poison.png|20px]] 150% [[Blight]] 10
+|attack2self=No Effect
+|attack3name=Body Slam
+|attack3type=Melee
+|attack3req=1, 2, 3.
+|attack3tar=1, 2, 3.
+|attack3acc=98.75
+|attack3crit=14
+|attack3damage=8-18
+|attack3effect=[[File:Poptext_move.png|20px]] 150% [[Move|Push]] 2<br/>[[File:Poptext_stun.png|20px]] 150% [[Stun]]
+|attack3self=No Effect
+}}
+
+== Related Enemies ==
+===All Areas===
+<!--*[[Brigand Cutthroat]]-->
+*[[Cultist Brawler]]
+*[[Cultist Acolyte]]
+
+===The Darkest Dungeon===
+*[[Ascended Brawler]]
+*[[Ascended Witch]]
+*[[Rapturous Cultist]]
+*[[Cultist Priest]]
+*[[Templar Impaler]]
+*[[Templar Warlord]]
+*[[Templar Sniper]]
+
+==Gallery==
+<gallery>
+Templar-gladiator.gif|Templar Gladiator's combat animation
+Templar Gladiator Claw.png|Templar Gladiator using Torment
+Templar Gladiator Tail.png|Templar Gladiator using Sting Stab
+Templar Gladiator Dab.png|Templar Gladiator using Body Slam
+Templar Gladiator Defend.png|Templar Gladiator defending
+Templar Gladiator Dead.png|Templar Gladiator's corpse.
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Eldritch]]
+[[Category:Beast]]
+[[Category:Darkest Dungeon Enemies]]

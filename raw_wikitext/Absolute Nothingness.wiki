@@ -1,0 +1,29 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Absolute Nothingness
+| image = [[File:Absolute_Nothingness.png|200px]]
+| enemyclass = [[Enemy_Type#Other_types|Cosmic]]
+| size = [[Size|Small]]
+| turns = None
+| hpA = 999
+| hpB = 1,199
+| dodgeA = 999
+| protectionA = 0%
+| speedA = 0
+| stunA = 1,000%
+| blightA = 1,000%
+| bleedA = 1,000%
+| debuffA = 1,000%
+| movA = 1,000%
+}}
+</div>
+
+The [[Absolute Nothingness]], as the name suggests, is a manifestation of the great voids of cosmos. It serves as an obstacle, much like the [[Prophet#The_Pews|Shattered Pew]] in the [[Prophet]] fight. While it does nothing during the fight, Absolute Nothingness has 999 dodge and 999 HP. It is classified as [[Enemy Type#Unique types|Cosmic]].
+
+==Behavior==
+Being an obstacle, Absolute Nothingness will not take any turns nor do anything to your party members. Its only use is to serve as position placeholders during the second phase of the [[Ancestor]] fight.
+
+==Trivia==
+*Absolute Nothingness most likely holds a special characteristic unlike all other enemies that make it impossible to hit. Fated is capable of overriding this tag, making it killable.
+
+[[Category:Enemies]]

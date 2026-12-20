@@ -1,0 +1,416 @@
+{{DisambigMsg|the hero in ''[[Darkest Dungeon]]''|other appearances|Shieldbreaker (disambiguation)}}
+{{HeroTabs/Shieldbreaker}}
+<div id="infobox" style="float:right; padding: 10px;">
+{{CharacterInfobox
+| name = Shieldbreaker
+| image = [[File:The Shieldbreaker.png|350px]]
+| maxhp = 20
+| maxhpperrank = 4
+| dodge = 8
+| dodgeperrank = 5
+| protection = 0
+| speed = 5
+| speed2 = 6
+| speed3 = 8
+| speed4 = 8
+| speed5 = 9
+| accuracy = 0
+| criticalhit = 6
+| criticalhit2 = 7
+| criticalhit3 = 8
+| criticalhit4 = 9
+| criticalhit5 = 10
+| damage = 5-10
+| damage2 = 6-12
+| damage3 = 7-14
+| damage4 = 8-16
+| damage5 = 9-18
+| stun = 50
+| blight = 20
+| disease = 30
+| deathblow = 67
+| mov = 50
+| bleed = 30
+| debuff = 30
+| trap = 20
+| religious = No
+| forward = 2
+| backward = 2
+| provisions = None
+|critbonus=+15% PROT}} 
+</div>
+{{Quote|Shifting, swaying - she mesmerizes her prey before the final strike.|[[The Ancestor]]}}
+
+The '''Shieldbreaker''' is a [[Heroes (Darkest Dungeon)|hero]] in ''[[Darkest Dungeon]]'', exclusive to {{SB-DLC|-}} DLC. Enabling the Shieldbreaker will increase the [[Stage_Coach#Hero_Barracks|hero roster size]] by 1.
+
+__TOC__
+== Class Description ==
+{{Quote|Hailing from the distant windswept dunes of the east, the Shieldbreaker arrives in the Hamlet! Deadly as a viper, her iron will has been forged in the heat of the blazing desert sun. Though outwardly demure, her emancipation from the barren wastes came at a price so terrible, it haunts her dreams even now...<br>The Shieldbreaker is a powerful ally in the fight to reclaim the Estate and banish the evil that squats in the Darkest Dungeon. A highly-tactical hero with solid damage dealing capability, she truly excels when countering monsters with high protection and those who guard their allies. Her movement, speed, and targeted abilities make her a valuable ally for dismantling intractable monster groups. Though she possesses relatively low health, the Shieldbreaker maintains high survivability thanks to her Aegis Shield.|Red Hook Studios<ref>https://www.darkestdungeon.com/darkest-dungeon/dlc/</ref>}}
+
+==Unique Attributes==
+{{Main|Nightmare}}
+To counterbalance her relative strength in combat, the Shieldbreaker may sometimes experience terrifying [[/Nightmares|Nightmares]] while [[Camping]].
+
+== Combat Abilities ==
+{{quote|A sandstorm of grace and fury, the Shieldbreaker dances through the ranks, delivering precision strikes of remarkable power. Sundering armor, breaking enemy formations, and leaving the taste of venom wherever she goes, the Shieldbreaker is a remorseless combatant.|[[Guild]]}}
+
+{{heroability
+|name=Pierce
+|image=Shieldbreaker.ability.one.png
+|heal=
+|range=
+|rank=123
+|target=1234
+|value=-10%
+|accuracy=90
+|crit=5%
+|effect=Armor Piercing
+|self=<span class="forward">Forward</span> 1
+|valuelv2=-10%
+|accuracylv2=95
+|critlv2=6%
+|effectlv2=Armor Piercing
+|selflv2=<span class="forward">Forward</span> 1
+|valuelv3=-10%
+|accuracylv3=100
+|critlv3=7%
+|effectlv3=Armor Piercing
+|selflv3=<span class="forward">Forward</span> 1
+|valuelv4=-10%
+|accuracylv4=105
+|critlv4=8%
+|effectlv4=Armor Piercing
+|selflv4=<span class="forward">Forward</span> 1
+|valuelv5=-10%
+|accuracylv5=110
+|critlv5=9%
+|effectlv5=Armor Piercing
+|selflv5=<span class="forward">Forward</span> 1
+|sound1=[[File:Char al sb pierce.wav]]|sound2=[[File:Char al sb pierce miss.wav]]}}
+{{heroability
+|name=Puncture
+|image=Shieldbreaker.ability.two.png
+|heal=
+|range=Ranged
+|rank=1234
+|target=1234
+|value=-50%
+|accuracy=90
+|crit=0%
+|effect=Bypass <span class="guard">Guard</span> / Break <span class="guard">Guard</span><br>Can't be <span class="guard">Guarded</span> (500% base, 2 rds)<br><span class="pull">Pull</span> 2 (100% base)<br>-1 SPD (100% base, 4 rds)
+|self=<span class="forward">Forward</span> 1
+|valuelv2=-50%
+|accuracylv2=95
+|critlv2=0%
+|effectlv2=Bypass <span class="guard">Guard</span> / Break <span class="guard">Guard</span><br>Can't be <span class="guard">Guarded</span> (500% base, 2 rds)<br><span class="pull">Pull</span> 2 (110% base)<br>-1 SPD (110% base, 4 rds)
+|selflv2=<span class="forward">Forward</span> 1
+|valuelv3=-50%
+|accuracylv3=100
+|critlv3=0%
+|effectlv3=Bypass <span class="guard">Guard</span> / Break <span class="guard">Guard</span><br>Can't be <span class="guard">Guarded</span> (500% base, 2 rds)<br><span class="pull">Pull</span> 2 (120% base)<br>-2 SPD (120% base, 4 rds)
+|selflv3=<span class="forward">Forward</span> 1
+|valuelv4=-50%
+|accuracylv4=105
+|critlv4=0%
+|effectlv4=Bypass <span class="guard">Guard</span> / Break <span class="guard">Guard</span><br>Can't be <span class="guard">Guarded</span> (500% base, 2 rds)<br><span class="pull">Pull</span> 2 (130% base)<br>-2 SPD (130% base, 4 rds)
+|selflv4=<span class="forward">Forward</span> 1
+|valuelv5=-50%
+|accuracylv5=110
+|critlv5=0%
+|effectlv5=Bypass <span class="guard">Guard</span> / Break <span class="guard">Guard</span><br>Can't be <span class="guard">Guarded</span> (500% base, 2 rds)<br><span class="pull">Pull</span> 2 (140% base)<br>-3 SPD (140% base, 4 rds)
+|selflv5=<span class="forward">Forward</span> 1
+|sound1=[[File:Char al sb break.wav]]|sound2=[[File:Char al sb break miss.wav]]}}
+{{heroability
+|name=Adder's Kiss
+|image=Shieldbreaker.ability.three.png
+|heal=
+|range=Melee
+|rank=1
+|target=12
+|value=+0%
+|accuracy=90
+|crit=5%
+|effect=<span class="blight">Blight</span> (100% base)<br>3 pts/rd for 3rds
+|self=<span class="back">Back</span> 1
+|valuelv2=+0%
+|accuracylv2=95
+|critlv2=6%
+|effectlv2=<span span="blight">Blight</span> (110% base)<br>3 pts/rd for 3rds
+|selflv2=<span class="back">Back</span> 1
+|valuelv3=+0%
+|accuracylv3=100
+|critlv3=7%
+|effectlv3=<span class="blight">Blight</span> (120% base)<br>4 pts/rd for 3rds
+|selflv3=<span class="back">Back</span> 1
+|valuelv4=+0%
+|accuracylv4=105
+|critlv4=8%
+|effectlv4=<span class="blight">Blight</span> (130% base)<br>4 pts/rd for 3rds
+|selflv4=<span class="back">Back</span> 1
+|valuelv5=+0%
+|accuracylv5=110
+|critlv5=9%
+|effectlv5=<span class="blight">Blight</span> (140% base)<br>5 pts/rd for 3rds
+|selflv5=<span class="back">Back</span> 1
+|sound1=[[File:Char al sb adderskiss.wav]]|sound2=[[File:Char al sb adderskiss miss.wav]]}}
+{{heroability
+|name=Impale
+|image=Shieldbreaker.ability.four.png
+|heal=
+|range=Ranged
+|rank=1
+|target=1+2+3+4
+|value=-60%
+|accuracy=90
+|crit=-6%
+|effect=
+|self=<span class="back">Back</span> 1
+|valuelv2=-60%
+|accuracylv2=95
+|critlv2=-5%
+|effectlv2=
+|selflv2=<span class="back">Back</span> 1
+|valuelv3=-60%
+|accuracylv3=100
+|critlv3=-4%
+|effectlv3=<span class="blight">Blight</span> (120% base)<br>1 pt/rd for 3 rds
+|selflv3=<span class="back">Back</span> 1
+|valuelv4=-60%
+|accuracylv4=105
+|critlv4=-3%
+|effectlv4=<span class="blight">Blight</span> (130% base)<br>1 pt/rd for 3 rds
+|selflv4=<span class="back">Back</span> 1
+|valuelv5=-60%
+|accuracylv5=110
+|critlv5=-2%
+|effectlv5=<span class="blight">Blight</span> (140% base)<br>2 pts/rd for 3 rds
+|selflv5=<span class="back">Back</span> 1
+|sound1=[[File:Char al sb spearing.wav]]|sound2=[[File:Char al sb spearing miss.wav]]}}
+{{heroability
+|name=Expose
+|image=Shieldbreaker.ability.five.png
+|heal=
+|range=Melee
+|rank=123
+|target=123
+|value=-40%
+|accuracy=85
+|crit=2.5%
+|effect=Bypass/Remove <span class="stealth">Stealth</span><br>+8% Crits Received (100% base, 3 rds)<br>-4 SPD (100% base, 4 rds)
+|self=<span class="back">Back</span> 1
+|valuelv2=-40%
+|accuracylv2=90
+|critlv2=3.5%
+|effectlv2=Bypass/Remove <span class="stealth">Stealth</span><br>+8% Crits Received (110% base, 3 rds)<br>-5 SPD (110% base, 4 rds)
+|selflv2=<span class="back">Back</span> 1
+|valuelv3=-40%
+|accuracylv3=95
+|critlv3=4.5%
+|effectlv3=Bypass/Remove <span class="stealth">Stealth</span><br>+9% Crits Received (120% base, 3 rds)<br>-6 SPD (120% base, 4 rds)
+|selflv3=<span class="back">Back</span> 1
+|valuelv4=-40%
+|accuracylv4=100
+|critlv4=5.5%
+|effectlv4=Bypass/Remove <span class="stealth">Stealth</span><br>+9% Crits Received (130% base, 3 rds)<br>-7 SPD (130% base, 4 rds)
+|selflv4=<span class="back">Back</span> 1
+|valuelv5=-40%
+|accuracylv5=105
+|critlv5=6.5%
+|effectlv5=Bypass/Remove <span class="stealth">Stealth</span><br>+10% Crits Received (140% base, 3 rds)<br>-8 SPD (140% base, 4 rds)
+|selflv5=<span class="back">Back</span> 1
+|sound1=[[File:Char al sb expose.wav]]|sound2=[[File:Char al sb expose miss.wav]]}}
+{{heroability
+|name=Captivate
+|image=Shieldbreaker.ability.six.png
+|heal=
+|range=Ranged
+|rank=23
+|target=23
+|value=-25%
+|accuracy=85
+|crit=4%
+|effect=+40% DMG vs <span class="mark">Marked</span><br><span class="blight">Blight</span> (100% base) 3 pts/rd for 3 rds
+|self=
+|valuelv2=-25%
+|accuracylv2=90
+|critlv2=5%
+|effectlv2=+45% DMG vs <span class="mark">Marked</span><br><span class="blight">Blight</span> (110% base) 3 pts/rd for 3 rds
+|selflv2=
+|valuelv3=-25%
+|accuracylv3=95
+|critlv3=6%
+|effectlv3=+50% DMG vs <span class="mark">Marked</span><br><span class="blight">Blight</span> (120% base) 4 pts/rd for 3 rds
+|selflv3=
+|valuelv4=-25%
+|accuracylv4=100
+|critlv4=7%
+|effectlv4=+55% DMG vs <span class="mark">Marked</span><br><span class="blight">Blight</span> (130% base) 4 pts/rd for 3 rds
+|selflv4=
+|valuelv5=-25%
+|accuracylv5=105
+|critlv5=8%
+|effectlv5=+60% DMG vs <span class="mark">Marked</span><br><span class="blight">Blight</span> (140% base) 5 pts/rd for 3 rds
+|selflv5=
+|sound1=[[File:Char al sb singleout.wav]]|sound2=[[File:Char al sb singleout miss.wav]]}}
+{{heroability
+|name=Serpent Sway
+|image=Shieldbreaker.ability.seven.png
+|heal=buff
+|range=
+|rank=123
+|target=self
+|value=
+|accuracy=
+|crit=
+|effect=
+|self=<span class="forward">Forward</span> 1<br>2 [[Status_effects#Aegis|Blocks]]<br>+1 SPD (4 rds)
+|valuelv2=
+|accuracylv2=
+|critlv2=
+|effectlv2=
+|selflv2=<span class="forward">Forward</span> 1<br>2 [[Status_effects#Aegis|Blocks]]<br>+2 SPD (4 rds)
+|valuelv3=
+|accuracylv3=
+|critlv3=
+|effectlv3=
+|selflv3=<span class="forward">Forward</span> 1<br>2 [[Status_effects#Aegis|Blocks]]<br>+3 SPD (4 rds)
+|valuelv4=
+|accuracylv4=
+|critlv4=
+|effectlv4=
+|selflv4=<span class="forward">Forward</span> 1<br>2 [[Status_effects#Aegis|Blocks]]<br>+3 SPD (4 rds)
+|valuelv5=
+|accuracylv5=
+|critlv5=
+|effectlv5=
+|selflv5=<span class="forward">Forward</span> 1<br>2 [[Status_effects#Aegis|Blocks]]<br>+4 SPD (4 rds)
+|Limit=2 Uses per Battle|sound1=[[File:Char al sb serpentssway.wav]]}}
+
+===Notes===
+* All buffs and debuffs last for 3 rounds unless otherwise specified.
+* A newly recruited Shieldbreaker will always have ''[[#Pierce|Pierce]]'' unlocked and equipped.
+
+== Camping Skills ==
+{{quote|Though quiet and demure while the fire blazes, the Shieldbreaker is haunted by [[/Nightmares|nightmares]] of her past. These visions are so powerful that she must vanquish them in the dreamscape or awaken sluggish, tired, and stressed.|Survivalist}}
+
+{{Template:CampSkills
+| info =The Shieldbreaker's camping skills are all buffs, including ones with somewhat situational use, like giving other heroes armor piercing or preventing a hero from being marked. She also has self-buffs to increase her survivability, or her offensive ability with blight. However, [[/Nightmares|nightmares]] of brutality long since past still haunt her, and to the tormented mind there is no difference between a threat real or imagined...
+| barkE =Slow your hearts, we are safe here."''<br>''"A welcome pause from a frantic dance."''<br>''"Let the fire's roar soothe our nerves.
+| barkW =I have practice tending to the other dancers."''<br>''"Just listen to my song and the pain will be lessened."''<br>''"I have just the tea for you.
+| barkP =Come now, we have made it this far…"''<br>''"Rest easy and you will awaken refreshed."''<br>''"The light always banishes the shadow.
+| name1 =Snake Eyes
+| image1 =Camp_skill_way of serpent.png
+| timecost1 =3
+| target1 =All Companions
+| description1 =+15% Armor Piercing (4 Battles) 
+| bark1 = Everything has a weakness...
+| name2 =Snake Skin
+| image2 =Camp_skill_way of scales.png
+| timecost2 =3
+| target2 =Self
+| description2 =+15% PROT (4 Battles)<br>+15% MAX HP (4 Battles) 
+| bark2 = I made myself strong, that I may do what is required.
+| name3 =Sandstorm
+| image3 =Camp_skill_way of sway.png
+| timecost3 =2
+| target3 =One Companion
+| description3 =Can't be <span class="mark">Marked</span> (4 Battles) 
+| bark3 = Be as untouchable as the wind and sand.
+| name4 =Adder's Embrace
+| image4 =Camp skill way of adder.png
+| timecost4 =2
+| target4 =Self
+| description4 =+20% <span class="blight">Blight</span> Skill Chance (4 Battles)<br>+20% <span class="blight">Blight</span> Resist (4 Battles) 
+| bark4 =The poison still runs through my veins...
+|sound1=[[File:Camp skill wayserpent.wav]]|sound2=[[File:Camp skill wayscales.wav]]|sound3=[[File:Camp skill waysway.wav]]|sound4=[[File:Camp skill wayadder.wav]]}}<!--
+
+-->Once all [[/Nightmares|nightmares]] have been completed, all Shieldbreakers will also receive a buff for +1 SPD, +10% DMG, and +10% PROT for 2 battles after camping. Unlike most camping buffs, which disappear if the party chooses to camp again, this buff can be stacked with itself multiple times.
+
+== Equipment ==
+{{quote|The Shieldbreaker wields a spear and buckler, affording her impressive offensive reach and a modicum of protection. Her dancer's garb is better suited to the stage than the dungeon; she must be quick to survive.|[[Blacksmith]]}}
+
+{{Template:EquipmentInfoBox
+| weapon = Assegai
+| imagelv1w = [[File:Sb_weapon_0.png]]
+| imagelv2w = [[File:Sb_weapon_1.png]]
+| imagelv3w = [[File:Sb_weapon_2.png]]
+| imagel4vw = [[File:Sb_weapon_3.png]]
+| imagelv5w = [[File:Sb_weapon_4.png]]
+| namelv1w =Crude Spear
+| namelv2w =Sharpened Spear 
+| namelv3w =Sturdy Assegai 
+| namelv4w =Deadly Assegai 
+| namelv5w = '''''The Adder's Fang'''''
+| DMG1 = 5-10
+| DMG2 = 6-12
+| DMG3 = 7-14
+| DMG4 = 8-16
+| DMG5 = 9-18
+| CRT1 = 6.0%
+| CRT2 = 7.0%
+| CRT3 = 8.0%
+| CRT4 = 9.0%
+| CRT5 = 10.0%
+| SPD1 = 5
+| SPD2 = 6
+| SPD3 = 8
+| SPD4 = 8
+| SPD5 = 9
+| armor =  Bedlah
+| imagelv1a = [[File:Sb_armour_0.png]]
+| imagelv2a = [[File:Sb_armour_1.png]]	
+| imagelv3a = [[File:Sb_armour_2.png]]
+| imagelv4a = [[File:Sb_armour_3.png]]
+| imagelv5a = [[File:Sb_armour_4.png]]
+| namelv1a =Tattered Rags
+| namelv2a =Stitched Bedlah 
+| namelv3a =Fine Bedlah 
+| namelv4a =Armored Bedlah 
+| namelv5a = '''''Sirocco'''''
+| DODGE1 = 8
+| DODGE2 = 13
+| DODGE3 = 18
+| DODGE4 = 23
+| DODGE5 = 28
+| HP1 = 20
+| HP2 = 24
+| HP3 = 28
+| HP4 = 32
+| HP5 = 36
+}}
+
+==Trinkets==
+Each Hero has [[Trinkets]] unique to them that only they can equip. The Shieldbreaker has seven; 1 common, 2 uncommon, 1 rare, 1 very rare and 2 trinkets of Shieldbreaker rarity, that act similar to Crimson Court trinket sets. Her normal trinkets are all different items and accessories that she once owned, and her set trinkets are her dismembered hand and the knife that severed it.
+
+Unlike other heroes, her normal trinkets cannot be found randomly. They can only be obtained by defeating the snakes within her [[/Nightmares|nightmares]].
+{{TrinketsTable/Hero|
+{{Trinkets/Hero/Shieldbreaker}}
+}}
+{{TrinketsTable/CC|
+{{Trinkets/CC/Shieldbreaker}}
+}}
+{{TrinketsTable/CoM|
+{{Trinkets/CoM/Shieldbreaker}}
+}}
+
+==District==
+{{CC-DLC|-}} DLC adds [[Districts]] to the [[Hamlet]], some of which confer passive benefits to heroes.
+{{DistrictsTable|
+{{Districts/Training Ring}}
+}}
+
+== Trivia ==
+* The Shieldbreaker's default name is Amani.
+* In her original promotional artwork, her right hand is missing. However, in-game, it is her left hand that is gone.
+* The name of her final armor, "Sirocco", is the name given to hurricane-force winds in the Mediterranean that build up over the Sahara desert.
+*The name of her level 3 and 4 weapons, "Assegai", refers to a style of throwing spear used across Africa.
+* The name of her final weapon, "Adder's Fang", refers to the attack of one of the snakes encountered in her nightmares, the [[Adder]].
+* No backer heroes exist within this class, because backer heroes are Kickstarter users suggestions before the original game was released; the other three heroes with no backers are the [[Antiquarian]], the [[Musketeer]] and the [[Flagellant]].
+* The Shieldbreaker's crystalline trinket, the Spectral Speartip, is the only Shieldbreaker-specific trinket that is not obtained from a nightmare.
+
+==References==
+<references/>
+
+{{HeroesNav}}
+
+{{DLCNav}}

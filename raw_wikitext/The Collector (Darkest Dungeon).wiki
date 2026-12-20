@@ -1,0 +1,502 @@
+{{DisambigMsg|the miniboss in ''[[Darkest Dungeon]]''|its appearance in the sequel|The Collector (Darkest Dungeon II)}}<!-- should add for DD: the board game also -->
+<div id="infobox" style="float:right; padding: 10px; max-width:450px">
+<tabber>
+The Collector =
+{{EnemyInfobox
+| name = The Collector
+| image = [[File:The_Collector.png|180px]]
+| enemyclass = [[Enemy Type|Human]]/[[Enemy Type|Eldritch]]
+| size = 1
+| turns = {{turn}}
+| varA = The<br>Collector
+| varB = The<br>Collector
+| varC = The<br>Collector
+| hpA = 70
+| hpB = 98
+| hpC = 137
+| dodge = 0
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stun = 50
+| blight = 20
+| bleed = 20
+| debuff = 20
+| mov = 25
+}}
+|-|
+Highwayman =
+{{EnemyInfobox
+| name = Collected Highwayman
+| image = [[File:Collected_Highwayman.png|90px]]
+| enemyclass = [[Enemy Type|Eldritch]]
+| size = 0
+| turns = {{turn}}
+| varA = Collected<br/>Highwayman
+| varB = Collected<br/>Highwayman
+| varC = Collected<br/>Highwayman
+| hpA = 16
+| hpB = 22
+| hpC = 31
+| dodge = 7.5
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 3
+| speedB = 4
+| speedC = 5
+| stun = 25
+| blight = 40
+| bleed = 40
+| debuff = 15
+| mov = 10
+}}
+|-|
+Man-at-Arms =
+{{EnemyInfobox
+| name = Collected Man-at-Arms
+| image = [[File:Collected_Man-at-Arms.png|110px]]
+| enemyclass = [[Enemy Type|Eldritch]]
+| size = 0
+| turns = {{turn}}
+| varA = Collected<br/>Man-at-Arms
+| varB = Collected<br/>Man-at-Arms
+| varC = Collected<br/>Man-at-Arms
+| hpA = 16
+| hpB = 22
+| hpC = 31
+| dodge = 7.5
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 7
+| speedB = 8
+| speedC = 9
+| stun = 25
+| blight = 40
+| bleed = 40
+| debuff = 15
+| mov = 10 
+}}
+|-|
+Vestal =
+{{EnemyInfobox
+| name = Collected Vestal
+| image = [[File:Collected_Vestal.png|100px]]
+| enemyclass = [[Enemy Type|Eldritch]]
+| size = 0
+| turns = {{turn}}
+| varA = Collected<br/>Vestal
+| varB = Collected<br/>Vestal
+| varC = Collected<br/>Vestal
+| hpA = 16
+| hpB = 22
+| hpC = 31
+| dodge = 7.5
+| protectionA = 0
+| protectionB = 0
+| protectionC = 0
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stun = 25
+| blight = 40
+| bleed = 40
+| debuff = 15
+| mov = 10
+}}
+</tabber>
+</div>
+{{Quote|The twisted faces of the damned, piled high, and cloaked in malice.|[[The Ancestor]]}}
+
+The '''Collector''' is an [[Enemy Type|Eldritch]]/[[Enemy Type|Human]] [[boss|miniboss]] who has a 3%, 4%, or 5% chance, depending on difficulty, to spawn if the inventory is at least 79% full (that is, thirteen slots full). It is notable for being able to summon "Collected" versions of the [[Highwayman]], [[Man-at-Arms]], and [[Vestal]], with the Collected Highwayman in particular being one of the most damaging non-boss enemies in the game.
+
+When defeated, the Collector will drop either a [[Items#Loot|Puzzling Trapezohedron]] (worth 3,500 gold), or one of three unique and powerful [[trinkets]]: [[The Collector#Trinkets|Dismas' Head, Barristan's Head, or Junia's Head]].
+
+__TOC__
+{{clear}}
+== Behavior ==
+The Collector is virtually guaranteed to use ''Collect Call'' on his first turn, spawning a combination of Collected Highwaymen, Collected Men-at-Arms, and Collected Vestals. There is a 3/7 (~43%) chance to spawn a Collected Highwayman, a 2/7 (~28.5%) chance for a Collected Man-at-Arms, and a 2/7 (~28.5%) chance for a Collected Vestal. At most one Vestal or Man-at-Arms can be present at any time, while Highwaymen are limited to two.
+
+The Collector is more likely to use ''Collect Call'' if there are fewer Collected present:
+* He has a base 3x chance to use it if there are 2 Collected left.
+* The chance increases to 9x if there is 1 Collected left.
+* He is guaranteed to use it if there are no Collected Highwaymen, or if no Collected are left.
+
+Aside from ''Collect Call'', the Collector will also use ''Show Collection'' and ''Life Steal'', with a slight bias towards ''Show Collection''.
+
+Collected Highwaymen have only one skill, ''Headhunt'', which can target any position, with a 3x higher chance to target heroes with {{Mark|-}}.
+
+The Collected Man-at-Arms can only use its {{Guard|-}}, ''Head Games'', if there is at least one other Collected alive aside from itself; it will almost always guard either the Collector or a Collected Highwayman. ''Head Games'' has a 2x chance to be used over ''Head Knocker'', which has no biases towards targeting.
+
+The Collected Vestal normally has a 2x chance for either its {{Buff|-}} ''Headache'' or its stress attack ''Head Rush'', and a 1x chance for its healing skill ''Headstrong''. It has a significant bias to buff (2x) or heal (5x) the Collector. Otherwise, it will usually buff a Collected Highwayman (4x) or just use ''Head Rush''.
+
+When the Collector is killed, all the Collected will die as well.
+
+==Abilities==
+<tabber>
+Apprentice =
+====The Collector====
+{{monsterabilities
+|level=1
+|attack1name=Collect Call
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|summon|val=3 Collected}}
+|attack1self=
+|attack2name=Show Collection
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1+2
+|attack2acc=92.5
+|attack2crit=0
+|attack2damage=1
+|attack2effect={{EnemyEffect|stress|p=80|val=10}}
+|attack2self=
+|attack3name=Life Steal
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=3,4
+|attack3acc=82.5
+|attack3crit=16
+|attack3damage=3-7
+|attack3effect={{EnemyEffect|bleed|p=100|val=2|dur=3}}<br>{{EnemyEffect|mark|dur=2}}
+|attack3self={{EnemyEffect|heal|val=10}}
+}}
+====Collected Highwayman====
+{{monsterabilities
+|level=1
+|attack1name=Headhunt
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=87.5
+|attack1crit=12
+|attack1damage=5-11
+|attack1effect={{EnemyEffect|bleed|p=100|val=2|dur=3}}
+|attack1self=
+}}
+====Collected Man-at-Arms====
+{{monsterabilities
+|level=1
+|attack1name=Head Games
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|guard|dur=2}}
+|attack1self={{EnemyEffect|buff|val=+25% PROT|dur=3}}
+|attack2name=Head Knocker
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=92.5
+|attack2crit=2
+|attack2damage=3-7
+|attack2effect={{EnemyEffect|stun|p=100}}
+|attack2self=
+}}
+====Collected Vestal====
+{{monsterabilities
+|level=1
+|attack1name=Headstrong
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|heal|val=6-12}}
+|attack1self=
+|attack2name=Headache
+|attack2type=Support
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4<br>(allies)
+|attack2acc=0
+|attack2crit=0
+|attack2damage=
+|attack2effect={{EnemyEffect|buff|val=+10 ACC, +10% CRT, +50% DMG}}
+|attack2self=
+|attack3name=Head Rush
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4
+|attack3acc=97.5
+|attack3crit=2
+|attack3damage=2-4
+|attack3effect={{EnemyEffect|stress|val=10}}
+|attack3self=
+}}
+|-|
+Veteran =
+====The Collector====
+{{monsterabilities
+|level=2
+|attack1name=Collect Call
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|summon|val=3 Collected}}
+|attack1self=
+|attack2name=Show Collection
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1+2
+|attack2acc=98.75
+|attack2crit=0
+|attack2damage=1-2
+|attack2effect={{EnemyEffect|stress|p=80|val=10}}
+|attack2self=
+|attack3name=Life Steal
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=3,4
+|attack3acc=88.75
+|attack3crit=22
+|attack3damage=5-9
+|attack3effect={{EnemyEffect|bleed|p=110|val=2|dur=3}}<br>{{EnemyEffect|mark|dur=2}}
+|attack3self={{EnemyEffect|heal|val=14}}
+}}
+====Collected Highwayman====
+{{monsterabilities
+|level=2
+|attack1name=Headhunt
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=93.75
+|attack1crit=16
+|attack1damage=7-15
+|attack1effect={{EnemyEffect|bleed|p=110|val=2|dur=3}}
+|attack1self=
+}}
+====Collected Man-at-Arms====
+{{monsterabilities
+|level=2
+|attack1name=Head Games
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|guard|dur=2}}
+|attack1self={{EnemyEffect|buff|val=+25% PROT}}
+|attack2name=Head Knocker
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=98.75
+|attack2crit=6
+|attack2damage=5-9
+|attack2effect={{EnemyEffect|stun|p=110}}
+|attack2self=
+}}
+====Collected Vestal====
+{{monsterabilities
+|level=2
+|attack1name=Headstrong
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|heal|val=8-14}}
+|attack1self=
+|attack2name=Headache
+|attack2type=Support
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4<br>(allies)
+|attack2acc=0
+|attack2crit=0
+|attack2damage=
+|attack2effect={{EnemyEffect|buff|val=+10 ACC, +10% CRT, +50% DMG}}
+|attack2self=
+|attack3name=Head Rush
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4
+|attack3acc=103.75
+|attack3crit=6
+|attack3damage=3-5
+|attack3effect={{EnemyEffect|stress|val=10}}
+|attack3self=
+}}
+|-|
+Champion =
+====The Collector====
+{{monsterabilities
+|level=3
+|attack1name=Collect Call
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=Self
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|summon|val=3 Collected}}
+|attack1self=
+|attack2name=Show Collection
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1+2
+|attack2acc=112.5
+|attack2crit=0
+|attack2damage=1-3
+|attack2effect={{EnemyEffect|stress|p=80|val=10}}
+|attack2self=
+|attack3name=Life Steal
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=3,4
+|attack3acc=102.5
+|attack3crit=24
+|attack3damage=6-13
+|attack3effect={{EnemyEffect|bleed|p=120|val=3|dur=3}}<br>{{EnemyEffect|mark|dur=2}}
+|attack3self={{EnemyEffect|heal|val=18}}
+}}
+====Collected Highwayman====
+{{monsterabilities
+|level=3
+|attack1name=Headhunt
+|attack1type=Melee
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4
+|attack1acc=107.5
+|attack1crit=19
+|attack1damage=10-20
+|attack1effect={{EnemyEffect|bleed|p=120|val=3|dur=3}}
+|attack1self=
+}}
+====Collected Man-at-Arms====
+{{monsterabilities
+|level=3
+|attack1name=Head Games
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|guard|dur=2}}
+|attack1self={{EnemyEffect|buff|val=+25% PROT}}
+|attack2name=Head Knocker
+|attack2type=Melee
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4
+|attack2acc=112.5
+|attack2crit=9
+|attack2damage=6-13
+|attack2effect={{EnemyEffect|stun|p=120}}
+|attack2self=
+}}
+====Collected Vestal====
+{{monsterabilities
+|level=3
+|attack1name=Headstrong
+|attack1type=Support
+|attack1req=1,2,3,4
+|attack1tar=1,2,3,4<br>(allies)
+|attack1acc=0
+|attack1crit=0
+|attack1damage=
+|attack1effect={{EnemyEffect|heal|val=10-18}}
+|attack1self=
+|attack2name=Headache
+|attack2type=Support
+|attack2req=1,2,3,4
+|attack2tar=1,2,3,4<br>(allies)
+|attack2acc=0
+|attack2crit=0
+|attack2damage=
+|attack2effect={{EnemyEffect|buff|val=+10 ACC, +10% CRT, +50% DMG}}
+|attack2self=
+|attack3name=Head Rush
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1,2,3,4
+|attack3acc=117.5
+|attack3crit=9
+|attack3damage=4-7
+|attack3effect={{enemyEffect|stress|val=10}}
+|attack3self=
+}}
+</tabber>
+
+==Loot==
+The Collector has a 3/4 chance to drop a [[Items|Puzzling Trapezohedron]] and a 1/4 chance to drop one of the '''Collected Head''' [[trinkets]] below. Each head trinket is unique and can appear at most once in the inventory. After all three heads have been acquired, the Collector will only drop Trapezohedrons.
+{{TrinketsTable|
+{{Trinkets/Unique/Collector}}
+}}
+
+==Strategy==
+The Collector is generally considered an easy boss, with the main difficulty being that he appears more or less at random. This makes him especially dangerous in the early weeks (while heroes are still at [[Resolve Level]] 0 and have few upgraded skills or equipment), or after a difficult fight when the team is already at low health or high [[stress]].
+
+As the most commonly encountered boss in the game, strategies effective against the Collector are also strong strategies in ''[[Darkest Dungeon]]'' as a whole. The Collector effectively serves as a test for party-building:
+* Can the party deal enough damage to the back ranks?
+* Does the party have any {{Stun|-}} skills or crowd control skills to shut down dangerous enemies?
+* Do all heroes have above a certain minimum threshold of health?
+
+The Collector will continuously summon and re-summon minions, pushing him back to rank 4. Thus the party will need be able to deal damage to the back ranks to kill him quickly. Alternatively one may take advantage of the Collector's low {{Move|-}} resistance to pull him forward.
+
+An effective strategy is to try to {{Stun|-}} the Collector on turn 1 before he can act. He has relatively low {{Stun|-}} resistance and health for a boss, so getting a free turn to attack him can trivialise the fight. A {{Stun}} skill with a +stun chance trinket can usually reach an 80% chance to stun him.
+
+By far the biggest challenge when facing the Collector is the Collected Highwaymen. ''Headhunt'' is one of the most damaging non-boss attacks in the game and has high [[Critical Hit]] chance; it can easily bring a hero to [[Death's Door]], with subsequent the {{Bleed|-}} damage or another attack killing them. It is highly recommended to {{Stun|-}} or disable Collected Highwaymen whenever they appear, then kill them as quickly as possible. It is also recommended to raise each hero's maximum health so that they can survive a critical ''Headhunt'' plus one {{Bleed}} tick:
+{| class="wikitable"
+|+ Safe HP Thresholds
+|-
+! Difficulty
+! HP
+|-
+| Apprentice
+| 20
+|-
+| Veteran
+| 26
+|-
+| Champion
+| 34
+|}
+
+In fact, ''Headhunt'' belongs to a category of skills (along with the [[Brigand Bloodletter]]'s ''Point Black Shot'', the [[Swinetaur]]'s ''Boar Rush'', and a few others) that have similar maximum damage values. The safe HP thresholds above will allow a hero to survive all of these attacks with at least 1 HP.
+
+The Collected Vestal and Man-at-Arms are comparatively less dangerous. The Man-at-Arms' {{Guard|-}} can be countered with {{Stun|-}}s as usual. The Vestal's {{Buff|-}} can be potentially quite dangerous when applied to the Highwayman or the Collector himself. However, one can control the behaviour of both by simply stunning and killing the Highwayman, preventing him from attacking and at the same time forcing the Collector to use ''Collect Call''.
+
+==Gallery==
+<gallery>
+Collector-optimized.gif|The Collector's combat animation
+The_Collector.png|The Collector using ''Collect Call''
+Collector_reveal.png|The Collector using ''Show Collection''
+Collector_skull.png|The Collector using ''Life Steal''
+Collector_defend.png|The Collector defending
+Collector_dead.png|The Collector's corpse
+Collected-highwayman.gif|Collected Highwayman's combat animation
+Collected-man-at-arms.gif|Collected Man-at-Arms's combat animation
+Collected-vestal.gif|Collected Vestal's combat animation
+</gallery>
+
+== Trivia ==
+* The Collector was added in the [[30 November 2015 patch|''Inhuman Bondage'']] update, along with the [[Madman]] and [[Abomination]].
+* The Collector is a reference to Hastur, otherwise known as The King in Yellow.
+* The Collector also bears a striking resemblance to the [[wikipedia:Bloodborne|''Bloodborne'']] character Micolash, Host of the Nightmare, who also has a cage affixed to his head.
+* The cage that the Collector wears was once a common form of torture employed for prisoners and lunatics. Spikes could be outfitted to the bottom of the cage to inflict additional pain on a subject being tortured should they attempt to crane their heads in response to pain. Additionally, some models featured sharpened spikes or spurs that projected from the horizontal cross-bars of the cage into the mouth, whereupon they dug into the tongue if the victim attempted to speak and were often fitted onto those accused of heresy or witchcraft. A variant called a "scold's bridle" or "the branks" was even employed to silence and humiliate housewives between the 1500-1700's by means of a curb plate which projected into mouth and pressed down upon the top of the tongue, preventing speech.
+* The Collector's trinkets bear the predetermined names of the [[Highwayman]] (Dismas), [[Man-at-Arms]] (Barristan), and [[Vestal]] (Junia). This is especially evident for the Highwayman, since the one you start the game with is named Dismas.
+* The Collector is the most recognizable boss enemy in the game and the game's global community due to its design.
+* The Collector can sometimes be anticipated by one of the narrator's quotes prior to encountering it as a hallway fight.
+* Despite leaving a corpse, the body itself cannot be targeted, has no health bar, and hides behind the 1st enemy position. It is unknown if this is intentional or a glitch. The corpse itself also only disappears after combat, and may be the only enemy to leave a corpse if he is the only enemy left when slain.
+
+{{BossesNav}}
+[[Category:Eldritch]][[Category:Human]]

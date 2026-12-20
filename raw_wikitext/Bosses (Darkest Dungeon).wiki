@@ -1,0 +1,134 @@
+{{EnemiesTabs}}
+'''Bosses''' are larger, more challenging [[enemies]], typically with a large health pool and special mechanics. Each location contains various [[Expedition|boss expeditions]] whose objective is to confront and defeat a boss enemy. For each difficulty level, there are two bosses in each of the game's four main locations. There are also special bosses in the {{CC-DLC|[[Courtyard]]}}, the {{CoM-DLC|[[Farmstead]]}}, and the [[Darkest Dungeon (location)|Darkest Dungeon]]; as well as [[#Event Bosses|event bosses]] that may appear once certain triggers are met.
+
+In addition to expedition bosses, there are also various wandering bosses, or mini-bosses, that may be encountered in the course of an expedition. There are two wandering bosses in the base game (the [[Shambler]] and [[Collector]]), and two others added with DLC: the {{CC-DLC|[[Fanatic]]}}, and {{CoM-DLC|[[Thing From The Stars]]}}.
+
+==List of Bosses==
+===[[Ruins]] Bosses===
+{| class="wikitable"
+! class="accent1tablecell" |[[Necromancer]]
+! class="accent1tablecell" |[[Prophet]]
+|- style="text-align:center;"
+| [[File:Necromancer.png|100px|link=Necromancer]]
+| [[File:Prophet.png|100px|link=Prophet]]
+|}
+
+===[[Weald]] Bosses===
+{| class="wikitable"
+! class="accent1tablecell" |[[Hag]]
+! class="accent1tablecell" |[[Brigand Pounder|Brigand Cannon]]
+|- style="text-align:center;"
+| [[File:Hag.png|100px|link=Hag]]
+| [[File:Brigand_Pounder.png|100px|link=Brigand Pounder]]
+|}
+
+===[[Cove]] Bosses===
+{| class="wikitable"
+! class="accent1tablecell" |[[Siren]]
+! class="accent1tablecell" |[[Drowned Crew]]
+|- style="text-align:center;"
+|[[File:Siren_portrait.png|100px|link=Siren]]
+|[[File:Drowned_Crew_portrait.png|100px|link=Drowned Crew]]
+|}
+
+===[[Warrens]] Bosses===
+{| class="wikitable"
+! class="accent1tablecell" |[[Swine Prince]]
+! class="accent1tablecell" |[[Flesh]]
+|- style="text-align:center;"
+|[[File:Swine_Prince.png|100px|link=Swine Prince]]
+|[[File:Flesh.png|100px|link=Flesh]]
+|}
+
+===Wandering Bosses===
+{| class="wikitable"
+! class="accent1tablecell" |[[Shambler]]
+! class="accent1tablecell" |[[The Collector]]
+! class="accent1tablecell" |{{CC-DLC|[[The Fanatic]]}}
+! class="accent1tablecell" |{{CoM-DLC|[[Thing From the Stars]]}}
+|- style="text-align:center;"
+|[[File:Shambler_portrait.png|100px|link=Shambler]]
+|[[File:Collector_portrait.png|100px|link=The Collector]]
+|[[File:Portrait_fanatic.png|100px|link=Fanatic]]
+|[[File:The_Thing_From_The_Star.png|100px|link=Thing From The Stars]]
+|}
+
+===[[Town Event|Event]] Bosses===
+{| class="wikitable"
+! class="accent1tablecell" |[[Brigand Vvulf]]
+! class="accent1tablecell" |[[Shrieker]]
+|- style="text-align:center;"
+|[[File:Vvulf_face.png|100px|link=Brigand Vvulf]]
+|[[File:Crow_portrait.png|100px|link=Shrieker]]
+|}
+
+==={{CC-DLC|[[Courtyard]]}} Bosses===
+{| class="wikitable"
+|-
+! class="accent1tablecell" |{{CC-DLC|[[Crocodilian]]}}
+! class="accent1tablecell" |{{CC-DLC|[[Baron]]}}
+! class="accent1tablecell" |{{CC-DLC|[[Viscount]]}}
+! class="accent1tablecell" |{{CC-DLC|[[Countess]]}}
+! class="accent1tablecell" |{{CC-DLC|[[Garden Guardian]]}}
+|- style="text-align:center;"
+|[[File:Crocodile_portrait.png|100px|link=Crocodilian]]
+|[[File:Portrait_baron.png|100px|link=Baron]]
+|[[File:Portrait_viscount.png|100px|link=Viscount]]
+|[[File:Portrait_countess.png|100px|link=Countess]]
+|[[File:Guardian_portrait.png|100px|link=Garden Guardian]]
+|}
+
+==={{CoM-DLC|[[Farmstead]]}} Bosses===
+{| class="wikitable"
+! class="accent1tablecell" |{{CoM-DLC|[[Miller]]}}
+! class="accent1tablecell" |{{CoM-DLC|[[The Sleeper]]}}
+|- style="text-align:center;"
+|[[File:Portrait_Miller.png|100px|link=Miller]]
+|[[File:Portrait_Sleeper.png|100px|link=The Sleeper]]
+|}
+
+===[[Darkest Dungeon (location)|Darkest Dungeon]] Bosses===
+{{spoiler|the final boss}}
+{| class=wikitable
+|-
+! class="accent1tablecell" |[[Shuffling Horror]]
+! class="accent1tablecell" |[[Templar Impaler]]
+! class="accent1tablecell" |[[Templar Warlord]]
+! class="accent1tablecell" |[[Mammoth Cyst]]
+! class="accent1tablecell" |[[Heart of Darkness]]
+|- style="text-align:center;"
+|[[File:Shuffling_Horror_portrait.png|100px|link=Shuffling Horror]]
+|[[File:Templar_Melee_Portrait.png|100px|link=Templar Impaler]]
+|[[File:Templar_Ranged_Portrait.png|100px|link=Templar Warlord]]
+|[[File:Cyst_portrait.png|100px|link=Mammoth Cyst]]
+|[[File:Heart_of_Darkness_portrait.png|100px|link=Heart of Darkness]]
+|}
+
+== Unlocking Bosses ==
+Bosses are unlocked by successfully completing expeditions in the relevant location. The longer the expedition, the more progress is made towards unlocking the boss.
+*For Apprentice bosses, successful short expeditions will increase the unlocking progress by 50%, medium by 75%, long by 100%.
+*For Veteran bosses, successful short expeditions will increase the unlocking progress by 33%, medium by 50%, long by 67%.
+*For Champion bosses, successful short expeditions will increase the unlocking progress by 25%, medium by 30%, long by *40%. *(source: ingame observation from July 8th, 2018, Bloodmoon difficulty).
+*Excess unlock progression from expeditions which unlock the boss DO appear to carry over to the next boss. (egs. at 50% progression to unlock apprentice Hag, a medium mission will unlock the boss AND progress to unlocking the apprentice Brigand Pounder by 25%)
+*Boss expeditions themselves do not count towards unlocking the next boss.
+
+== Boss Room Location ==
+* In boss expeditions, the boss is almost always located in the room farthest away from the entrance, counted by the number of rooms. Corridor length does not matter, only the number of rooms traversed.
+* If two rooms are equally far away, it's the room furthest down.
+* If there is still a tie, it's the one further on the right.
+
+==Encountering Wandering Bosses==
+Once certain conditions are met, wandering bosses may ambush the party during a hallway battle, replacing a normal encounter. Wandering bosses will only appear in one of the base game locations, and will not appear in the {{CC-DLC|[[Courtyard]]}}, {{CoM-DLC|[[Farmstead]]}}, or [[Darkest Dungeon (location)|Darkest Dungeon]].
+
+* [[The Collector]] may ambush the party when at least 13 slots are occupied in the inventory.
+
+* The [[Shambler]] may ambush the party when the [[Torch]] level is at 0. The Shambler may also be summoned using a [[Curios|Shambler's Altar]].
+
+* The {{CC-DLC|[[Fanatic]]}} may ambush the party if at least two heroes are infected with the {{CC-DLC|[[Crimson Curse]]}}. A special loading screen will occur at the beginning of the mission if the Fanatic is present; and in particular, the Fanatic cannot appear during a normal boss expedition.
+
+* Once the first mission to the {{CoM-DLC|[[Farmstead]]}} has been completed, the {{CoM-DLC|[[Thing from the Stars]]}} has 50% chance to appear in a mission in a different area each week, marked on the map with a special icon.
+
+== Strategy ==
+*Try to trigger the [[Town Events|Town Event]] that gives 15% damage before going on a boss quest. It can help you finish the quest more easily.
+
+[[Category:Bosses]][[Category:Enemies]]

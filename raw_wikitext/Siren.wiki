@@ -1,0 +1,282 @@
+<div id="infobox" style="float:right; padding: 0.5em;">
+{{EnemyInfobox
+| name = Siren
+| image = [[File:Siren_Upright.png|300px]]
+| enemyclass = [[Enemy Types|Eldritch]]
+| size = [[Size|Large]] (2)
+| turns = [[File:turnticker.png]][[File:turnticker.png]]
+| varA = Siren
+| varB = Alluring<br/>Siren
+| varC = Beguiling<br/>Siren
+| hpA = 119
+| hpB = 179
+| hpC = 244
+| hpD = 143
+| hpE = 215
+| hpF = 293
+| dodgeA = 12.5%
+| dodgeB = 21.25%
+| dodgeC = 35%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stunA = 50%
+| stunB = 75%
+| stunC = 100%
+| blightA = 40%
+| blightB = 60%
+| blightC = 80%
+| bleedA = 60%
+| bleedB = 80%
+| bleedC = 100%
+| debuffA = 40%
+| debuffB = 60%
+| debuffC = 80%
+| movA = 25%
+| movB = 45%
+| movC = 65%
+}}
+</div>
+
+The Captivating, Alluring, and Beguiling Siren is the first [[Boss]] of the [[Cove]]. She has 2 turns per round.
+
+__TOC__
+
+==Ancestor's Memoirs: The Siren==
+{{quote|
+''My lofty position wasn't always accompanied by the fear of office, and there was a time when I could walk the streets or raise a glass in the tavern without concern for molestation. Faithful as the tide, one precocious village waif made it her hobby to shadow my every errand. It was charming then, troublesome later.''
+
+''In financial desperation, I struck a bargain with the ancient things that surfaced in search of sacrifice when the moon was right. Their price was the delivery of an obscure idol and one other item of more troubling portent. The pact struck, my new-found accomplices slipped silently beneath the brackish water. A fearful stirring at the edge of the torchlight betrayed a familiar witness and gifted me with malign inspiration.''
+
+''Under the blood moon, I lured my wide-eyed prey to the pier's edge. Before she could properly appreciate her position, I clamped down a manacle, chaining her to the leering idol. A small push was sufficient to send both into the icy waters. And, when at length the tide receded, jewels of the most magnificent grandeur lay scattered upon the shore.''
+
+[[File:Narration_load_cove_04.wav|60px]][[File:Narration_load_cove_05.wav|60px]][[File:Narration_load_cove_06.wav|60px]]|[[The Ancestor]]}}
+
+==Behavior==
+The Siren's main gimmick is ''Song of Desire'', which mind-controls one of the [[Heroes (Darkest Dungeon)|heroes]] and causes them to fight for the Siren for (usually) two full rounds. A charmed hero may use any of the skills currently equipped on their skill bar, and will move if they do not have a valid skill to use. A hero will also suffer minor [[stress (Darkest Dungeon)|stress]] every turn while charmed.<ref>Heroes can only use equipped skills: https://www.youtube.com/watch?v=weq2bQzEJWw</ref>
+
+If it is the first turn of the round and the following conditions are met, the Siren is guaranteed to use ''Song of Desire'':
+* No hero is currently charmed.
+* There is at least one hero not on {{DeathsDoor|-}}.
+* There are at least two heroes in the party.
+
+If it is not her first turn, but previous conditions are met, then the Siren still has about a 25% chance to use ''Song of Desire'' again.
+
+''Song of Desire'' has a high chance to target the hero with the lowest {{Debuff|-}} resistance. Specifically, the targeting behaviour is the following:<ref>See <code>raid/ai/base.monster_brains.json</code>.</ref>
+{{SpoilerText
+| ''Song of Desire'' targeting rules
+|
+* If there is a hero with the strictly highest {{Debuff|-}} resistance, they will not be considered in the targeting rules below.
+* If there is a hero with the strictly lowest {{Debuff|-}} resistance and they are not on {{DeathsDoor|-}}, there is a 75% chance they will be targeted.
+* Otherwise a random hero will be targeted.
+
+In the case of a tie (for the highest or lowest resistance), then the corresponding rule will be ignored.
+
+Notably, ''Song of Desire'' can target a hero in {{Stealth|-}}.
+}}
+
+''Song of Desire'' can be dodged like a regular attack. If a hero is hit with ''Song of Desire'', they still have a flat 30% chance to resist the skill regardless of their actual {{Debuff|-}} resistance.
+
+A charmed hero will be placed in a random rank directly in front of, or behind, the Siren. When they return to the party, they will always be placed in {{Rank|ally|o...}} rank 4. A charmed hero will also be forcibly returned to the party when receiving a [[Critical Hit]]. Note, however, that this will deal stress to both the hero and to the entire party. 
+
+Fleeing the fight while a hero is charmed will cause the charmed hero to die.
+
+Aside from ''Song of Desire'', the Siren can also inflict party-wide {{bleed|-}} and stress, or summon in Pelagic reinforcements. She will generally use one of ''Pressure Crash'', ''Devour'', or ''High Tide'' on her second turn. These are all equally likely to be used; but if ''Song of Desire'' fails to charm a hero for whatever reason, then ''High Tide'' becomes twice as likely, in order to summon additional firepower.
+
+==Abilities==
+<tabber>
+Apprentice =
+{{Monsterabilities
+|level=1
+|attack1name=Song of Desire
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=102.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=70% Siren takes control of target*
+|attack1self=No Effect
+|attack2name=High Tide
+|attack2type=Support
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=Summon Aquatic monster**
+|attack2self=No Effect
+|attack3name=Pressure Crash
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=82.5
+|attack3crit=0
+|attack3damage=1
+|attack3effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=No Effect
+|attack4name=Devour
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1+2+3+4.
+|attack4acc=82.5
+|attack4crit=2
+|attack4damage=1
+|attack4effect=[[File:Poptext_bleed.png|20px]] 100% [[Bleed]] 1
+|attack4self=No Effect
+}}
+|-|
+Veteran =
+{{Monsterabilities
+|level=2
+|attack1name=Song of Desire
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=108.75
+|attack1crit=0
+|attack1damage=0
+|attack1effect=70% Siren takes control of target*
+|attack1self=No Effect
+|attack2name=High Tide
+|attack2type=Support
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=Summon Aquatic monster**
+|attack2self=No Effect
+|attack3name=Pressure Crash
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=88.75
+|attack3crit=0
+|attack3damage=1-2
+|attack3effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=No Effect
+|attack4name=Devour
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1+2+3+4.
+|attack4acc=88.75
+|attack4crit=6
+|attack4damage=1-2
+|attack4effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 2
+|attack4self=No Effect
+}}
+|-|
+Champion =
+{{Monsterabilities
+|level=3
+|attack1name=Song of Desire
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=122.5
+|attack1crit=0
+|attack1damage=0
+|attack1effect=70% Siren takes control of target*
+|attack1self=No Effect
+|attack2name=High Tide
+|attack2type=Support
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=0
+|attack2crit=0
+|attack2damage=0
+|attack2effect=Summon Aquatic monster**
+|attack2self=No Effect
+|attack3name=Pressure Crash
+|attack3type=Ranged
+|attack3req=1, 2, 3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=102.5
+|attack3crit=0
+|attack3damage=1-3
+|attack3effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +10
+|attack3self=No Effect
+|attack4name=Devour
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1+2+3+4.
+|attack4acc=102.5
+|attack4crit=9
+|attack4damage=1-3
+|attack4effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 3
+|attack4self=No Effect
+}}
+</tabber>
+
+===Notes===
+<!-- todo: should probably make this its own ref section -->
+<nowiki>*</nowiki><sub>A hero controlled by the siren takes 10 stress damage on each of their turns. When a hero is released from the Siren's control. they will go to rank 4.</sub><br>
+<nowiki>**</nowiki><sub>The Siren will summon either a [[Deep Stinger|Stinger]], a [[Pelagic Grouper|Grouper]], or a [[Pelagic Guardian|Guardian]]. The [[Pelagic Guardian|Guardian]] is twice as likely to be summoned.</sub>
+
+==Trophy==
+After completing the Siren's champion quest, she will drop her conch as a [[Trinkets|Trophy]].
+{{TrinketsTable|
+{{Trinkets/Unique/Siren}}
+}}
+
+==Strategy==
+Compared to other bosses, the Siren herself is somewhat weak and instead relies on charming heroes and summoning allies: in the worst case, the enemies have four actions per round (two for the Siren, one summoned enemy, one charmed hero) versus the party's three (reduced by ''Song of Desire'').
+
+There are a few ways to deal with, or mitigate the threat of, ''Song of Desire''. Firstly, the party should be prepared to fight with only three heroes; these should preferably be rank-flexible, since a returning hero will always be placed in {{Rank|ally|o...}} rank 4. {{Move|-}} skills may also be helpful.
+
+It is possible to use the Houndmaster's ''Guard Dog'' or the Man-at-Arms ''Defender'' to {{Guard|-}} a hero and prevent them from being charmed. This is very strong with a DODGE build, which will often cause ''Song of Desire'' to fail completely. However, note that the hero, when charmed, can Guard the Siren herself. {{Stun|-}}s are useful for disabling a hero or [[Pelagic Guardian]] that is {{Guard|-}}ing the Siren, as well as controlling the fight in general. Be careful when using area-of-effect skills, since these can hit a charmed hero.
+
+A very common and effective tactic is to change heroes' currently equipped skills in order to prevent them from threatening the party, or healing or buffing the Siren, when charmed. For example, the [[Flagellant (Darkest Dungeon)|Flagellant]]'s ''Redeem'' is quite dangerous, since it can heal a percentage of the Siren's very large health pool. Heroes with hard-hitting skills like the [[Hellion (Darkest Dungeon)|Hellion]], [[Leper (Darkest Dungeon)|Leper]], or [[Jester (Darkest Dungeon)|Jester]] with ''Finale'', can also become very dangerous.
+
+''Song of Desire'''s targeting can also be changed by manipulating {{debuff|-}} resistance; for example, by using [[Holy Water]] or equipping a ''Debuff Amulet''. The [[Antiquarian]] is particularly useful, since she is not dangerous when charmed, and has low Debuff resistance along with a camping skill that buffs another hero's Debuff resistance.<ref>The following video demonstrates the tactic of equipping a ''Debuff Amulet'' to manipulate the Siren's targeting: https://youtu.be/COnqxmnPlEg?list=PL9fBOVW0Qwa9ZhV6DW64U_zty7grXTsim&t=802 Hero skills are also strategically equipped or un-equipped to reduce the threat to the party.</ref>
+
+Defensively the Siren is somewhat weak, with slightly above average DODGE, no PROT, and low {{Blight|-}} and moderate {{Bleed|-}} resistance (like other enemies in the [[Cove]]). It is possible to {{Mark|-}} her, which gives a large bonus when attacking her, but not when a charmed hero is attacking the party. However, since she has two actions per round, {{Debuff|-}}s and {{Mark|-}} will generally need to be re-applied every round.
+
+==Team Selection==
+===Preferred Heroes===
+* [[Antiquarian]] - Low debuff resist attracts the Siren's attention. Poor individual combat ability means your own heroes are not as vulnerable to harm. Just be mindful of her skills such as ''[[Antiquarian#Invigorating Vapours|Invigorating Vapours]]'' while Charmed.
+* [[Occultist]] - Even with the risk of a high roll ''[[Occultist#Wyrd Reconstruction|Wyrd Reconstruction]]'' on the Siren. The utility of his Dodge Debuffing {{Mark|-}}, alongside ''[[Occultist#Hands from the Abyss|Hands from the Abyss]]'' powerful {{Stun|-}}, can turn the tide, even with other heroes getting Charmed.
+* [[Arbalest]]/[[Musketeer]] - Apart from the moderate healing that Bandages can give, the Siren can't make good use both out of them. They're both able to deal massive damage when a {{Mark|-}} is placed on the Siren. And unless they start in position 3 they always returns back to their preferred position out of charm makes both Arbalest and Musketeer solid picks.
+* [[Houndmaster]] - His damage against enemies with {{Mark|-}} proves useful against the Siren, as she can't get much out of him. Additionally, it is entirely possible to DODGE the Siren's Charm, and the Houndmaster is uniquely capable of this due to his high base dodge. He can also guard a hero to guarantee they won't get charmed. Just be mindful not to have him start the fight in Rank 2, as he cannot attack with his {{Mark|-}} synergy if the frontline hero gets charmed. He can also {{Guard|-}} Siren, forcing the party to either wait out the short duration or land a {{Stun|-}} on him.
+* [[Plague Doctor]] - Her {{Blight|-}} is powerful, ticking down twice on Siren and being able to melt her quickly and use her {{Stun|-}} on the charmed hero without any damage but she can be of a double edge with those skills if she's charmed. But her being moved out of position isn't too much of an issue, since she can still access her main damage source, ''[[Plague Doctor#Noxious Blast|Noxious Blast]]'' from Rank 2-4.
+* [[Man-at-Arms]] - Whilst he doesn't excel at anything in particular in this fight, there's nothing he falters at either. His damage remains respectable and his {{Stun|-}} can also disrupt positions with it's knockback. Be mindful just like Houndmaster, his {{Guard|-}} can also protect the Siren. And his Guard lasts for the entire time while charmed. His {{Riposte|-}} should also be avoided since charmed heroes can hit him and take a huge blow in return. 
+
+===Reasonable Choices===
+* [[Bounty Hunter]] - Although he can be problematic and disrupt your team while charmed. ''[[Bounty Hunter#Flashbang|Flashbang]]'' can also {{Stun|-}} the charmed hero without dealing any damage. Additionally {{Mark|-}} proves extremely valuable, ''[[Bounty Hunter#Planned Takedown#|Planned Takedown]]'' only applies to the Siren and none of your heroes. His damage is still high, even without {{Mark|-}}. He is also out of position when he comes back after being Charmed, unless he moves forward or another hero gets charmed.
+* {{FE-DLC}}[[Duelist]] - Her {{Riposte|-}} can be dangerous when she accidentally attacks your Charmed hero. While she can deal decent damage against Siren's attacks with her {{Riposte|-}} however when Charmed she can be of a threat and her DODGE will make it hard to stun her, but as long as you ignore her and focus on the Siren or avoid using ''[[Duelist (Darkest Dungeon)#Anticipation|Anticipation]]'' and keep her in a Defensive Stance, she'll be hard to charm by the Siren thanks to her high DODGE.
+* [[Grave Robber]] - Although getting hit by ''[[Grave Robber#Lunge|Lunge]]'' can be very painful, however she also hurts you as much she does to the Siren. As long you unequip ''[[Grave Robber#Pick to the Face|Pick to the Face]]'', she uses ''[[Grave Robber#Shadowfade|Shadowfade]]'' instead if she's moved out out position while charmed. And once her Charm ends, she'll be in prime position to use ''[[Grave Robber#Lunge|Lunge]]'' again. Taking a huge risk of her with said skill when building your party. Unfortunately she cannot avoid the Charm with {{Stealth|-}}, since Siren's Charm ignores it. 
+* [[Crusader]] - Crusader's generalist performance, on top of the potency of ''[[Crusader#Holy Lance|Holy Lance]]'' both for and against your team, can be of a double edged sword. His {{Stun|-}} can also prove helpful at slowing down Siren. Thankfully, the healing he can provide is sufficient for your team, and nonexistent for the Siren.
+* [[Highwayman]] - Highwayman activating {{Riposte|-}} when charmed by Siren can be quite scary if he gets attacked by a charmed hero. However, since the best strategy is to just focus down the Siren, it's not that dangerous. It's also recommended not to equip ''[[Highwayman#Point Blank Shot|Point Blank Shot]]'' for the fight as he can send a hero into death's door. His damage output definitely makes up for these downsides though, specially thanks to Siren using AoE attacks, making his {{Riposte|-}} easier to trigger.
+* [[Leper]] - Between his massive damage and skills such ''[[Leper#Purge|Purge]]'' and ''[[Leper#Intimidate|Intimidate]]'' would be nasty to be on the receiving end of. He also recovers at a snails pace after being charmed. However, Leper can deal huge amounts of damage and bringing dedicated hero to {{Guard|-}} him can be a good idea a the massive offensive payoff.
+* {{SB-DLC}}[[Shieldbreaker]] - Her main damage output comes from being able to pierce the PROT of the enemy party. However the heroes rely on PROT a lot less, which makes her damage below average when used against you. ''[[Shieldbreaker#Puncture|Puncture]]'' can disrupt positions and and ''[[Shieldbreaker#Adder's Kiss|Adder's Kiss]]'' can put out decent damage, she can be somewhat of a threat if Charmed, but not by much compared to the average hero. 
+* [[Vestal]] - She can heal the Siren for a decent bit or use her {{Stun|-}} to hit someone. She isn't much of a threat and only stalls out the fight slightly when Charmed, and she can't do much if she gets out of position if she was pulled into the front if charmed (i.e ''[[Bounty Hunter#Come Hither|Come Hither]]'' or ''[[Occultist#Daemon Pull|Daemon Pull]]'', etc). Be mindful if she gets out in position.
+
+===Discouraged Heroes===
+* [[Abomination]] - In Human form his {{Stun|-}} can be rough to manage if he has trinkets such as the {{CoM-DLC}} Broken Key. If he decides to transform, his damage skyrockets, which can quickly send a hero to Death's Door.
+* {{CC-DLC}}[[Flagellant]] - Since ''[[Flagellant#Redeem|Redeem]]'' heals a percentage, him using it on Siren can often heal her back to full. His {{Bleed|-}} aren't very effective either, since Siren has higher resist to it. 
+* [[Jester]] - Between incredible buffs from ''[[Jester#Battle Ballad|Battle Ballad]]'' being entirely usable while Charmed, along with a potential into ''[[Jester#Finale|Finale]]'' being used against you, it's easy to see how a Charmed Jester can quickly become a problem with those skills equipped. However because Siren also has high bleed resist makes him contribute very little in the fight outside of support.
+* [[Hellion]] - Her massive damage output, especially with skills like ''[[Hellion#Bleed Out|Bleed Out]]'', can easily prove lethal. Additionally, unless ''[[Hellion#Breakthrough|Breakthrough]]'' is equipped, you will have a hard time getting Hellion back into the fight once the Charm has ended.
+* {{FE-DLC}}[[Runaway (Darkest Dungeon)|Runaway]] - Because {{Burn|-}} cannot be resisted and cannot be cured with any [[Provisions]], she be very dangerous while Charmed, she'll pose more of a danger to your team if she has skills such as ''[[Runaway (Darkest Dungeon)#Firefly|Firefly]]'' or ''[[Runaway (Darkest Dungeon)#Controlled Burn|Controlled Burn]]'' equipped. She cannot avoid Siren's charm since it ignores {{Stealth|-}}.
+
+==Gallery==
+<gallery>
+Siren-optmized.gif|Siren's combat animation
+Siren Charm.png|Siren using Song of Desire 
+Siren Conch.png|Siren using her other attacks
+Siren Defend.png|Siren defending
+</gallery>
+
+==Trivia==
+*Her singing during Song of Desire can be also heard at the beginning of Darkest Dungeon's [https://www.youtube.com/watch?v=h-mXN3akTPU Official Launch Trailer].
+*In keeping with her "alluring" theme, the Siren's head sports the same shiny bulb on her forehead as the anglerfish's.
+
+{{BossesNav}}
+
+==References==
+<references/>
+
+[[Category:Eldritch]]

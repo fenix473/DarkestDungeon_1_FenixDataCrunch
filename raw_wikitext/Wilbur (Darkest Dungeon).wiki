@@ -1,0 +1,226 @@
+<div id="infobox" style="float:right; padding: 10px;">{{EnemyInfobox
+| name = Wilbur
+| image = [[File:Piglet.png|200px]]
+| enemyclass = [[Enemy_Type|Beast]]
+| size = [[Size|Small]] (1)
+| turns = [[File:Turnticker.png|20px]]
+| varA = Wilbur 
+| varB = Wilbur 
+| varC = Wilbur 
+| hpA = 17
+| hpB = 26
+| hpC = 35
+| hpD = 21
+| hpE = 32
+| hpF = 42
+| dodgeA = 15%
+| dodgeB = 23.75%
+| dodgeC = 37.5%
+| protectionA = 0%
+| protectionB = 0%
+| protectionC = 0%
+| speedA = 20
+| speedB = 21
+| speedC = 22
+| stunA = 50%
+| stunB = 70%
+| stunC = 95%
+| blightA = 0%
+| blightB = 20%
+| blightC = 45%
+| bleedA = 0%
+| bleedB = 20%
+| bleedC = 45%
+| debuffA = 0%
+| debuffB = 20%
+| debuffC = 45%
+| movA =  0%
+| movB = 20%
+| movC = 45% 
+}}
+</div>
+{{DisambigMsg|the enemy in [[Darkest Dungeon]]|its appearance in the sequel|Wilbur (Darkest Dungeon II)}}
+Wilbur is a [[Enemy Type|Beast]] monster [[boss]] that is always fought alongside the [[Swine Prince]] in the [[Warrens]]. 
+
+__TOC__
+==History==
+Wilbur is a small and skittish [[Swine Chopper|Swine]] that has somehow become the companion and controller of the frighteningly powerful and stupid [[Swine Prince]]. In battle, the Swine Prince takes orders from Wilbur and protects him, falling into fits of blind rage whenever Wilbur is hurt or killed. As of yet, there is no canonical story regarding Wilbur's background or how he got to this position, but it can be safely assumed that Wilbur and the Swine Prince share some sort of connection, perhaps even prior to their cruel transformations.
+
+==Behavior==
+During battle, Wilbur will use the attacks '''End This One''' or '''End These Two''' on one or two of your heroes. This marks your heroes for extra damage and prompts the Swine Prince to target them specifically.
+
+Wilbur can be killed to stop the marking of your heroes; however, this will result in the Swine Prince attacking all of your heroes every turn.
+
+After the Swine Prince is defeated, the heroes will also have to defeat Wilbur. (However, running after the prince has fallen but before Wilbur has been defeated will still result in the quest being completed.) Wilbur will use '''Squeal''', which does one to two points of damage but mainly inflicts Stun on your heroes.
+
+There is an '''important''' difference between the Apprentice Level fight iteration of Wilbur and the other counterparts:
+# Wilbur will not use Bit'o Squeal on the Apprentice Level boss fight; despite having it as an ability, Wilbur will either mark your heroes or squeal at them if in the first position.
+# Wilbur will only have one turn, which will be spent as mentioned above marking or squealing.
+At Veteran Level, you will be introduced to his Bit'o Squeal, which makes the fight significantly harder by stunning your heroes '''at the start of every turn'''. Since he has 2 turns, the second one is reserved for either marking or squealing, according to his position.
+
+Furthermore, at the Champion level fight, Wilbur will have a 3x chance of using "End These Two" instead of "End this One". Therefore, expect and be prepared for heavy AOE damage.
+
+== Strategy ==
+It's best not to inflict damage upon Wilbur at all before the Swine Prince is slain. [[Riposte|Riposte]] and skills that stun without causing damage (such as Flashbang, Blinding Gas, or Disorienting Blast) won't trigger a retaliation from the Swine Prince, allowing you to prevent Wilbur from marking or stunning your heroes for a turn.
+* Disorienting Blast is especially useful for this fight, as it not only stuns Wilbur but also moves him forward, preventing him from marking your heroes at all next turn. Although Wilbur's attacks will move him backward again, it's possible to keep hitting him with the ability every other turn to (mostly) prevent him from landing any marks.
+* The Arbalest's Rallying Flare can dispel Wilbur's marks, preventing the Swine Prince from using his most powerful abilities. Consider giving her trinkets that boost stun resist, however - if Wilbur stuns her, you'll have no way to dispel the marks, and the Prince might land a devastating crit.
+* Because the Champion Level fight involves a lot of damage to your front lines, it would be wise to fill these positions with tanky heroes, as Wilbur will mostly mark them instead of the other positions. (But be aware that this can still happen 25% of the time.)
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Bit'o Squeal
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=102.5
+|attack1crit=2
+|attack1damage=1
+|attack1effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]
+|attack1self=No Effect
+|attack2name=End This One
+|attack2type=Ranged
+|attack2req=2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=102.5
+|attack2crit=0
+|attack2damage=1
+|attack2effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack2self=No Effect
+|attack3name=End These Two
+|attack3type=Ranged
+|attack3req=2, 3, 4.
+|attack3tar=1+2.
+|attack3acc=102.5
+|attack3crit=0
+|attack3damage=1
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack3self=No Effect
+|attack4name=Squeal
+|attack4type=Ranged
+|attack4req=1.
+|attack4tar=1+2+3+4.
+|attack4acc=102.5
+|attack4crit=1
+|attack4damage=1
+|attack4effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Bit'o Squeal
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4.
+|attack1acc=108.75
+|attack1crit=6
+|attack1damage=2
+|attack1effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]
+|attack1self=No Effect
+|attack2name=End This One
+|attack2type=Ranged
+|attack2req=2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=108.75
+|attack2crit=0
+|attack2damage=2
+|attack2effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack2self=No Effect
+|attack3name=End These Two
+|attack3type=Ranged
+|attack3req=2, 3, 4.
+|attack3tar=1+2.
+|attack3acc=108.75
+|attack3crit=0
+|attack3damage=2
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack3self=No Effect
+|attack4name=Squeal
+|attack4type=Ranged
+|attack4req=1.
+|attack4tar=1+2+3+4.
+|attack4acc=108.75
+|attack4crit=1
+|attack4damage=2
+|attack4effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Bit'o Squeal
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 28% +1 Target.
+|attack1acc=122.5
+|attack1crit=7
+|attack1damage=2
+|attack1effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]
+|attack1self=No Effect
+|attack2name=End This One
+|attack2type=Ranged
+|attack2req=2, 3, 4.
+|attack2tar=1, 2, 3, 4.
+|attack2acc=122.5
+|attack2crit=0
+|attack2damage=2
+|attack2effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack2self=No Effect
+|attack3name=End These Two
+|attack3type=Ranged
+|attack3req=2, 3, 4.
+|attack3tar=1+2.
+|attack3acc=122.5
+|attack3crit=0
+|attack3damage=2
+|attack3effect=[[File:Poptext_tagged.png|20px]] [[Mark]]
+|attack3self=No Effect
+|attack4name=Squeal
+|attack4type=Ranged
+|attack4req=1.
+|attack4tar=1+2+3+4.
+|attack4acc=122.5
+|attack4crit=1
+|attack4damage=2
+|attack4effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]
+|attack4self=[[File:Poptext_move.png|20px]] [[Move|Back]] 3
+}}
+</tabber>
+
+==Trivia==
+*Wilbur's name may be a reference to Charlotte's Web, where the main character is a pig of the same name. However it also possible that Wilbur is inspired by Wilbur Whateley from H.P. Lovecraft's story the Dunwich horror. Wilbur was the more "Human" of two brothers, sons of Yog-Sothoth. His sibling was the titular Dunwich horror, and he had the role of caring for the monster and keeping it contained until the time when it would be unleashed. When Wilbur is killed in the story, the monster goes on a rampage. This closely mirrors the relationship between the small, "normal" looking Wilbur, and the monstrous Swine Prince, as if Wilbur is harmed or killed, the Swine Prince will become far more dangerous and relentless in its attacks.
+*Being killed directly by Wilbur will unlock a hidden [[Achievements (Darkest Dungeon)#That'll do, pig...|achievement]].
+*[[Wilbur (Darkest Dungeon II)|Wilbur]] appears as a miniboss in [[Darkest Dungeon II|Darkest Dungeon 2]].
+
+==Related Enemies==
+===Swinefolk===
+*[[Swine Chopper]]
+*[[Swine Slasher]]
+*[[Swine Wretch]]
+*[[Swine Drummer]]
+*[[Swinetaur]]
+*[[Swine Skiver]]
+===Bosses===
+*[[Swine Prince]]
+*[[Flesh]]
+
+==Gallery==
+<gallery>
+Swine-wilbur.gif|Wilbur's combat animation
+Wilbur idle.png|Idle stance
+Piglet.png|Using Bit'o Squeal
+Wilbur command.png|Using End This One/End These Two
+Wilbur defend.png|Defending
+</gallery>
+
+==See Also==
+* [[Wilbur (Darkest Dungeon II)]]
+
+[[Category:Bosses]]
+[[Category:Enemies]]
+[[Category:Swine]]

@@ -1,0 +1,114 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Templar Warlord
+| image = [[File:Templar_Warlord.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Large]] (2)
+| turns = [[File:Turnticker.png|20px]][[File:Turnticker.png|20px]]
+| hpA = 105
+| hpB = 126
+| dodgeA = 28.75%
+| protectionA = 0%
+| speedA = 6
+| stunA = 97.5%
+| blightA = 97.5%
+| bleedA = 67.5%
+| debuffA = 67.5%
+| movA = 98%
+}}
+</div>
+
+The Templar Warlord is a miniboss which guards the altars in the second quest in the [[Darkest Dungeon (location)|Darkest Dungeon]]. He takes 2 actions per turn, one of which is typically a ''Revelation'' attack. His other action will be spent on one of his remaining attack abilities.
+
+__TOC__
+== Strategy ==
+* Bringing all 3 Talismans of the Flame is required in order to survive this fight. Your party member who is left unprotected from the devastating Revelation should be guarded by a [[Man-at-Arms|MAA]] or [[Houndmaster]]. Alternately an [[Antiquarian]] can be brought without the trinket and she can use "Protect Me" skill to make another unit guard her.
+* You'll also want to bring a lot of Antivenom - the Warlord can apply heavy blight. Similarly, Holy Water can help prevent you from being blighted in the first place.
+* When fighting the double Templars, it would be recommended to focus down this one first, as it is the one with the less amount of HP.
+* If you manage to [[stun]] them after each Revelation attack, you can really minimize the amount of damage they deal to almost none if the Revelation lands on a protected hero.
+
+== Team Selection ==
+=== Preferred Heroes ===
+* [[Man-at-Arms]] - Long-lasting Guard can defend the one vulnerable hero. ''Bolster'' is always a good inclusion for the fights.
+* [[Houndmaster]] - Can Guard the vulnerable hero. ''Hound's Rush'' does massive damage to the Templars and their companions. For the intermittent fights, relieve the party's Stress with ''Cry Havoc''
+* [[Flagellant]] - Very durable unit who can hold out through the three fights. Can bring out massive heals and provide Stress relief. You can even leave him as the one hero without the Talisman, as Eternity's Collar can raise his damage output when he's at high Stress.
+* [[Occultist]] - Bonus damage to the many Eldritch enemies in this fight. Can deliver massive heals to whoever's Guarding.
+* [[Vestal]] - There's a lot of damage going about. Reliable healing will be helpful.
+
+=== Reasonable Choices ===
+* [[Jester]] - Can spread Bleeds about the enemy formations and relieve Stress when needed.
+* [[Plague Doctor]] - ''Battlefield Medicine'' to cure any Blight your heroes take.
+* [[Leper]] - Massive raw damage speeds up the progress of the fight. Be wary of movement from the other enemies.
+* [[Antiquarian]] - If you're missing heroes who can Guard, use her to force someone to take the hits for her. However, her actual combat ability is not that strong, so you'll be in for a long fight.
+* [[Bounty Hunter]] - Use ''Planned Takedown'' to raise his damage against the large Templars. He's perfectly workable in position 3 if your frontline gets crowded.
+
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Torment
+|attack1type=Melee
+|attack1req=1, 2, 3, 4.
+|attack1tar=1+2.
+|attack1acc=103.75
+|attack1crit=10
+|attack1damage=8-17
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Stinger Shot
+|attack2type=Ranged
+|attack2req=3, 4.
+|attack2tar=2, 3, 4.
+|attack2acc=113.75
+|attack2crit=20
+|attack2damage=12-17
+|attack2effect=[[File:Poptext_poison.png|20px]] 150% [[Blight]] 6<br/>[[File:Poptext_debuff.png|20px]] 150% [[Debuff]]: -33% DMG, -10% CRT
+|attack2self=No Effect
+|attack3name=Doomsday
+|attack3type=Ranged
+|attack3req=3, 4.
+|attack3tar=1+2+3+4.
+|attack3acc=113.75
+|attack3crit=10
+|attack3damage=5-8
+|attack3effect=[[File:Poptext_poison.png|20px]] 150% [[Blight]] 4
+|attack3self=No Effect
+|attack4name=Revelation
+|attack4type=Ranged
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4.
+|attack4acc=123.75
+|attack4crit=0
+|attack4damage=16-26
+|attack4effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +40
+|attack4self=No Effect
+|attack4notes=Damage reduced to 0 and Stress reduced to 8 when used on a hero equipped with a Talisman of the Flame
+}}
+
+== Related Enemies ==
+===All Areas===
+<!--*[[Brigand Cutthroat]]-->
+*[[Cultist Brawler]]
+*[[Cultist Acolyte]]
+===The Darkest Dungeon===
+*[[Ascended Brawler]]
+*[[Ascended Witch]]
+*[[Rapturous Cultist]]
+*[[Cultist Priest]]
+*[[Templar Impaler]]
+*[[Templar Gladiator]]
+*[[Templar Sniper]]
+
+==Gallery==
+<gallery>
+Templar-warlord.gif|Templar Warlord's combat animation
+Templar Warlord Claw.png|Templar Warlord using Torment
+Templar Warlord Tail.png|Templar Warlord using Stinger Shot
+Templar Warlord Doom.png|Templar Warlord using Doomsday
+Templar Warlord Eye.png|Templar Warlord using Revelation
+Templar Warlord Defend.png|Templar Warlord defending
+Templar Warlord Dead.png|Templar Warlord's corpse.
+</gallery>
+
+
+{{BossesNav}}
+[[Category:Eldritch]][[Category:Beast]]

@@ -1,0 +1,129 @@
+{{spoiler|The Darkest Dungeon and end game content}}
+
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Mammoth Cyst
+| image = [[File:Mammoth_Cyst.png|200px]]
+| enemyclass = [[Enemy_Type|Eldritch]]/[[Enemy_Type|Beast]]
+| size = [[Size|Gigantic]] (3)
+| turns = [[File:Turnticker.png|20px]][[File:Turnticker.png|20px]]
+| hpA = 158
+| hpB = 190
+| dodgeA = 23.75%
+| protectionA = 25%
+| speedA = 3
+| stunA = 97.5%
+| blightA = 87.5%
+| bleedA = 67.5%
+| debuffA = 67.5%
+| movA = 73%
+}}
+</div>
+
+Mammoth Cyst is a [[Boss|miniboss]]-type enemy found on the third quest in the [[Darkest Dungeon (location)|Darkest Dungeon]]. There are multiple copies of it, but only the one that guards the quest [[curios|curio]] must be killed to complete the quest.
+
+__TOC__
+==Behavior==
+The Cyst has two actions per turn and will alternate between its 2 main attacks, which can attack either one or two Heroes in any rank. When brought down to half health it will start to heal itself from time to time. It will resummon the [[White Cell Stalk]] each time it's killed. Bring [[Antivenom]] and [[Medicinal Herbs]] to counteract negative effects of its attacks. The main problem of the fight is the [[White Cell Stalk]]'s Teleport, which can be rarely dodged, so do not rely on dodging it, and on a hit sends your party to a random dead end on the map. While it is possible to trace a route to minimize the number of times you fight the duo, the quest objective is always guarded by them so you must be prepared for it.
+
+Landing a timely {{Stun|-}} on either the Mammoth Cyst or White Cell Stalk can be key to progressing the fight. A stunned White Cell Stalk will be unable to Teleport you. If your team can consistently eliminate the White Cell Stalk, the Mammoth Cyst will prioritize re-summoning the Stalk; landing a Stun to take away one of its two actions means that its other action will be spent resummoning its partner instead of threatening the party.
+
+== Team Selection ==
+=== Preferred Heroes ===
+* [[Plague Doctor]] - Her Blinding Gas can stun both the Cyst and White Cell Stalk at the same time (although it has a usage limit), and Plague Grenade can Blight them simultaneously. Disorienting Blast is also a Stunning skill that can lock down the White Cell Stalk, potentially pushing it into range of your melee characters. Battlefield Medicine also helps mitigate the strong Blight being spread about.
+* [[Houndmaster]] - PROT-reducing Whistle combined with his bonus damage against Beasts makes him a strong damage dealer in the fight (and the rest of the level in general). Blackjack is also an effective Stun option for stun-locking the Mammoth Cyst.
+* [[Hellion]] - Iron Swan can reliably snipe and kill the White Cell Stalk before a Teleport happens.
+* [[Flagellant]] - Rain of Sorrows will hit both targets and apply a hefty Bleed. He can also heal and relieve Stress in a pinch.
+* [[Shieldbreaker]]{{SB-DLC}} - Capable of reaching the White Cell Stalk or even pulling it to the front. Also pierces the Mammoth Cyst's PROT.
+
+=== Reasonable Choices ===
+* [[Arbalest]]/[[Musketeer]]{{MK-DLC}} - Long-range damage lets her snipe the White Cell Stalk, and her main attack is great with a Mark party. Can also heal your party members in a pinch.
+* [[Occultist]] - Bonus damage against Eldritch enemies. Abyssal Artillery can hit both targets at once. Single-target healing may have difficulties keeping the party together in the long run.
+* [[Bounty Hunter]] - His Mark for Death also reduces PROT, and his Planned Takedown Camp buff raises his damage on the Cyst. Has difficulty reaching the White Cell Stalk.
+* [[Grave Robber]] - Work in tandem with a Plague Doctor to deliver high damage to a Blighted White Cell Stalk, or use ''Pick to the Face'' to smash through the Mammoth Cyst's PROT.
+* [[Runaway (Darkest Dungeon)|Runaway]]{{FE-DLC}} - Pile on [[Burn]] on the Mammoth Cyst to pressure its health while your other heroes manage the White Cell Stalk. Combine Rescuer's Rucksack with Run and Hide can give a party-wide Restoration as a safety net against potential Blight Deathblows.
+
+=== Discouraged Heroes ===
+* [[Leper]] - Can't reliably hit the White Cell Stalk on his own, and will require PROT reduction to make good dents against the Cyst.
+* [[Crusader]] - Struggles a little on hitting and damaging both targets.
+* [[Antiquarian]] - Dragging out a fight with her defensive skill set means a higher chance of being Teleported.
+
+== Abilities ==
+{{monsterabilities
+|level=4+
+|attack1name=Bulging Gaze
+|attack1type=Ranged
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4, 25% +1 Target.
+|attack1acc=113.75
+|attack1crit=0
+|attack1damage=8-13
+|attack1effect=[[File:Tray_afflicted.png|20px]] 80% [[Stress]] +15<br/>[[File:Poptext_debuff.png|20px]] 150% [[Debuff]]: -20% DMG
+|attack1self=No Effect
+|attack2name=Digestion
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4, 25% +1 Target.
+|attack2acc=113.75
+|attack2crit=6
+|attack2damage=8-17
+|attack2effect=[[File:Poptext_poison.png|20px]] 150% [[Blight]] 8
+|attack2self=No Effect
+|attack3name=Revivify
+|attack3type=Support
+|attack3req=1, 2, 3, 4.
+|attack3tar=Self
+|attack3acc=0
+|attack3crit=0
+|attack3damage=0
+|attack3effect=No Effect
+|attack3self=[[File:Skill_attribute_heal.png|20px]] Heal 10-20<br>[[File:Poptext_buff.png|20px]] [[Buff]]: +25% DMG
+|attack4name=Summon
+|attack4type=Support
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4 (allies).
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:New_game_plus_save_icon.png|20px]] Summon [[White Cell Stalk]]
+|attack4self=No Effect
+}}
+
+== Related Enemies ==
+===The Darkest Dungeon===
+*[[Ascended Brawler]]
+*[[Ascended Witch]]
+*[[Rapturous Cultist]]
+*[[Cultist Priest]]
+*[[Malignant Growth]]
+*[[Defensive Growth]]
+*[[Flesh Hound]]
+*[[Polyp]]
+*[[Templar Gladiator]]
+*[[Templar Sniper]]
+*[[Antibody]]
+
+===Bosses===
+*[[Shuffling Horror]]
+*[[Templar Impaler]]
+*[[Templar Warlord]]
+*[[White Cell Stalk]]
+*[[Ancestor]]
+*[[Perfect Reflection]]
+*[[Imperfect Reflection]]
+*[[Absolute Nothingness]]
+*[[Gestating Heart]]
+*[[Heart of Darkness]]
+
+== Gallery ==
+<gallery>
+Mammoth-cyst-optimized.gif|Mammoth Cyst's combat animation
+Cyst Eye.png|Mammoth Cyst using ''Bulging Gaze''
+Cyst Tongue.png|Mammoth Cyst using ''Digestion''
+Cyst Summon.png|Mammoth Cyst using ''Summon''
+Cyst Heal.png|Mammoth Cyst using ''Revivify'' or Defending
+</gallery>
+
+
+{{BossesNav}}
+[[Category:Eldritch]][[Category:Beast]]

@@ -1,0 +1,153 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Bone Soldier
+| image = [[File:Bone_Militia.png|150px]]
+| enemyclass = [[Enemy_Type|Unholy]]
+| size = [[Size|Average]]
+| stealthB = Yes
+| stealthC = Yes
+| turns = [[File:Turnticker.png|20px]]
+| varA = Bone<br/>Soldier
+| varB = Bone<br/>Veteran
+| varC = Bone<br/>Sergeant
+| hpA = 10
+| hpB = 15
+| hpC = 21
+| hpD = 12
+| hpE = 18
+| hpF = 26
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 15%
+| protectionB = 25%
+| protectionC = 25%
+| speedA = 2
+| speedB = 3
+| speedC = 4
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 20%
+| movB = 40%
+| movC = 65% 
+}}
+</div>
+'''Bone Soldiers''' are common footsoldiers that are found within the [[Ruins]]. Unlike the [[Bone Rabble]], Bone Soldiers are better-armored and wield more effective weapons, letting them hit harder and last longer on the battlefield. Still, they remain relatively weak and are easily dispatched.
+
+__TOC__
+== Behavior ==
+Bone Soldier is an [[Enemy Type|Unholy]] creature, and is as basic an enemy as one can encounter within the Ruins. The finesse it had in life persists in death, giving it above-average damage and allowing it to strike with a farther reach than most other melee monsters.
+
+Depending on whether health or stress is of greater concern to your party at the moment, it is recommended to destroy either the Soldier or the [[Bone Courtier]] they often team up with as quickly as possible, a relatively easy task considering their low health. Even mundane damage can eventually build up to something more threatening.
+{{clear}}
+
+==Abilities==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Graveyard Slash
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=82.5
+|attack1crit=6
+|attack1damage=3-8
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Graveyard Stumble
+|attack2type=Melee
+|attack2req=4.
+|attack2tar=1, 2.
+|attack2acc=42.5
+|attack2crit=0
+|attack2damage=2-5
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Graveyard Slash
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=88.75
+|attack1crit=11
+|attack1damage=3-10
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Graveyard Stumble
+|attack2type=Melee
+|attack2req=4.
+|attack2tar=1, 2.
+|attack2acc=48.75
+|attack2crit=0
+|attack2damage=2-6
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Graveyard Slash
+|attack1type=Melee
+|attack1req=1, 2, 3.
+|attack1tar=1, 2, 3.
+|attack1acc=102.5
+|attack1crit=12
+|attack1damage=5-15
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Graveyard Stumble
+|attack2type=Melee
+|attack2req=4.
+|attack2tar=1, 2.
+|attack2acc=62.5
+|attack2crit=0
+|attack2damage=3-9
+|attack2effect=No Effect
+|attack2self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+</tabber>
+
+== Trivia ==
+
+* The Bone Soldier's attack "Graveyard Slash" is most likely a reference to the song "Monster Mash" by Bobby Pickett.
+
+== Related Enemies ==
+==='''All Areas'''===
+*[[Bone Rabble]]
+==='''Ruins'''===
+*[[Bone Courtier]]
+*[[Bone Arbalist]]
+*[[Bone Defender]]
+*[[Bone Captain]]
+*[[Bone Spearman]]
+*[[Bone Bearer]]
+==='''Boss'''===
+*[[Necromancer]]
+
+== Gallery ==
+<gallery>
+Bone-soldier.gif|Bone Soldier's combat animation
+Bone_Militia.png|Bone Soldier attacking
+Bone_Soldier_defend.png|Bone Soldier defending
+Bone_Soldier_corpse.png|Bone Soldier corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]

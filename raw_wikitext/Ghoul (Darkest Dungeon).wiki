@@ -1,0 +1,136 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfoboxBig
+| name = Ghoul
+| image = [[File:Ghoul.png|270px]]
+| enemyclass = [[Enemy Type|Unholy]]
+| size = [[Size|Large]]
+| turns = [[File:Turnticker.png|20px]] 
+| varA = Ghoul
+| varB = Slavering<br/>Ghoul
+| varC = Insatiable<br/>Ghoul
+| hpA = 29
+| hpB = 41
+| hpC = 57
+| dodge = 5
+| protectionA = 33
+| protectionB = 40
+| protectionC = 40
+| speedA = 5
+| speedB = 6
+| speedC = 7
+| stun = 50
+| blight = 20
+| bleed = 20
+| debuff = 20
+| mov = 62
+}}
+</div>
+{{DisambigMsg|the enemy in [[Darkest Dungeon]]|its appearance in the sequel|Ghoul (Darkest Dungeon II)}}
+Flesh-eating [[Unholy|undead]] who can be found in Veteran or Champion-level dungeons, Ghouls are often accompanied by [[Gargoyle|Gargoyles]], [[Maggot|Maggots]] or [[Cultist Acolyte|Cultists]]. They have fairly high protection and health, and can cause bleed and stun along with respectable health and stress damage - not a foe to be underestimated. In particular, watch out for their "Howl" ability, which gives [[Horror]] to the entire formation, drops the light level, and has a chance of inflicting [[disease|The Worries]] on anyone it hits.
+
+__TOC__
+== Behavior ==
+Ghouls are most likely to open combat with a ''Rend'', if they can, but after that will typically use ''Skull Toss'' and ''Howl''. In general, they will prioritize marked targets (3x/4x more likely to target them on Veteran/Champion, respectively), and additionally will use ''Skull Toss'' on already-stressed heroes (2x/4x).
+
+== Strategy ==
+Ghouls are ruthless and difficult enemies who primarily rely on being hard to kill quickly, while they stack as much stress as possible. Between stress resist debuffs, high [[Critical Hit|crit]] chances, and the chance to inflict The Worries (for +30% stress), they can easily stack a huge amount of stress or even an [[Affliction]] on their own within a few turns, not even considering anyone the Ghoul might be accompanied with.
+
+''Skull Toss'' is a dangerous attack for any backline hero, who tend to have lower health and are much more vulnerable to a crit and stun. If possible, consider [[Guard|guarding]] to prevent key heroes (such as backline healers like a [[Vestal]] or stunners like a [[Plague Doctor]]) from being stunned for a turn.
+
+Ghouls' resistances are relatively low, save for [[stun]] and [[move]] - stunning them on the first round is still sometimes viable with the right setup, giving you time to eliminate their allies, then focus fire on the Ghoul to kill it as quickly as possible. Unlike other [[Unholy]] opponents, they're also vulnerable to bleed, and stacking it on them will help end the fight that much quicker.
+{{clear}}
+
+==Abilities==
+<div class = "wikitable"><tabber>
+
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Rend
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1,2
+|attack1acc=88.75
+|attack1crit=16
+|attack1damage=5-11
+|attack1effect=[[File:Poptext_bleed.png|20px]] 120% [[Bleed]] 3<br/>[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: +15% [[Stress]]
+|attack1self=
+|attack2name=Skull Toss
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=3,4
+|attack2acc=88.75
+|attack2crit=12
+|attack2damage=5-11
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15<br/>[[File:Poptext_stun.png|20px]] 100% [[Stun]]
+|attack2self=
+|attack3name=Howl
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1+2+3+4
+|attack3acc=92.5
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Poptext_horror.png|20px]] 75% [[Horror]] 3<br/>[[File:Campfire_flame_invert.png|20px]] [[Light Meter|Torch]] -10<br/>[[File:Poptext_disease.png|20px]] 5% [[Disease]] (The Worries) 
+|attack3self=
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Rend
+|attack1type=Melee
+|attack1req=1,2
+|attack1tar=1,2
+|attack1acc=102.5
+|attack1crit=19
+|attack1damage=7-15
+|attack1effect=[[File:Poptext_bleed.png|20px]] 140% [[Bleed]] 4<br/>[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: +20% [[Stress]]
+|attack1self=
+|attack2name=Skull Toss
+|attack2type=Ranged
+|attack2req=1,2,3,4
+|attack2tar=3,4
+|attack2acc=102.5
+|attack2crit=14
+|attack2damage=7-15
+|attack2effect=[[File:Tray_afflicted.png|20px]] [[Stress]] +15<br/>[[File:Poptext_stun.png|20px]] 130% [[Stun]]
+|attack2self=
+|attack3name=Howl
+|attack3type=Ranged
+|attack3req=1,2,3,4
+|attack3tar=1+2+3+4
+|attack3acc=100
+|attack3crit=0
+|attack3damage=0
+|attack3effect=[[File:Poptext_horror.png|20px]] 75% [[Horror]] 3<br/>[[File:Campfire_flame_invert.png|20px]] [[Light Meter|Torch]] -10<br/>[[File:Poptext_disease.png|20px]] 5% [[Disease]] (The Worries) 
+|attack3self=
+}}
+</tabber></div>
+
+== Related Enemies ==
+===All Areas===
+*[[Cultist Brawler]]
+*[[Cultist Acolyte]]
+*[[Webber]]
+*[[Spitter]]
+*[[Maggot]]
+*[[Gargoyle]]
+
+==Gallery==
+<gallery>
+File:Ghoul.gif|Ghoul's combat animation
+File:Ghoul.png|Ghoul using Rend and Skull Toss
+File:Ghoul Howl.png|Ghoul using Howl
+File:Ghoul Defend.png|Ghoul defending
+File:Ghoul Dead.png|Ghoul's corpse.
+</gallery>
+
+==Trivia==
+When the game was originally released the Ghoul's Rend caused [[Bleeding|Bleed]], while Slavering Ghoul and Insatiable Ghoul's caused [[Blight]].
+
+==See Also==
+* [[Ghoul (Darkest Dungeon II)]]
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]

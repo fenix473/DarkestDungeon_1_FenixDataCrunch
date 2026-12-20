@@ -1,0 +1,125 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfoboxBig
+| name = Bone Captain
+| image = [[File:BoneCaptainAttack1.png|300px]]
+| enemyclass = [[Enemy_Type|Unholy]]
+| size = [[Size|Large]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Bone<br/>Captain
+| varB = Bone<br/>Commander
+| varC = Bone<br/>General
+| hpA = 35
+| hpB = 49
+| hpC = 68
+| hpD = 42
+| hpE = 59
+| hpF = 82
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 21.25%
+| protectionA = 15%
+| protectionB = 33%
+| protectionC = 33%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 50%
+| stunB = 70%
+| stunC = 90%
+| blightA = 10%
+| blightB = 30%
+| blightC = 50%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 240%
+| debuffA = 20%
+| debuffB = 40%
+| debuffC = 60%
+| movA = 75%
+| movB = 95%
+| movC = 115% 
+}}
+</div>
+
+The '''Bone Captain''' is an enemy that appears in Veteran-tier or harder expeditions in the [[Ruins]]. These undead soldiers, befitting their rank, are tough and strong, using their large maces to clobber the heroes. The weight of their strikes can cause the very ground to quake, leaving those affected dazed and reeling.
+
+__TOC__
+==Behavior==
+
+The Captain is a [[Size|Large]] [[Unholy]] monster that always appears in front line of its party with ranged/support undead and/or cultists behind him. Its main ability is Ground Pound, a mighty smash that can stun your entire party. Sometimes it can perform a single, bone-crushing strike aimed at one of your front-line troopers, dealing massive damage and making it more likely that they will be stunned.
+{{clear}}
+
+==Abilities==
+This enemy does not appear in Apprentice level dungeons.
+<tabber>
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Crushing Blow
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=88.75
+|attack1crit=16
+|attack1damage=8-16
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -30% Stun Resist
+|attack1self=No Effect
+|attack2name=Ground Pound
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=88.75
+|attack2crit=12
+|attack2damage=3-5
+|attack2effect=[[File:Poptext_stun.png|20px]] 80% [[Stun]]
+|attack2self=No Effect
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Crushing Blow
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=102.5
+|attack1crit=19
+|attack1damage=11-22
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -40% Stun Resist
+|attack1self=No Effect
+|attack2name=Ground Pound
+|attack2type=Ranged
+|attack2req=1, 2, 3, 4.
+|attack2tar=1+2+3+4.
+|attack2acc=102.5
+|attack2crit=14
+|attack2damage=4-7
+|attack2effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]
+|attack2self=No Effect
+}}
+</tabber>
+
+== Related Enemies ==
+==='''All Areas'''===
+*[[Bone Rabble]]
+==='''Ruins'''===
+*[[Bone Soldier]]
+*[[Bone Courtier]]
+*[[Bone Arbalist]]
+*[[Bone Defender]]
+*[[Bone Spearman]]
+*[[Bone Bearer]]
+==='''Boss'''===
+*[[Necromancer]]
+
+== Gallery ==
+<gallery>
+Bone-captain.gif|Bone Captain's combat animation
+BoneCaptainAttack1.png|Bone Captain attacking
+Bone_Captain_defend.png|Bone Captain defending
+Bone_Captain_corpse.png|Bone Captain's corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]

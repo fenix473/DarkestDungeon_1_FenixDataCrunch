@@ -1,0 +1,80 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{DD_EnemyInfobox
+| name = Rapturous Cultist
+| image = [[File:Rapturous Cultist.png|110px]]
+| enemyclass = [[Enemy_Type|Unholy]]/[[Enemy_Type|Human]]
+| size = [[Size|Small]]
+| turns = [[File:turnticker.png]]
+| hpA = 21
+| hpB = 26
+| dodgeA = 0%
+| protectionA = 0%
+| speedA = 9
+| stunA = 47.5%
+| blightA = 47.5%
+| bleedA = 47.5%
+| debuffA = 47.5%
+| movA = 48%
+}}
+</div>
+
+'''Rapturous Cultist''' is an enemy can be encountered on the first 2 expeditions in the [[Darkest Dungeon (location)|Darkest Dungeon]]. 
+
+__TOC__
+== Behavior ==
+With their high speed, Rapturous Cultists are likely to act first during a turn, using their ''Flesh Wall'' ability to guard one of their damage dealing allies from your attacks. More rarely, or if their allies have already been guarded or are injured, they will use their ''Flesh to Flesh'' ability and undo most, if not all, of the damage your heroes have done. These two abilities make them a great nuisance and can make a battles last much longer than they need to. Thus these enemies should be a priority target in battle. Taking them down should not pose much of a challenge as they have low HP, no dodge or protection, poor resistances, and unlike other guards in the game they don't buff their own defenses when guarding.  
+
+It should also be noted that they have absolutely no offensive capabilities. This means that if you were able to defeat the other enemies first, you could then spend some time healing and reducing stress on your party without fear of reprisal. However, the two cultists will summon reinforcements if you take too long to kill them.
+{{clear}}
+
+== Abilities ==
+{{monsterabilities
+|level=4
+|attack1name=Flesh Wall
+|attack1type=Support
+|attack1req=1, 2, 3, 4.
+|attack1tar=1, 2, 3, 4 (allies).
+|attack1acc=0
+|attack1crit=0
+|attack1damage=None
+|attack1effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack1self=No Effect
+|attack2name=Flesh to Flesh
+|attack2type=Support
+|attack2req=1, 2, 3, 4.
+|attack2tar=1, 2, 3, 4 (allies).
+|attack2acc=23.75
+|attack2crit=0
+|attack2damage=None
+|attack2effect=[[File:Skill_attribute_heal.png|20px]] Heal 6-12
+|attack2self=No Effect
+}}
+
+== Related Enemies ==
+===All Areas===
+<!--*[[Brigand Cutthroat]]-->
+*[[Cultist Brawler]]
+*[[Cultist Acolyte]]
+
+===The Darkest Dungeon===
+*[[Ascended Brawler]]
+*[[Ascended Witch]]
+*[[Cultist Priest]]
+*[[Templar Impaler]]
+*[[Templar Warlord]]
+*[[Templar Gladiator]]
+*[[Templar Sniper]]
+
+==Gallery==
+<gallery>
+Rapturous-cultist.gif|Rapturous Cultist's combat animation
+Rapturous Cultist.png|Rapturous Cultist using Flesh Wall
+Rapturous Cultist heal.png|Rapturous Cultist using Flesh to Flesh
+Rapturous Cultist defend.png|Rapturous Cultist defending
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Human]]
+[[Category:Unholy]]
+[[Category:Darkest Dungeon Enemies]]

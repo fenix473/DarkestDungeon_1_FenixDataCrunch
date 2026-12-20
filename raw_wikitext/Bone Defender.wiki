@@ -1,0 +1,218 @@
+<div id="infobox" style="float:right; padding: 10px;">
+{{EnemyInfobox
+| name = Bone Defender
+| image = [[File:skeleton_defender.sprite.defend.png|200px]]
+| enemyclass = [[Enemy_Type|Unholy]]
+| size = [[Size|Average]]
+| turns = [[File:Turnticker.png|20px]]
+| varA = Bone<br/>Defender
+| varB = Bone<br/>Bulwark
+| varC = Bone<br/>Shieldwall
+| hpA = 15
+| hpB = 22
+| hpC = 31
+| hpD = 18
+| hpE = 27
+| hpF = 38
+| dodgeA = 0%
+| dodgeB = 8.75%
+| dodgeC = 22.5%
+| protectionA = 25%
+| protectionB = 45%
+| protectionC = 45%
+| speedA = 0
+| speedB = 1
+| speedC = 2
+| stunA = 25%
+| stunB = 45%
+| stunC = 70%
+| blightA = 10%
+| blightB = 30%
+| blightC = 55%
+| bleedA = 200%
+| bleedB = 220%
+| bleedC = 245%
+| debuffA = 15%
+| debuffB = 35%
+| debuffC = 60%
+| movA = 50%
+| movB = 70%
+| movC = 95%
+}}
+</div>
+'''Bone Defenders''' are enemies commonly encountered within the [[Ruins]]. Their large shield leaves them well-armored and capable of taking a beating, and they can use this resilience to protect the other undead soldiers guarding the area.
+
+__TOC__
+==Behavior==
+The Defender is an [[Enemy_Type|Unholy]] enemy that always appears at the front and aims to frustrate your heroes with his hefty PROT and stun/move ability Dead Weight, whilst chipping away at their health with his axe. If pushed to the back he will move forwards with his near useless Clumsy Axeblade attack. Generally speaking, despite the potential annoyance of Dead Weight, unless you have a Blight attack spare, you should leave him alone at the start of battle and concentrate on the more vulnerable troops he is protecting.
+
+As of the Radiant Update, the Veteran and Champion Defenders have a new skill: Foul Warding. It is a guard skill much like the [[Pelagic Guardian]]'s Barnacle Barrier, guarding allies and conferring a PROT [[Buff|bonus]] to the Defender. Should the Defender use this skill, a simple Stun will cause it to drop its guard. The PROT bonus may persist, but its ally will become vulnerable.
+=== Skill Selection ===
+<tabber>
+Apprentice =
+If it's the Defender's first turn, he has a 4/5 chance to select ''Axeblade'' and a 1/5 chance to select ''Dead Weight''.<br>Afterwards, he has an equal chance to select either skill.<br>If three or more heroes are {{Stun|Stunned}}, the Defender will be prevented from using ''Dead Weight'' and will be guaranteed to select ''Axeblade''.<br><br>If the Defender is in Rank 3 or 4, he will always select ''Clumsy Axeblade''.
+|-|
+Veteran =
+If it's the Defender's first turn, he has a 5/10 chance to select ''Axeblade'', a 1/10 chance to select ''Dead Weight'' and a 4/10 chance to select ''Foul Warding''.<br>Afterwards, he has a 2/7 chance to select ''Axeblade'', a 1/7 chance to select ''Dead Weight'' and a 4/7 chance to select ''Foul Warding''.<br><br>If two or more monsters are {{Guard|Guarded}}, the Defender will not select ''Foul Warding''.<br>If three or more heroes are {{Stun|Stunned}}, the Defender will not select ''Dead Weight''.<br><br>If the Defender is in Rank 3 or 4, he has a 4/5 chance to select ''Foul Warding'' and a 1/5 chance to select ''Clumsy Axeblade''.<br>If ''Foul Warding'' is on cooldown and the Defender is in Rank 3 or 4, he will always select ''Clumsy Axeblade''.
+|-|
+Champion = 
+If it's the Defender's first turn, he has a 5/8 chance to select ''Axeblade'', a 1/8 chance to select ''Dead Weight'' and a 2/8 chance to select ''Foul Warding''.<br>Afterwards, he has a 2/5 chance to select ''Axeblade'', a 1/5 chance to select ''Dead Weight'' and a 2/5 chance to select ''Foul Warding''.<br><br>If two or more monsters are {{Guard|Guarded}}, the Defender will not select ''Foul Warding''<br>If three or more heroes are {{Stun|Stunned}}, the Defender will not select ''Dead Weight''.<br><br>If the Defender is in Rank 3 or 4, he has a 2/3 chance to select ''Foul Warding'' and a 1/3 chance to select ''Clumsy Axeblade''.<br>If ''Foul Warding'' is on cooldown and the Defender is in Rank 3 or 4, he will always select ''Clumsy Axeblade''.
+|-|
+</tabber>
+
+=== Skill Targeting ===
+''Note that "+100% chance" in the context of skill targeting doesn't mean that targeting will be guaranteed against that victim.<br>Consider the scenario where a skill can target four heroes - if one of these four heroes has a +100% chance to be targeted by that skill, it will amount to that hero having a 2/5 chance to be targeted, with the three other heroes each having a 1/5 chance to be targeted.''
+{| class="wikitable"
+|-
+! Axeblade !! Dead Weight !! Clumsy Axeblade !! Foul Warding
+|-
+| Apprentice difficulty: +200% chance to target {{Mark|Marked}} heroes<br>Veteran difficulty: +300% chance to target {{Mark|Marked}} heroes<br>Champion difficulty: +400% chance to target {{Mark|Marked}} heroes || Will never target {{Stun|Stunned}} heroes<br>Apprentice difficulty: +200% chance to target the hero with the lowest {{Move}}Move resistance<br>Veteran difficulty: +300% chance to target the hero with the lowest {{Move}} Move resistance<br>Champion difficulty: +400% chance to target the hero with the lowest {{Move}}Move resistance || Always targets a random hero || Will never target monsters who are {{Guard|Guarded}} by or {{Guard}}Guarding another monster 
+|}
+
+
+{{clear}}
+
+== Abilities ==
+<tabber>
+Apprentice =
+{{monsterabilities
+|level=1
+|attack1name=Axeblade
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=72.5
+|attack1crit=6
+|attack1damage=3-5
+|attack1effect=No Effect
+|attack1self=No Effect
+|attack2name=Dead Weight
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=82.5
+|attack2crit=6
+|attack2damage=2-4
+|attack2effect=[[File:Poptext_stun.png|20px]] 100% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 100% [[Move|Knockback]] 1
+|attack2self=No Effect
+|attack3name=Clumsy Axeblade
+|attack3type=Melee
+|attack3req=3, 4.
+|attack3tar=1, 2.
+|attack3acc=42.5
+|attack3crit=0
+|attack3damage=2-4
+|attack3effect=No Effect
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+}}
+|-|
+Veteran =
+{{monsterabilities
+|level=2
+|attack1name=Axeblade
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=78.75
+|attack1crit=11
+|attack1damage=3-7
+|attack1effect=[[File:Poptext_debuff.png|20px]] 120% [[Debuff]]: -20% Stun/Move Resist
+|attack1self=No Effect
+|attack2name=Dead Weight 
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=88.75
+|attack2crit=11
+|attack2damage=3-5
+|attack2effect=[[File:Poptext_stun.png|20px]] 120% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 120% [[Move|Knockback]] 1
+|attack2self=No Effect
+|attack3name=Clumsy Axeblade
+|attack3type=Melee
+|attack3req=3, 4.
+|attack3tar=1, 2.
+|attack3acc=48.75
+|attack3crit=0
+|attack3damage=3-5
+|attack3effect=No Effect
+|attack3self= [[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+|attack4name=Foul Warding
+|attack4type=Support
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4 (allies).
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack4self=[[File:Poptext_buff.png|20px]] [[Buff]]: 25% PROT
+|attack4notes=Has a cooldown of 2 turns after use
+}}
+|-|
+Champion =
+{{monsterabilities
+|level=3
+|attack1name=Axeblade
+|attack1type=Melee
+|attack1req=1, 2.
+|attack1tar=1, 2.
+|attack1acc=92.5
+|attack1crit=12
+|attack1damage=5-11
+|attack1effect=[[File:Poptext_debuff.png|20px]] 140% [[Debuff]]: -30% Stun/Move Resist
+|attack1self=No Effect
+|attack2name=Dead Weight 
+|attack2type=Melee
+|attack2req=1, 2.
+|attack2tar=1, 2.
+|attack2acc=102.5
+|attack2crit=12
+|attack2damage=4-8
+|attack2effect=[[File:Poptext_stun.png|20px]] 140% [[Stun]]<br/>[[File:Poptext_move.png|20px]] 140% [[Move|Knockback]] 1
+|attack2self=No Effect
+|attack3name=Clumsy Axeblade
+|attack3type=Melee
+|attack3req=3, 4.
+|attack3tar=1, 2.
+|attack3acc=62.5
+|attack3crit=0
+|attack3damage=4-8
+|attack3effect=No Effect
+|attack3self=[[File:Poptext_move.png|20px]] [[Move|Forward]] 1
+|attack4name=Foul Warding
+|attack4type=Support
+|attack4req=1, 2, 3, 4.
+|attack4tar=1, 2, 3, 4 (allies).
+|attack4acc=0
+|attack4crit=0
+|attack4damage=0
+|attack4effect=[[File:Poptext_guard.png|20px]] [[Guard]] Ally
+|attack4self=[[File:Poptext_buff.png|20px]] [[Buff]]: 25% PROT
+|attack4notes=Has a cooldown of 2 turns after use
+}}
+</tabber>
+
+== Related Enemies ==
+==='''All Areas'''===
+*[[Bone Rabble]]
+==='''Ruins'''===
+*[[Bone Soldier]]
+*[[Bone Courtier]]
+*[[Bone Arbalist]]
+*[[Bone Captain]]
+*[[Bone Spearman]]
+*[[Bone Bearer]]
+==='''Boss'''===
+*[[Necromancer]]
+
+== Gallery ==
+<gallery>
+Bone-defender.gif|Bone Defender's combat animation
+Bone Defender attack axe.png|Bone Defender using Axeblade
+Bone_Defender_attack_shield.png|Bone Defender using Dead Weight
+skeleton_defender.sprite.defend.png|Bone Defender defending
+Bone_Defender_corpse.png|Bone Defender's Corpse
+</gallery>
+
+{{EnemyNav}}
+[[Category:Enemies]]
+[[Category:Unholy]]
