@@ -264,7 +264,12 @@ for r in master:
         row["dungeon"] = d
         row["monster"] = r["name"]
         row["category"] = category
-        row["enemy_type"] = r["type"]
+        types = [t for t in re.split(r"[/ ]+", r["type"]) if t] or [""]
+        types = [t.replace("Poor", "Poor Soul") for t in types if t != "Soul"]  # 'Poor Soul' is one type
+        row["type_1"] = types[0]
+        row["type_2"] = types[1] if len(types) > 1 else ""
+        for t in ["Human", "Beast", "Eldritch", "Unholy", "Bloodsucker", "Husk"]:
+            row["is_" + t.lower()] = "yes" if t in types else ""
         row["dlc"] = ", ".join(r["dlc"]) or "Base game"
         row["native_to_dungeon"] = "" if r["section"] == "shared" else "yes"
         row["conditional_spawn"] = "yes" if base in CONDITIONAL else ""
@@ -435,7 +440,7 @@ for h in heroes:
                 row[f"pct_enemies_{eff}_lands_50plus"] = round(100 * sum(x >= 50 for x in lands) / len(lands)) if lands else ""
             bon = sorted({b.split(" +")[0] for s in hs for b in s["dmg_bonus_vs"].split(", ") if b.split(" +")[0] in TYPES})
             if bon:
-                share = sum(1 for m in pool if any(t.lower() in m["enemy_type"].lower() for t in bon)) / len(pool)
+                share = sum(1 for m in pool if any(t in (m["type_1"], m["type_2"]) for t in bon)) / len(pool)
                 row["type_bonus_vs"] = "/".join(bon)
                 row["pct_enemies_of_bonus_type"] = round(100 * share)
             else:

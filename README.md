@@ -23,6 +23,8 @@ Enemy and hero data for **Darkest Dungeon 1** (base game + The Crimson Court, Th
 ### Monster columns worth knowing
 
 * `category`: `Common`, `Elite (Veteran/Champion only)`, or `Boss / boss fight` (boss parts such as the Prophet's pews or the Crocodilian's reeds are included).
+* `type_1` / `type_2`: enemy type, split; `type_2` is empty for single-type enemies (e.g. Necromancer = Unholy + Eldritch). The order follows the wiki, so filter on both columns.
+* `is_human`, `is_beast`, `is_eldritch`, `is_unholy`, `is_bloodsucker`, `is_husk`: one-hot flags (`yes` / empty) for the six main types, matching hero damage bonuses (Crusader/Vestal vs Unholy, Occultist vs Eldritch, Bounty Hunter vs Human, Houndmaster vs Beast). Object types such as Stonework or Carpentry only appear in `type_1`/`type_2`.
 * `native_to_dungeon`: `yes` = this dungeon's own roster; empty = one of the wandering "shared" enemies (brigands, cultists, Madman, spiders, Bone Rabble, Ghoul, Gargoyle …) that appear in all four main dungeons.
 * `conditional_spawn`: `yes` = only shows up in special cases (Crimson Court infestation, Shieldbreaker camp ambush, Collector, Shambler, Thing From The Stars, Fanatic, town-event bosses). The `notes` column says which.
 * `resist_values` tells you how trustworthy the Veteran/Champion numbers are:
