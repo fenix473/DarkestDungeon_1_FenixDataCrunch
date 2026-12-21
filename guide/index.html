@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estate field guide</title>
-<meta name="claude:search" content="A fan-made field guide for Darkest Dungeon 1 party planning, illustrated with the game's own hero portraits, provision icons and dungeon loading-screen art. Location plates show each dungeon's enemy resistances and which provisions its curios want; a roster rates every hero 1 to 5 for every dungeon; an expedition planner ranks heroes, lists threats and says what to pack for a chosen dungeon and difficulty. Dark gothic styling with framed portraits, like a game wiki cheat sheet or tier list.">
+<meta name="claude:search" content="A fan-made field guide for Darkest Dungeon 1 party planning, illustrated with the game's own hero portraits, provision icons and dungeon loading-screen art. Location plates show each dungeon's enemy resistances and which provisions its curios want; a roster rates every hero 1 to 5 for every dungeon; an expedition planner ranks heroes, lists threats and says what to pack for a chosen dungeon and difficulty. Dark gothic styling with framed portraits, wax-seal ratings, riveted iron buttons and stone-groove meters, like a game wiki cheat sheet or tier list. Each hero row opens a per-dungeon breakdown.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Cinzel:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -86,12 +86,6 @@ h3::after{content:"";display:block;height:1px;margin-top:10px;background:linear-
 .bar,.hbar{display:grid;grid-template-columns:4.4em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:14px}
 .hbar{grid-template-columns:7.8em minmax(0,1fr) 3em;font-size:15px;margin:6px 0}
 .bar b,.hbar b{text-align:right;font-family:var(--num);font-weight:600;font-size:14px;font-variant-numeric:lining-nums tabular-nums}
-.t{position:relative;height:11px;background:repeating-linear-gradient(90deg,#0000 0 calc(25% - 1px),#0008 calc(25% - 1px) 25%),linear-gradient(#0b0a09,#1c1917);border:1px solid #000;box-shadow:0 0 0 1px #3a342e,inset 0 2px 3px #000;overflow:visible}
-.f{position:absolute;inset:0 auto 0 0;display:block;background:linear-gradient(#fff3 0 1px,#ffffff18 1px 40%,#0000 40%,#0005),var(--c,#c9412f);box-shadow:0 0 8px -1px var(--c,#c9412f);max-width:100%}
-.f::after{content:"";position:absolute;right:-1px;top:-1px;bottom:-1px;width:2px;background:#fff8;box-shadow:0 0 6px #fff6}
-.f[style*="width:0"]::after{display:none}
-.bar .t::before{content:"";position:absolute;left:40%;top:-4px;bottom:-4px;width:3px;margin-left:-1px;background:linear-gradient(#e8d29a,#8a7340);border:1px solid #000;z-index:1}
-.hbar .f{--c:#b52e1f;background:linear-gradient(#fff3 0 1px,#ffffff14 1px 40%,#0000 40%,#0005),linear-gradient(90deg,#4d0e08,#c9412f)}
 
 /* chips */
 .chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -111,13 +105,6 @@ img.gone{display:none}
 .who{display:flex;align-items:center;gap:14px}
 
 /* rating seals */
-.rt{--a:#6a5e50;--b:#2c241c;--ring:#8a7c6a;position:relative;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;font-family:var(--num);font-weight:700;font-size:18px;line-height:1;color:#f6ead2;text-shadow:0 -1px 0 #0009,0 1px 0 #ffffff26;
-background:radial-gradient(circle at 50% 50%,#0000 58%,#0004 61%,#0000 64%),radial-gradient(circle at 34% 28%,#ffffff55 0 4%,#0000 22%),radial-gradient(circle at 40% 35%,var(--a),var(--b) 78%);
-box-shadow:0 0 0 2px #0a0908,0 0 0 3px var(--ring),0 3px 6px #000,inset 0 -3px 5px #0009,inset 0 2px 2px #ffffff22;cursor:default}
-.r1{--a:#9b2418;--b:#3d0805;--ring:#6e2219}.r2{--a:#b25a2e;--b:#4e1e0d;--ring:#7d4a30}.r3{--a:#6f6456;--b:#29221b;--ring:#6a6052}.r4{--a:#869a58;--b:#2f3a19;--ring:#62703f}
-.r5{--a:#ecd9a0;--b:#8c6f33;--ring:#d2b46a;color:#2b1d0a;text-shadow:0 1px 0 #fff6}
-.r5{box-shadow:0 0 0 2px #0a0908,0 0 0 3px var(--ring),0 0 12px #dcbc6e66,0 3px 6px #000,inset 0 -3px 5px #6b4f1c99,inset 0 2px 2px #fff8}
-.rt:hover{filter:brightness(1.15)}
 
 /* tables */
 .scroll{overflow-x:auto}
@@ -157,7 +144,7 @@ th button:hover,th button[aria-pressed=true]{color:var(--gold)}
 .rank:last-of-type{border-bottom:0}
 .rank .pt{grid-row:span 2}
 .rank .nm{display:flex;align-items:center;gap:10px}
-.rank .rt{width:30px;height:30px;font-size:14px}
+.rank .rt{width:36px;height:36px;font-size:15px}
 .rank .chips{gap:5px}
 .rank .chip{font-size:13px;padding:2px 8px}
 .bring{padding:0;margin:0;list-style:none}
@@ -185,7 +172,7 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
  .etable td.num{text-align:center;font-size:14px;padding-top:6px}
  .etable td.num::before{content:attr(data-l);display:block;font-family:var(--fell);font-size:12px;color:var(--faint);font-weight:400}
  .etable td:last-child{grid-column:1/-1;color:var(--muted);padding-top:4px}.etable td:last-child:empty{display:none}
- #rtable th,#rtable td{padding:6px 2px}#rtable td.r{width:auto}#rtable .rt{width:30px;height:30px;font-size:14px}
+ #rtable th,#rtable td{padding:6px 2px}#rtable td.r{width:auto}#rtable .rt{width:34px;height:34px;font-size:14px}
  .lg{display:none}.sh{display:inline}#rtable .sum{display:none}#rtable .pt{width:36px;height:36px;box-shadow:0 0 0 2px #0c0b0a}#rtable .who{gap:8px}
  nav a{font-size:15px;padding:8px 11px}.seg button{font-size:14px;padding:6px 10px}.seg .lbl{display:none}
  .title .muted{display:none}
@@ -193,8 +180,105 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
 }
 @media(prefers-reduced-motion:no-preference){.f{transition:width .35s ease}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* ===== characters: textures for seals, meters and buttons ===== */
+:root{--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 -.08'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='40'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .5' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .7 -.15'/%3E%3C/filter%3E%3Crect width='300' height='40' filter='url(%23g)'/%3E%3C/svg%3E");
+--rivets:radial-gradient(circle at 7px 7px,#d8c79a 0 1px,#8a7752 1.6px,#1a1410 2.6px,#0000 3.2px),radial-gradient(circle at calc(100% - 7px) 7px,#d8c79a 0 1px,#8a7752 1.6px,#1a1410 2.6px,#0000 3.2px),radial-gradient(circle at 7px calc(100% - 7px),#d8c79a 0 1px,#8a7752 1.6px,#1a1410 2.6px,#0000 3.2px),radial-gradient(circle at calc(100% - 7px) calc(100% - 7px),#d8c79a 0 1px,#8a7752 1.6px,#1a1410 2.6px,#0000 3.2px)}
+
+/* -- buttons: riveted iron plaques; the chosen one is red lacquer that smoulders -- */
+nav a,.seg button,.pick button,.rsort select{position:relative;font-family:var(--fell);color:#d6cab3;text-decoration:none;border:1px solid #000;border-radius:2px;
+ background:var(--rivets),var(--noise),linear-gradient(#2d2621,#1a1512 55%,#120e0c);
+ box-shadow:inset 0 0 0 1px #5e5247,inset 0 0 0 2px #0008,inset 0 2px 0 1px #ffffff14,inset 0 -3px 6px #0009,0 2px 0 #000,0 4px 8px #000b;
+ text-shadow:0 1px 0 #000,0 -1px 0 #ffffff10;transition:box-shadow .2s,color .2s,transform .08s,filter .2s}
+nav a,.seg button,.pick button{padding-inline:18px}
+nav a:hover,.seg button:hover,.pick button:hover,.rsort select:hover{color:#fff4df;filter:none;border-color:#000;box-shadow:inset 0 0 0 1px #a8865c,inset 0 0 0 2px #0008,inset 0 2px 0 1px #ffd9a01f,inset 0 -3px 6px #0009,0 2px 0 #000,0 4px 10px #000b,0 0 14px #e0643a2e}
+nav a:active,.seg button:active,.pick button:active{transform:translateY(1px);box-shadow:inset 0 0 0 1px #5e5247,inset 0 3px 6px #000c,0 1px 0 #000}
+nav a[aria-current=page],.seg button[aria-pressed=true],.pick button[aria-pressed=true]{color:#ffefd6;border-color:#000;
+ background:var(--rivets),var(--noise),radial-gradient(ellipse 80% 120% at 50% 110%,#e0643a55,#0000 60%),linear-gradient(#8e2417,#5a120b 55%,#300705);
+ box-shadow:inset 0 0 0 1px #d0583e,inset 0 0 0 2px #0007,inset 0 2px 0 1px #ffb08a33,inset 0 -4px 8px #1a0302cc,0 2px 0 #000,0 0 16px #c2321f55,0 4px 10px #000b;
+ animation:smoulder 3.2s ease-in-out infinite}
+@keyframes smoulder{0%,100%{text-shadow:0 1px 0 #000,0 0 8px #ff7a4a88}45%{text-shadow:0 1px 0 #000,0 0 14px #ffa064cc}70%{text-shadow:0 1px 0 #000,0 0 6px #ff6a3a66}}
+.seg button+button{margin-left:-1px}
+.pick button{background:var(--rivets),var(--noise),linear-gradient(#000a,#000c),var(--img) center/cover,#141110}
+.pick button[aria-pressed=true]{background:var(--rivets),var(--noise),linear-gradient(#8e2417d9,#300705f0),var(--img) center/cover}
+
+/* -- meters: a groove cut in stone, iron-capped, filled with lit pigment -- */
+.t{position:relative;height:12px;margin-inline:5px;border:1px solid #000;border-radius:1px;overflow:visible;
+ background:repeating-linear-gradient(90deg,#0000 0 calc(25% - 1px),#0009 calc(25% - 1px) 25%),var(--noise),linear-gradient(#070605,#1b1714 70%,#24201c);
+ box-shadow:0 0 0 1px #3f372f,0 1px 0 1px #ffffff0c,inset 0 3px 4px #000}
+.t::before,.t::after{content:"";position:absolute;top:-4px;bottom:-4px;width:7px;z-index:2;border:1px solid #000;border-radius:1px;
+ background:radial-gradient(circle at 50% 50%,#e4d3a4 0 1px,#7d6a48 1.7px,#120e0b 2.6px,#0000 3px),linear-gradient(90deg,#3b332c,#5d5247 45%,#2a241f)}
+.t::before{left:-7px}.t::after{right:-7px}
+.f{position:absolute;inset:0 auto 0 0;display:block;max-width:100%;border-radius:0;
+ background:linear-gradient(#ffffff55 0 1px,#ffffff1c 1px 35%,#0000 35% 70%,#0006),var(--grain),linear-gradient(90deg,color-mix(in srgb,var(--c,#c9412f) 55%,#000),var(--c,#c9412f));
+ box-shadow:0 0 10px -2px var(--c,#c9412f),inset 0 0 0 1px #0004}
+.f::after{content:"";position:absolute;right:-3px;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;
+ background:radial-gradient(circle,#fff 0 25%,color-mix(in srgb,var(--c,#c9412f) 60%,#fff) 45%,#0000 75%);box-shadow:0 0 8px 2px color-mix(in srgb,var(--c,#c9412f) 70%,#0000);z-index:1}
+.f[style*="width:0"]::after{display:none}
+.t .m{position:absolute;left:40%;top:-6px;bottom:-6px;width:5px;margin-left:-2px;z-index:3;border:1px solid #000;border-radius:2px 2px 1px 1px;
+ background:radial-gradient(circle at 50% 3px,#fff4c8 0 1px,#0000 2px),linear-gradient(90deg,#7a6236,#e6cc86 45%,#8a7040);box-shadow:0 1px 2px #000}
+/* threat meter: blood that drips from the tip */
+.hbar .f{--c:#c22d1c;background:linear-gradient(#ffffff40 0 1px,#ffffff12 1px 35%,#0000 35% 70%,#0007),var(--grain),linear-gradient(90deg,#3a0704,#8e1a10 50%,#d13a24)}
+.hbar .f::before{content:"";position:absolute;right:0;top:calc(100% - 1px);width:4px;height:6px;border-radius:50% 50% 50% 50%/35% 35% 65% 65%;background:linear-gradient(#a01d12,#d13a24);opacity:.9}
+@media(prefers-reduced-motion:no-preference){.hbar .f::before{animation:drip 4.5s ease-in infinite}.hbar:nth-child(3n) .f::before{animation-delay:1.4s}.hbar:nth-child(3n+1) .f::before{animation-delay:2.7s}}
+@keyframes drip{0%,55%{transform:translateY(-3px) scaleY(.4);opacity:0}65%{transform:translateY(0) scaleY(1);opacity:.95}90%{transform:translateY(7px) scaleY(1.2);opacity:.9}100%{transform:translateY(10px) scaleY(.8);opacity:0}}
+
+/* -- rating seals: wax stamps, each pressed a little differently -- */
+.rt{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:0;background:none;box-shadow:none;isolation:isolate;
+ font-family:var(--num);font-weight:700;font-size:17px;line-height:1;color:var(--ink2,#3a0a06);text-shadow:0 1px 0 var(--lit,#ffffff40),0 -1px 0 #0008;filter:drop-shadow(0 2px 1.5px #000d) drop-shadow(0 0 1px #000);cursor:default;transition:transform .15s}
+.rt::before{content:"";position:absolute;inset:-3px;z-index:-1;background:var(--seal) center/contain no-repeat;transform:rotate(var(--rot,0deg))}
+.rt:hover{transform:scale(1.08) rotate(-3deg);filter:drop-shadow(0 3px 3px #000) drop-shadow(0 0 6px var(--glow,#0000))}
+.r1{--seal:var(--s1);--ink2:#2a0604;--lit:#ff8a7044}
+.r2{--seal:var(--s2);--ink2:#2c1206;--lit:#ffb08a44}
+.r3{--seal:var(--s3);--ink2:#17130f;--lit:#ffffff33}
+.r4{--seal:var(--s4);--ink2:#182009;--lit:#e4f5b044}
+.r5{--seal:var(--s5);--ink2:#3d2a08;--lit:#fff6d099;--glow:#f0cf7a88;filter:drop-shadow(0 2px 1.5px #000d) drop-shadow(0 0 7px #e7c56f55)}
+td:nth-child(3n) .rt,.rank:nth-child(3n) .rt{--rot:120deg}td:nth-child(3n+1) .rt,.rank:nth-child(3n+1) .rt{--rot:235deg}tr:nth-child(even) td:nth-child(odd) .rt{--rot:300deg}tr:nth-child(3n) td:nth-child(even) .rt{--rot:60deg}
+
+.seg button{padding-inline:13px}
+/* hero dropdown */
+.hb{display:flex;align-items:center;gap:14px;width:100%;background:none;border:0;padding:4px 0;text-align:left;color:inherit;cursor:pointer}
+.hb .chev{margin-left:auto;width:22px;height:22px;flex:none;display:grid;place-items:center;color:var(--faint);transition:transform .2s,color .2s}
+.hb .chev::before{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.hb:hover .chev,.hb[aria-expanded=true] .chev{color:var(--gold)}
+.hb[aria-expanded=true] .chev{transform:rotate(180deg)}
+.hb:hover .hero{color:#fff}
+tr.open>td{background:#dcbc6e08;border-bottom-color:#0000}
+tr.det>td{padding:0 0 18px;background:#dcbc6e08}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;padding:14px;margin:0 6px;border:1px solid #000;background:var(--noise),linear-gradient(#0c0b0a,#131110);box-shadow:inset 0 3px 8px #000,0 0 0 1px #3f372f}
+.dc{display:grid;gap:8px;padding:10px 12px;background:linear-gradient(#1c1916,#141210);border:1px solid #2f2a25;box-shadow:inset 0 1px 0 #ffffff0a}
+.dh{display:flex;align-items:center;gap:10px;font-family:var(--fell);font-size:18px}
+.dh .rt{width:36px;height:36px;font-size:15px}
+.dc .chip{font-size:13px;white-space:normal}
+.rsort{position:relative;display:inline-flex;align-items:center;gap:10px;color:var(--muted)}
+.rsort select{appearance:none;font-size:16px;min-height:44px;padding:6px 40px 6px 16px;cursor:pointer}
+.rsort::after{content:"";position:absolute;right:16px;top:50%;width:7px;height:7px;margin-top:-6px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+.rsort select option{background:#16130f;color:var(--ink)}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+@media(max-width:600px){nav a{padding-inline:12px;font-size:15px}.seg button{padding-inline:9px;font-size:14px}.hb{gap:8px}#rtable .hb .chev{display:none}.dgrid{margin:0;padding:10px}tr.det>td{padding:0 0 12px}}
+@media(prefers-reduced-motion:reduce){nav a,.seg button,.pick button{animation:none}}
+@media(max-width:600px){#rtable{table-layout:fixed}#rtable th:first-child,#rtable td:first-child{width:31%}#rtable th,#rtable td{padding:5px 0}#rtable td.r{text-align:center}#rtable .rt{width:32px;height:32px;font-size:13px}#rtable .rt::before{inset:-2px}
+#rtable th button{font-size:14px;white-space:nowrap;padding:4px 0}#rtable th button .ar{display:none}#rtable .hero{font-size:13.5px;line-height:1.15;display:block}#rtable .pt{width:32px;height:32px}#rtable .tag{display:none}
+#rtable tr.det>td{padding:0 0 10px}.dgrid{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l]),.etable td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>// Build five wax-seal images once (SVG with displaced edges, embossing and a stamped ring)
+(function(){
+  const C={1:["#b8341f","#7a140a","#2e0503"],2:["#d8834e","#a2481f","#4a1a09"],3:["#9b8e7c","#5e5446","#231d17"],4:["#adc077","#6d813d","#26300f"],5:["#fff0b8","#d7b25c","#7a5718"]};
+  const css=[];
+  for(const n in C){const [hi,mid,dk]=C[n];
+    const svg=`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs>
+<filter id='d' x='-25%' y='-25%' width='150%' height='150%'><feTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='2' seed='${+n*7}'/><feDisplacementMap in='SourceGraphic' scale='10' xChannelSelector='R' yChannelSelector='G'/></filter>
+<filter id='l' x='-25%' y='-25%' width='150%' height='150%'><feGaussianBlur in='SourceAlpha' stdDeviation='2.4' result='b'/><feSpecularLighting in='b' surfaceScale='5' specularConstant='1' specularExponent='22' lighting-color='#fff' result='s'><feDistantLight azimuth='235' elevation='42'/></feSpecularLighting><feComposite in='s' in2='SourceAlpha' operator='in' result='s2'/><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' result='t'/><feColorMatrix in='t' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .35 -.1' result='t2'/><feComposite in='t2' in2='SourceAlpha' operator='in' result='t3'/><feComposite in='SourceGraphic' in2='s2' operator='arithmetic' k2='1' k3='.6' result='lit'/><feBlend in='t3' in2='lit' mode='multiply'/></filter>
+<radialGradient id='g' cx='.38' cy='.32' r='.75'><stop offset='0' stop-color='${hi}'/><stop offset='.5' stop-color='${mid}'/><stop offset='1' stop-color='${dk}'/></radialGradient></defs>
+<g filter='url(#l)'><g filter='url(#d)' fill='url(#g)'><circle cx='50' cy='50' r='40'/><circle cx='80' cy='77' r='8'/><circle cx='24' cy='84' r='4.5'/></g>
+<circle cx='50' cy='50' r='30' fill='none' stroke='${dk}' stroke-width='3.5' opacity='.85'/><circle cx='50.8' cy='50.8' r='30' fill='none' stroke='${hi}' stroke-width='1' opacity='.55'/>
+<circle cx='50' cy='50' r='35' fill='none' stroke='${dk}' stroke-width='1.6' stroke-dasharray='1.2 3.4' opacity='.7'/></g></svg>`;
+    css.push(`--s${n}:url("data:image/svg+xml,${encodeURIComponent(svg.replace(/\n/g,""))}")`);}
+  const st=document.createElement("style");st.textContent=`:root{${css.join(";")}}`;document.head.appendChild(st);
+})();
+</script>
 </head>
 <body>
 <header>
@@ -228,8 +312,8 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
   <div class="wrap">
     <div class="lead">
       <div><h2>Who fits where</h2>
-      <p class="muted">Rating 1–5 per dungeon at the chosen difficulty. It rewards stuns and DoTs that land on that dungeon's enemies, damage bonuses against its enemy types, and resists against what it inflicts. Hover or tap a rating for the reasons. Click a column to sort.</p></div>
-      <label class="toggle"><input type="checkbox" id="hidedlc"> Hide DLC heroes</label>
+      <p class="muted">Rating 1–5 per dungeon at the chosen difficulty. It rewards stuns and DoTs that land on that dungeon's enemies, damage bonuses against its enemy types, and resists against what it inflicts. Open a hero for the full breakdown, dungeon by dungeon. Sort with the menu or by clicking a column.</p></div>
+      <div class="ctrl"><label class="rsort">Sort by <select id="rsort"><option value="">Hero name</option></select></label><label class="toggle"><input type="checkbox" id="hidedlc"> Hide DLC heroes</label></div>
     </div>
     <div class="scroll"><table id="rtable"></table></div>
     <p class="muted small" id="rnote"></p>
@@ -270,7 +354,7 @@ const LORE = {Ruins:"Old stones remember every prayer, and every scream.",Weald:
 const LVN = {app:"Apprentice",vet:"Veteran",champ:"Champion"};
 const THREAT = {stun:"Stun",bleed:"Bleed",blight:"Blight",stress:"Stress",horror:"Horror",disease:"Disease",move:"Shuffle / knockback",mark:"Mark",debuff:"Debuffs",torch:"Torch drain",crimson_curse:"Crimson Curse",summon:"Summons"};
 const cap = s => s[0].toUpperCase()+s.slice(1);
-let D, state = {lv:"champ", dlc:false, sort:null, dungeon:"Ruins"};
+let D, state = {lv:"champ", dlc:false, sort:null, dungeon:"Ruins", open:new Set()};
 try { Object.assign(state, JSON.parse(localStorage.getItem("eg-state")||"{}")); } catch(e) {}
 const save = () => { try { localStorage.setItem("eg-state", JSON.stringify({lv:state.lv,dlc:state.dlc})); } catch(e) {} };
 
@@ -299,7 +383,7 @@ function curioItems(d) {
 function drawCards() {
   document.getElementById("cards").innerHTML = D.dungeons.map(d => {
     const m = d.medians[state.lv];
-    const bars = RES.map(r => { const v = m[r]; return `<div class="bar"><span>${cap(r)}</span><span class="t"><span class="f" style="width:${Math.min(v??0,250)/2.5}%;--c:${resCol(v)}"></span></span><b>${v ?? "–"}%</b></div>`; }).join("");
+    const bars = RES.map(r => { const v = m[r]; return `<div class="bar"><span>${cap(r)}</span><span class="t"><i class="m"></i><span class="f" style="width:${Math.min(v??0,250)/2.5}%;--c:${resCol(v)}"></span></span><b>${v ?? "–"}%</b></div>`; }).join("");
     return `<article class="card loc"><a class="plate" href="#expedition-${slug(d.name)}" style="--img:url('${placeImg(d.name)}')"><span class="pname">${esc(d.name)}</span><span class="lore">${LORE[d.name]}</span></a>
       <div class="body"><div class="verdict">${verdict(m)}</div><div class="bars">${bars}</div>
       <div class="lab">Its curios want</div>${curioItems(d.name)}</div></article>`;
@@ -320,9 +404,16 @@ function reasons(r) {
 function drawRoster() {
   const hs = D.heroes.filter(h => !(state.dlc && h.dlc !== "Base game"));
   if (state.sort) hs.sort((a,b) => b.rating[state.sort][state.lv].rating - a.rating[state.sort][state.lv].rating || a.name.localeCompare(b.name));
-  const head = `<thead><tr><th>Hero</th>${DUNG.map(d => `<th><button data-sort="${esc(d)}" aria-pressed="${state.sort===d}" aria-label="Sort by ${esc(d)}"><span class="lg">${esc(SHORT[d]||d)}</span><span class="sh">${ABBR[d]}</span>${state.sort===d?" ▾":""}</button></th>`).join("")}</tr></thead>`;
-  const body = hs.map(h => `<tr><td><div class="who">${portrait(h.name)}<div><span class="hero">${esc(h.name)}</span><br><span class="sum">${DUNG.map(d => h.rating[d][state.lv].rating).join(" / ")}</span>${h.dlc!=="Base game"?` <span class="tag">${esc(h.dlc)}</span>`:""}</div></div></td>${
-    DUNG.map(d => { const r = h.rating[d][state.lv]; return `<td class="r${state.sort===d?" on":""}"><span class="rt r${r.rating}" title="${esc(h.name+" in "+d+": "+reasons(r).join("; "))}" tabindex="0">${r.rating}</span></td>`; }).join("")}</tr>`).join("");
+  const head = `<thead><tr><th>Hero</th>${DUNG.map(d => `<th><button data-sort="${esc(d)}" aria-pressed="${state.sort===d}" aria-label="Sort by ${esc(d)}"><span class="lg">${esc(SHORT[d]||d)}</span><span class="sh">${ABBR[d]}</span>${state.sort===d?`<span class="ar"> ▾</span>`:""}</button></th>`).join("")}</tr></thead>`;
+  const body = hs.map(h => { const o = state.open.has(h.name), id = "det-" + slug(h.name);
+    const row = `<tr class="${o?"open":""}"><td><button class="hb" aria-expanded="${o}" aria-controls="${id}" data-h="${esc(h.name)}">${portrait(h.name)}<span><span class="hero">${esc(h.name)}</span><br><span class="sum">${DUNG.map(d => h.rating[d][state.lv].rating).join(" / ")}</span>${h.dlc!=="Base game"?`<span class="tag">${esc(h.dlc)}</span>`:""}</span><span class="chev" aria-hidden="true"></span></button></td>${
+    DUNG.map(d => { const r = h.rating[d][state.lv]; return `<td class="r${state.sort===d?" on":""}"><span class="rt r${r.rating}" title="${esc(h.name+" in "+d+": "+reasons(r).join("; "))}">${r.rating}</span></td>`; }).join("")}</tr>`;
+    const det = o ? `<tr class="det" id="${id}"><td colspan="${DUNG.length+1}"><div class="dgrid">${DUNG.map(d => { const r = h.rating[d][state.lv];
+      return `<div class="dc"><div class="dh"><span class="rt r${r.rating}">${r.rating}</span>${esc(d)}</div><div class="chips">${reasons(r).map(x => `<span class="chip ${/lands (\d+)/.test(x)&&+x.match(/lands (\d+)/)[1]<40?"n":"y"}">${esc(x)}</span>`).join("")}</div></div>`; }).join("")}</div></td></tr>` : "";
+    return row + det; }).join("");
+  const sel = document.getElementById("rsort");
+  sel.innerHTML = `<option value="">Hero name</option>` + DUNG.map(d => `<option value="${esc(d)}">Best in ${esc(d)}</option>`).join("");
+  sel.value = state.sort || "";
   document.getElementById("rtable").innerHTML = head + `<tbody>${body}</tbody>`;
   document.getElementById("rnote").textContent = `${LVN[state.lv]} ratings. Columns and the numbers under each name: ${DUNG.map(d => d+" ("+ABBR[d]+")").join(", ")}. A 1 isn't "useless": it means this dungeon works against the hero's kit compared with other dungeons and heroes.`;
 }
@@ -389,7 +480,8 @@ function render() {
 }
 document.querySelector(".seg").addEventListener("click", e => { const b = e.target.closest("[data-lv]"); if (b) { state.lv = b.dataset.lv; save(); render(); } });
 document.getElementById("hidedlc").addEventListener("change", e => { state.dlc = e.target.checked; save(); render(); });
-document.getElementById("rtable").addEventListener("click", e => { const b = e.target.closest("[data-sort]"); if (b) { state.sort = state.sort === b.dataset.sort ? null : b.dataset.sort; drawRoster(); } });
+document.getElementById("rsort").addEventListener("change", e => { state.sort = e.target.value || null; drawRoster(); });
+document.getElementById("rtable").addEventListener("click", e => { const hb = e.target.closest("[data-h]"); if (hb) { const n = hb.dataset.h; state.open.has(n) ? state.open.delete(n) : state.open.add(n); drawRoster(); document.querySelector(`[data-h="${CSS.escape(n)}"]`)?.focus(); return; } const b = e.target.closest("[data-sort]"); if (b) { state.sort = state.sort === b.dataset.sort ? null : b.dataset.sort; drawRoster(); } });
 document.getElementById("xpick").addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) location.hash = "expedition-" + slug(b.dataset.go); });
 addEventListener("hashchange", () => { const keep = location.hash.startsWith("#expedition") && !document.getElementById("v-expedition").hidden; route(); if (!keep) scrollTo(0, 0); });
 
