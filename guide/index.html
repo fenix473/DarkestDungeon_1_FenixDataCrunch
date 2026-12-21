@@ -285,24 +285,21 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
 .sw{display:inline-block;width:20px;height:9px;background:var(--c);box-shadow:0 0 6px var(--c);border:1px solid #000}
 
 /* resist bars: true 0-200 scale, pin = skill chance, striped window = landing chance */
-.bar{grid-template-columns:4.4em minmax(0,1fr) 3.2em 3.6em}
-.bar .ld{font-family:var(--num);font-size:13px;text-align:right}
-.ld.good{color:var(--good)}.ld.meh{color:#c4a35c}.ld.none{color:#7a6f62}
 .ruler{font-size:11px;color:var(--faint);margin-bottom:-2px}
-.ruler b,.ruler b.ld{font-family:var(--fell);font-weight:400;font-size:12px;color:var(--faint)}
+.ruler b{font-family:var(--fell);font-weight:400;font-size:12px;color:var(--faint)}
 .ruler .sc{position:relative;height:14px;margin-inline:5px}
 .ruler .sc i{position:absolute;transform:translateX(-50%);font-style:normal;font-family:var(--num);font-size:10.5px}
 .ruler .sc i:first-child{transform:none}.ruler .sc i:last-child{transform:translateX(-100%)}
 .t{background:repeating-linear-gradient(90deg,#0000 0 calc(25% - 1px),#ffffff24 calc(25% - 1px) 25%),var(--noise),linear-gradient(#070605,#1b1714 70%,#24201c)}
-.t .w{position:absolute;top:1px;bottom:1px;z-index:1;background:repeating-linear-gradient(135deg,#93b46c66 0 3px,#93b46c1a 3px 6px);box-shadow:inset 0 0 0 1px #93b46c55}
+.t.bands i{position:absolute;top:3px;bottom:3px;background:linear-gradient(var(--c),color-mix(in srgb,var(--c) 55%,#000));opacity:.85;box-shadow:inset -1px 0 #000}
+.blab{margin-top:-4px}.blab .sc{position:relative;height:14px;margin-inline:5px}.blab .sc i{position:absolute;transform:translateX(-50%);font-style:normal;font-size:12px;white-space:nowrap;font-family:var(--fell)}
 .t.over .f::after{right:-6px;width:0;height:0;margin-top:-6px;border-radius:0;background:none;border-left:7px solid #ff8a6a;border-top:6px solid #0000;border-bottom:6px solid #0000;box-shadow:none;filter:drop-shadow(0 0 4px #ff5a3a)}
 .vkey{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:14px 28px;align-items:center;max-width:980px;margin-top:18px;padding:14px 18px;background:#000a;border:1px solid #ffffff14;box-shadow:inset 0 0 0 1px #000}
 .vkey .kbar{display:grid;gap:6px;width:100%}
 .vkey .kbar .t{display:block;width:auto}
 .vkey .ktext p{margin:0 0 6px;font-size:14.5px}
 .vkey .ktext p.muted{font-size:13.5px;margin:0}
-.pinword{color:var(--gold)}.winword{color:var(--good)}
-@media(max-width:700px){.vkey{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.vkey{grid-template-columns:minmax(0,1fr)}.blab .sc i{font-size:10px;letter-spacing:0}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l]),.etable td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 
@@ -380,7 +377,6 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const RES = ["stun","blight","bleed","debuff","move"];
 const LORE = {Ruins:"Old stones remember every prayer, and every scream.",Weald:"The trees grow thick here, and so does the rot.",Warrens:"Down in the filth, something still feasts.",Cove:"The tide gives back what it takes, changed.",Courtyard:"The revels never ended. Only the guests changed.",Farmstead:"Time is broken in these fields. Mind the light.","Darkest Dungeon":"At the bottom of everything, the heart still beats."};
 const LVN = {app:"Apprentice",vet:"Veteran",champ:"Champion"};
-const SKILL = {app:100, vet:120, champ:140}, SKRANK = {app:1, vet:3, champ:5};
 const THREAT = {stun:"Stun",bleed:"Bleed",blight:"Blight",stress:"Stress",horror:"Horror",disease:"Disease",move:"Shuffle / knockback",mark:"Mark",debuff:"Debuffs",torch:"Torch drain",crimson_curse:"Crimson Curse",summon:"Summons"};
 const cap = s => s[0].toUpperCase()+s.slice(1);
 let D, state = {lv:"champ", dlc:false, sort:null, dungeon:"Ruins", view:""};
@@ -409,20 +405,19 @@ function curioItems(d) {
   const rows = D.provisions.filter(p => p.dungeon === d && p.good > 0);
   return rows.length ? `<div class="ics">${rows.map(p => `<span class="ic" title="Good on: ${esc(p.where)}">${icon(p.item)}<span>${esc(p.item)}</span><b>×${p.good}</b></span>`).join("")}</div>` : `<span class="muted small">No curios of its own</span>`;
 }
+const RULER = `<div class="bar ruler" aria-hidden="true"><span></span><span class="sc"><i style="left:0">0</i><i style="left:25%">50</i><i style="left:50%">100</i><i style="left:75%">150</i><i style="left:100%">200</i></span><b>resist</b></div>`;
+const BANDS = [[0,45,"low","#93b46c"],[45,90,"moderate","#c4a35c"],[90,140,"high","#c4612f"],[140,200,"very high","#d23f2a"]];
 function drawKey() {
-  const pin = SKILL[state.lv], ex = 70;
-  document.getElementById("vkey").innerHTML = `<div class="kbar"><div class="bar ruler"><span></span><span class="sc"><i style="left:0">0</i><i style="left:25%">50</i><i style="left:50%">100</i><i style="left:75%">150</i><i style="left:100%">200</i></span><b>resist</b><b class="ld">lands</b></div><div class="bar"><span>Example</span><span class="t"><i class="m" style="left:${pin/2}%"></i><i class="w" style="left:${ex/2}%;width:${(pin-ex)/2}%"></i><span class="f" style="width:${ex/2}%;--c:${resCol(ex)}"></span></span><b>${ex}%</b><b class="ld good">${pin-ex}%</b></div></div>
-  <div class="ktext"><p><b>How to read a bar.</b> It runs from 0 to 200% resist. The <span class="pinword">brass pin</span> is a typical status skill's chance at ${LVN[state.lv]} (${pin}%, skill rank ${SKRANK[state.lv]}). The <span class="winword">striped gap</span> between the bar and the pin is your chance to land it: ${pin}% − ${ex}% resist = ${pin-ex}%.</p>
-  <p class="muted">For scale: 100% at rank 1, 120% at rank 3, 140% at rank 5. Resist at or past the pin means it won't land without trinkets or buffs.</p></div>`;
+  document.getElementById("vkey").innerHTML = `<div class="kbar">${RULER}<div class="bar"><span>Bands</span><span class="t bands">${BANDS.map(([a,b,,c])=>`<i style="left:${a/2}%;width:${(b-a)/2}%;--c:${c}"></i>`).join("")}</span><b></b></div><div class="bar blab"><span></span><span class="sc">${BANDS.map(([a,b,n,c])=>`<i style="left:${(a+b)/4}%;color:${c}">${n}</i>`).join("")}</span><b></b></div></div>
+  <div class="ktext"><p><b>How to read a bar.</b> Every bar is drawn to the same scale, 0 to 200% resist, with a notch every 50%. A 100% bar is twice as long as a 50% one, so you can compare lengths directly across dungeons.</p>
+  <p class="muted">Reference points: under 45% is low, 45–89% moderate, 90–139% high, 140% and up very high. The colour of each bar follows these bands. The odd resist above 200% ends in an arrow.</p></div>`;
 }
 function drawCards() {
   drawKey();
   document.getElementById("cards").innerHTML = D.dungeons.map(d => {
     const m = d.medians[state.lv];
-    const pin = SKILL[state.lv];
-    const bars = `<div class="bar ruler" aria-hidden="true"><span></span><span class="sc"><i style="left:0">0</i><i style="left:25%">50</i><i style="left:50%">100</i><i style="left:75%">150</i><i style="left:100%">200</i></span><b>resist</b><b class="ld">lands</b></div>` + RES.map(r => { const v = m[r]; if (v == null) return "";
-      const land = Math.max(0, pin - v), over = v > 200;
-      return `<div class="bar"><span>${cap(r)}</span><span class="t${over?" over":""}"><i class="m" style="left:${pin/2}%"></i>${land?`<i class="w" style="left:${v/2}%;width:${land/2}%"></i>`:""}<span class="f" style="width:${Math.min(v,200)/2}%;--c:${resCol(v)}"></span></span><b>${v}%</b><b class="ld ${land>=50?"good":land>0?"meh":"none"}">${land}%</b></div>`; }).join("");
+    const bars = RULER + RES.map(r => { const v = m[r]; if (v == null) return "";
+      return `<div class="bar"><span>${cap(r)}</span><span class="t${v>200?" over":""}"><span class="f" style="width:${Math.min(v,200)/2}%;--c:${resCol(v)}"></span></span><b>${v}%</b></div>`; }).join("");
     const types = Object.entries(d.types).sort((a,b) => b[1]-a[1]).slice(0,2).map(([t]) => t).join(" · ");
     return `<article class="card loc${d.name==="Darkest Dungeon"?" wide":""}"><a class="plate" href="#expedition-${slug(d.name)}" style="--img:url('${placeImg(d.name)}')"><span class="ptypes">${esc(types)}</span><span class="pname">${esc(d.name)}</span><span class="lore">${LORE[d.name]}</span></a>
       <div class="body"><div class="verdict">${verdict(m)}</div><div class="bars">${bars}</div>
