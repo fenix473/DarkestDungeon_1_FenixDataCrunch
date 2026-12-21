@@ -172,8 +172,7 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
  .etable td.num{text-align:center;font-size:14px;padding-top:6px}
  .etable td.num::before{content:attr(data-l);display:block;font-family:var(--fell);font-size:12px;color:var(--faint);font-weight:400}
  .etable td:last-child{grid-column:1/-1;color:var(--muted);padding-top:4px}.etable td:last-child:empty{display:none}
- #rtable th,#rtable td{padding:6px 2px}#rtable td.r{width:auto}#rtable .rt{width:34px;height:34px;font-size:14px}
- .lg{display:none}.sh{display:inline}#rtable .sum{display:none}#rtable .pt{width:36px;height:36px;box-shadow:0 0 0 2px #0c0b0a}#rtable .who{gap:8px}
+ .lg{display:none}.sh{display:inline}
  nav a{font-size:15px;padding:8px 11px}.seg button{font-size:14px;padding:6px 10px}.seg .lbl{display:none}
  .title .muted{display:none}
  .pname{font-size:28px}
@@ -226,7 +225,58 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
 #rtable.single td.r{width:76px;text-align:center}
 #rtable.single .rt{width:48px;height:48px;font-size:19px}
 #rtable.single .why{margin-top:8px}
-@media(max-width:600px){#rtable:not(.single){table-layout:fixed}#rtable:not(.single) th:first-child,#rtable:not(.single) td:first-child{width:31%}#rtable:not(.single) th,#rtable:not(.single) td{padding:5px 0}#rtable:not(.single) .rt{width:32px;height:32px;font-size:13px}#rtable th button{font-size:14px;white-space:nowrap;padding:4px 0}#rtable th button .ar{display:none}#rtable .hero{font-size:14px;line-height:1.15}#rtable .pt{width:36px;height:36px}#rtable:not(.single) .who{flex-direction:column;align-items:flex-start;gap:5px}#rtable:not(.single) .pt{width:38px;height:38px;box-shadow:0 0 0 2px #0c0b0a,0 0 0 3px #3a3530}#rtable:not(.single) .hero{font-size:12.5px;overflow-wrap:anywhere}#rtable:not(.single) td:first-child{padding:8px 0}#v-roster .scroll{overflow-x:clip;overflow-y:visible}#rtable:not(.single) .tag{display:none!important}#rtable .sum{display:none}#rtable.single td.r{width:58px}#rtable.single .rt{width:40px;height:40px;font-size:16px}#rtable.single .chip{font-size:12.5px;white-space:normal}.rsort select{font-size:16px}}
+
+/* ---- hero ratings: all-dungeons grid ---- */
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding:12px 16px;margin:0 0 18px;background:var(--noise,none),linear-gradient(#15120f,#0e0c0b);border:1px solid #000;box-shadow:0 0 0 1px #3a332d,inset 0 1px 0 #ffffff0a}
+.tools .ring-key{margin:0 0 0 auto}
+#rtable.grid{table-layout:fixed}
+#rtable.grid th:first-child,#rtable.grid td.hc{width:25%}
+#rtable.grid th.dh{padding:0 4px 12px;vertical-align:bottom}
+#rtable.grid th.dh button{position:relative;height:56px;display:flex;align-items:flex-end;justify-content:center;padding:0 4px 7px;background:linear-gradient(#0000 10%,#000b 88%),var(--img) center/cover,#141110;border:1px solid #3d3732;box-shadow:inset 0 0 0 1px #000,0 2px 6px #000a;color:#eadcc0;font-size:15.5px;line-height:1;text-shadow:0 1px 3px #000,0 0 8px #000;transition:border-color .15s,filter .15s}
+#rtable.grid th.dh button:hover{border-color:#8a7b6a;filter:brightness(1.2)}
+#rtable.grid th.dh button[aria-pressed=true]{border-color:#c8432e;color:var(--gold);box-shadow:inset 0 0 0 1px #000,0 0 12px #b3261e55}
+#rtable.grid td{padding:8px 4px}
+#rtable.grid td.r{text-align:center}
+#rtable.grid td.r:nth-child(even){background:#ffffff05}
+#rtable.grid td.on{background:#dcbc6e10!important}
+#rtable.grid tbody tr:hover td{background:#dcbc6e0c}
+#rtable.grid .rt{width:46px;height:46px;font-size:18px}
+#rtable.grid .pt{width:48px;height:48px}
+.nm .tag{display:block;line-height:1.2}
+@media(max-width:600px){
+ .tools{padding:10px 12px;gap:10px 16px}.tools .ring-key{margin:0}
+ #rtable.grid,#rtable.grid thead,#rtable.grid tbody{display:block}
+ #rtable.grid tr{display:grid;grid-template-columns:44px repeat(7,minmax(0,1fr));column-gap:2px;align-items:center}
+ #rtable.grid thead th{border:0;padding:0 0 8px}
+ #rtable.grid thead th:first-child{visibility:hidden;width:auto}
+ #rtable.grid th.dh{padding:0 1px 8px}
+ #rtable.grid th.dh button{height:36px;font-size:13px;padding:0 0 5px}
+ #rtable.grid th.dh button .ar{display:none}
+ #rtable.grid tbody tr{padding:9px 0;border-bottom:1px solid var(--line2)}
+ #rtable.grid td{border:0;padding:0;width:auto!important;background:none!important}
+ #rtable.grid td.hc,#rtable.grid .who{display:contents}
+ #rtable.grid .pt{grid-column:1;grid-row:1/3;width:40px;height:40px;box-shadow:0 0 0 2px #0c0b0a,0 0 0 3px #3a3530}
+ #rtable.grid .nm{grid-column:2/-1;grid-row:1;padding:0 0 5px 8px;display:flex;gap:8px;align-items:baseline}
+ #rtable.grid .hero{font-size:14.5px}
+ #rtable.grid .nm .tag{display:inline;font-size:12px}
+ #rtable.grid td.r{grid-row:2}
+ #rtable.grid .rt{width:34px;height:34px;font-size:13px}
+ #v-roster .scroll{overflow-x:clip}
+}
+/* ---- atlas touches ---- */
+.plate{position:relative}
+.ptypes{position:absolute;top:10px;right:10px;font-size:12.5px;padding:2px 9px;background:#000b;border:1px solid #ffffff1c;color:#d9cdb4;letter-spacing:.02em}
+.card.loc{transition:box-shadow .25s,border-color .25s}
+.card.loc:hover{border-color:#7a6b5b;box-shadow:var(--frame),0 0 24px #e0643a1a}
+.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.card.wide .plate{aspect-ratio:auto;min-height:280px;margin:4px 0 4px 4px;border-bottom:0;border-right:1px solid #000}
+.card.wide .pname{font-size:40px}
+.card.wide .body{justify-content:center}
+@media(max-width:760px){.card.wide{display:flex}.card.wide .plate{aspect-ratio:16/8;min-height:0;margin:4px 4px 0;border-right:0;border-bottom:1px solid #000}.card.wide .pname{font-size:32px}}
+.vkey{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-top:16px;font-size:14px;color:#cfc3ac;text-shadow:0 1px 2px #000}
+.vkey>span{display:inline-flex;align-items:center;gap:8px}
+.vkey .t{display:inline-block;width:80px}
+.sw{display:inline-block;width:20px;height:9px;background:var(--c);box-shadow:0 0 6px var(--c);border:1px solid #000}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l]),.etable td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 
@@ -255,6 +305,7 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
   <div class="vista band" style="--img:url(img/place/hamlet.jpg)"><div class="wrap">
     <h2>Bleed dies in the Ruins, blight dies in the Weald and Warrens</h2>
     <p>Each location's median enemy resistance at the chosen difficulty, for its own enemies (not the brigands and cultists that roam everywhere). Pick a location to plan an expedition there.</p>
+    <div class="vkey"><span><span class="t"><i class="m"></i><span class="f" style="width:26%;--c:#c4a35c"></span></span>the brass pin marks 100% resist</span><span><i class="sw" style="--c:#93b46c"></i>lands easily</span><span><i class="sw" style="--c:#c4a35c"></i>workable</span><span><i class="sw" style="--c:#c4612f"></i>stubborn</span><span><i class="sw" style="--c:#d23f2a"></i>resisted</span></div>
   </div></div>
   <div class="band" style="padding-top:0"><div class="wrap"><div class="cards" id="cards"></div></div></div>
 </section>
@@ -263,9 +314,9 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
   <div class="wrap">
     <div class="lead">
       <div><h2>Who fits where</h2>
-      <p class="muted">Rating 1–5 per dungeon at the chosen difficulty. It rewards stuns and DoTs that land on that dungeon's enemies, damage bonuses against its enemy types, and resists against what it inflicts. Pick a dungeon to rank every hero there with the reasons, or view all dungeons at once.</p><div class="ring-key"><span><span class="rt r1">1</span>poor fit</span><span><span class="rt r3">3</span>workable</span><span><span class="rt r5">5</span>best fit</span></div></div>
-      <div class="ctrl"><label class="rsort">Dungeon <select id="rview"><option value="">All dungeons</option></select></label><label class="toggle"><input type="checkbox" id="hidedlc"> Hide DLC heroes</label></div>
+      <p class="muted">Rating 1–5 per dungeon at the chosen difficulty. It rewards stuns and DoTs that land on that dungeon's enemies, damage bonuses against its enemy types, and resists against what it inflicts. Pick a dungeon to rank every hero there with the reasons.</p></div>
     </div>
+    <div class="tools"><label class="rsort">Dungeon <select id="rview"><option value="">All dungeons</option></select></label><label class="toggle"><input type="checkbox" id="hidedlc"> Hide DLC heroes</label><div class="ring-key"><span><span class="rt r1">1</span>poor fit</span><span><span class="rt r3">3</span>workable</span><span><span class="rt r5">5</span>best fit</span></div></div>
     <div class="scroll"><table id="rtable"></table></div>
     <p class="muted small" id="rnote"></p>
   </div>
@@ -335,10 +386,11 @@ function drawCards() {
   document.getElementById("cards").innerHTML = D.dungeons.map(d => {
     const m = d.medians[state.lv];
     const bars = RES.map(r => { const v = m[r]; return `<div class="bar"><span>${cap(r)}</span><span class="t"><i class="m"></i><span class="f" style="width:${Math.min(v??0,250)/2.5}%;--c:${resCol(v)}"></span></span><b>${v ?? "–"}%</b></div>`; }).join("");
-    return `<article class="card loc"><a class="plate" href="#expedition-${slug(d.name)}" style="--img:url('${placeImg(d.name)}')"><span class="pname">${esc(d.name)}</span><span class="lore">${LORE[d.name]}</span></a>
+    const types = Object.entries(d.types).sort((a,b) => b[1]-a[1]).slice(0,2).map(([t]) => t).join(" · ");
+    return `<article class="card loc${d.name==="Darkest Dungeon"?" wide":""}"><a class="plate" href="#expedition-${slug(d.name)}" style="--img:url('${placeImg(d.name)}')"><span class="ptypes">${esc(types)}</span><span class="pname">${esc(d.name)}</span><span class="lore">${LORE[d.name]}</span></a>
       <div class="body"><div class="verdict">${verdict(m)}</div><div class="bars">${bars}</div>
       <div class="lab">Its curios want</div>${curioItems(d.name)}</div></article>`;
-  }).join("") + `<article class="card"><h3>Anywhere</h3><p class="muted small">Shared curios can appear in any dungeon. Worth carrying:</p>${curioItems("Any")}<p class="muted small">The brass notch on each bar marks 100% resist: past it, statuses rarely land without trinkets.</p></article>`;
+  }).join("") + `<article class="card loc wide"><div class="plate" style="--img:url('img/place/hamlet.jpg')"><span class="pname">Anywhere</span><span class="lore">Some curiosities follow you into every dark corner.</span></div><div class="body"><p class="muted">Shared curios can turn up in any dungeon. Pack for these on every expedition.</p><div class="lab">Worth carrying everywhere</div>${curioItems("Any")}</div></article>`;
 }
 
 /* ---------------- roster ---------------- */
@@ -366,9 +418,9 @@ function drawRoster() {
       return `<tr><td class="r"><span class="rt r${r.rating}">${r.rating}</span></td><td>${who(h)}<div class="chips why">${reasons(r).map(chip).join("")}</div></div></div></td></tr>`; }).join("")}</tbody>`;
   } else {
     if (state.sort) hs.sort((a,b) => b.rating[state.sort][lv].rating - a.rating[state.sort][lv].rating || a.name.localeCompare(b.name));
-    t.className = "";
-    t.innerHTML = `<thead><tr><th>Hero</th>${DUNG.map(d => `<th><button data-sort="${esc(d)}" aria-pressed="${state.sort===d}" aria-label="Sort by ${esc(d)}"><span class="lg">${esc(SHORT[d]||d)}</span><span class="sh">${ABBR[d]}</span>${state.sort===d?`<span class="ar"> ▾</span>`:""}</button></th>`).join("")}</tr></thead><tbody>${
-      hs.map(h => `<tr><td>${who(h)}<span class="sum">${DUNG.map(d => h.rating[d][lv].rating).join(" / ")}</span></div></div></td>${
+    t.className = "grid";
+    t.innerHTML = `<thead><tr><th>Hero</th>${DUNG.map(d => `<th class="dh"><button data-sort="${esc(d)}" aria-pressed="${state.sort===d}" aria-label="Sort by ${esc(d)}" style="--img:url('${placeImg(d)}')"><span class="lg">${esc(SHORT[d]||d)}</span><span class="sh">${ABBR[d]}</span>${state.sort===d?`<span class="ar"> ▾</span>`:""}</button></th>`).join("")}</tr></thead><tbody>${
+      hs.map(h => `<tr><td class="hc"><div class="who">${portrait(h.name)}<div class="nm"><span class="hero">${esc(h.name)}</span>${h.dlc!=="Base game"?`<span class="tag">${esc(h.dlc)}</span>`:""}</div></div></td>${
         DUNG.map(d => { const r = h.rating[d][lv]; return `<td class="r${state.sort===d?" on":""}"><span class="rt r${r.rating}" title="${esc(h.name+" in "+d+": "+reasons(r).join("; "))}">${r.rating}</span></td>`; }).join("")}</tr>`).join("")}</tbody>`;
   }
   document.getElementById("rnote").textContent = v ? `${LVN[lv]} ratings in ${v}, best first. Choose "All dungeons" for the full grid.` : `${LVN[lv]} ratings. Columns and the numbers under each name: ${DUNG.map(d => d+" ("+ABBR[d]+")").join(", ")}. A 1 isn't "useless": it means this dungeon works against the hero's kit compared with other dungeons and heroes.`;
