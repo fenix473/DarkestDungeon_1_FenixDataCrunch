@@ -262,6 +262,12 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
  #rtable.grid td.r{grid-row:2}
  #rtable.grid .rt{width:34px;height:34px;font-size:13px}
  #v-roster .scroll{overflow-x:clip}
+ #rtable.grid tr{grid-template-columns:64px repeat(7,minmax(0,1fr))}
+ #rtable.grid tbody tr{padding:0;margin:0 0 8px;border:1px solid #000;background:linear-gradient(#1a1714,#0f0d0c);box-shadow:0 0 0 1px #2e2924,inset 0 1px 0 #ffffff08,0 4px 10px #0009;overflow:hidden}
+ #rtable.grid tbody tr:hover td{background:none}
+ #rtable.grid .pt{grid-column:1;grid-row:1/3;align-self:stretch;width:64px;height:100%;min-height:76px;object-fit:cover;border:0;outline:0;border-right:2px solid #3a3530;box-shadow:2px 0 0 #000}
+ #rtable.grid .nm{padding:9px 0 3px 10px}
+ #rtable.grid td.r{padding:0 0 10px}
 }
 /* ---- atlas touches ---- */
 .plate{position:relative}
