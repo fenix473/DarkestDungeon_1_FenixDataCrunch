@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><body style="margin:0;background:#0d0b0a">
+<div id="out" style="display:flex;gap:20px;padding:20px;flex-wrap:wrap"></div>
+<script>
+function rng(seed){return()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646}}
+// intensity 1..5: 1 dying embers, 5 roaring gold
+const P={1:{core:"#ff5a2a",mid:"#a3160b",deep:"#3a0503",glow:"#c0200d",h:[5,14],n:16,lw:3.2,bright:.55},
+         2:{core:"#ff8a3a",mid:"#c8350f",deep:"#4a0a03",glow:"#e0461a",h:[9,24],n:20,lw:3.6,bright:.7},
+         3:{core:"#ffb054",mid:"#e0561a",deep:"#5a1405",glow:"#f06a24",h:[13,34],n:24,lw:4,bright:.82},
+         4:{core:"#ffd27a",mid:"#f07a22",deep:"#6a1c06",glow:"#ff8a30",h:[18,46],n:28,lw:4.4,bright:.92},
+         5:{core:"#fff1c0",mid:"#ffb238",deep:"#8a2a06",glow:"#ffc048",h:[24,60],n:32,lw:5,bright:1}};
+function ring(k){const p=P[k],r=rng(k*977+13),cx=100,cy=116,R=54;let fl="",fi="",em="";
+ for(let i=0;i<k*2-1;i++){const a=-Math.PI*(.15+r()*.7);em+=`<circle cx="${cx+(R+8+r()*30)*Math.cos(a)}" cy="${cy+(R+10+r()*34)*Math.sin(a)}" r="${.8+r()*1.4}"/>`;}
+ for(let i=0;i<p.n;i++){const a=(i/p.n)*Math.PI*2+r()*.25,x=cx+R*Math.cos(a),y=cy+R*Math.sin(a);
+  const top=Math.sin(a)<0?1:.55, h=(p.h[0]+r()*(p.h[1]-p.h[0]))*top, w=3.5+r()*4.5, j=(r()-.5)*8;
+  fl+=`<path d="M${x-w},${y} C${x-w},${y-h*.45} ${x+j-w*.3},${y-h*.7} ${x+j},${y-h} C${x+j+w*.3},${y-h*.7} ${x+w},${y-h*.45} ${x+w},${y} Z"/>`;
+  const h2=h*.55,w2=w*.55; fi+=`<path d="M${x-w2},${y} C${x-w2},${y-h2*.5} ${x+j*.5},${y-h2*.8} ${x+j*.6},${y-h2} C${x+j*.6+w2*.3},${y-h2*.7} ${x+w2},${y-h2*.4} ${x+w2},${y} Z"/>`;}
+ // one licking tongue inside bottom like the reference
+ const bx=cx-8+r()*16,by=cy+R, bh=p.h[1]*.45;
+ fl+=`<path d="M${bx-7},${by} C${bx-8},${by-bh*.5} ${bx-2},${by-bh*.8} ${bx+2},${by-bh} C${bx+5},${by-bh*.7} ${bx+8},${by-bh*.4} ${bx+7},${by} Z"/>`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs>
+<filter id="f${k}" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.03 0.11" numOctaves="3" seed="${k*3}"/><feDisplacementMap in="SourceGraphic" scale="${12+k*2}" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation=".8"/></filter>
+<filter id="g${k}" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="e${k}" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".12" numOctaves="2" seed="${k}"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+<linearGradient id="lg${k}" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="${p.core}"/><stop offset=".35" stop-color="${p.mid}"/><stop offset=".8" stop-color="${p.deep}" stop-opacity=".7"/><stop offset="1" stop-color="${p.deep}" stop-opacity="0"/></linearGradient>
+<radialGradient id="in${k}"><stop offset="0" stop-color="#000" stop-opacity=".95"/><stop offset=".8" stop-color="#050302" stop-opacity=".9"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${p.glow}" stroke-width="16" opacity="${.35*p.bright}" filter="url(#g${k})"/>
+<circle cx="${cx}" cy="${cy}" r="${R-4}" fill="url(#in${k})"/>
+<g filter="url(#f${k})" fill="url(#lg${k})" opacity="${p.bright}">${fl}</g><g filter="url(#f${k})" fill="${p.core}" opacity="${.75*p.bright}">${fi}</g><g fill="${p.core}" opacity=".85">${em}</g>
+<g filter="url(#e${k})"><circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${p.mid}" stroke-width="${p.lw+3}"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${p.core}" stroke-width="${p.lw*.55}" /></g>
+</svg>`}
+document.getElementById("out").innerHTML=[1,2,3,4,5].map(k=>`<div data-k="${k}" style="width:200px;height:200px">${ring(k)}</div>`).join("");
+window.RING=ring;
+const sm=document.createElement("div");sm.style.cssText="display:flex;gap:14px;padding:10px 20px;align-items:center";
+sm.innerHTML=[1,2,3,4,5].map(k=>`<div style="position:relative;width:48px;height:48px;display:grid;place-items:center;font:700 17px Cinzel,serif;color:#f6e7c8;text-shadow:0 0 6px #000,0 0 2px #000"><img src="data:image/svg+xml,${encodeURIComponent(ring(k))}" style="position:absolute;inset:-8px;width:64px;height:64px">${'<span style="position:relative;top:3px">'+k+'</span>'}</div>`).join("")+[1,2,3,4,5].map(k=>`<div style="position:relative;width:34px;height:34px;display:grid;place-items:center;font:700 13px Cinzel,serif;color:#f6e7c8;text-shadow:0 0 5px #000"><img src="data:image/svg+xml,${encodeURIComponent(ring(k))}" style="position:absolute;inset:-6px;width:46px;height:46px"><span style="position:relative;top:2px">${k}</span></div>`).join("");
+document.body.appendChild(sm);
+</script></body></html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estate field guide</title>
-<meta name="claude:search" content="A fan-made field guide for Darkest Dungeon 1 party planning, illustrated with the game's own hero portraits, provision icons and dungeon loading-screen art. Location plates show each dungeon's enemy resistances and which provisions its curios want; a roster rates every hero 1 to 5 for every dungeon; an expedition planner ranks heroes, lists threats and says what to pack for a chosen dungeon and difficulty. Dark gothic styling with framed portraits, wax-seal ratings, riveted iron buttons and stone-groove meters, like a game wiki cheat sheet or tier list. Each hero row opens a per-dungeon breakdown.">
+<meta name="claude:search" content="A fan-made field guide for Darkest Dungeon 1 party planning, illustrated with the game's own hero portraits, provision icons and dungeon loading-screen art. Location plates show each dungeon's enemy resistances and which provisions its curios want; a roster rates every hero 1 to 5 for every dungeon; an expedition planner ranks heroes, lists threats and says what to pack for a chosen dungeon and difficulty. Dark gothic styling with framed portraits, ratings shown as rings of fire that burn brighter for better fits, and stone-groove meters, like a game wiki cheat sheet or tier list. A dungeon dropdown ranks every hero in one dungeon with the reasons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Cinzel:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -42,8 +42,8 @@ nav,.seg{display:flex;flex-wrap:wrap;gap:6px}
 .seg .lbl{font-size:13px;color:var(--faint);margin-right:8px}
 
 /* buttons: one family */
-nav a,.seg button,.pick button{font-family:var(--fell);font-size:17px;min-height:44px;padding:8px 15px;border:1px solid #4d4640;border-radius:1px;color:#d9cfbb;background:linear-gradient(#26211d,#141110);box-shadow:inset 0 1px 0 #ffffff12,inset 0 0 0 1px #000,0 2px 4px #000a;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:border-color .15s,color .15s,filter .15s}
-nav a:hover,.seg button:hover,.pick button:hover{border-color:#8a7b6a;color:#fff;filter:brightness(1.15)}
+nav a,.seg button,.pick button,.rsort select{font-family:var(--fell);font-size:17px;min-height:44px;padding:8px 15px;border:1px solid #4d4640;border-radius:1px;color:#d9cfbb;background:linear-gradient(#26211d,#141110);box-shadow:inset 0 1px 0 #ffffff12,inset 0 0 0 1px #000,0 2px 4px #000a;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:border-color .15s,color .15s,filter .15s}
+nav a:hover,.seg button:hover,.pick button:hover,.rsort select:hover{border-color:#8a7b6a;color:#fff;filter:brightness(1.15)}
 nav a:active,.seg button:active,.pick button:active{transform:translateY(1px)}
 nav a[aria-current=page],.seg button[aria-pressed=true],.pick button[aria-pressed=true]{background:linear-gradient(#7a1d14,#3c0b07);border-color:#c8432e;color:#fbeedb;text-shadow:0 0 10px #ff7a4a88;box-shadow:inset 0 1px 0 #ffffff22,inset 0 0 0 1px #000,0 0 14px #b3261e44}
 .seg button{font-size:15px;padding:6px 12px;min-height:44px}
@@ -185,22 +185,6 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
 --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='40'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .5' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .7 -.15'/%3E%3C/filter%3E%3Crect width='300' height='40' filter='url(%23g)'/%3E%3C/svg%3E");
 --rivets:radial-gradient(circle at 7px 7px,#d8c79a 0 1px,#8a7752 1.6px,#1a1410 2.6px,#0000 3.2px),radial-gradient(circle at calc(100% - 7px) 7px,#d8c79a 0 1px,#8a7752 1.6px,#1a1410 2.6px,#0000 3.2px),radial-gradient(circle at 7px calc(100% - 7px),#d8c79a 0 1px,#8a7752 1.6px,#1a1410 2.6px,#0000 3.2px),radial-gradient(circle at calc(100% - 7px) calc(100% - 7px),#d8c79a 0 1px,#8a7752 1.6px,#1a1410 2.6px,#0000 3.2px)}
 
-/* -- buttons: riveted iron plaques; the chosen one is red lacquer that smoulders -- */
-nav a,.seg button,.pick button,.rsort select{position:relative;font-family:var(--fell);color:#d6cab3;text-decoration:none;border:1px solid #000;border-radius:2px;
- background:var(--rivets),var(--noise),linear-gradient(#2d2621,#1a1512 55%,#120e0c);
- box-shadow:inset 0 0 0 1px #5e5247,inset 0 0 0 2px #0008,inset 0 2px 0 1px #ffffff14,inset 0 -3px 6px #0009,0 2px 0 #000,0 4px 8px #000b;
- text-shadow:0 1px 0 #000,0 -1px 0 #ffffff10;transition:box-shadow .2s,color .2s,transform .08s,filter .2s}
-nav a,.seg button,.pick button{padding-inline:18px}
-nav a:hover,.seg button:hover,.pick button:hover,.rsort select:hover{color:#fff4df;filter:none;border-color:#000;box-shadow:inset 0 0 0 1px #a8865c,inset 0 0 0 2px #0008,inset 0 2px 0 1px #ffd9a01f,inset 0 -3px 6px #0009,0 2px 0 #000,0 4px 10px #000b,0 0 14px #e0643a2e}
-nav a:active,.seg button:active,.pick button:active{transform:translateY(1px);box-shadow:inset 0 0 0 1px #5e5247,inset 0 3px 6px #000c,0 1px 0 #000}
-nav a[aria-current=page],.seg button[aria-pressed=true],.pick button[aria-pressed=true]{color:#ffefd6;border-color:#000;
- background:var(--rivets),var(--noise),radial-gradient(ellipse 80% 120% at 50% 110%,#e0643a55,#0000 60%),linear-gradient(#8e2417,#5a120b 55%,#300705);
- box-shadow:inset 0 0 0 1px #d0583e,inset 0 0 0 2px #0007,inset 0 2px 0 1px #ffb08a33,inset 0 -4px 8px #1a0302cc,0 2px 0 #000,0 0 16px #c2321f55,0 4px 10px #000b;
- animation:smoulder 3.2s ease-in-out infinite}
-@keyframes smoulder{0%,100%{text-shadow:0 1px 0 #000,0 0 8px #ff7a4a88}45%{text-shadow:0 1px 0 #000,0 0 14px #ffa064cc}70%{text-shadow:0 1px 0 #000,0 0 6px #ff6a3a66}}
-.seg button+button{margin-left:-1px}
-.pick button{background:var(--rivets),var(--noise),linear-gradient(#000a,#000c),var(--img) center/cover,#141110}
-.pick button[aria-pressed=true]{background:var(--rivets),var(--noise),linear-gradient(#8e2417d9,#300705f0),var(--img) center/cover}
 
 /* -- meters: a groove cut in stone, iron-capped, filled with lit pigment -- */
 .t{position:relative;height:12px;margin-inline:5px;border:1px solid #000;border-radius:1px;overflow:visible;
@@ -223,62 +207,29 @@ nav a[aria-current=page],.seg button[aria-pressed=true],.pick button[aria-presse
 @media(prefers-reduced-motion:no-preference){.hbar .f::before{animation:drip 4.5s ease-in infinite}.hbar:nth-child(3n) .f::before{animation-delay:1.4s}.hbar:nth-child(3n+1) .f::before{animation-delay:2.7s}}
 @keyframes drip{0%,55%{transform:translateY(-3px) scaleY(.4);opacity:0}65%{transform:translateY(0) scaleY(1);opacity:.95}90%{transform:translateY(7px) scaleY(1.2);opacity:.9}100%{transform:translateY(10px) scaleY(.8);opacity:0}}
 
-/* -- rating seals: wax stamps, each pressed a little differently -- */
-.rt{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:0;background:none;box-shadow:none;isolation:isolate;
- font-family:var(--num);font-weight:700;font-size:17px;line-height:1;color:var(--ink2,#3a0a06);text-shadow:0 1px 0 var(--lit,#ffffff40),0 -1px 0 #0008;filter:drop-shadow(0 2px 1.5px #000d) drop-shadow(0 0 1px #000);cursor:default;transition:transform .15s}
-.rt::before{content:"";position:absolute;inset:-3px;z-index:-1;background:var(--seal) center/contain no-repeat;transform:rotate(var(--rot,0deg))}
-.rt:hover{transform:scale(1.08) rotate(-3deg);filter:drop-shadow(0 3px 3px #000) drop-shadow(0 0 6px var(--glow,#0000))}
-.r1{--seal:var(--s1);--ink2:#2a0604;--lit:#ff8a7044}
-.r2{--seal:var(--s2);--ink2:#2c1206;--lit:#ffb08a44}
-.r3{--seal:var(--s3);--ink2:#17130f;--lit:#ffffff33}
-.r4{--seal:var(--s4);--ink2:#182009;--lit:#e4f5b044}
-.r5{--seal:var(--s5);--ink2:#3d2a08;--lit:#fff6d099;--glow:#f0cf7a88;filter:drop-shadow(0 2px 1.5px #000d) drop-shadow(0 0 7px #e7c56f55)}
-td:nth-child(3n) .rt,.rank:nth-child(3n) .rt{--rot:120deg}td:nth-child(3n+1) .rt,.rank:nth-child(3n+1) .rt{--rot:235deg}tr:nth-child(even) td:nth-child(odd) .rt{--rot:300deg}tr:nth-child(3n) td:nth-child(even) .rt{--rot:60deg}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
 
-.seg button{padding-inline:13px}
-/* hero dropdown */
-.hb{display:flex;align-items:center;gap:14px;width:100%;background:none;border:0;padding:4px 0;text-align:left;color:inherit;cursor:pointer}
-.hb .chev{margin-left:auto;width:22px;height:22px;flex:none;display:grid;place-items:center;color:var(--faint);transition:transform .2s,color .2s}
-.hb .chev::before{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
-.hb:hover .chev,.hb[aria-expanded=true] .chev{color:var(--gold)}
-.hb[aria-expanded=true] .chev{transform:rotate(180deg)}
-.hb:hover .hero{color:#fff}
-tr.open>td{background:#dcbc6e08;border-bottom-color:#0000}
-tr.det>td{padding:0 0 18px;background:#dcbc6e08}
-.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;padding:14px;margin:0 6px;border:1px solid #000;background:var(--noise),linear-gradient(#0c0b0a,#131110);box-shadow:inset 0 3px 8px #000,0 0 0 1px #3f372f}
-.dc{display:grid;gap:8px;padding:10px 12px;background:linear-gradient(#1c1916,#141210);border:1px solid #2f2a25;box-shadow:inset 0 1px 0 #ffffff0a}
-.dh{display:flex;align-items:center;gap:10px;font-family:var(--fell);font-size:18px}
-.dh .rt{width:36px;height:36px;font-size:15px}
-.dc .chip{font-size:13px;white-space:normal}
+/* rating rings: a bonfire that burns brighter the better the fit */
+.rt{position:relative;display:inline-grid;place-items:center;width:44px;height:44px;isolation:isolate;font-family:var(--num);font-weight:700;font-size:17px;line-height:1;color:#f3e3c3;text-shadow:0 0 4px #000,0 0 2px #000,0 0 10px var(--gl,#0000);cursor:default}
+.rt::before{content:"";position:absolute;inset:-24%;z-index:-1;background:var(--ring) center/contain no-repeat;transform:translateY(-8%);transition:transform .2s,filter .2s}
+.rt:hover::before{transform:translateY(-8%) scale(1.12);filter:brightness(1.25)}
+.r1{--ring:url(ui/ring-1.png);color:#d9b8a4}.r2{--ring:url(ui/ring-2.png);color:#ead0b4}.r3{--ring:url(ui/ring-3.png)}.r4{--ring:url(ui/ring-4.png);color:#fbebc8;--gl:#ff9a3a66}.r5{--ring:url(ui/ring-5.png);color:#fff6dc;--gl:#ffc04899}
+.ring-key{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;color:var(--muted);font-size:14px;margin-top:4px}
+.ring-key>span{display:inline-flex;align-items:center;gap:10px}
+.ring-key .rt{width:30px;height:30px;font-size:13px}
 .rsort{position:relative;display:inline-flex;align-items:center;gap:10px;color:var(--muted)}
-.rsort select{appearance:none;font-size:16px;min-height:44px;padding:6px 40px 6px 16px;cursor:pointer}
-.rsort::after{content:"";position:absolute;right:16px;top:50%;width:7px;height:7px;margin-top:-6px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+.rsort select{appearance:none;font-size:17px;min-height:44px;padding:6px 44px 6px 16px;cursor:pointer;color:#d9cfbb}
+.rsort::after{content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;margin-top:-7px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
 .rsort select option{background:#16130f;color:var(--ink)}
 .ctrl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
-@media(max-width:600px){nav a{padding-inline:12px;font-size:15px}.seg button{padding-inline:9px;font-size:14px}.hb{gap:8px}#rtable .hb .chev{display:none}.dgrid{margin:0;padding:10px}tr.det>td{padding:0 0 12px}}
-@media(prefers-reduced-motion:reduce){nav a,.seg button,.pick button{animation:none}}
-@media(max-width:600px){#rtable{table-layout:fixed}#rtable th:first-child,#rtable td:first-child{width:31%}#rtable th,#rtable td{padding:5px 0}#rtable td.r{text-align:center}#rtable .rt{width:32px;height:32px;font-size:13px}#rtable .rt::before{inset:-2px}
-#rtable th button{font-size:14px;white-space:nowrap;padding:4px 0}#rtable th button .ar{display:none}#rtable .hero{font-size:13.5px;line-height:1.15;display:block}#rtable .pt{width:32px;height:32px}#rtable .tag{display:none}
-#rtable tr.det>td{padding:0 0 10px}.dgrid{grid-template-columns:minmax(0,1fr)}}
-
+#rtable .sum{display:block}
+#rtable.single td.r{width:76px;text-align:center}
+#rtable.single .rt{width:48px;height:48px;font-size:19px}
+#rtable.single .why{margin-top:8px}
+@media(max-width:600px){#rtable:not(.single){table-layout:fixed}#rtable:not(.single) th:first-child,#rtable:not(.single) td:first-child{width:31%}#rtable:not(.single) th,#rtable:not(.single) td{padding:5px 0}#rtable:not(.single) .rt{width:32px;height:32px;font-size:13px}#rtable th button{font-size:14px;white-space:nowrap;padding:4px 0}#rtable th button .ar{display:none}#rtable .hero{font-size:14px;line-height:1.15}#rtable .pt{width:36px;height:36px}#rtable:not(.single) .pt{display:none}#rtable:not(.single) .hero{font-size:13px;overflow-wrap:anywhere}#rtable:not(.single) .tag{display:none!important}#rtable .sum{display:none}#rtable.single td.r{width:58px}#rtable.single .rt{width:40px;height:40px;font-size:16px}#rtable.single .chip{font-size:12.5px;white-space:normal}.rsort select{font-size:16px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l]),.etable td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-<script>// Build five wax-seal images once (SVG with displaced edges, embossing and a stamped ring)
-(function(){
-  const C={1:["#b8341f","#7a140a","#2e0503"],2:["#d8834e","#a2481f","#4a1a09"],3:["#9b8e7c","#5e5446","#231d17"],4:["#adc077","#6d813d","#26300f"],5:["#fff0b8","#d7b25c","#7a5718"]};
-  const css=[];
-  for(const n in C){const [hi,mid,dk]=C[n];
-    const svg=`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs>
-<filter id='d' x='-25%' y='-25%' width='150%' height='150%'><feTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='2' seed='${+n*7}'/><feDisplacementMap in='SourceGraphic' scale='10' xChannelSelector='R' yChannelSelector='G'/></filter>
-<filter id='l' x='-25%' y='-25%' width='150%' height='150%'><feGaussianBlur in='SourceAlpha' stdDeviation='2.4' result='b'/><feSpecularLighting in='b' surfaceScale='5' specularConstant='1' specularExponent='22' lighting-color='#fff' result='s'><feDistantLight azimuth='235' elevation='42'/></feSpecularLighting><feComposite in='s' in2='SourceAlpha' operator='in' result='s2'/><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' result='t'/><feColorMatrix in='t' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .35 -.1' result='t2'/><feComposite in='t2' in2='SourceAlpha' operator='in' result='t3'/><feComposite in='SourceGraphic' in2='s2' operator='arithmetic' k2='1' k3='.6' result='lit'/><feBlend in='t3' in2='lit' mode='multiply'/></filter>
-<radialGradient id='g' cx='.38' cy='.32' r='.75'><stop offset='0' stop-color='${hi}'/><stop offset='.5' stop-color='${mid}'/><stop offset='1' stop-color='${dk}'/></radialGradient></defs>
-<g filter='url(#l)'><g filter='url(#d)' fill='url(#g)'><circle cx='50' cy='50' r='40'/><circle cx='80' cy='77' r='8'/><circle cx='24' cy='84' r='4.5'/></g>
-<circle cx='50' cy='50' r='30' fill='none' stroke='${dk}' stroke-width='3.5' opacity='.85'/><circle cx='50.8' cy='50.8' r='30' fill='none' stroke='${hi}' stroke-width='1' opacity='.55'/>
-<circle cx='50' cy='50' r='35' fill='none' stroke='${dk}' stroke-width='1.6' stroke-dasharray='1.2 3.4' opacity='.7'/></g></svg>`;
-    css.push(`--s${n}:url("data:image/svg+xml,${encodeURIComponent(svg.replace(/\n/g,""))}")`);}
-  const st=document.createElement("style");st.textContent=`:root{${css.join(";")}}`;document.head.appendChild(st);
-})();
-</script>
+
 </head>
 <body>
 <header>
@@ -312,8 +263,8 @@ tr.det>td{padding:0 0 18px;background:#dcbc6e08}
   <div class="wrap">
     <div class="lead">
       <div><h2>Who fits where</h2>
-      <p class="muted">Rating 1–5 per dungeon at the chosen difficulty. It rewards stuns and DoTs that land on that dungeon's enemies, damage bonuses against its enemy types, and resists against what it inflicts. Open a hero for the full breakdown, dungeon by dungeon. Sort with the menu or by clicking a column.</p></div>
-      <div class="ctrl"><label class="rsort">Sort by <select id="rsort"><option value="">Hero name</option></select></label><label class="toggle"><input type="checkbox" id="hidedlc"> Hide DLC heroes</label></div>
+      <p class="muted">Rating 1–5 per dungeon at the chosen difficulty. It rewards stuns and DoTs that land on that dungeon's enemies, damage bonuses against its enemy types, and resists against what it inflicts. Pick a dungeon to rank every hero there with the reasons, or view all dungeons at once.</p><div class="ring-key"><span><span class="rt r1">1</span>poor fit</span><span><span class="rt r3">3</span>workable</span><span><span class="rt r5">5</span>best fit</span></div></div>
+      <div class="ctrl"><label class="rsort">Dungeon <select id="rview"><option value="">All dungeons</option></select></label><label class="toggle"><input type="checkbox" id="hidedlc"> Hide DLC heroes</label></div>
     </div>
     <div class="scroll"><table id="rtable"></table></div>
     <p class="muted small" id="rnote"></p>
@@ -354,7 +305,7 @@ const LORE = {Ruins:"Old stones remember every prayer, and every scream.",Weald:
 const LVN = {app:"Apprentice",vet:"Veteran",champ:"Champion"};
 const THREAT = {stun:"Stun",bleed:"Bleed",blight:"Blight",stress:"Stress",horror:"Horror",disease:"Disease",move:"Shuffle / knockback",mark:"Mark",debuff:"Debuffs",torch:"Torch drain",crimson_curse:"Crimson Curse",summon:"Summons"};
 const cap = s => s[0].toUpperCase()+s.slice(1);
-let D, state = {lv:"champ", dlc:false, sort:null, dungeon:"Ruins", open:new Set()};
+let D, state = {lv:"champ", dlc:false, sort:null, dungeon:"Ruins", view:(innerWidth < 700 ? "Ruins" : "")};
 try { Object.assign(state, JSON.parse(localStorage.getItem("eg-state")||"{}")); } catch(e) {}
 const save = () => { try { localStorage.setItem("eg-state", JSON.stringify({lv:state.lv,dlc:state.dlc})); } catch(e) {} };
 
@@ -402,20 +353,25 @@ function reasons(r) {
   return out;
 }
 function drawRoster() {
-  const hs = D.heroes.filter(h => !(state.dlc && h.dlc !== "Base game"));
-  if (state.sort) hs.sort((a,b) => b.rating[state.sort][state.lv].rating - a.rating[state.sort][state.lv].rating || a.name.localeCompare(b.name));
-  const head = `<thead><tr><th>Hero</th>${DUNG.map(d => `<th><button data-sort="${esc(d)}" aria-pressed="${state.sort===d}" aria-label="Sort by ${esc(d)}"><span class="lg">${esc(SHORT[d]||d)}</span><span class="sh">${ABBR[d]}</span>${state.sort===d?`<span class="ar"> ▾</span>`:""}</button></th>`).join("")}</tr></thead>`;
-  const body = hs.map(h => { const o = state.open.has(h.name), id = "det-" + slug(h.name);
-    const row = `<tr class="${o?"open":""}"><td><button class="hb" aria-expanded="${o}" aria-controls="${id}" data-h="${esc(h.name)}">${portrait(h.name)}<span><span class="hero">${esc(h.name)}</span><br><span class="sum">${DUNG.map(d => h.rating[d][state.lv].rating).join(" / ")}</span>${h.dlc!=="Base game"?`<span class="tag">${esc(h.dlc)}</span>`:""}</span><span class="chev" aria-hidden="true"></span></button></td>${
-    DUNG.map(d => { const r = h.rating[d][state.lv]; return `<td class="r${state.sort===d?" on":""}"><span class="rt r${r.rating}" title="${esc(h.name+" in "+d+": "+reasons(r).join("; "))}">${r.rating}</span></td>`; }).join("")}</tr>`;
-    const det = o ? `<tr class="det" id="${id}"><td colspan="${DUNG.length+1}"><div class="dgrid">${DUNG.map(d => { const r = h.rating[d][state.lv];
-      return `<div class="dc"><div class="dh"><span class="rt r${r.rating}">${r.rating}</span>${esc(d)}</div><div class="chips">${reasons(r).map(x => `<span class="chip ${/lands (\d+)/.test(x)&&+x.match(/lands (\d+)/)[1]<40?"n":"y"}">${esc(x)}</span>`).join("")}</div></div>`; }).join("")}</div></td></tr>` : "";
-    return row + det; }).join("");
-  const sel = document.getElementById("rsort");
-  sel.innerHTML = `<option value="">Hero name</option>` + DUNG.map(d => `<option value="${esc(d)}">Best in ${esc(d)}</option>`).join("");
-  sel.value = state.sort || "";
-  document.getElementById("rtable").innerHTML = head + `<tbody>${body}</tbody>`;
-  document.getElementById("rnote").textContent = `${LVN[state.lv]} ratings. Columns and the numbers under each name: ${DUNG.map(d => d+" ("+ABBR[d]+")").join(", ")}. A 1 isn't "useless": it means this dungeon works against the hero's kit compared with other dungeons and heroes.`;
+  const hs = D.heroes.filter(h => !(state.dlc && h.dlc !== "Base game")), lv = state.lv, v = state.view, t = document.getElementById("rtable");
+  const sel = document.getElementById("rview");
+  sel.innerHTML = `<option value="">All dungeons</option>` + DUNG.map(d => `<option value="${esc(d)}">${esc(d)}</option>`).join("");
+  sel.value = v;
+  const who = h => `<div class="who">${portrait(h.name)}<div><span class="hero">${esc(h.name)}</span>${h.dlc!=="Base game"?`<span class="tag" style="display:block">${esc(h.dlc)}</span>`:""}`;
+  const chip = x => `<span class="chip ${/lands (\d+)/.test(x)&&+x.match(/lands (\d+)/)[1]<40?"n":"y"}">${esc(x)}</span>`;
+  if (v) {
+    hs.sort((a,b) => b.rating[v][lv].rating - a.rating[v][lv].rating || (b.rating[v][lv].status+b.rating[v][lv].bonus+b.rating[v][lv].defence)-(a.rating[v][lv].status+a.rating[v][lv].bonus+a.rating[v][lv].defence));
+    t.className = "single";
+    t.innerHTML = `<thead><tr><th class="num">Rating</th><th>Hero and why, in ${esc(v)}</th></tr></thead><tbody>${hs.map(h => { const r = h.rating[v][lv];
+      return `<tr><td class="r"><span class="rt r${r.rating}">${r.rating}</span></td><td>${who(h)}<div class="chips why">${reasons(r).map(chip).join("")}</div></div></div></td></tr>`; }).join("")}</tbody>`;
+  } else {
+    if (state.sort) hs.sort((a,b) => b.rating[state.sort][lv].rating - a.rating[state.sort][lv].rating || a.name.localeCompare(b.name));
+    t.className = "";
+    t.innerHTML = `<thead><tr><th>Hero</th>${DUNG.map(d => `<th><button data-sort="${esc(d)}" aria-pressed="${state.sort===d}" aria-label="Sort by ${esc(d)}"><span class="lg">${esc(SHORT[d]||d)}</span><span class="sh">${ABBR[d]}</span>${state.sort===d?`<span class="ar"> ▾</span>`:""}</button></th>`).join("")}</tr></thead><tbody>${
+      hs.map(h => `<tr><td>${who(h)}<span class="sum">${DUNG.map(d => h.rating[d][lv].rating).join(" / ")}</span></div></div></td>${
+        DUNG.map(d => { const r = h.rating[d][lv]; return `<td class="r${state.sort===d?" on":""}"><span class="rt r${r.rating}" title="${esc(h.name+" in "+d+": "+reasons(r).join("; "))}">${r.rating}</span></td>`; }).join("")}</tr>`).join("")}</tbody>`;
+  }
+  document.getElementById("rnote").textContent = v ? `${LVN[lv]} ratings in ${v}, best first. Choose "All dungeons" for the full grid.` : `${LVN[lv]} ratings. Columns and the numbers under each name: ${DUNG.map(d => d+" ("+ABBR[d]+")").join(", ")}. A 1 isn't "useless": it means this dungeon works against the hero's kit compared with other dungeons and heroes.`;
 }
 
 /* ---------------- expedition ---------------- */
@@ -480,8 +436,8 @@ function render() {
 }
 document.querySelector(".seg").addEventListener("click", e => { const b = e.target.closest("[data-lv]"); if (b) { state.lv = b.dataset.lv; save(); render(); } });
 document.getElementById("hidedlc").addEventListener("change", e => { state.dlc = e.target.checked; save(); render(); });
-document.getElementById("rsort").addEventListener("change", e => { state.sort = e.target.value || null; drawRoster(); });
-document.getElementById("rtable").addEventListener("click", e => { const hb = e.target.closest("[data-h]"); if (hb) { const n = hb.dataset.h; state.open.has(n) ? state.open.delete(n) : state.open.add(n); drawRoster(); document.querySelector(`[data-h="${CSS.escape(n)}"]`)?.focus(); return; } const b = e.target.closest("[data-sort]"); if (b) { state.sort = state.sort === b.dataset.sort ? null : b.dataset.sort; drawRoster(); } });
+document.getElementById("rview").addEventListener("change", e => { state.view = e.target.value; drawRoster(); });
+document.getElementById("rtable").addEventListener("click", e => { const b = e.target.closest("[data-sort]"); if (b) { state.sort = state.sort === b.dataset.sort ? null : b.dataset.sort; drawRoster(); } });
 document.getElementById("xpick").addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) location.hash = "expedition-" + slug(b.dataset.go); });
 addEventListener("hashchange", () => { const keep = location.hash.startsWith("#expedition") && !document.getElementById("v-expedition").hidden; route(); if (!keep) scrollTo(0, 0); });
 
