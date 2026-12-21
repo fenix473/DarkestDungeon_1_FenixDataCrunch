@@ -226,7 +226,7 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
 #rtable.single td.r{width:76px;text-align:center}
 #rtable.single .rt{width:48px;height:48px;font-size:19px}
 #rtable.single .why{margin-top:8px}
-@media(max-width:600px){#rtable:not(.single){table-layout:fixed}#rtable:not(.single) th:first-child,#rtable:not(.single) td:first-child{width:31%}#rtable:not(.single) th,#rtable:not(.single) td{padding:5px 0}#rtable:not(.single) .rt{width:32px;height:32px;font-size:13px}#rtable th button{font-size:14px;white-space:nowrap;padding:4px 0}#rtable th button .ar{display:none}#rtable .hero{font-size:14px;line-height:1.15}#rtable .pt{width:36px;height:36px}#rtable:not(.single) .pt{display:none}#rtable:not(.single) .hero{font-size:13px;overflow-wrap:anywhere}#rtable:not(.single) .tag{display:none!important}#rtable .sum{display:none}#rtable.single td.r{width:58px}#rtable.single .rt{width:40px;height:40px;font-size:16px}#rtable.single .chip{font-size:12.5px;white-space:normal}.rsort select{font-size:16px}}
+@media(max-width:600px){#rtable:not(.single){table-layout:fixed}#rtable:not(.single) th:first-child,#rtable:not(.single) td:first-child{width:31%}#rtable:not(.single) th,#rtable:not(.single) td{padding:5px 0}#rtable:not(.single) .rt{width:32px;height:32px;font-size:13px}#rtable th button{font-size:14px;white-space:nowrap;padding:4px 0}#rtable th button .ar{display:none}#rtable .hero{font-size:14px;line-height:1.15}#rtable .pt{width:36px;height:36px}#rtable:not(.single) .who{flex-direction:column;align-items:flex-start;gap:5px}#rtable:not(.single) .pt{width:38px;height:38px;box-shadow:0 0 0 2px #0c0b0a,0 0 0 3px #3a3530}#rtable:not(.single) .hero{font-size:12.5px;overflow-wrap:anywhere}#rtable:not(.single) td:first-child{padding:8px 0}#v-roster .scroll{overflow-x:clip;overflow-y:visible}#rtable:not(.single) .tag{display:none!important}#rtable .sum{display:none}#rtable.single td.r{width:58px}#rtable.single .rt{width:40px;height:40px;font-size:16px}#rtable.single .chip{font-size:12.5px;white-space:normal}.rsort select{font-size:16px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l]),.etable td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 
@@ -305,7 +305,7 @@ const LORE = {Ruins:"Old stones remember every prayer, and every scream.",Weald:
 const LVN = {app:"Apprentice",vet:"Veteran",champ:"Champion"};
 const THREAT = {stun:"Stun",bleed:"Bleed",blight:"Blight",stress:"Stress",horror:"Horror",disease:"Disease",move:"Shuffle / knockback",mark:"Mark",debuff:"Debuffs",torch:"Torch drain",crimson_curse:"Crimson Curse",summon:"Summons"};
 const cap = s => s[0].toUpperCase()+s.slice(1);
-let D, state = {lv:"champ", dlc:false, sort:null, dungeon:"Ruins", view:(innerWidth < 700 ? "Ruins" : "")};
+let D, state = {lv:"champ", dlc:false, sort:null, dungeon:"Ruins", view:""};
 try { Object.assign(state, JSON.parse(localStorage.getItem("eg-state")||"{}")); } catch(e) {}
 const save = () => { try { localStorage.setItem("eg-state", JSON.stringify({lv:state.lv,dlc:state.dlc})); } catch(e) {} };
 
