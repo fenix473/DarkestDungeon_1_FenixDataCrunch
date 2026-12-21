@@ -1,0 +1,21 @@
+hero,level,attacks_from_ranks,hit_pos1,hit_pos2,hit_pos3,hit_pos4,best_skill_pos1,best_skill_pos2,best_skill_pos3,best_skill_pos4,primary_strength,primary_score,secondary_strength,secondary_score,strength_damage,strength_stun,strength_blight,strength_bleed,strength_burn,strength_move,strength_mark,strength_debuff,strength_heal,strength_stress_heal,strength_buff,offense_points,overall_offense
+Abomination,Apprentice,123,5,5,5,0,Rage,Rage,Rage,,damage,5,stress_heal,5,5,1,5,0,0,1,0,1,1,5,1,9.8,4
+Antiquarian,Apprentice,1234,5,5,5,5,Nervous Stab,Nervous Stab,Nervous Stab,Festering Vapours,buff,5,damage,4,4,0,2,0,0,0,0,1,1,0,5,3.5,1
+Arbalest,Apprentice,1234,3,5,5,5,Blindfire,Sniper Shot,Sniper Shot,Sniper Shot,damage,5,heal,2,5,0,0,0,0,1,1,1,2,0,0,7.1,2
+Bounty Hunter,Apprentice,1234,5,5,5,3,Collect Bounty,Collect Bounty,Finish Him,Come Hither,damage,5,stun,2,5,2,0,1,0,1,1,1,0,0,0,6.6,2
+Crusader,Apprentice,1234,5,5,5,5,Smite,Holy Lance,Holy Lance,Holy Lance,damage,5,stress_heal,3,5,1,0,0,0,0,0,0,1,3,1,9.0,3
+Duelist,Apprentice,1234,5,5,5,2,Flèche,Flèche,Flèche,Coup de Grâce,damage,5,stun,1,5,1,0,0,0,1,0,1,0,0,1,7.1,2
+Flagellant,Apprentice,12,5,5,3,3,Punish,Punish,Rain of Sorrows,Rain of Sorrows,bleed,5,heal,5,4,0,0,5,0,0,0,1,5,0,1,10.0,4
+Grave Robber,Apprentice,1234,5,5,5,5,Lunge,Lunge,Lunge,Poison Dart,damage,5,blight,3,5,0,3,0,0,0,0,1,0,0,1,8.4,3
+Hellion,Apprentice,1234,5,3,3,3,Bleed Out,Wicked Hack,If It Bleeds,Iron Swan,damage,5,stun,2,5,2,0,1,0,0,0,0,1,0,0,12.0,5
+Highwayman,Apprentice,1234,5,4,2,2,Point Blank Shot,Open Vein,Pistol Shot,Pistol Shot,damage,5,bleed,1,5,0,0,1,0,1,0,1,0,0,0,12.1,5
+Houndmaster,Apprentice,1234,5,5,5,5,Hound's Rush,Hound's Rush,Hound's Rush,Hound's Rush,stress_heal,5,damage,5,5,2,0,4,0,0,1,1,3,5,4,9.0,3
+Jester,Apprentice,1234,5,5,5,5,Finale,Finale,Finale,Finale,damage,5,stress_heal,5,5,0,0,2,0,0,0,0,0,5,3,8.6,3
+Leper,Apprentice,12,5,5,1,1,Chop,Chop,Intimidate,Intimidate,damage,5,stress_heal,3,5,0,0,0,0,1,0,1,2,3,1,9.1,4
+Man-at-Arms,Apprentice,1234,5,5,5,1,Crush,Crush,Crush,Bellow,damage,5,buff,4,5,1,0,0,0,1,0,2,0,0,4,6.1,1
+Musketeer,Apprentice,1234,3,5,5,5,Sidearm,Aimed Shot,Aimed Shot,Aimed Shot,damage,5,heal,2,5,0,0,0,0,1,1,1,2,0,0,7.1,2
+Occultist,Apprentice,1234,5,5,5,4,Sacrifical Stab,Sacrifical Stab,Sacrifical Stab,Daemon's Pull,damage,5,heal,4,5,2,0,0,0,1,1,1,4,0,0,6.3,1
+Plague Doctor,Apprentice,1234,5,5,4,4,Noxious Blast,Noxious Blast,Plague Grenade,Plague Grenade,blight,5,damage,2,2,1,5,1,0,1,0,1,1,0,1,14.6,5
+Runaway,Apprentice,1234,4,5,5,5,Controlled Burn,Firefly,Firefly,Firefly,burn,5,damage,3,3,0,0,0,5,1,0,0,0,0,1,10.1,4
+Shieldbreaker,Apprentice,1234,5,5,4,3,Adder's Kiss,Adder's Kiss,Captivate,Impale,blight,5,damage,2,2,0,5,0,0,1,0,1,0,0,1,32.0,5
+Vestal,Apprentice,1234,5,5,4,4,Mace Bash,Mace Bash,Judgement,Judgement,heal,5,damage,4,4,1,0,0,0,0,0,1,5,0,0,5.1,1

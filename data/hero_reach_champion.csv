@@ -1,0 +1,21 @@
+hero,level,attacks_from_ranks,hit_pos1,hit_pos2,hit_pos3,hit_pos4,best_skill_pos1,best_skill_pos2,best_skill_pos3,best_skill_pos4,primary_strength,primary_score,secondary_strength,secondary_score,strength_damage,strength_stun,strength_blight,strength_bleed,strength_burn,strength_move,strength_mark,strength_debuff,strength_heal,strength_stress_heal,strength_buff,offense_points,overall_offense
+Abomination,Champion,123,4,5,5,0,Slam,Beast's Bile,Beast's Bile,,blight,5,damage,2,2,1,5,0,0,1,0,1,1,2,1,22.6,5
+Antiquarian,Champion,1234,5,5,5,5,Festering Vapours,Festering Vapours,Festering Vapours,Festering Vapours,blight,5,buff,4,3,0,5,0,0,0,0,1,1,0,4,9.5,2
+Arbalest,Champion,1234,4,5,5,5,Blindfire,Sniper Shot,Sniper Shot,Sniper Shot,damage,5,debuff,2,5,0,0,0,0,1,1,2,2,0,0,7.8,2
+Bounty Hunter,Champion,1234,5,5,5,4,Collect Bounty,Collect Bounty,Finish Him,Caltrops,damage,5,bleed,3,5,2,0,3,0,1,1,1,0,0,0,7.8,1
+Crusader,Champion,1234,5,5,5,5,Smite,Holy Lance,Holy Lance,Holy Lance,damage,5,stress_heal,4,5,1,0,0,0,0,0,0,1,4,1,10.6,3
+Duelist,Champion,1234,5,5,5,1,The Boot,The Boot,Flèche,Coup de Grâce,damage,5,stun,2,5,2,0,0,0,1,0,1,0,0,1,8.6,2
+Flagellant,Champion,12,5,5,3,3,Exsanguinate,Exsanguinate,Rain of Sorrows,Rain of Sorrows,bleed,5,heal,3,2,0,0,5,0,0,0,1,3,2,1,15.7,4
+Grave Robber,Champion,1234,5,5,5,5,Poison Dart,Poison Dart,Poison Dart,Poison Dart,blight,5,damage,4,4,0,5,0,0,0,0,1,0,0,1,13.5,3
+Hellion,Champion,1234,5,3,3,3,Bleed Out,If It Bleeds,If It Bleeds,Iron Swan,damage,5,stun,3,5,3,0,2,0,0,0,0,1,0,0,16.5,4
+Highwayman,Champion,1234,5,4,2,2,Point Blank Shot,Open Vein,Pistol Shot,Pistol Shot,damage,5,bleed,2,5,0,0,2,0,1,0,1,0,0,0,13.4,3
+Houndmaster,Champion,1234,5,5,5,5,Hound's Rush,Hound's Rush,Hound's Rush,Hound's Rush,stress_heal,5,bleed,5,2,1,0,5,0,0,1,1,1,5,2,21.8,5
+Jester,Champion,1234,5,5,5,5,Finale,Slice Off,Slice Off,Finale,stress_heal,5,bleed,4,4,0,0,4,0,0,0,0,0,5,2,14.0,4
+Leper,Champion,12,5,5,1,1,Chop,Chop,Intimidate,Intimidate,damage,5,stress_heal,2,5,0,0,0,0,1,0,1,2,2,1,11.6,3
+Man-at-Arms,Champion,1234,5,5,5,1,Rampart,Rampart,Crush,Bellow,damage,5,buff,4,5,2,0,0,0,1,0,3,0,0,4,7.6,1
+Musketeer,Champion,1234,4,5,5,5,Sidearm,Aimed Shot,Aimed Shot,Aimed Shot,damage,5,debuff,2,5,0,0,0,0,1,1,2,2,0,0,7.8,2
+Occultist,Champion,1234,5,5,5,4,Hands from the Abyss,Hands from the Abyss,Hands from the Abyss,Daemon's Pull,damage,5,heal,3,5,2,0,0,0,1,1,1,3,0,0,7.4,1
+Plague Doctor,Champion,1234,5,5,4,4,Noxious Blast,Noxious Blast,Plague Grenade,Plague Grenade,blight,5,stun,1,1,1,5,1,0,1,0,1,1,0,1,23.7,5
+Runaway,Champion,1234,4,5,5,5,Searing Strike,Firefly,Firefly,Firefly,burn,5,damage,2,2,0,0,0,5,1,0,0,0,0,1,14.9,4
+Shieldbreaker,Champion,1234,5,5,4,2,Adder's Kiss,Adder's Kiss,Captivate,Pierce,blight,5,damage,4,4,0,5,0,0,1,0,1,0,0,1,26.7,5
+Vestal,Champion,1234,5,5,4,4,Mace Bash,Mace Bash,Judgement,Judgement,damage,5,heal,5,5,2,0,0,0,0,0,1,5,0,0,6.0,1

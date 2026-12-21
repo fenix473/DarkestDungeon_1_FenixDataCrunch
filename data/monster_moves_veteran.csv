@@ -1,0 +1,320 @@
+monster,move,level,move_type,use_from_ranks,target_ranks,targets_allies,targets_hit,damage,accuracy,crit,effect,self_effect,pts_damage,pts_stress,pts_stun,pts_blight,pts_bleed,pts_disease,pts_move,pts_mark,pts_debuff,pts_torch,pts_support,pts_per_target,pts_total,source_page
+Bone Arbalest,Quarrel,Veteran,Ranged,34,234,,1.0,"5-9, +50% DMG vs Mark",88.75,16.0,No Effect,No Effect,6.7,0,0,0,0,0,0,0,0,0,0,6.7,6.7,Bone Arbalist
+Bone Arbalest,Bayonet Jab,Veteran,Melee,12,12,,1.0,3-5,78.75,6.0,No Effect,Back 1,3.2,0,0,0,0,0,0,0,0,0,0,3.2,3.2,Bone Arbalist
+Bone Courtier,Tempting Goblet,Veteran,Ranged,234,1234,,1.0,3-5,98.75,4.0,Stress +15; 120% Debuff: -5% CRT,No Effect,4.0,14.8,0,0,0,0,0,0,1.3,0,0,20.1,20.1,Bone Courtier
+Bone Courtier,Knife in The Dark,Veteran,Melee,12,12,,1.0,3-5,68.75,11.0,No Effect,No Effect,2.9,0,0,0,0,0,0,0,0,0,0,2.9,2.9,Bone Courtier
+Bone Defender,Axeblade,Veteran,Melee,12,12,,1.0,3-7,78.75,11.0,120% Debuff: -20% Stun/Move Resist,No Effect,4.2,0,0,0,0,0,0,0,1.0,0,0,5.2,5.2,Bone Defender
+Bone Defender,Dead Weight,Veteran,Melee,12,12,,1.0,3-5,88.75,11.0,120% Stun; 120% Knockback 1,No Effect,3.7,0,1.3,0,0,0,0.7,0,0,0,0,5.8,5.8,Bone Defender
+Bone Defender,Clumsy Axeblade,Veteran,Melee,34,12,,1.0,3-5,48.75,0,No Effect,Forward 1,1.9,0,0,0,0,0,0,0,0,0,0,1.9,1.9,Bone Defender
+Bone Defender,Foul Warding,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Guard Ally,Buff: 25% PROT,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Bone Defender
+Bone Soldier,Graveyard Slash,Veteran,Melee,123,123,,1.0,3-10,88.75,11.0,No Effect,No Effect,6.1,0,0,0,0,0,0,0,0,0,0,6.1,6.1,Bone Soldier
+Bone Soldier,Graveyard Stumble,Veteran,Melee,4,12,,1.0,2-6,48.75,0,No Effect,Forward 1,1.9,0,0,0,0,0,0,0,0,0,0,1.9,1.9,Bone Soldier
+Bone Bearer,Wicked Surge*,Veteran,Support,1234,1234,yes,1.0,1-3,122.5,0,"Buff: +10 ACC, +20% DMG",None,0,0,0,0,0,0,0,0,0,0,2.2,2.2,2.2,Bone Bearer
+Bone Bearer,Defend the Icon,Veteran,Melee,12,12,,1.0,5-11,92.5,11.0,No Effect,Back 1,7.8,0,0,0,0,0,0,0,0,0,0,7.8,7.8,Bone Bearer
+Bone Bearer,Unholy Rally**,Veteran,Support,1234,1234,yes,1.0,0,122.5,0,Revives a corpse to full health,No Effect,0,0,0,0,0,0,0,0,0,0,0,0,0,Bone Bearer
+Bone Captain,Crushing Blow,Veteran,Melee,12,12,,1.0,8-16,88.75,16.0,120% Debuff: -30% Stun Resist,No Effect,11.5,0,0,0,0,0,0,0,1.1,0,0,12.6,12.6,Bone Captain
+Bone Captain,Ground Pound,Veteran,Ranged,1234,1+2+3+4,,4.0,3-5,88.75,12.0,80% Stun,No Effect,3.8,0,0.4,0,0,0,0,0,0,0,0,4.1,16.6,Bone Captain
+Bone Spearman,Spear Thrust,Veteran,Melee,1234,1234,,1.0,5-11,78.75,11.0,120% Knockback 1,No Effect,6.6,0,0,0,0,0,0.6,0,0,0,0,7.2,7.2,Bone Spearman
+Bone Spearman,Impale,Veteran,Melee,12,1+2+3+4,,4.0,3-5,88.75,16.0,No Effect,No Effect,3.8,0,0,0,0,0,0,0,0,0,0,3.8,15.3,Bone Spearman
+Necromancer,The Flesh Is Willing,Veteran,Melee,1234,1+2,,2.0,5-11,108.75,12.0,summon 1 Skeleton,back 1,8.5,0,0,0,0,0,0,0,0,0,8.8,17.3,34.6,Necromancer
+Necromancer,The Clawing Dead,Veteran,Ranged,1234,3+4,,2.0,4-7,108.75,12.0,summon 1 Skeleton,back 1,5.8,0,0,0,0,0,0,0,0,0,8.8,14.7,29.3,Necromancer
+Necromancer,Six Feet Under,Veteran,Ranged,1234,1+2+3+4,,4.0,0,108.75,0,summon 1 Skeleton; stress 15,back 1,0,15.0,0,0,0,0,0,0,0,0,8.8,23.8,95.4,Necromancer
+Prophet,Prognostication,Veteran,Ranged,1234,1234,,1.6,0,208.75,0,Rank Mark*,No Effect,0,0,0,0,0,0,0,0,0,0,0,0,0,Prophet
+Prophet,Rubble of Ruin,Veteran,Ranged,1234,1234,,2.0,15-31,88.75,0,Clear Rank Mark*,No Effect,20.4,0,0,0,0,0,0,0,0,0,0,20.4,40.8,Prophet
+Prophet,Eye On You,Veteran,Ranged,1234,1234,,1.7,1-2,98.75,6.0,120% Stun; Stress +11,No Effect,1.5,10.9,1.5,0,0,0,0,0,0,0,0,13.9,23.6,Prophet
+Prophet,Fulminate,Veteran,Ranged,1234,1+2+3+4,,4.0,1-2,88.75,12.0,120% Blight 2**,No Effect,1.4,0,0,2.9,0,0,0,0,0,0,0,4.3,17.3,Prophet
+Adder,Adder's Fang,Veteran,Ranged,1234,1234,,1.0,3-5,98.75,6.0,blight chance 120 4 rds 4,,4.1,0,0,8.6,0,0,0,0,0,0,0,12.7,12.7,Adder
+Adder,Paralyzing Quills,Veteran,Melee,123,123,,1.0,6-13,103.75,6.0,stun chance 140,,9.8,0,2.1,0,0,0,0,0,0,0,0,11.8,11.8,Adder
+Adder,Molt,Veteran,Support,23,Self,,0,,0.0,0,,"heal 12; cure ; cure debuffs; buff +10% Blight Skill Chance, +10% DMG rds 3",0,0,0,0,0,0,0,0,0,0,0,0,0,Adder
+Bone Rabble,Bump in the Night,Veteran,Melee,123,12,,1.0,2-6,68.75,6.0,120% Debuff: -7 DODGE,,2.8,0,0,0,0,0,0,0,0.9,0,0,3.7,3.7,Bone Rabble
+Bone Rabble,Tic-Toc,Veteran,Melee,4,12,,1.0,2-6,48.75,0,,Forward 1,1.9,0,0,0,0,0,0,0,0,0,0,1.9,1.9,Bone Rabble
+Brigand Bloodletter,Rain of Whips,Veteran,Melee,12,1+2+3+4,,4.0,1-2,88.75,4.0,120% Bleed 2; Stress +5,,1.4,4.4,0,0,3.0,0,0,0,0,0,0,8.8,35.4,Brigand Bloodletter
+Brigand Bloodletter,Punishment,Veteran,Melee,1234,1234,,1.0,3-5,88.75,16.0,120% Bleed 3; Stress +5,,3.8,4.4,0,0,4.6,0,0,0,0,0,0,12.8,12.8,Brigand Bloodletter
+Brigand Bloodletter,Point Blank Shot,Veteran,Ranged,1,1,,1.0,5-14,92.5,22.0,120% Knockback 1,Debuff: -2 SPD,9.8,0,0,0,0,0,0.7,0,0,0,0,10.4,10.4,Brigand Bloodletter
+Brigand Cutthroat,Slice And Dice,Veteran,Melee,123,1+2,,2.0,4-7,78.75,16.0,120% Debuff: -25% Bleed Resist,,4.7,0,0,0,0,0,0,0,1.0,0,0,5.7,11.4,Brigand Cutthroat
+Brigand Cutthroat,Uppercut Slice,Veteran,Melee,12,123,,1.0,3-5,78.75,12.0,120% Knockback 1,,3.3,0,0,0,0,0,0.6,0,0,0,0,3.9,3.9,Brigand Cutthroat
+Brigand Cutthroat,Shank,Veteran,Melee,123,1234,,1.0,5-11,82.5,12.0,120% Bleed 2,,7.0,0,0,0,2.8,0,0,0,0,0,0,9.8,9.8,Brigand Cutthroat
+Brigand Cutthroat,Harmless Poke,Veteran,Melee,4,1234,,1.0,3-5,52.5,0,,Forward 1; Buff: SPD +2,2.1,0,0,0,0,0,0,0,0,0,0,2.1,2.1,Brigand Cutthroat
+Brigand Fusilier,Blanket Fire,Veteran,Ranged,234,1+2+3+4,,4.0,1-4,78.75,4.0,120% Debuff: -4 DODGE,,2.0,0,0,0,0,0,0,0,1.0,0,0,3.0,12.0,Brigand Fusilier
+Brigand Fusilier,Rushed Shot,Veteran,Melee,1,123,,1.0,3-5,68.75,12.0,,Back 1,2.9,0,0,0,0,0,0,0,0,0,0,2.9,2.9,Brigand Fusilier
+Cultist Acolyte,Stressful Incantation,Veteran,Ranged,1234,1234,,1.0,1-2,92.5,0,stress 17; torch 10; mark rds 3,,1.4,15.7,0,0,0,0,0,2.0,0,0.9,0,20.0,20.0,Cultist Acolyte
+Cultist Acolyte,Eldritch Pull,Veteran,Ranged,234,34,,1.0,1-2,88.75,12.0,pull chance 120 2; stress 5,,1.4,4.4,0,0,0,0,0.7,0,0,0,0,6.5,6.5,Cultist Acolyte
+Cultist Acolyte,Eldritch Push,Veteran,Ranged,1234,12,,1.0,1-2,88.75,12.0,push chance 120 2; stress 5,,1.4,4.4,0,0,0,0,0.7,0,0,0,0,6.5,6.5,Cultist Acolyte
+Cultist Brawler,Rend for the Old Gods,Veteran,Melee,12,12,,1.0,3-5; vmark 50,78.75,16.0,bleed chance 120 2 rds 3; debuff chance 120 +15% Stress rds 3,forward 1,3.4,0,0,0,2.7,0,0,0,1.0,0,0,7.1,7.1,Cultist Brawler
+Cultist Brawler,Stumbling Scratch,Veteran,Melee,34,12,,1.0,3-5,48.75,0,,forward 1,1.9,0,0,0,0,0,0,0,0,0,0,1.9,1.9,Cultist Brawler
+Gatekeeper,Enraging Slight,Veteran,Ranged,1234,1234,,1.0,2-3,88.75,6.0,120% Pull 2; 90% Stress +12; Mark (3 rds),,2.3,9.6,0,0,0,0,0.7,2.0,0,0,0,14.5,14.5,Gatekeeper
+Gatekeeper,Elusive Exit,Veteran,Ranged,1234,1+2+3+4,,4.0,3,120.0,0,Horror 3; Summon 4 Sycophants*,Leaves the battle,3.0,9.0,0,0,0,0,0,0,0,0,8.8,20.8,83.4,Gatekeeper
+Madman,Doomsay,Veteran,Ranged,1234,1+2+3+4,,4.0,0,108.75,0,stress chance 80 9,,0,7.2,0,0,0,0,0,0,0,0,0,7.2,28.8,Madman
+Madman,Accusation,Veteran,Ranged,1234,1234,,1.0,1-2,108.75,0,horror 4 rds 4; debuff chance 120 +15% Stress rds c,,1.5,16.0,0,0,0,0,0,0,1.3,0,0,18.8,18.8,Madman
+Maggot,Grave Nibble,Veteran,Melee,1234,1234,,1.0,3-5,68.75,16.0,Stress +5; 85% Stun; 15% Disease (any),,3.0,3.4,0.4,0,0,0,0,0,0,0,0,6.8,6.8,Maggot
+Pliskin,Venomous Gleek,Veteran,Ranged,34,1234,,1.0,2,98.75,8.0,blight chance 120 3 rds 3,,2.1,0,0,4.8,0,0,0,0,0,0,0,6.9,6.9,Pliskin
+Pliskin,Infuse,Veteran,Melee,12,12,,1.0,4-7,98.75,12.0,blight chance 120 4 rds 3,,5.8,0,0,6.5,0,0,0,0,0,0,0,12.2,12.2,Pliskin
+Rattler,Warning Rattle,Veteran,Support,1234,1234,yes,1.0,,0.0,0,guard rds 3,"buff +10% PROT rds 3; riposte -60% DMG, -3% CRIT rds 3",0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Rattler
+Rattler,Snakebite,Veteran,Ranged,123,123,,1.0,5-9,98.75,6.0,bleed chance 120 3 rds 3,,7.1,0,0,0,5.1,0,0,0,0,0,0,12.2,12.2,Rattler
+Rattler,Slither Forward,Veteran,Ranged,4,12,,1.0,2-3,83.75,2.0,,forward 2,2.1,0,0,0,0,0,0,0,0,0,0,2.1,2.1,Rattler
+Rattler,riposte,Veteran,Melee,1234,1234,,1.0,2-5; (1-2),88.75,2.0,,,3.1,0,0,0,0,0,0,0,0,0,0,3.1,3.1,Rattler
+Spitter,Spit,Veteran,Ranged,34,1234,,1.0,4-7; +100% DMG vs Mark,88.75,16.0,120% Blight 2; 120% Debuff: -7 ACC,,5.3,0,0,2.9,0,0,0,0,1.1,0,0,9.3,9.3,Spitter (Darkest Dungeon)
+Spitter,Bite,Veteran,Melee,12,1234,,1.0,2-3; +100% DMG vs Mark,78.75,6.0,120% Blight 2,,2.0,0,0,2.6,0,0,0,0,0,0,0,4.6,4.6,Spitter (Darkest Dungeon)
+Supplicant,Gather the Blood,Veteran,Melee,12,1234,,1.0,2-6,83.75,4.0,31% Crimson Curse,Forward 4,3.4,0,0,0,0,0,0,0,0,0,0,3.4,3.4,Supplicant (Darkest Dungeon)
+Supplicant,Predigestion,Veteran,Melee,1234,1234,,1.0,2-6,83.75,9.0,120% Blight 3; 120% Debuff: -25% Bleed Resist,Forward 1,3.5,0,0,4.1,0,0,0,0,1.1,0,0,8.7,8.7,Supplicant (Darkest Dungeon)
+Sycophant,Maddening Whine,Veteran,Ranged,1234,1234,,1.0,3,88.75,8.0,Stress +11,Back 4,2.8,9.8,0,0,0,0,0,0,0,0,0,12.5,12.5,Sycophant
+Sycophant,The Thirst,Veteran,Melee,1234,1234,,1.0,3-5,98.75,6.0,31% Crimson Curse; 85% Stress +8,Forward 4; On Hit:; Buff: +25% Stun Skill Chance (6 rds); Heal 4; Receive Target Blight; Change form to Bloodlust,4.1,6.7,0,0,0,0,0,0,0,0,0,10.8,10.8,Sycophant
+Webber,Web,Veteran,Ranged,1234,1234,,1.0,2,88.75,12.0,120% Stun; Mark (3 rds); 120% Debuff: -20% Blight Resist,,1.9,0,1.3,0,0,0,0,2.0,1.1,0,0,6.3,6.3,Webber (Darkest Dungeon)
+Webber,Bite,Veteran,Melee,1234,1234,,1.0,2-3; +100% DMG vs Mark,78.75,6.0,120% Blight 2,,2.0,0,0,2.6,0,0,0,0,0,0,0,4.6,4.6,Webber (Darkest Dungeon)
+Brigand Hunter,Blanket Fire,Veteran,Ranged,234,1+2+3+4,,4.0,2-6,93.75,7.0,160% Debuff: -6 DODGE; Stress +4,,3.9,3.8,0,0,0,0,0,0,2.0,0,0,9.7,38.6,Brigand Hunter
+Brigand Hunter,Rushed Shot,Veteran,Melee,1,123,,1.0,4-9,83.75,15.0,,Back 1,5.9,0,0,0,0,0,0,0,0,0,0,5.9,5.9,Brigand Hunter
+Brigand Raider,Slice And Dice,Veteran,Melee,123,1+2,,2.0,6-11,93.75,20.0,160% Debuff: -35% Bleed Resist,,8.8,0,0,0,0,0,0,0,2.0,0,0,10.8,21.6,Brigand Raider
+Brigand Raider,Uppercut Slice,Veteran,Melee,12,123,,1.0,4-9,93.75,15.0,140% Knockback 1,,6.6,0,0,0,0,0,1.0,0,0,0,0,7.5,7.5,Brigand Raider
+Brigand Raider,Shank,Veteran,Melee,123,1234,,1.0,7-15,92.5,11.0,140% Bleed 3; Mark (3 rds),,10.7,0,0,0,6.4,0,0,2.0,0,0,0,19.2,19.2,Brigand Raider
+Brigand Raider,Harmless Poke,Veteran,Melee,4,1234,,1.0,4-9,62.5,0,,Forward 1; Buff: SPD +2,4.1,0,0,0,0,0,0,0,0,0,0,4.1,4.1,Brigand Raider
+Chevalier,Buried Blast,Veteran,Ranged,234,1234,,2.0,5-8,88.75,0,105% Stun; 120% Debuff: -40 DODGE,,5.8,0,1.0,0,0,0,0,0,1.1,0,0,7.9,15.8,Chevalier
+Chevalier,Subterranean Skewer,Veteran,Melee,1234,1234,,1.0,8-11,88.75,12.0,120% Bleed 3; 120% Debuff: -25% Bleed Resist,Back 1,8.9,0,0,0,4.6,0,0,0,1.1,0,0,14.6,14.6,Chevalier
+Gargoyle,Flurry of Claws,Veteran,Melee,123,1+2,,2.0,2-3,88.75,12.0,50% Shuffle Targets,,2.4,0,0,0,0,0,0,0,0,0,0,2.4,4.7,Gargoyle
+Gargoyle,Lash of the Tail,Veteran,Ranged,1234,1234,,1.0,1-2,88.75,12.0,120% Stun; 85% Knockback 1,,1.4,0,1.3,0,0,0,0.2,0,0,0,0,3.0,3.0,Gargoyle
+Ghoul,Rend,Veteran,Melee,12,12,,1.0,5-11,88.75,16.0,120% Bleed 3; 120% Debuff: +15% Stress,,7.7,0,0,0,4.6,0,0,0,1.1,0,0,13.4,13.4,Ghoul (Darkest Dungeon)
+Ghoul,Skull Toss,Veteran,Ranged,1234,34,,1.0,5-11,88.75,12.0,Stress +15; 100% Stun,,7.5,13.3,0.9,0,0,0,0,0,0,0,0,21.7,21.7,Ghoul (Darkest Dungeon)
+Ghoul,Howl,Veteran,Ranged,1234,1+2+3+4,,4.0,0,92.5,0,75% Horror 3; Torch -10; 5% Disease (The Worries),,0,6.2,0,0,0,0,0,0,0,0.9,0,7.1,28.5,Ghoul (Darkest Dungeon)
+Collected Highwayman,Headhunt,Veteran,Melee,1234,1234,,1.0,7-15,93.75,16.0,bleed chance 110 2 rds 3,,11.1,0,0,0,2.7,0,0,0,0,0,0,13.8,13.8,The Collector (Darkest Dungeon)
+Collected Man-at-Arms,Head Games,Veteran,Support,1234,1234,yes,1.0,,0.0,0,guard rds 2,buff +25% PROT,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,The Collector (Darkest Dungeon)
+Collected Man-at-Arms,Head Knocker,Veteran,Melee,1234,1234,,1.0,5-9,98.75,6.0,stun chance 110,,7.1,0,1.2,0,0,0,0,0,0,0,0,8.3,8.3,The Collector (Darkest Dungeon)
+Collected Vestal,Headstrong,Veteran,Support,1234,1234,yes,1.0,,0.0,0,heal 8-14,,0,0,0,0,0,0,0,0,0,0,8.2,8.2,8.2,The Collector (Darkest Dungeon)
+Collected Vestal,Headache,Veteran,Support,1234,1234,yes,1.0,,0.0,0,"buff +10 ACC, +10% CRT, +50% DMG",,0,0,0,0,0,0,0,0,0,0,2.2,2.2,2.2,The Collector (Darkest Dungeon)
+Collected Vestal,Head Rush,Veteran,Ranged,1234,1234,,1.0,3-5,103.75,6.0,stress 10,,4.1,10.0,0,0,0,0,0,0,0,0,0,14.1,14.1,The Collector (Darkest Dungeon)
+Shambler,Obdurous Advancement,Veteran,Melee,1234,1+2+3+4,,4.0,1-2,88.75,6.0,120% Bleed 3; Summon 2 Shambler Tentacles,Forward 1,1.4,0,0,0,4.6,0,0,0,0,0,8.8,14.8,59.2,Shambler (Darkest Dungeon)
+Shambler,Undulating Withdrawal,Veteran,Ranged,1234,1+2+3+4,,4.0,1-2,88.75,6.0,120% Blight 3; Summon 2 Shambler Tentacles,Back 1,1.4,0,0,4.4,0,0,0,0,0,0,8.8,14.6,58.3,Shambler (Darkest Dungeon)
+Shambler,Stentorious Lament,Veteran,Ranged,1234,1+2+3+4,,4.0,1-2,92.5,6.0,Stress +10; 90% Shuffle Party,,1.4,9.2,0,0,0,0,0.3,0,0,0,0,11.0,44.0,Shambler (Darkest Dungeon)
+Shambler Tentacle,Clapperclaw,Veteran,Melee,1234,1234,,1.0,3-5,88.75,6.0,Stress +10,"Buff: +20 ACC, +5% CRIT,; +50% DMG, +3 SPD, +25% PROT",3.7,8.9,0,0,0,0,0,0,0,0,0,12.5,12.5,Shambler (Darkest Dungeon)
+The Collector,Collect Call,Veteran,Support,1234,Self,,0,,0.0,0,summon 3 Collected,,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,The Collector (Darkest Dungeon)
+The Collector,Show Collection,Veteran,Melee,1234,1+2,,2.0,1-2,98.75,0,stress chance 80 10,,1.5,7.9,0,0,0,0,0,0,0,0,0,9.4,18.8,The Collector (Darkest Dungeon)
+The Collector,Life Steal,Veteran,Ranged,1234,34,,1.0,5-9,88.75,22.0,bleed chance 110 2 rds 3; mark rds 2,heal 14,6.9,0,0,0,2.5,0,0,2.0,0,0,0,11.4,11.4,The Collector (Darkest Dungeon)
+The Fanatic,Sentence Rendered,Veteran,Melee,1234,1234,,1.0,1-2,108.75,0,Burn Hero: ; per_turn_damage 8% MaxHp,Back 4,1.5,0,0,0,0,0,0,0,0,0,0,1.5,1.5,The Fanatic
+The Fanatic,Righteous Condemnation,Veteran,Melee,1234,1+2+3+4,,4.0,1-2,98.75,0,70% Stress +5,"Buff +25% PROT, ; Back 4",1.5,3.5,0,0,0,0,0,0,0,0,0,4.9,19.8,The Fanatic
+The Fanatic,Holy Stake,Veteran,Melee,1234,1234,,1.0,"5-9, ; +33% DMG vs Mark, ; +10% DMG vs Crimson Curse",98.75,12.0,120% Bleed 4 ; 120% Debuff -3 SPD,Forward 4,7.3,0,0,0,6.8,0,0,0,1.3,0,0,15.4,15.4,The Fanatic
+The Fanatic,Brand the Tainted,Veteran,Melee,1234,1234,,1.0,1-2,108.75,0,Mark ; Horror 4,,1.5,12.0,0,0,0,0,0,2.2,0,0,0,15.7,15.7,The Fanatic
+The Fanatic,Strike the Heretic,Veteran,Melee,1234,1234,,1.0,3-5,98.75,12.0,120% Stun; Back 2; +15 Stress,Forward 4,4.2,0,1.5,0,0,0,0.5,0,0,0,0,6.2,6.2,The Fanatic
+The Fanatic,Fury of the Righteous,Veteran,Melee,1234,1+2+3+4,,4.0,"6-8, (-75% DMG vs Rank 4, -40% DMG vs Rank 3, -20% DMG vs Rank 2)",98.75,0,70% Stress +7,Forward 4,6.9,4.8,0,0,0,0,0,0,0,0,0,11.8,47.0,The Fanatic
+Thing From The Stars,Return to the Stars,Veteran,Ranged,1234,1+2+3+4,,4.0,0,208.75,0,summon 1 Crystalline Aberration; stress chance 60 7,dmg 7; cure,0,4.2,0,0,0,0,0,0,0,0,8.8,13.0,52.2,Thing from the Stars
+Thing From The Stars,Phase Gnaw,Veteran,Melee,1234,12,,1.0,5-6; Armor Piercing,98.75,6.0,stress 14; blight chance 130 6; disease chance 22 Sky Taint,,5.6,13.8,0,11.5,0,0,0,0,0,0,0,30.9,30.9,Thing from the Stars
+Thing From The Stars,Vorpal Strike,Veteran,Melee,1234,1234,,1.0,9-12,103.75,11.0,stress 9,,11.1,9.0,0,0,0,0,0,0,0,0,0,20.1,20.1,Thing from the Stars
+Thing From The Stars,Paralysing Shard,Veteran,Ranged,1234,1234,,1.0,2,103.75,12.0,stress 11; stun chance 135,,2.1,11.0,1.9,0,0,0,0,0,0,0,0,15.0,15.0,Thing from the Stars
+Thing From The Stars,Weakening Shard,Veteran,Ranged,1234,1234,,1.0,2,108.75,12.0,"stress 11; debuff chance 135 -20% Stun, Blight, Bleed, Debuff Resist rds 4",,2.1,11.0,0,0,0,0,0,0,1.6,0,0,14.7,14.7,Thing from the Stars
+Thing From The Stars,Transfixing Shard,Veteran,Ranged,1234,1234,,1.0,2,103.75,12.0,"stress 11; debuff chance 135 spd -5, dmg -25 rds 4",,2.1,11.0,0,0,0,0,0,0,1.6,0,0,14.7,14.7,Thing from the Stars
+Ectoplasm,Slime,Veteran,Melee,1234,1234,,1.0,4-6,88.75,11.0,120% Debuff: -1 SPD,No Effect,4.7,0,0,0,0,0,0,0,1.1,0,0,5.8,5.8,Ectoplasm
+Ectoplasm,Cytokinesis,Veteran,Melee,1234,1234,,1.0,2,88.75,11.0,Summon 1 Quivering Ectoplasm,No Effect,1.9,0,0,0,0,0,0,0,0,0,0,1.9,1.9,Ectoplasm
+Ectoplasm,Ectoplasmic Profusion,Veteran,Melee,1234,1+2+3+4,,4.0,2,88.75,0,Summon 1 Towering Ectoplasm*; Stress +10,No Effect,1.8,8.9,0,0,0,0,0,0,0,0,8.8,19.5,78.0,Ectoplasm
+Fungal Artillery,Mark Prey,Veteran,Ranged,34,12,,1.0,1-2,98.75,11.0,Mark; 120% Debuff: -7 DODGE,No Effect,1.6,0,0,0,0,0,0,2.2,1.3,0,0,5.0,5.0,Fungal Artillery
+Fungal Artillery,Rain of Blight,Veteran,Ranged,34,3+4,,2.0,2,103.75,11.0,120% Blight 3; 15% Disease (any),No Effect,2.1,0,0,4.9,0,0,0,0,0,0,0,7.0,14.0,Fungal Artillery
+Fungal Artillery,Escape Cloud,Veteran,Melee,12,1+2,,2.0,2,103.75,11.0,120% Blight 2,Back 2,2.1,0,0,3.3,0,0,0,0,0,0,0,5.4,10.8,Fungal Artillery
+Fungal Scratcher,Groping Swipe,Veteran,Melee,12,12,,1.0,3-7,78.75,11.0,120% Blight 2,No Effect,4.2,0,0,2.6,0,0,0,0,0,0,0,6.7,6.7,Fungal Scratcher
+Fungal Scratcher,Rend The Marked,Veteran,Melee,12,12,,1.0,"3-7, +50% DMG vs Mark",88.75,11.0,No Effect,No Effect,4.7,0,0,0,0,0,0,0,0,0,0,4.7,4.7,Fungal Scratcher
+Fungal Scratcher,Harmless Swipe,Veteran,Melee,34,12,,1.0,3-5,48.75,0,No Effect,Forward 1,1.9,0,0,0,0,0,0,0,0,0,0,1.9,1.9,Fungal Scratcher
+Large Ectoplasm,Big Slime,Veteran,Melee,1234,1234,,1.0,5-11,88.75,16.0,120% Debuff: -2 SPD,No Effect,7.7,0,0,0,0,0,0,0,1.1,0,0,8.8,8.8,Large Ectoplasm
+Large Ectoplasm,Cytokinesis,Veteran,Melee,1234,1234,,1.0,3-5,88.75,6.0,Summon 1 Quivering Ectoplasm*,No Effect,3.7,0,0,0,0,0,0,0,0,0,8.8,12.5,12.5,Large Ectoplasm
+Large Ectoplasm,Slime Smack,Veteran,Melee,1234,1+2,,2.0,3-5,88.75,6.0,110% Stun,No Effect,3.7,0,1.1,0,0,0,0,0,0,0,0,4.8,9.5,Large Ectoplasm
+Rabid Gnasher,Rabid Rush,Veteran,Melee,1234,1234,,1.0,2-4,88.75,21.0,10% Disease (Rabies); 120% Bleed 2,Forward 3,2.9,0,0,0,3.0,0,0,0,0,0,0,6.0,6.0,Rabid Gnasher (Darkest Dungeon)
+Crone,Curse of Vulnerability,Veteran,Ranged,1234,1234,,1.6,1-2,88.75,6.0,"120% Debuff: -7 ACC, -15 DODGE; Mark",No Effect,1.4,0,0,0,0,0,0,2.0,1.1,0,0,4.5,7.1,Crone
+Crone,Fetid Censer,Veteran,Melee,12,1+2,,2.0,2-3,88.75,11.0,Stress +10; 120% Blight 3; 7% Disease (any),No Effect,2.3,8.9,0,4.4,0,0,0,0,0,0,0,15.6,31.1,Crone
+Crone,Embrace the Dark,Veteran,Ranged,1234,1234,,1.5,0,88.75,0,Stress +10; Torch -10,No Effect,0,8.9,0,0,0,0,0,0,0,0.9,0,9.8,14.6,Crone
+Hateful Virago,Ruinous Hex,Veteran,Melee,1234,1234,,1.8,4-7,97.5,9.0,"140% Debuff: -10 ACC, -20 DODGE; Mark",No Effect,5.6,0,0,0,0,0,0,2.2,1.7,0,0,9.4,16.5,Hateful Virago
+Hateful Virago,Putrefying Breath,Veteran,Ranged,1234,123,,1.0,6-13,97.5,14.0,120% Blight 3; 150% Knockback 1,No Effect,9.9,0,0,4.8,0,0,1.1,0,0,0,0,15.8,15.8,Hateful Virago
+Hateful Virago,From Death Comes Life*,Veteran,Support,1234,1234,yes,1.0,0,122.5,0,Consumes a corpse and creates a Necrotic Fungus**,No Effect,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Hateful Virago
+Unclean Giant,Treebranch Smackdown,Veteran,Melee,1234,12,,1.0,14-27,83.75,14.0,120% Knockback 1,No Effect,18.4,0,0,0,0,0,0.6,0,0,0,0,19.0,19.0,Unclean Giant
+Unclean Giant,Confusion Spores,Veteran,Ranged,1234,1+2+3+4,,4.0,2,88.75,12.0,90% Shuffle Party; 120% Debuff: -7 ACC,No Effect,1.9,0,0,0,0,0,0.3,0,1.1,0,0,3.3,13.2,Unclean Giant
+Unclean Giant,Poison Spores,Veteran,Ranged,1234,1234,,1.0,2,88.75,6.0,120% Blight 3,No Effect,1.8,0,0,4.4,0,0,0,0,0,0,0,6.2,6.2,Unclean Giant
+Barrel O' Bombs,Riposte,Veteran,Melee,1234,1234,,1.0,6-8,120.0,12.0,No Effect,No Effect,7.4,0,0,0,0,0,0,0,0,0,0,7.4,7.4,Barrel O' Bombs
+Brigand Matchman,Fire in the Hole!,Veteran,Melee,1234,1234,yes,1.0,0,0.0,11.0,No Effect,Back 3,0,0,0,0,0,0,0,0,0,0,0,0,0,Brigand Matchman
+Brigand Matchman,Hot Shot,Veteran,Melee,1234,1+2+3+4,,4.0,1-2,83.75,2.0,No Effect,No Effect,1.3,0,0,0,0,0,0,0,0,0,0,1.3,5.1,Brigand Matchman
+Brigand Pounder,Reinforcements!*,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Summon 1 Brigand Fuseman; 60% Summon 1 Brigand**,No Effect,0,0,0,0,0,0,0,0,0,0,17.7,17.7,17.7,Brigand Pounder
+Brigand Pounder,BOOOOOOOM!***,Veteran,Ranged,1234,1+2+3+4,,4.0,12-37,88.75,0,Stress +15,No Effect,21.7,13.3,0,0,0,0,0,0,0,0,0,35.1,140.2,Brigand Pounder
+Brigand Pounder,MISFIRE!***,Veteran,Ranged,1234,1+2+3+4,,4.0,0,0.0,0,Stress -10,No Effect,0,0,0,0,0,0,0,0,0,0,0,0,0,Brigand Pounder
+Hag,Into The Pot!,Veteran,Ranged,1234,1234,,1.0,0,108.75,0,Put targeted hero into the Cauldron*; per_turn_damage 8.75%,No Effect,0,0,0,0,0,0,0,0,0,0,0,0,0,Hag
+Hag,Meat Tenderizer,Veteran,Melee,1234,1+2+3+4,,4.0,3-5,93.75,12.0,No Effect,No Effect,4.0,0,0,0,0,0,0,0,0,0,0,4.0,15.9,Hag
+Hag,Season to Perfection**,Veteran,Ranged,1234,1234,,1.0,1-2,108.75,0,"100% Debuff: -10 ACC, -25% DMG; Stress +10",No Effect,1.5,10.0,0,0,0,0,0,0,0.8,0,0,12.3,12.3,Hag
+Hag,Taste the Stew**,Veteran,Ranged,1234,1234,,1.0,2,108.75,0,Stress +10,Heal 10,2.0,10.0,0,0,0,0,0,0,0,0,0,12.0,12.0,Hag
+Shrieker,Peck,Veteran,Melee,1234,1234,,1.0,9-13,93.75,22.0,120% Bleed 3,Forward 4,11.4,0,0,0,4.8,0,0,0,0,0,0,16.3,16.3,The Shrieker
+Shrieker,Caw,Veteran,Ranged,1234,1234,,1.0,2,93.75,6.0,Stress +23,No Effect,1.9,21.6,0,0,0,0,0,0,0,0,0,23.5,23.5,The Shrieker
+Shrieker,Call the Murder,Veteran,Ranged,1234,1+2+3+4,,4.0,2,93.75,6.0,70% Stress +14,Buff: +7 SPD; Back 4,1.9,9.2,0,0,0,0,0,0,0,0,0,11.1,44.5,The Shrieker
+Shrieker,Regurgitate,Veteran,Ranged,1234,1234,,1.3,2,93.75,6.0,120% Debuff: -15 ACC; 15% Disease (any),No Effect,1.9,0,0,0,0,0,0,0,1.2,0,0,3.1,4.2,The Shrieker
+Shrieker,Shrieking Flight*,Veteran,Ranged,1234,1+2+3+4,,4.0,2,141.75,6.0,Stress +45,Escapes from battle,2.1,45.0,0,0,0,0,0,0,0,0,0,47.1,188.2,The Shrieker
+Carrion Eater,Munch,Veteran,Melee,1234,123,,1.0,"3-5, +100% DMG vs Mark",78.75,16.0,120% Blight 2; 7% Disease (any),No Effect,3.4,0,0,2.6,0,0,0,0,0,0,0,6.0,6.0,Carrion Eater (Darkest Dungeon)
+Swine Chopper,Butcher Cut,Veteran,Melee,12,123,,1.0,4-9,88.75,16.0,120% Bleed 3; 120% Debuff: -33% Heals Received,No Effect,6.2,0,0,0,4.6,0,0,0,1.1,0,0,11.9,11.9,Swine Chopper
+Swine Chopper,Ball And Chain,Veteran,Ranged,1234,34,,1.0,3-5,88.75,16.0,120% Stun; 120% Knockback 1,No Effect,3.8,0,1.3,0,0,0,0.7,0,0,0,0,5.8,5.8,Swine Chopper
+Swine Drummer,Drum of Doom,Veteran,Ranged,1234,1+2+3+4,,4.0,2,88.75,6.0,70% Stress +5,No Effect,1.8,3.1,0,0,0,0,0,0,0,0,0,4.9,19.7,Swine Drummer
+Swine Drummer,Drum of Debilitation,Veteran,Ranged,1234,1234,,1.0,2,88.75,11.0,120% Debuff: -15 DODGE; Mark,No Effect,1.9,0,0,0,0,0,0,2.0,1.1,0,0,5.0,5.0,Swine Drummer
+Swine Slasher,Hook Where It Hurts,Veteran,Melee,1234,123,,1.0,4-9,88.75,21.0,"120% Debuff: -20% Bleed Resist, -10% Disease Resist",Back 1,6.4,0,0,0,0,0,0,0,1.1,0,0,7.5,7.5,Swine Slasher
+Swine Wretch,Vomit,Veteran,Ranged,1234,1234,,1.0,1-2,88.75,16.0,33% Disease (any); Stress +10; 120% Debuff: -7 DODGE,No Effect,1.4,8.9,0,0,0,0,0,0,1.1,0,0,11.4,11.4,Swine Wretch
+Large Carrion Eater,Weaken Prey,Veteran,Melee,1234,123,,1.0,3-5,93.75,12.0,"120% Debuff: -10 ACC, -25% DMG; 120% Debuff: -15% DMG; Mark",No Effect,4.0,0,0,0,0,0,0,2.1,2.4,0,0,8.4,8.4,Large Carrion Eater
+Large Carrion Eater,Tentacle Devour,Veteran,Melee,1234,123,,1.0,"7-15, +100% DMG vs Mark",93.75,16.0,120% Debuff: -5% CRT,No Effect,11.1,0,0,0,0,0,0,0,1.2,0,0,12.3,12.3,Large Carrion Eater
+Swine Skiver,Spit to Roast,Veteran,Ranged,234,123,,1.0,12-18,107.5,21.0,130% Stun; 120% Knockback 3,Forward 1,16.6,0,1.8,0,0,0,0.7,0,0,0,0,19.1,19.1,Swine Skiver (Darkest Dungeon)
+Swine Skiver,Cripple Them,Veteran,Ranged,234,2+3+4,,3.0,6-13,97.5,9.0,"130% Debuff: -8 DODGE, -6 SPD; 120% Blight 3",,9.7,0,0,4.8,0,0,0,0,1.5,0,0,15.9,47.8,Swine Skiver (Darkest Dungeon)
+Swine Skiver,Goring Flight,Veteran,Melee,12,12,,1.0,4-7,92.5,7.0,,Back 4,5.3,0,0,0,0,0,0,0,0,0,0,5.3,5.3,Swine Skiver (Darkest Dungeon)
+Swinetaur,Pig Spear,Veteran,Melee,34,1+2+3+4,,4.0,4-10,88.75,12.0,No Effect,Forward 2,6.6,0,0,0,0,0,0,0,0,0,0,6.6,26.3,Swinetaur
+Swinetaur,Boar Rush,Veteran,Melee,34,12,,1.0,8-16,88.75,16.0,140% Knockback 3; 145% Stun,Forward 2,11.5,0,1.9,0,0,0,0.9,0,0,0,0,14.4,14.4,Swinetaur
+Swinetaur,Trot Retreat,Veteran,Ranged,12,1234,,1.0,0,8.75,0,No Effect,Back 3,0,0,0,0,0,0,0,0,0,0,0,0,0,Swinetaur
+Swinetaur,Crunching Backhand,Veteran,Melee,1,1+2+3,,3.5,5-9,78.75,12.0,80% Stun,No Effect,5.8,0,0.3,0,0,0,0,0,0,0,0,6.2,21.6,Swinetaur
+Swine Prince,Obliterate Body,Veteran,Melee,1234,1234,,1.0,"6-13, +100% DMG vs Mark",108.75,16.0,Clear Mark,No Effect,10.3,0,0,0,0,0,0,0,0,0,0,10.3,10.3,Swine Prince
+Swine Prince,Obliterate Masses,Veteran,Melee,1234,1+2,,2.0,"5-9, +100% DMG vs Mark",108.75,16.0,Clear Mark,No Effect,7.6,0,0,0,0,0,0,0,0,0,0,7.6,15.1,Swine Prince
+Swine Prince,Enraged Destruction*,Veteran,Melee,1234,1+2+3+4,,4.0,6-13,98.75,12.0,120% Stun,No Effect,9.9,0,1.5,0,0,0,0,0,0,0,0,11.4,45.7,Swine Prince
+Swine Prince,Wild Flailing,Veteran,Melee,1234,1234,,1.0,6-13,78.75,16.0,No Effect,No Effect,8.1,0,0,0,0,0,0,0,0,0,0,8.1,8.1,Swine Prince
+Wilbur,Bit 'o Squeal,Veteran,Ranged,1234,1234,,1.0,2,108.75,6.0,120% Stun,No Effect,2.1,0,1.5,0,0,0,0,0,0,0,0,3.6,3.6,Swine Prince
+Wilbur,End This One,Veteran,Ranged,234,1234,,1.0,2,108.75,0,Mark,No Effect,2.0,0,0,0,0,0,0,2.2,0,0,0,4.2,4.2,Swine Prince
+Wilbur,End These Two,Veteran,Ranged,234,1+2,,2.0,2,108.75,0,Mark,No Effect,2.0,0,0,0,0,0,0,2.2,0,0,0,4.2,8.4,Swine Prince
+Wilbur,Squeal,Veteran,Ranged,1,1+2+3+4,,4.0,2,108.75,1.0,120% Stun,Back 3,2.0,0,1.5,0,0,0,0,0,0,0,0,3.5,14.1,Swine Prince
+Deep Stinger,Shocker,Veteran,Melee,1234,1234,,1.0,1-2,98.75,11.0,120% Stun; 6% Disease (any); 120% Debuff: -30% Bleed Resist,No Effect,1.6,0,1.5,0,0,0,0,0,1.3,0,0,4.3,4.3,Deep Stinger
+Deep Stinger,Salty Gouge,Veteran,Melee,1234,1234,,1.0,3-5,98.75,11.0,120% Bleed 3; 6% Disease (any); 100% Debuff: -7 DODGE,No Effect,4.2,0,0,0,5.1,0,0,0,0.8,0,0,10.1,10.1,Deep Stinger
+Drowned Thrall,Gargling Grab,Veteran,Melee,1234,12,,1.0,6-12,68.75,6.0,Stress +10,No Effect,6.4,6.9,0,0,0,0,0,0,0,0,0,13.2,13.2,Drowned Thrall
+Drowned Thrall,The Revenge,Veteran,Melee,1234,1+2+3+4,,4.0,7-16,78.75,6.0,Stress +8,Reduces HP to 0,9.3,6.3,0,0,0,0,0,0,0,0,0,15.6,62.5,Drowned Thrall
+Pelagic Grouper,Seaward Slash,Veteran,Melee,12,12,,1.0,6-13,83.75,6.0,No Effect,No Effect,8.2,0,0,0,0,0,0,0,0,0,0,8.2,8.2,Pelagic Grouper
+Pelagic Grouper,Spearfishing,Veteran,Melee,34,34,,1.0,5-9,83.75,12.0,120% Pull 1,No Effect,6.2,0,0,0,0,0,0.6,0,0,0,0,6.8,6.8,Pelagic Grouper
+Pelagic Guardian,Octocestus,Veteran,Melee,1234,12,,1.0,3-7,83.75,12.0,120% Bleed 2,No Effect,4.4,0,0,0,2.9,0,0,0,0,0,0,7.3,7.3,Pelagic Guardian
+Pelagic Guardian,Barnacle Barrier,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Guard Ally,Buff: +25% PROT,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Pelagic Guardian
+Pelagic Shaman,Stress Wave,Veteran,Ranged,234,1234,,1.3,1-2,88.75,0,Stress +15,Back 1,1.3,13.3,0,0,0,0,0,0,0,0,0,14.6,19.0,Pelagic Shaman
+Pelagic Shaman,Call of the Deep*,Veteran,Support,234,1234,yes,1.0,1-2,88.75,0,"Buff: +7 ACC, +5% CRT, +25% DMG",No Effect,0,0,0,0,0,0,0,0,0,0,2.2,2.2,2.2,Pelagic Shaman
+Pelagic Shaman,Ceremonial Cut,Veteran,Melee,1,12,,1.0,3-5,68.75,6.0,No Effect,No Effect,2.8,0,0,0,0,0,0,0,0,0,0,2.8,2.8,Pelagic Shaman
+Pelagic Shaman,Sea Breeze*,Veteran,Support,234,1234,yes,1.0,0,0.0,0,Heal 8-14,No Effect,0,0,0,0,0,0,0,0,0,0,8.2,8.2,8.2,Pelagic Shaman
+Sea Maggot,Brine,Veteran,Melee,1234,1234,,1.0,3-5,68.75,6.0,"8% Disease (any); 120% Debuff: -20 DODGE, -3 SPD",No Effect,2.8,0,0,0,0,0,0,0,0.9,0,0,3.7,3.7,Sea Maggot
+Squiffy Ghast,Maddening Shanty,Veteran,Ranged,1234,1234,,1.0,1-3,87.5,0,Stress +8; 100% Debuff: +10% Stress (until camp),Forward 4,1.8,7.0,0,0,0,0,0,0,0.7,0,0,9.5,9.5,Squiffy Ghast
+Squiffy Ghast,Offkilter Jig,Veteran,Ranged,12,1+2+3+4,,4.0,0,87.5,0,Stress +9; 140% Horror 5 (4 rounds),Back 4,0,25.4,0,0,0,0,0,0,0,0,0,25.4,101.5,Squiffy Ghast
+Uca Major,Arterial Pinch,Veteran,Melee,123,123,,1.0,1-2,88.75,12.0,120% Bleed 8; 120% Debuff: -33% Heals Received,No Effect,1.4,0,0,0,12.2,0,0,0,1.1,0,0,14.7,14.7,Uca Major
+Uca Major,Tidal Slam,Veteran,Melee,12,12,,1.0,5-9,88.75,12.0,120% Stun; 120% Knockback 3,No Effect,6.6,0,1.3,0,0,0,0.7,0,0,0,0,8.6,8.6,Uca Major
+Drowned Anchorman,Heave to!,Veteran,Melee,1,1,,1.0,0,108.75,0,"Immobilize targeted Hero; Transfer Buff: +50% PROT, +25% Stun Resist, +50% Blight Resist, +50% Bleed Resist to Drowned Crew",Heal All Health,0,0,0,0,0,0,0.5,0,0,0,0,0.5,0.5,Drowned Anchorman
+Drowned Crew,All Hands on Deck!,Veteran,Melee,1234,234,,1.0,0,108.75,0,Summon 1 Drowned Roperman; 120% Pull 3,No Effect,0,0,0,0,0,0,0.7,0,0,0,8.8,9.6,9.6,Drowned Crew
+Drowned Crew,Mutiny,Veteran,Ranged,1234,234,,1.0,1-2,88.75,0,"120% Debuff: -10% CRT, -33% DMG",No Effect,1.3,0,0,0,0,0,0,0,1.1,0,0,2.5,2.5,Drowned Crew
+Drowned Crew,Drink with the Dead,Veteran,Ranged,1234,234,,1.0,1-2,88.75,0,Stress +10,No Effect,1.3,8.9,0,0,0,0,0,0,0,0,0,10.2,10.2,Drowned Crew
+Drowned Crew,Boarding Clutch,Veteran,Ranged,1234,1234,,1.0,5-9,88.75,6.0,120% Bleed 3,No Effect,6.4,0,0,0,4.6,0,0,0,0,0,0,11.0,11.0,Drowned Crew
+Siren,Song of Desire,Veteran,Ranged,1234,1234,,1.0,0,108.75,0,70% Siren takes control of target*,No Effect,0,0,0,0,0,0,0,0,0,0,0,0,0,Siren
+Siren,High Tide,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Summon Aquatic monster**,No Effect,0,0,0,0,0,0,0,0,0,0,0,0,0,Siren
+Siren,Pressure Crash,Veteran,Ranged,1234,1+2+3+4,,4.0,1-2,88.75,0,Stress +10,No Effect,1.3,8.9,0,0,0,0,0,0,0,0,0,10.2,40.8,Siren
+Siren,Devour,Veteran,Ranged,1234,1+2+3+4,,4.0,1-2,88.75,6.0,120% Bleed 2,No Effect,1.4,0,0,0,3.0,0,0,0,0,0,0,4.4,17.7,Siren
+Courtesan,Careless Whispers,Veteran,Ranged,234,1+2+3+4,,4.0,2-3,98.75,3.0,Horror 4; 100% Debuff: -5 ACC,Forward 2,2.5,11.9,0,0,0,0,0,0,0.8,0,0,15.2,60.7,Courtesan
+Courtesan,Midnight Minuet,Veteran,Ranged,1234,1+2+3+4,yes,4.0,0,0.0,0,"Shuffle allies; Debuff: -16 ACC; Buff: +4 SPD, +25% DMG","Debuff: -16 ACC; Buff: +4 SPD, +25% DMG",0,0,0,0,0,0,0,0,0,0,6.6,6.6,26.5,Courtesan
+Courtesan,Mind Your Manners,Veteran,Melee,1234,1234,,1.0,3-6,93.75,9.0,Mark,,4.4,0,0,0,0,0,0,2.1,0,0,0,6.5,6.5,Courtesan
+Courtesan,Damsel In Distress,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Buff: +35% PROT; Guard; Mark,Guarded,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Courtesan
+Courtesan,The Thirst,Veteran,Melee,1234,1234,,1.0,3-5,98.75,5.0,45% Disease: Crimson Curse; 85% Stress +8,Switch form to Bloodlust; Heal 8; Buff: +18 DODGE; Forward 4; Change form to Bloodlust*,4.0,6.7,0,0,0,0,0,0,0,0,0,10.8,10.8,Courtesan
+Esquire,Rib Cracker,Veteran,Ranged,12,12,,1.0,4-6,88.75,8.0,120% Debuff: -2 SPD; 110% Push 1,Back 2,4.6,0,0,0,0,0,0.5,0,1.1,0,0,6.3,6.3,Esquire
+Esquire,The Thirst,Veteran,Melee,1234,1234,,1.0,2-6,98.75,6.0,45% Disease: Crimson Curse; 85% Stress +8,"Debuff: -3 SPD, -18 ACC; Heal 8; Change form to Bloodlust*; Forward 4; Clear Riposte*",4.1,6.7,0,0,0,0,0,0,0,0,0,10.8,10.8,Esquire
+Esquire,Skewering Repartee,Veteran,Melee,34,1+2+3+4,,4.0,"6-10, (-75% DMG vs rank 4, -40% DMG vs rank 3, -20% DMG vs rank 2)",93.75,8.0,120% Bleed 3,"Activate Riposte (-75% DMG, -2% CRIT; Forward 2",7.8,0,0,0,4.8,0,0,0,0,0,0,12.6,50.5,Esquire
+Manservant,Enraging Slight,Veteran,Ranged,1234,1234,,1.0,2-3,88.75,6.0,120% Pull 2; 90% Stress +12; Mark,,2.3,9.6,0,0,0,0,0.7,2.0,0,0,0,14.5,14.5,Manservant
+Manservant,The Thirst,Veteran,Melee,1234,1234,,1.0,3-5,98.75,6.0,31% Disease: Crimson Curse; 85% Stress +8; 120% Debuff:; Stress +50%,Heal 6; Forward 4; Change form to Bloodlust,4.1,31.4,0,0,0,0,0,0,1.3,0,0,36.7,36.7,Manservant
+Manservant,Infallible Servitude,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Guard Ally,Buff: +33% PROT,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Manservant
+Baron,The Show Begins,Veteran,Support,1234,None,,0,0,0.0,0,Hides in one of the Pulsating Eggs and creates additional one,Shuffle,0,0,0,0,0,0,0,0,0,0,0,0,0,Baron
+Baron,The Second Act,Veteran,Support,1234,None,,0,0,0.0,0,Spawns 4 Pulsating Eggs and hides in one of them,Shuffle,0,0,0,0,0,0,0,0,0,0,0,0,0,Baron
+Baron,The Third Act,Veteran,Support,1234,None,,0,0,0.0,0,Spawns 4 Pulsating Eggs and hides in one of them,Shuffle,0,0,0,0,0,0,0,0,0,0,0,0,0,Baron
+Baron,Crowd Pleaser,Veteran,Melee,1234,1+2+3+4,,4.0,"5-6, -85% DMG vs rank 4, -67% DMG vs rank 3, -33% DMG vs rank 2",93.75,6.0,,Forward 3,5.3,0,0,0,0,0,0,0,0,0,0,5.3,21.2,Baron
+Baron,Necessary Discipline,Veteran,Melee,1234,234,,1.0,5-11,103.75,12.0,95% Stress +20; 120% Bleed 4; 120% Pull 1; Horror 4,Back 2,8.5,31.0,0,0,6.9,0,0.7,0,0,0,0,47.1,47.1,Baron
+Baron,The Thirst,Veteran,Melee,1234,1234,,1.0,5-9,103.75,6.0,,"Heal 18; : Debuff: -23% Bleed resist, -15% ACC; Buff: +3 SPD Forward 3",7.2,0,0,0,0,0,0,0,0,0,0,7.2,7.2,Baron
+Baron,Forced Enthusiasm,Veteran,Ranged,1234,1234,yes,1.0,0,0.0,0,,"Buff: +10% DMG, +4 SPD, +3% CRT",0,0,0,0,0,0,0,0,0,0,0,0,0,Baron
+Baron,Guests of Honor,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,"Ruptures all existing Pulsating Eggs, releasing all enemies hiding inside",Shuffle,0,0,0,0,0,0,0,0,0,0,0,0,0,Baron
+Countess,Flushed,Veteran,Support,1234,Self,,0,0,0.0,0,,"Change form to Flushed; Debuff: -40% Stun resist, -40% Blight resist, -40% Bleed resist, -40% Debuff resist; Cure Blight and Bleed",0,0,0,0,0,0,0,0,0,0,0,0,0,Countess
+Countess,Disrobe,Veteran,Melee,1234,1234,,1.0,8-16,115.0,10.0,,,12.6,0,0,0,0,0,0,0,0,0,0,12.6,12.6,Countess
+Countess,Sway With Me,Veteran,Ranged,1234,1+2+3+4,,4.0,4-4,115.0,0,155% Stumble; 140% Blight 6; Stress +25,,4.0,25.0,0,13.4,0,0,0,0,0,0,0,42.4,169.6,Countess
+Countess,Love Letter,Veteran,Melee,1234,1234,,1.0,6-10,120.0,15.0,Injects a Parasite Egg,Lose 10 HP,8.6,0,0,0,0,0,0,0,0,0,0,8.6,8.6,Countess
+Crocodilian,Swarming Corruption,Veteran,Ranged,234,1+2+3+4,,4.0,2-7,88.75,0,90% Stress +10; 120% Debuff -12 ACC,,4.0,8.0,0,0,0,0,0,0,1.1,0,0,13.1,52.4,Crocodilian
+Crocodilian,Teeth Rake,Veteran,Melee,123,234,,1.0,5-11,98.75,12.0,120% Bleed 3; 80% Stress +10; 135% Pull 2,,8.4,7.9,0,0,5.1,0,0.9,0,0,0,0,22.3,22.3,Crocodilian
+Crocodilian,Submerge,Veteran,Support,23,None,,0,0,0.0,0,,Heal 15; Buff: +45 DODGE,0,0,0,0,0,0,0,0,0,0,0,0,0,Crocodilian
+Crocodilian,Lurking Fear,Veteran,Support,14,None,,0,0,0.0,0,,"Forward 1 (if at rank 4); Back 1 (if at rank 1,2,3); Buff: +22% DMG, +15% PROT",0,0,0,0,0,0,0,0,0,0,0,0,0,Crocodilian
+Crocodilian,Apex Predator*,Veteran,,1234,1234,,1.0,14-18,105.75,16.0,,Forward 4,17.3,0,0,0,0,0,0,0,0,0,0,17.3,17.3,Crocodilian
+Garden Guardian,Annihilating Glare,Veteran,Ranged,1234,1+2+3+4,,4.0,6-10,88.75,11.0,Stress +5,,7.5,4.4,0,0,0,0,0,0,0,0,0,11.9,47.7,Garden Guardian
+Garden Guardian,Hatred Beyond Time,Veteran,Support,1234,Self,,0,0,0.0,0,,"Buff: +5 ACC, +10% DMG, +3% CRIT",0,0,0,0,0,0,0,0,0,0,0,0,0,Garden Guardian
+Viscount,Miserly Morsel,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,,Cure Blight and Bleed; Gain Blight and/or Bleed equal to inflicted rate on the Emaciated Body ; Heal 10; Buff: +5% CRIT; Debuff: -25% DMG Consumes 1 extra turn,0,0,0,0,0,0,0,0,0,0,0,0,0,Viscount
+Viscount,Square Meal,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,,"Cure Blight and Bleed; Gain Blight and/or Bleed equal to inflicted rate on the Body ; Heal 35; Buff: +25 DODGE, +20 ACC, +6 SPD",0,0,0,0,0,0,0,0,0,0,0,0,0,Viscount
+Viscount,Ravenous Feast,Veteran,Support,1234,1234,yes,1.0,9,0.0,9.0,,"Cure Blight and Bleed; Gain Blight and/or Bleed equal to inflicted rate on the Bloodstuffed Body ; Heal 50; Buff: +50% DMG; Debuff: -25 DODGE, -20 ACC, -4 SPD; Consumes 2 extra turns",0,0,0,0,0,0,0,0,0,0,0,0,0,Viscount
+Viscount,Hungry Eyes,Veteran,Ranged,1234,1234,,1.0,2-5,97.5,5.0,95% Stress +15,"Riposte: -15% DMG, +2% CRIT; Buff: +20 ACC; Shuffle",3.5,13.9,0,0,0,0,0,0,0,0,0,17.4,17.4,Viscount
+Viscount,Riposte attack,Veteran,,1234,1234,,1.0,6-13,102.5,9.0,90% Stress +5,,9.9,4.5,0,0,0,0,0,0,0,0,0,14.4,14.4,Viscount
+Viscount,Refined Pairing,Veteran,,1234,1234,,1.6,5-14,97.5,19.0,140% Bleed 3; 90% Stress +8,,10.1,7.0,0,0,6.8,0,0,0,0,0,0,23.9,38.3,Viscount
+Viscount,Served Rare,Veteran,,1234,12,,1.0,7-12,102.5,3.0,140% Push 3; 90% Stress +10,,9.6,9.0,0,0,0,0,1.0,0,0,0,0,19.7,19.7,Viscount
+Crystalline Aberration,Unstable Resonance,Veteran,Ranged,1234,1234,,1.0,12-16,97.5,0,blight chance 110 2 rds 3; stress 8,kill self,13.7,7.8,0,2.6,0,0,0,0,0,0,0,24.1,24.1,Crystalline Aberration
+Crystalline Aberration,Explosive Undoing,Veteran,Melee,1234,1+2+3+4,,4.0,3-6,97.5,3.0,horror 3 rds 3,kill self,4.5,8.8,0,0,0,0,0,0,0,0,0,13.2,52.9,Crystalline Aberration
+Farmhand,Sow the Seeds,Veteran,Ranged,1234,1234,,1.0,1-2,91.75,0,blight chance 120 3 rds 3; stress 10,,1.4,9.2,0,4.5,0,0,0,0,0,0,0,15.1,15.1,Farmhand
+Farmhand,Pause from Labor,Veteran,Support,1234,Self,,0,,0.0,0,,heal 5; buff +4 SPD rds 2,0,0,0,0,0,0,0,0,0,0,0,0,0,Farmhand
+Farmhand,Ceaseless Labor,Veteran,Melee,1234,12,,1.0,4-7,83.75,6.0,,,4.7,0,0,0,0,0,0,0,0,0,0,4.7,4.7,Farmhand
+Farmhand,riposte *,Veteran,Melee,1234,1234,,1.0,3-5; (2-3)*,98.75,4.0,,,4.0,0,0,0,0,0,0,0,0,0,0,4.0,4.0,Farmhand
+Foreman,Stir The Rabble*,Veteran,Support,1234,1234,yes,1.0,,0.0,0,"buff blight 10, blight 50, spd 3 rds 2; riposte dmg -40 rds 2",,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Foreman
+Foreman,No Trespassers,Veteran,Melee,1234,1234,,1.0,7-12,88.75,6.0,debuff chance 105 stress 20 rds 3; bleed chance 120 3 rds 3; mark rds 3,,8.7,0,0,0,4.6,0,0,2.0,0.8,0,0,16.1,16.1,Foreman
+Foreman,Many Hands,Veteran,Support,1234,1234,yes,1.0,,0.0,0,"buff spd 2, prot 22 rds 3",,0,0,0,0,0,0,0,0,0,0,2.2,2.2,2.2,Foreman
+Plow Horse,Paw The Ground,Veteran,Support,1234,Self,,0,0,0.0,0,,back 4; stealth rds 2,0,0,0,0,0,0,0,0,0,0,0,0,0,Plow Horse
+Plow Horse,Trample*,Veteran,Melee,1234,1+2+3+4,,4.0,3-5 vs Rank 1; 3-5 vs Rank 2; 3-4 vs Rank 3; 2-3 vs Rank 4,98.75,10.0,shufflep chance 90,forward 4; destealth,4.1,0,0,0,0,0,0.3,0,0,0,0,4.5,17.9,Plow Horse
+Plow Horse,Rearing Strike,Veteran,Melee,1234,12,,1.2,5-9,93.75,9.0,stun chance 120; bleed chance 120 2 rds 3,,6.9,0,1.4,0,3.2,0,0,0,0,0,0,11.5,14.4,Plow Horse
+Plow Horse,Bestial Scream,Veteran,Ranged,1234,1234,,1.0,0,108.75,0,stress 8,,0,8.0,0,0,0,0,0,0,0,0,0,8.0,8.0,Plow Horse
+Scarecrow,Haunting Revelation,Veteran,Ranged,1234,1234,,1.0,2-4,93.75,12.0,horror 4 rds 3,,3.0,11.2,0,0,0,0,0,0,0,0,0,14.2,14.2,Scarecrow
+Scarecrow,Flail The Crops,Veteran,Melee,1234,12,,1.0,5-9,93.75,6.0,blight chance 120 3 rds 3,,6.8,0,0,4.6,0,0,0,0,0,0,0,11.4,11.4,Scarecrow
+Sleeper's Herald,Reality Bend,Veteran,Ranged,1234,1234,,1.2,1-2,98.75,4.0,"stress 8; debuff chance 120 heal -25 (3 rds), acc -11, random rds 2",,1.5,7.9,0,0,0,0,0,0,1.3,0,0,10.7,12.8,Sleeper's Herald
+Sleeper's Herald,riposte *,Veteran,Melee,1234,1234,,1.0,4-7; (3-5)*,93.75,8.0,debuff chance 105 stress 20 rds 3,,5.4,0,0,0,0,0,0,0,0.9,0,0,6.2,6.2,Sleeper's Herald
+Fracture,Seeds of Despair,Veteran,Support,1234,Self,,0,,0.0,0,summon 3 Focus Points,,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Fracture
+Fracture,Vile Focusing,Veteran,Support,1234,Self,,0,,0.0,0,summon 1 Focus Point,,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Fracture
+Fracture,Befouling Tint,Veteran,Support,1234,1234,yes,1.0,,0.0,0,transform Focus Point into a Unfinished Aberration of a random color,,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Fracture
+Fracture,Ceaseless Expansion,Veteran,Support,1234,1234,yes,1.0,,0.0,0,transform Unfinished Aberration into a Finished Aberration of the same color,,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Fracture
+Fracture,Slow the Sands,Veteran,Ranged,1234,1+2+3+4,,4.0,3-5,105.0,7.0,debuff chance 130 spd -2 rds 2; stun chance 100,,4.1,0,1.0,0,0,0,0,0,1.5,0,0,6.6,26.4,Fracture
+Fracture,Blooming Chaos,Veteran,Support,1234,Self,,0,,0.0,0,kill Other Enemies,transform into The Sleeper,0,0,0,0,0,0,0,0,0,0,0,0,0,Fracture
+Frozen Farmhand,Hollow Keening,Veteran,Ranged,1234,1234,,1.0,0,92.5,0,stress 5; horror 5 rds 3,,0,18.5,0,0,0,0,0,0,0,0,0,18.5,18.5,Miller
+Frozen Farmhand,The Soil Thaws,Veteran,Support,1234,Self,,0,,0.0,0,,transform back into Farmhand,0,0,0,0,0,0,0,0,0,0,0,0,0,Miller
+Miller,The Reaping,Veteran,Melee,1234,1+2+3+4,,4.0,6-10 vs Rank 1; 5-8 vs Rank 2; 5-7 vs Rank 3; 2-4 vs Rank 4,103.75,8.0,,,8.3,0,0,0,0,0,0,0,0,0,0,8.3,33.3,Miller
+Miller,The Harvest,Veteran,Melee,1234,1234,,1.0,3-5,103.75,0,stressheal 5,heal 15; buff prot 15 rds 2,4.0,0,0,0,0,0,0,0,0,0,0,4.0,4.0,Miller
+Miller,The Master Beckons,Veteran,Support,1234,Self,,0,,0.0,0,"summon 1 Scarecrow, Farmhand, or Sleeper's Herald",,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Miller
+Miller,Winter's Breath*,Veteran,Support,1234,1234,yes,1.0,,0.0,0,transform Farmhand into Frozen Farmhand,,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Miller
+Miller,Immortal Beloved**,Veteran,Ranged,1234,1234,,1.0,2,208.75,0,-15% Stress (3 rds),debuff prot -20 rds 3,2.0,0.5,0,0,0,0,0,0,0,0,0,2.5,2.5,Miller
+Antibody,Stunning Secretion,Veteran,Ranged,1234,123,,1.0,8-17,113.75,0,150% Stun,No Effect,12.5,0,2.3,0,0,0,0,0,0,0,0,14.8,14.8,Antibody
+Ascended Brawler,Rend for the New God,Veteran,Melee,12,12,,1.0,"4-9, +50% DMG vs Mark",93.75,17.0,150% Bleed 6; 150% Debuff: 20% Stress,Forward 1,6.6,0,0,0,14.7,0,0,0,1.8,0,0,23.1,23.1,Ascended Brawler
+Ascended Brawler,Stumbling Scratch,Veteran,Melee,34,12,,1.0,4-9,63.75,0,No Effect,Forward 1,4.1,0,0,0,0,0,0,0,0,0,0,4.1,4.1,Ascended Brawler
+Ascended Witch,Fate's Reveal,Veteran,Ranged,1234,1234,,1.0,1-3,103.75,0,+20 Stress; Torch -10; Mark*,No Effect,2.0,0,0,0,0,0,0,2.2,0,0.9,0,5.1,5.1,Ascended Witch
+Ascended Witch,Fate's Push,Veteran,Ranged,1234,12,,1.0,1-3,103.75,12.0,150% Push 2; Stress +8,No Effect,2.1,8.0,0,0,0,0,1.2,0,0,0,0,11.3,11.3,Ascended Witch
+Ascended Witch,Fate's Pull,Veteran,Ranged,1234,34,,1.0,1-3,103.75,12.0,150% Pull 2; Stress +8,No Effect,2.1,8.0,0,0,0,0,1.2,0,0,0,0,11.3,11.3,Ascended Witch
+Cultist Priest,Death Lash,Veteran,Melee,1234,1+2,,2.0,4-7,113.75,7.0,Stress +5; 150% Debuff: -23% Bleed Resist,No Effect,5.7,5.0,0,0,0,0,0,0,1.9,0,0,12.6,25.3,Cultist Priest
+Cultist Priest,The Finger,Veteran,Ranged,1234,1234,,1.0,"7-14, +50% DMG vs Mark",113.75,17.0,Stress +15; 150% Bleed 6,No Effect,11.4,15.0,0,0,15.7,0,0,0,0,0,0,42.1,42.1,Cultist Priest
+Defensive Growth,Grand Guard,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Guard Ally,Buff: +33% PROT,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Defensive Growth
+Defensive Growth,Bolster,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,"Buff: +5 SPD, +10% ACC, +10% CRT",No Effect,0,0,0,0,0,0,0,0,0,0,2.2,2.2,2.2,Defensive Growth
+Defensive Growth,Ritualic Restoration,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Heal 10-18,No Effect,0,0,0,0,0,0,0,0,0,0,10.5,10.5,10.5,Defensive Growth
+Defensive Growth,Unbearable Tremors,Veteran,Ranged,1234,1+2+3+4,,4.0,0,113.75,0,90% Stress +7,No Effect,0,6.3,0,0,0,0,0,0,0,0,0,6.3,25.2,Defensive Growth
+Flesh Hound,Gnash,Veteran,Melee,123,123,,1.0,"6-13, +50% DMG vs Mark",103.75,15.0,Stress +5,No Effect,10.2,5.0,0,0,0,0,0,0,0,0,0,15.2,15.2,Flesh Hound
+Flesh Hound,Nibble,Veteran,Melee,4,1234,,1.0,1-3,83.75,0,No Effect,Forward 3,1.7,0,0,0,0,0,0,0,0,0,0,1.7,1.7,Flesh Hound
+Flesh Hound,Fetch,Veteran,Melee,123,1234,,1.0,4-9,113.75,10.0,150% Pull 2; 130% Stun,No Effect,6.8,0,1.8,0,0,0,1.2,0,0,0,0,9.8,9.8,Flesh Hound
+Malignant Growth,Maul the Flesh,Veteran,Melee,1234,1234,,1.0,8-15,103.75,10.0,150% Bleed 4,No Effect,12.1,0,0,0,10.5,0,0,0,0,0,0,22.5,22.5,Malignant Growth
+Malignant Growth,Daze the Mind,Veteran,Melee,1234,12,,1.0,4-9,113.75,7.0,150% Stun,No Effect,6.7,0,2.3,0,0,0,0,0,0,0,0,9.1,9.1,Malignant Growth
+Polyp,Venomous Phlegm,Veteran,Ranged,234,234,,1.0,4-9,103.75,12.0,150% Blight 6; Mark,No Effect,6.9,0,0,15.2,0,0,0,2.2,0,0,0,24.3,24.3,Polyp
+Polyp,Violent Hack,Veteran,Ranged,1,1234,,1.0,1-2,83.75,0,No Effect,Back 3,1.3,0,0,0,0,0,0,0,0,0,0,1.3,1.3,Polyp
+Polyp,Banish,Veteran,Melee,234,12,,1.0,4-9,113.75,7.0,150% Knockback 2,No Effect,6.7,0,0,0,0,0,1.2,0,0,0,0,7.9,7.9,Polyp
+Rapturous Cultist,Flesh Wall,Veteran,Support,1234,1234,yes,1.0,None,0.0,0,Guard Ally,No Effect,0,0,0,0,0,0,0,0,0,0,4.4,4.4,4.4,Rapturous Cultist
+Rapturous Cultist,Flesh to Flesh,Veteran,Support,1234,1234,yes,1.0,None,23.75,0,Heal 6-12,No Effect,0,0,0,0,0,0,0,0,0,0,6.8,6.8,6.8,Rapturous Cultist
+Templar Gladiator,Torment,Veteran,Melee,1234,1+2,,2.0,8-17,103.75,7.0,No Effect,No Effect,12.9,0,0,0,0,0,0,0,0,0,0,12.9,25.9,Templar Gladiator
+Templar Gladiator,Stinger Stab,Veteran,Melee,12,123,,1.0,9-20,103.75,7.0,150% Blight 10,No Effect,15.0,0,0,25.3,0,0,0,0,0,0,0,40.4,40.4,Templar Gladiator
+Templar Gladiator,Body Slam,Veteran,Melee,123,123,,1.0,8-18,98.75,14.0,150% Push 2; 150% Stun,No Effect,13.7,0,2.3,0,0,0,1.1,0,0,0,0,17.2,17.2,Templar Gladiator
+Templar Sniper,Torment,Veteran,Melee,1234,1+2,,2.0,8-17,103.75,7.0,No Effect,No Effect,12.9,0,0,0,0,0,0,0,0,0,0,12.9,25.9,Templar Sniper
+Templar Sniper,Stinger Shot,Veteran,Melee,34,234,,1.0,12-17,113.75,17.0,"150% Blight 6; 150% Debuff: -33% DMG, -10% CRT",No Effect,15.7,0,0,15.2,0,0,0,0,1.9,0,0,32.9,32.9,Templar Sniper
+Templar Sniper,Doomsday,Veteran,Melee,34,1+2+3+4,,4.0,5-8,113.75,7.0,150% Blight 4,No Effect,6.7,0,0,10.1,0,0,0,0,0,0,0,16.9,67.5,Templar Sniper
+Ancestor,Perfect Replication,Veteran,Ranged,1234,1234,yes,1.0,0,0.0,0,Summons 3 Perfect Reflections,No Effect,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Ancestor
+Ancestor,Imperfect Reproduction,Veteran,Ranged,1234,1234,yes,1.0,0,0.0,0,Summons Imperfect Reflections or Perfect Reflections*,No Effect,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Ancestor
+Ancestor,Sporadic Reproduction,Veteran,Ranged,1234,1234,yes,1.0,0,0.0,0,Summons Imperfect Reflections or Perfect Reflections**,No Effect,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Ancestor
+Ancestor,Time Heals All,Veteran,Ranged,234,1+2+3+4,yes,4.0,0,0.0,0,Heal 7-11,No Effect,0,0,0,0,0,0,0,0,0,0,6.8,6.8,27.0,Ancestor
+Gestating Heart,Dispersion,Veteran,Melee,1234,1+2+3+4,,4.0,0,113.75,0,140% Blight 2 (3 on Stygian),No Effect,0,0,0,4.5,0,0,0,0,0,0,0,4.5,17.9,Gestating Heart
+Gestating Heart,Ascension,Veteran,Ranged,1234,Self,,0,0,0.0,0,No Effect,Transforms into Heart of Darkness,0,0,0,0,0,0,0,0,0,0,0,0,0,Gestating Heart
+Heart of Darkness,Come Unto Your Maker,Veteran,Ranged,1234,1234,,1.0,11-23,223.75,15.0,Instant Deathblow**,No Effect,18.3,0,0,0,0,0,0,0,0,0,0,18.3,18.3,Heart of Darkness
+Heart of Darkness,Know This,Veteran,Melee,1234,1234,,1.0,0,113.75,0,Stress +22 (24 on Stygian),No Effect,0,22.0,0,0,0,0,0,0,0,0,0,22.0,22.0,Heart of Darkness
+Heart of Darkness,Puncture,Veteran,Ranged,1234,1234,,1.0,13-16,113.75,15.0,150% Bleed 5 (6 on Stygian); Stress +10 (12 on Stygian),No Effect,15.6,10.0,0,0,13.1,0,0,0,0,0,0,38.7,38.7,Heart of Darkness
+Heart of Darkness,Dissolution,Veteran,Ranged,1234,1234,,1.0,13-16,113.75,15.0,160% Stun; 150% Blight 5 (6 on Stygian); Stress +10 (12 on Stygian),No Effect,15.6,10.0,2.6,12.7,0,0,0,0,0,0,0,40.9,40.9,Heart of Darkness
+Imperfect Reflection,It Chooses,Veteran,Melee,1234,1234,,1.0,1-3,113.75,0,Mark; 150% Stun,No Effect,2.0,0,2.3,0,0,0,0,2.2,0,0,0,6.5,6.5,Imperfect Reflection
+Imperfect Reflection,We Are the Same,Veteran,Melee,1234,1234,,1.0,2,113.75,0,Stress +8 (+12 Stygian),No Effect,2.0,8.0,0,0,0,0,0,0,0,0,0,10.0,10.0,Imperfect Reflection
+Mammoth Cyst,Bulging Gaze,Veteran,Ranged,1234,1234,,1.2,8-13,113.75,0,80% Stress +15; 150% Debuff: -20% DMG,No Effect,10.5,12.0,0,0,0,0,0,0,1.9,0,0,24.4,30.5,Mammoth Cyst
+Mammoth Cyst,Digestion,Veteran,Ranged,1234,1234,,1.2,8-17,113.75,6.0,150% Blight 8,No Effect,12.9,0,0,20.3,0,0,0,0,0,0,0,33.2,41.4,Mammoth Cyst
+Mammoth Cyst,Revivify,Veteran,Support,1234,Self,,0,0,0.0,0,No Effect,Heal 10-20; Buff: +25% DMG,0,0,0,0,0,0,0,0,0,0,0,0,0,Mammoth Cyst
+Mammoth Cyst,Summon,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,Summon White Cell Stalk,No Effect,0,0,0,0,0,0,0,0,0,0,8.8,8.8,8.8,Mammoth Cyst
+Perfect Reflection,Reunion,Veteran,Ranged,1234,1234,,1.0,"5, +50% DMG vs Mark",113.75,8.0,150% Bleed 3; Stress +8 (+12 Stygian),No Effect,5.2,8.0,0,0,7.9,0,0,0,0,0,0,21.1,21.1,Perfect Reflection
+Perfect Reflection,We Are the Same,Veteran,Ranged,1234,1234,,1.0,2,113.75,7.0,Stress +18 (+22 Stygian),No Effect,2.1,18.0,0,0,0,0,0,0,0,0,0,20.1,20.1,Perfect Reflection
+Shuffling Horror,Lacerate,Veteran,Ranged,1234,1234,,2.0,5-9,110.0,5.0,150% Bleed 4,No Effect,7.2,0,0,0,10.5,0,0,0,0,0,0,17.6,35.3,Shuffling Horror
+Shuffling Horror,Echoing Disassembly,Veteran,Ranged,1234,1+2+3+4,,4.0,1-3,120.0,10.0,Stress +15; Summon 1 Cultist Priest or Defensive Growth; Torch -25,No Effect,2.1,15.0,0,0,0,0,0,0,0,2.2,8.8,28.2,112.6,Shuffling Horror
+Shuffling Horror,Undulations,Veteran,Melee,1234,1+2+3+4,,4.0,1,110.0,0,140% Shuffle Party,No Effect,1.0,0,0,0,0,0,1.0,0,0,0,0,2.0,8.1,Shuffling Horror
+Templar Impaler,Torment,Veteran,Melee,1234,1+2,,2.0,8-17,103.75,10.0,No Effect,No Effect,13.1,0,0,0,0,0,0,0,0,0,0,13.1,26.2,Templar Impaler
+Templar Impaler,Stinger Stab,Veteran,Melee,12,123,,1.0,9-20,103.75,10.0,150% Blight 10,No Effect,15.2,0,0,25.3,0,0,0,0,0,0,0,40.6,40.6,Templar Impaler
+Templar Impaler,Body Slam,Veteran,Melee,123,123,,1.0,8-18,98.75,16.0,150% Push 2; 150% Stun,20px Forward 1,13.9,0,2.3,0,0,0,1.1,0,0,0,0,17.3,17.3,Templar Impaler
+Templar Impaler,Revelation,Veteran,Ranged,1234,1234,,1.0,16-26,123.75,0,Stress +40,No Effect,21.0,40.0,0,0,0,0,0,0,0,0,0,61.0,61.0,Templar Impaler
+Templar Warlord,Torment,Veteran,Melee,1234,1+2,,2.0,8-17,103.75,10.0,No Effect,No Effect,13.1,0,0,0,0,0,0,0,0,0,0,13.1,26.2,Templar Warlord
+Templar Warlord,Stinger Shot,Veteran,Ranged,34,234,,1.0,12-17,113.75,20.0,"150% Blight 6; 150% Debuff: -33% DMG, -10% CRT",No Effect,16.0,0,0,15.2,0,0,0,0,1.9,0,0,33.1,33.1,Templar Warlord
+Templar Warlord,Doomsday,Veteran,Ranged,34,1+2+3+4,,4.0,5-8,113.75,10.0,150% Blight 4,No Effect,6.8,0,0,10.1,0,0,0,0,0,0,0,17.0,67.9,Templar Warlord
+Templar Warlord,Revelation,Veteran,Ranged,1234,1234,,1.0,16-26,123.75,0,Stress +40,No Effect,21.0,40.0,0,0,0,0,0,0,0,0,0,61.0,61.0,Templar Warlord
+White Cell Stalk,Reconstitute,Veteran,Support,1234,1234,yes,1.0,0,0.0,0,"Buff: +15% PROT, +3 SPD; Heal 8-18",No Effect,0,0,0,0,0,0,0,0,0,0,12.0,12.0,12.0,White Cell Stalk
+White Cell Stalk,Teleport,Veteran,Teleport,1234,1234,,1.0,0,123.75,0,Teleport,No Effect,0,0,0,0,0,0,0,0,0,0,0,0,0,White Cell Stalk
+White Cell Stalk,Displace,Veteran,Ranged,1234,1234,,1.0,1-3,113.75,0,100% Shuffle target; 150% Debuff: -5 SPD,No Effect,2.0,0,0,0,0,0,0.5,0,1.9,0,0,4.4,4.4,White Cell Stalk
+Brigand Vvulf,Bombs Away,Veteran,Ranged,1234,1234,,1.0,0,112.5,0,Rank Mark*,No Effect,0,0,0,0,0,0,0,0,0,0,0,0,0,Brigand Vvulf
+Brigand Vvulf,Time's Up!,Veteran,Ranged,1234,1234,,2.0,23-45,222.5,10.0,Clear Rank Mark*,No Effect,35.7,0,0,0,0,0,0,0,0,0,0,35.7,71.4,Brigand Vvulf
+Brigand Vvulf,Get Them!***,Veteran,Melee,123,1234,,1.0,2-5,112.5,10.0,140% Stun; Summon 1 Barrel O' Bombs; Summon 1 Brigand Raider; 33% Summon 2nd Brigand Raider,No Effect,3.7,0,2.1,0,0,0,0,0,0,0,26.5,32.3,32.3,Brigand Vvulf
+Brigand Vvulf,Tower Shield,Veteran,Support,123,1234,yes,1.0,0,0.0,0,Guard Ally; 75% Summon 1 Brigand Raider,No Effect,0,0,0,0,0,0,0,0,0,0,13.3,13.3,13.3,Brigand Vvulf
+Brigand Vvulf,Warcry,Veteran,Ranged,123,1234,,2.0,0,112.5,0,Stress +8,No Effect,0,8.0,0,0,0,0,0,0,0,0,0,8.0,16.0,Brigand Vvulf

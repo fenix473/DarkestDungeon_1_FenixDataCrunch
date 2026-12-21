@@ -1,0 +1,143 @@
+hero,skill,level,skill_level,use_from_ranks,target_ranks,targets_allies,targets_hit,dmg_mod,accuracy_lv1,crit_lv1,effect,pts_damage,pts_stun,pts_blight,pts_bleed,pts_burn,pts_move,pts_mark,pts_debuff,pts_heal,pts_stress_heal,pts_buff,pts_per_target,pts_total
+Abomination,Transform,Apprentice,1,1234,self,,0,,,,Other Heroes: Stress +8,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Abomination,Manacles,Apprentice,1,23,123,,1,-60%,95,1%,Stun (90% base),3.2,1.4,0,0,0,0,0,0,0,0,0,4.6,4.6
+Abomination,Beast's Bile,Apprentice,1,23,2+3,,2,-90%,95,2%,"Blight (100% base) 2 pts/rd for 3 rds; -20% Blight Resist (100% base, 3 rds)",0.8,0,3.4,0,0,0,0,0.7,0,0,0,4.9,9.8
+Abomination,Absolution,Apprentice,1,1234,self,,0,3,,,,0,0,0,0,0,0,0,0,2.2,7.0,0,9.2,9.2
+Abomination,Transform,Apprentice,1,1234,self,,0,,,,Other Heroes: Stress -2,0,0,0,0,0,0,0,0,0,2.0,1.1,3.1,3.1
+Abomination,Rake,Apprentice,1,12,1+2,,2,-50%,90,-3%,,3.8,0,0,0,0,0,0,0,0,0,0,3.8,7.5
+Abomination,Rage,Apprentice,1,12,123,,1,+0%,85,7.5%,,7.5,0,0,0,0,0,0,0,0,0,0,7.5,7.5
+Abomination,Slam,Apprentice,1,123,12,,1,-25%,80,1%,"Knockback 2 (100% base); -10 DODGE (100% base, 4 rds); -2 SPD (100% base, 4 rds)",5.1,0,0,0,0,0.9,0,0.6,0,0,0,6.6,6.6
+Antiquarian,Nervous Stab,Apprentice,1,1234,123,,1,+0%,85,3%,,3.5,0,0,0,0,0,0,0,0,0,0,3.5,3.5
+Antiquarian,Festering Vapours,Apprentice,1,1234,1234,,1,-75%,95,0%,"Blight (100% base) 1 pt/rd for 3 rds; -20% Blight Resist (100% base, 3 rds)",0.9,0,1.7,0,0,0,0,0.7,0,0,0,3.4,3.4
+Antiquarian,Get Down!,Apprentice,1,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Antiquarian,Flashpowder,Apprentice,1,1234,1234,,1,-100%,95,,"-10 ACC (100% base, 2 rds); Bypass/Remove Stealth",0,0,0,0,0,0,0,0.7,0,0,0,0.7,0.7
+Antiquarian,Fortifying Vapours,Apprentice,1,34,1234,yes,1,1-1,,,+10% Bleed Resist ; +10% Blight Resist; (3 rds),0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Antiquarian,Invigorating Vapours,Apprentice,1,34,1+2+3+4,yes,4,,,,+3 DODGE (3 rds),0,0,0,0,0,0,0,0,0,0,1.1,1.1,4.5
+Antiquarian,Protect Me,Apprentice,1,1234,1234,yes,1,,,,+4 DODGE (4 rds); +10% PROT (4 rds); Mark Target (3 rds); Force Guard by Ally (2 rds)*,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Arbalest,Sniper Shot,Apprentice,1,34,234,,1,+0%,95,5%,+50% DMG vs Marked; +9% CRIT vs Marked,5.8,0,0,0,0,0,0,0,0,0,0,5.8,5.8
+Arbalest,Suppressing Fire,Apprentice,1,34,3+4,,2,-80%,95,-10%,-15 ACC (100% base); -15% CRIT (100% base); (2 rds),1.1,0,0,0,0,0,0,0.7,0,0,0,1.8,3.6
+Arbalest,Sniper's Mark,Apprentice,1,34,234,,1,-100%,100,,"Mark Target (3 rds); -20 DODGE (100% base, 2 rds)",0,0,0,0,0,0,1.1,0.7,0,0,0,1.9,1.9
+Arbalest,Bola,Apprentice,1,34,1+2,,2,-50%,95,2%,Knockback 1 (75% base),2.9,0,0,0,0,0.7,0,0,0,0,0,3.5,7.1
+Arbalest,Blindfire,Apprentice,1,1234,1234,,1,-10%,75,0%,Random Target,4.1,0,0,0,0,0,0,0,0,0,0,4.1,4.1
+Arbalest,Battlefield Bandage,Apprentice,1,34,1234,yes,1,2-3,,,+20% Healing Received (3 rds),0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Arbalest,Rallying Flare,Apprentice,1,1234,1+2+3+4,,4,-100%,95,,Bypass/Remove Stealth; Torch +3; Other Heroes:; Clear Stun; Clear Marked Target; Stress -1 (60% chance),0,0,0,0,0,0,0,0,0,0,0,0,0
+Bounty Hunter,Collect Bounty,Apprentice,1,123,12,,1,+0%,85,7%,+90% DMG vs Marked; +15% DMG vs Human,6.6,0,0,0,0,0,0,0,0,0,0,6.6,6.6
+Bounty Hunter,Mark for Death,Apprentice,1,1234,1234,,1,-100%,100,,"Mark Target (3 rds); -10% PROT (100% base, 3 rds)",0,0,0,0,0,0,1.1,0.7,0,0,0,1.9,1.9
+Bounty Hunter,Come Hither,Apprentice,1,1234,34,,1,-80%,90,0%,Mark Target (2 rds); Pull 2 (100% base),1.3,0,0,0,0,1.0,1.0,0,0,0,0,3.4,3.4
+Bounty Hunter,Uppercut,Apprentice,1,12,12,,1,-67%,90,0%,Knockback 2 (100% base); Stun (100% base),2.2,1.6,0,0,0,1.0,0,0,0,0,0,4.9,4.9
+Bounty Hunter,Flashbang,Apprentice,1,234,234,,1,-100%,95,,Stun (110% base); Shuffle Single (100% base),0,2.1,0,0,0,1.1,0,0,0,0,0,3.2,3.2
+Bounty Hunter,Finish Him,Apprentice,1,123,123,,1,+0%,85,5%,+25% DMG vs Stunned,6.5,0,0,0,0,0,0,0,0,0,0,6.5,6.5
+Bounty Hunter,Caltrops,Apprentice,1,234,34,,1,-95%,90,5%,Bleed (100% base) 2 pts/rd for 3 rds; +10% DMG Taken (100% base); -4 SPD (100% base); (3 rds),0.3,0,0,1.8,0,0,0,0.7,0,0,0,2.8,2.8
+Crusader,Smite,Apprentice,1,12,12,,1,+0%,85,0%,+15% DMG vs Unholy,7.6,0,0,0,0,0,0,0,0,0,0,7.6,7.6
+Crusader,Zealous Accusation,Apprentice,1,12,1+2,,2,-40%,85,-4%,,4.5,0,0,0,0,0,0,0,0,0,0,4.5,9.0
+Crusader,Stunning Blow,Apprentice,1,12,12,,1,-50%,90,0%,Stun (100% base),4.0,1.6,0,0,0,0,0,0,0,0,0,5.7,5.7
+Crusader,Bulwark of Faith,Apprentice,1,12,self,,0,,,,Torch +24,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Crusader,Battle Heal,Apprentice,1,1234,1234,yes,1,2-3,,,,0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Crusader,Holy Lance,Apprentice,1,34,234,,1,+0%,85,6.5%,+15% DMG vs Unholy,7.9,0,0,0,0,0,0,0,0,0,0,7.9,7.9
+Crusader,Inspiring Cry,Apprentice,1,1234,1234,yes,1,1-1,,,Stress -5; Torch +5,0,0,0,0,0,0,0,0,0.8,5.0,0,5.8,5.8
+Duelist,Anticipation,Apprentice,1,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Duelist,Touché,Apprentice,1,1234,12,,1,+0%,90,1%,,5.4,0,0,0,0,0,0,0,0,0,0,5.4,5.4
+Duelist,Feint,Apprentice,1,123,12,,1,-50%,95,8%,-10 ACC vs Marked (110% Base); -20% PROT (110% Base),3.0,0,0,0,0,0,0,0.8,0,0,0,3.8,3.8
+Duelist,Disengage,Apprentice,1,12,12,,1,-50%,95,-1%,,2.8,0,0,0,0,0,0,0,0,0,0,2.8,2.8
+Duelist,Anticipation,Apprentice,1,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Duelist,Flèche,Apprentice,1,234,123,,1,+25%,90,9%,,7.1,0,0,0,0,0,0,0,0,0,0,7.1,7.1
+Duelist,Coup de Grâce,Apprentice,1,1234,1234,,1,-60%,95,7%,Armor Piercing; +100% CRT vs Stunned,2.4,0,0,0,0,0,0,0,0,0,0,2.4,2.4
+Duelist,The Boot,Apprentice,1,123,12,,1,-40%,95,1%,Stun (100% base); Knockback 1 (110% base),3.4,1.7,0,0,0,1.3,0,0,0,0,0,6.4,6.4
+Flagellant,Punish,Apprentice,1,12,12,,1,100%,95,5%,"Bleed (100% base) 4 pts/rd for 3 rds; -20% Bleed Resist (100% base, 3 rds)",4.4,0,0,3.8,0,0,0,0.7,0,0,0,8.9,8.9
+Flagellant,Rain of Sorrows,Apprentice,1,12,3+4,,2,-67%,95,2%,"Bleed (100% base) 3 pts/rd for 3 rds; -20% Bleed Resist (100% base, 3 rds)",1.4,0,0,2.9,0,0,0,0.7,0,0,0,5.0,10.0
+Flagellant,Exsanguinate,Apprentice,1,12,12,,1,100%,90,3%,Bleed (100% base); 5 pts/rd for 3 rds,4.1,0,0,4.6,0,0,0,0,0,0,0,8.7,8.7
+Flagellant,Reclaim,Apprentice,1,1234,1234,yes,1,2 pts/rd for 2 rds,,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+Flagellant,Redeem,Apprentice,1,1234,1234,yes,1,33% max HP,,,,0,0,0,0,0,0,0,0,5.4,0,0,5.4,5.4
+Flagellant,Endure,Apprentice,1,1234,1234,yes,1,,,,-10 Stress,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Flagellant,Suffer,Apprentice,1,1234,1234,yes,1,,,,Clear Marked Target; Transfer Blight/Bleed,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Grave Robber,Pick to the Face,Apprentice,1,123,12,,1,-15%,90,1%,Armor Piercing,4.6,0,0,0,0,0,0,0,0,0,0,4.6,4.6
+Grave Robber,Lunge,Apprentice,1,34,123,,1,+40%,95,8%,+20% DMG vs Blighted,8.3,0,0,0,0,0,0,0,0,0,0,8.3,8.3
+Grave Robber,Flashing Daggers,Apprentice,1,234,2+3,,2,-33%,90,-5%,"-20% Bleed Resist (100% base, 3 rds)",3.5,0,0,0,0,0,0,0.7,0,0,0,4.2,8.4
+Grave Robber,Shadow Fade,Apprentice,1,12,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Grave Robber,Thrown Dagger,Apprentice,1,234,234,,1,-10%,90,8%,+25% DMG vs Marked; +20% DMG vs Blighted,5.1,0,0,0,0,0,0,0,0,0,0,5.1,5.1
+Grave Robber,Poison Dart,Apprentice,1,234,1234,,1,-60%,95,7.5%,"Blight (100% base) 2 pts/rd for 4 rds; -20% Blight Resist (100% base, 3 rds)",2.4,0,4.5,0,0,0,0,0.7,0,0,0,7.6,7.6
+Grave Robber,Toxin Trickery,Apprentice,1,1234,self,,0,-,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Hellion,Wicked Hack,Apprentice,1,12,12,,1,+0%,85,4%,,7.8,0,0,0,0,0,0,0,0,0,0,7.8,7.8
+Hellion,Iron Swan,Apprentice,1,1,4,,1,+0%,85,5%,,7.8,0,0,0,0,0,0,0,0,0,0,7.8,7.8
+Hellion,Barbaric YAWP!,Apprentice,1,12,1+2,,2,-100%,95,,Stun (110% base),0,2.1,0,0,0,0,0,0,0,0,0,2.1,4.2
+Hellion,If It Bleeds,Apprentice,1,123,23,,1,-35%,85,0%,Bleed (100% base); 2 pts/rd for 3 rds,5.0,0,0,1.7,0,0,0,0,0,0,0,6.7,6.7
+Hellion,Breakthrough,Apprentice,1,234,1+2+3,,3,-50%,85,-1%,,3.8,0,0,0,0,0,0,0,0,0,0,3.8,11.4
+Hellion,Adrenaline Rush,Apprentice,1,1234,self,,0,1,,,,0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Hellion,Bleed Out,Apprentice,1,1,1,,1,+20%,85,6%,Bleed (100% base); 3 pts/rd for 3 rds,9.5,0,0,2.6,0,0,0,0,0,0,0,12.0,12.0
+Highwayman,Wicked Slice,Apprentice,1,123,12,,1,+15%,85,5%,,7.5,0,0,0,0,0,0,0,0,0,0,7.5,7.5
+Highwayman,Pistol Shot,Apprentice,1,234,234,,1,-15%,85,7.5%,+25% DMG vs Marked,5.6,0,0,0,0,0,0,0,0,0,0,5.6,5.6
+Highwayman,Point Blank Shot,Apprentice,1,1,1,,1,+50%,95,5%,Knockback 1 (100% base),11.0,0,0,0,0,1.1,0,0,0,0,0,12.1,12.1
+Highwayman,Grapeshot Blast,Apprentice,1,23,1+2+3,,3,-50%,75,-9%,"+4% Crits Received (100% base, 3 rds)",2.7,0,0,0,0,0,0,0,0,0,0,2.7,8.1
+Highwayman,Tracking Shot,Apprentice,1,1234,234,,1,-80%,95,0%,Bypass/Remove Stealth,1.4,0,0,0,0,0,0,0,0,0,0,1.4,1.4
+Highwayman,Duelist's Advance,Apprentice,1,234,123,,1,-20%,90,5%,,5.5,0,0,0,0,0,0,0,0,0,0,5.5,5.5
+Highwayman,Open Vein,Apprentice,1,123,12,,1,-15%,95,0%,Bleed (100% base) 2 pts/rd for 3 rds; -20% Bleed Resist (100% base); -1 SPD (100% base); (3 rds),6.1,0,0,1.9,0,0,0,0.7,0,0,0,8.7,8.7
+Houndmaster,Hound's Rush,Apprentice,1,234,1234,,1,+0%,85,5%,Bleed (100% base); 1 pts/rd for 3 rds; +15% DMG vs Beast; +60% DMG vs Marked,4.8,0,0,0.9,0,0,0,0,0,0,0,5.7,5.7
+Houndmaster,Hound's Harry,Apprentice,1,1234,1+2+3+4,,4,-75%,85,-5%,Bleed (110% base); 1 pts/rd for 3 rds,1.1,0,0,1.1,0,0,0,0,0,0,0,2.3,9.0
+Houndmaster,Target Whistle,Apprentice,1,1234,1234,,1,-100%,100,,"Mark Target (3 rds); -20% PROT (130% base, 4 rds)",0,0,0,0,0,0,1.1,1.1,0,0,0,2.2,2.2
+Houndmaster,Cry Havoc,Apprentice,1,34,1+2+3+4,yes,4,,,,Stress -2 (66% base),0,0,0,0,0,0,0,0,0,1.3,1.1,2.4,9.8
+Houndmaster,Guard Dog,Apprentice,1,1234,1234,yes,1,,,,Guard Ally (2 rds),0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Houndmaster,Lick Wounds,Apprentice,1,234,self,,0,4,,,,0,0,0,0,0,0,0,0,3.0,0,0,3.0,3.0
+Houndmaster,Blackjack,Apprentice,1,12,123,,1,-65%,95,5%,Stun (110% base),1.9,2.1,0,0,0,0,0,0,0,0,0,4.0,4.0
+Jester,Dirk Stab,Apprentice,1,1234,123,,1,+0%,85,5%,,4.8,0,0,0,0,0,0,0,0,0,0,4.8,4.8
+Jester,Harvest,Apprentice,1,23,2+3,,2,-50%,90,0%,Bleed (100% base); 2 pts/rd for 3 rds,2.5,0,0,1.8,0,0,0,0,0,0,0,4.3,8.6
+Jester,Finale,Apprentice,1,12,1234,,1,+50%,140,5%,,8.5,0,0,0,0,0,0,0,0,0,0,8.5,8.5
+Jester,Solo,Apprentice,1,34,1+2+3+4,,4,-100%,125,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jester,Slice Off,Apprentice,1,23,23,,1,-33%,95,8%,Bleed (100% base); 3 pts/rd for 3 rds,3.6,0,0,2.9,0,0,0,0,0,0,0,6.5,6.5
+Jester,Battle Ballad,Apprentice,1,34,1+2+3+4,yes,4,,,,+5 ACC; +2% CRIT; +2 SPD; (4 rds),0,0,0,0,0,0,0,0,0,0,1.1,1.1,4.5
+Jester,Inspiring Tune,Apprentice,1,34,1234,yes,1,,,,Stress -8; -10% Stress,0,0,0,0,0,0,0,0,0,8.0,1.1,9.1,9.1
+Leper,Chop,Apprentice,1,12,12,,1,+0%,75,3%,,9.1,0,0,0,0,0,0,0,0,0,0,9.1,9.1
+Leper,Hew,Apprentice,1,12,1+2,,2,-50%,75,-4%,,4.4,0,0,0,0,0,0,0,0,0,0,4.4,8.8
+Leper,Purge,Apprentice,1,1,1,,1,-40%,85,0%,Knockback 3 (100% base); Clear all Corpses,6.1,0,0,0,0,1.0,0,0,0,0,0,7.1,7.1
+Leper,Revenge,Apprentice,1,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Leper,Withstand,Apprentice,1,123,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Leper,Solemnity,Apprentice,1,12,self,,0,6,,,,0,0,0,0,0,0,0,0,4.5,5.0,0,9.5,9.5
+Leper,Intimidate,Apprentice,1,1,1234,,1,-85%,95,0%,Bypass/Remove Stealth; -20% DMG (100% base); -3 SPD (100% base); (3 rds),1.7,0,0,0,0,0,0,0.7,0,0,0,2.4,2.4
+Man-at-Arms,Crush,Apprentice,1,12,123,,1,+0%,85,5%,,6.1,0,0,0,0,0,0,0,0,0,0,6.1,6.1
+Man-at-Arms,Rampart,Apprentice,1,123,12,,1,-60%,90,5%,Knockback 1 (100% base); Stun (100% base),2.6,1.6,0,0,0,1.0,0,0,0,0,0,5.3,5.3
+Man-at-Arms,Bellow,Apprentice,1,1234,1+2+3+4,,4,-100%,90,,-5 DODGE (100% base); -5 SPD (100% base); +5% Crits Received while Marked (100% base); (3 rds),0,0,0,0,0,0,0,0.7,0,0,0,0.7,2.7
+Man-at-Arms,Defender,Apprentice,1,1234,1234,yes,1,-,,,Guard Ally (3 rds),0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Man-at-Arms,Retribution,Apprentice,1,123,123,,1,-75%,85,2.5%,,1.5,0,0,0,0,0,0,0,0,0,0,1.5,1.5
+Man-at-Arms,Command,Apprentice,1,1234,1+2+3+4,yes,4,,,,+5 ACC; +4% CRT; +15% DMG while Guarded; (3 rds),0,0,0,0,0,0,0,0,0,0,1.1,1.1,4.5
+Man-at-Arms,Bolster,Apprentice,1,1234,1+2+3+4,yes,4,-,,,+5 DODGE (1 Battle); -10% Stress (1 Battle),0,0,0,0,0,0,0,0,0,0,1.1,1.1,4.5
+Musketeer,Aimed Shot,Apprentice,1,34,234,,1,+0%,95,5%,+50% DMG vs Marked; +9% CRIT vs Marked,5.8,0,0,0,0,0,0,0,0,0,0,5.8,5.8
+Musketeer,Smokescreen,Apprentice,1,34,3+4,,2,-80%,95,-10%,"-15 ACC (100% base, 2 rds); -15% CRIT (100% base, 2 rds)",1.1,0,0,0,0,0,0,0.7,0,0,0,1.8,3.6
+Musketeer,Call the Shot,Apprentice,1,34,234,,1,-100%,100,,"Mark Target (3 rds); -20 DODGE (100% base, 2 rds)",0,0,0,0,0,0,1.1,0.7,0,0,0,1.9,1.9
+Musketeer,Buckshot,Apprentice,1,34,1+2,,2,-50%,95,2%,Knockback 1 (75% base),2.9,0,0,0,0,0.7,0,0,0,0,0,3.5,7.1
+Musketeer,Sidearm,Apprentice,1,1234,1234,,1,-10%,75,0%,Random Target,4.1,0,0,0,0,0,0,0,0,0,0,4.1,4.1
+Musketeer,Patch Up,Apprentice,1,34,1234,yes,1,2-3,,,+20% Healing Received,0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Musketeer,Skeet Shot,Apprentice,1,1234,1+2+3+4,,4,-100%,95,,Bypass/Remove Stealth; Torch +3; Other Heroes:; Clear Stun; Clear Marked Target; Stress -1 (60% chance),0,0,0,0,0,0,0,0,0,0,0,0,0
+Occultist,Sacrifical Stab,Apprentice,1,123,123,,1,+0%,80,9%,+15% DMG vs Eldritch,4.6,0,0,0,0,0,0,0,0,0,0,4.6,4.6
+Occultist,Abyssal Artillery,Apprentice,1,34,3+4,,2,-33%,85,0%,+15% DMG vs Eldritch,3.1,0,0,0,0,0,0,0,0,0,0,3.1,6.3
+Occultist,Weakening Curse,Apprentice,1,1234,1234,,1,-75%,95,5%,-10% DMG (100% base); -10% PROT (100% base); (3 rds),1.3,0,0,0,0,0,0,0.7,0,0,0,2.0,2.0
+Occultist,Wyrd Reconstruction,Apprentice,1,1234,1234,yes,1,0-13,,,Bleed (60% base); 1 pt/rd for 3 rds,0,0,0,0,0,0,0,0,4.9,0,0,4.9,4.9
+Occultist,Vulnerability Hex,Apprentice,1,1234,1234,,1,-90%,95,5%,"Mark Target (3 rds); -15 DODGE (100% base, 3 rds)",0.5,0,0,0,0,0,1.1,0.7,0,0,0,2.3,2.3
+Occultist,Hands from the Abyss,Apprentice,1,12,123,,1,-50%,90,9%,Torch -5; Stun (110% base),2.6,2.0,0,0,0,0,0,0,0,0,0,4.6,4.6
+Occultist,Daemon's Pull,Apprentice,1,234,34,,1,-50%,90,5%,Pull 2 (100% base); Clear all Corpses,2.5,0,0,0,0,1.0,0,0,0,0,0,3.6,3.6
+Plague Doctor,Noxious Blast,Apprentice,1,234,12,,1,-80%,95,5%,"Blight (100% base) 5 pts/rd for 3 rds; -5 ACC (100% base, 3 rds)",1.1,0,8.5,0,0,0,0,0.7,0,0,0,10.3,10.3
+Plague Doctor,Plague Grenade,Apprentice,1,34,3+4,,2,-90%,95,0%,Blight (100% base); 4 pts/rd for 3 rds,0.5,0,6.8,0,0,0,0,0,0,0,0,7.3,14.6
+Plague Doctor,Blinding Gas,Apprentice,1,34,3+4,,2,-100%,95,,Stun (100% base),0,1.7,0,0,0,0,0,0,0,0,0,1.7,3.5
+Plague Doctor,Incision,Apprentice,1,123,12,,1,+0%,85,5%,Bleed (100% base); 2 pts/rd for 3 rds,4.8,0,0,1.7,0,0,0,0,0,0,0,6.5,6.5
+Plague Doctor,Battlefield Medicine,Apprentice,1,34,1234,yes,1,1-1,,,Cure Blight/Bleed,0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Plague Doctor,Emboldening Vapours,Apprentice,1,1234,1234,yes,1,,,,+20% DMG; +3 SPD; (1 Battle),0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Plague Doctor,Disorienting Blast,Apprentice,1,234,234,,1,-100%,95,,Shuffle Single (100% base); Stun (100% base); Clear all Corpses,0,1.7,0,0,0,1.1,0,0,0,0,0,2.8,2.8
+Runaway,Searing Strike,Apprentice,1,12,123,,1,+0%,85,2%,Burn 3; +15% DMG vs Burning,4.7,0,0,0,3.8,0,0,0,0,0,0,8.5,8.5
+Runaway,Firefly,Apprentice,1,34,234,,1,-75%,85,3%,"Burn 7; Debuff: -50% Burn Decay (100% base, 1 rd); Torch +4",1.2,0,0,0,8.9,0,0,0,0,0,0,10.1,10.1
+Runaway,Run and Hide,Apprentice,1,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Runaway,Ransack,Apprentice,1,1234,1234,,1,-10%,85,2%,Pull 1 (100% base); +10 ACC while Stealthed; Clear all Corpses,4.2,0,0,0,0,1.0,0,0,0,0,0,5.2,5.2
+Runaway,Hearthlight,Apprentice,1,1234,1+2+3+4,,4,-100%,100,,Bypass Stealth; Remove Stealth; Torch +6,0,0,0,0,0,0,0,0,0,0,0,0,0
+Runaway,Controlled Burn,Apprentice,1,123,123,,1,-100%,95,,Burn 6; Torch +6; Apply Controlled Burn Debuff (2) to enemy rank,0,0,0,0,8.5,0,0,0,0,0,0,8.5,8.5
+Runaway,Backdraft,Apprentice,1,123,12,,1,-50%,95,7%,Bypass Guard; Requires Burning Target; Also Deals Damage to Position Behind Target; On Each Target: +25% DMG per Burn Stack; Copy Burn from 1st Target to 2nd Target; Cure 1st Target Burn,2.7,0,0,0,0,0,0,0,0,0,0,2.7,2.7
+Shieldbreaker,Pierce,Apprentice,1,123,1234,,1,-10%,90,5%,Armor Piercing,6.2,0,0,0,0,0,0,0,0,0,0,6.2,6.2
+Shieldbreaker,Puncture,Apprentice,1,1234,1234,,1,-50%,90,0%,"Bypass Guard / Break Guard; Can't be Guarded (500% base, 2 rds); Pull 2 (100% base); -1 SPD (100% base, 4 rds)",3.4,0,0,0,0,1.0,0,0.7,0,0,0,5.1,5.1
+Shieldbreaker,Adder's Kiss,Apprentice,1,1,12,,1,+0%,90,5%,Blight (100% base); 3 pts/rd for 3rds,6.9,0,4.8,0,0,0,0,0,0,0,0,11.7,11.7
+Shieldbreaker,Impale,Apprentice,1,1,1+2+3+4,,4,-60%,90,-6%,,2.6,0,5.4,0,0,0,0,0,0,0,0,8.0,32.0
+Shieldbreaker,Expose,Apprentice,1,123,123,,1,-40%,85,2.5%,"Bypass/Remove Stealth; +8% Crits Received (100% base, 3 rds); -4 SPD (100% base, 4 rds)",3.9,0,0,0,0,0,0,0.6,0,0,0,4.5,4.5
+Shieldbreaker,Captivate,Apprentice,1,23,23,,1,-25%,85,4%,+40% DMG vs Marked; Blight (100% base) 3 pts/rd for 3 rds,4.9,0,4.6,0,0,0,0,0,0,0,0,9.4,9.4
+Shieldbreaker,Serpent Sway,Apprentice,1,123,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.1,1.1,1.1
+Vestal,Mace Bash,Apprentice,1,12,12,,1,+0%,85,0%,+15% DMG vs Unholy,5.1,0,0,0,0,0,0,0,0,0,0,5.1,5.1
+Vestal,Judgement,Apprentice,1,34,1234,,1,-25%,85,5%,,3.9,0,0,0,0,0,0,0,0,0,0,3.9,3.9
+Vestal,Dazzling Light,Apprentice,1,234,123,,1,-75%,90,5%,Torch +6; Stun (100% base),1.4,1.6,0,0,0,0,0,0,0,0,0,3.0,3.0
+Vestal,Divine Grace,Apprentice,1,34,1234,yes,1,4-5,,,,0,0,0,0,0,0,0,0,3.4,0,0,3.4,3.4
+Vestal,Divine Comfort,Apprentice,1,234,1+2+3+4,yes,4,1-3,,,,0,0,0,0,0,0,0,0,1.5,0,0,1.5,6.0
+Vestal,Illumination,Apprentice,1,123,1234,,1,-75%,90,,"Bypass/Remove Stealth; Torch +5; -20 DODGE (100% base, 4 rds)",1.4,0,0,0,0,0,0,0.7,0,0,0,2.0,2.0
+Vestal,Hand of Light,Apprentice,1,12,123,,1,-50%,85,1%,+15% DMG vs Unholy,2.6,0,0,0,0,0,0,0,0,0,0,2.6,2.6

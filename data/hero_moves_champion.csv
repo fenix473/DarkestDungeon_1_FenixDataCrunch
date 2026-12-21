@@ -1,0 +1,143 @@
+hero,skill,level,skill_level,use_from_ranks,target_ranks,targets_allies,targets_hit,dmg_mod,accuracy_lv1,crit_lv1,effect,pts_damage,pts_stun,pts_blight,pts_bleed,pts_burn,pts_move,pts_mark,pts_debuff,pts_heal,pts_stress_heal,pts_buff,pts_per_target,pts_total
+Abomination,Transform,Champion,5,1234,self,,0,,,,Other Heroes: Stress +8,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Abomination,Manacles,Champion,5,23,123,,1,-60%,95,1%,Stun (130% base),3.4,2.2,0,0,0,0,0,0,0,0,0,5.7,5.7
+Abomination,Beast's Bile,Champion,5,23,2+3,,2,-90%,95,2%,"Blight (140% base) 5 pts/rd for 3 rds; -33% Blight Resist (140% base, 3 rds)",0.9,0,9.4,0,0,0,0,1.0,0,0,0,11.3,22.6
+Abomination,Absolution,Champion,5,1234,self,,0,3,,,,0,0,0,0,0,0,0,0,2.2,7.0,0,9.2,9.2
+Abomination,Transform,Champion,5,1234,self,,0,,,,Other Heroes: Stress -2,0,0,0,0,0,0,0,0,0,2.0,1.4,3.4,3.4
+Abomination,Rake,Champion,5,12,1+2,,2,-50%,90,-3%,,4.2,0,0,0,0,0,0,0,0,0,0,4.2,8.4
+Abomination,Rage,Champion,5,12,123,,1,+0%,85,7.5%,,8.8,0,0,0,0,0,0,0,0,0,0,8.8,8.8
+Abomination,Slam,Champion,5,123,12,,1,-25%,80,1%,"Knockback 2 (140% base); -20 DODGE (140% base, 4 rds); -6 SPD (140% base, 4 rds)",6.4,0,0,0,0,1.9,0,1.0,0,0,0,9.3,9.3
+Antiquarian,Nervous Stab,Champion,5,1234,123,,1,+0%,85,3%,,4.1,0,0,0,0,0,0,0,0,0,0,4.1,4.1
+Antiquarian,Festering Vapours,Champion,5,1234,1234,,1,-75%,95,0%,"Blight (140% base) 4 pt/rd for 3 rds; -36% Blight Resist (140% base, 3 rds)",1.0,0,7.5,0,0,0,0,1.0,0,0,0,9.5,9.5
+Antiquarian,Get Down!,Champion,5,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Antiquarian,Flashpowder,Champion,5,1234,1234,,1,-100%,95,,"-15 ACC (140% base, 2 rds); Bypass/Remove Stealth",0,0,0,0,0,0,0,1.0,0,0,0,1.0,1.0
+Antiquarian,Fortifying Vapours,Champion,5,34,1234,yes,1,1-1,,,+15% Bleed Resist; +15% Blight Resist; (3 rds),0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Antiquarian,Invigorating Vapours,Champion,5,34,1+2+3+4,yes,4,,,,+10 DODGE (3 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,5.7
+Antiquarian,Protect Me,Champion,5,1234,1234,yes,1,,,,+8 DODGE (4 rds); +20% PROT (4 rds); Mark Target (3 rds); Force Guard by Ally (2 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Arbalest,Sniper Shot,Champion,5,34,234,,1,+0%,95,5%,+100% DMG vs Marked; +13% CRIT vs Marked,6.1,0,0,0,0,0,0,0,0,0,0,6.1,6.1
+Arbalest,Suppressing Fire,Champion,5,34,3+4,,2,-80%,95,-10%,-20 ACC (140% base); -19% CRIT (140% base); (2 rds),1.1,0,0,0,0,0,0,1.0,0,0,0,2.1,4.3
+Arbalest,Sniper's Mark,Champion,5,34,234,,1,-100%,100,,"Mark Target (3 rds); -30 DODGE (140% base, 2 rds)",0,0,0,0,0,0,1.4,1.0,0,0,0,2.4,2.4
+Arbalest,Bola,Champion,5,34,1+2,,2,-50%,95,2%,Knockback 1 (105% base),3.0,0,0,0,0,0.9,0,0,0,0,0,3.9,7.8
+Arbalest,Blindfire,Champion,5,1234,1234,,1,-10%,75,0%,Random Target,5.1,0,0,0,0,0,0,0,0,0,0,5.1,5.1
+Arbalest,Battlefield Bandage,Champion,5,34,1234,yes,1,2-3,,,+38% Healing Received (3 rds),0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Arbalest,Rallying Flare,Champion,5,1234,1+2+3+4,,4,-100%,95,,Bypass/Remove Stealth; Torch +7; Other Heroes:; Clear Stun; Clear Marked Target; Stress -3 (67% chance),0,0,0,0,0,0,0,0,0,0,0,0,0
+Bounty Hunter,Collect Bounty,Champion,5,123,12,,1,+0%,85,7%,+90% DMG vs Marked; +35% DMG vs Human,7.8,0,0,0,0,0,0,0,0,0,0,7.8,7.8
+Bounty Hunter,Mark for Death,Champion,5,1234,1234,,1,-100%,100,,"Mark Target (3 rds); -20% PROT (140% base, 3 rds)",0,0,0,0,0,0,1.4,1.0,0,0,0,2.4,2.4
+Bounty Hunter,Come Hither,Champion,5,1234,34,,1,-80%,90,0%,Mark Target (2 rds); Pull 2 (140% base),1.5,0,0,0,0,1.9,1.4,0,0,0,0,4.8,4.8
+Bounty Hunter,Uppercut,Champion,5,12,12,,1,-67%,90,0%,Knockback 2 (140% base); Stun (140% base),2.5,2.8,0,0,0,1.9,0,0,0,0,0,7.2,7.2
+Bounty Hunter,Flashbang,Champion,5,234,234,,1,-100%,95,,Stun (150% base); Shuffle Single (140% base),0,3.4,0,0,0,1.9,0,0,0,0,0,5.3,5.3
+Bounty Hunter,Finish Him,Champion,5,123,123,,1,+0%,85,5%,+60% DMG vs Stunned,7.7,0,0,0,0,0,0,0,0,0,0,7.7,7.7
+Bounty Hunter,Caltrops,Champion,5,234,34,,1,-95%,90,5%,Bleed (140% base) 4 pts/rd for 3 rds; +20% DMG Taken (140% base); -8 SPD (140% base); (3 rds),0.4,0,0,4.3,0,0,0,1.0,0,0,0,5.7,5.7
+Crusader,Smite,Champion,5,12,12,,1,+0%,85,0%,+35% DMG vs Unholy,9.0,0,0,0,0,0,0,0,0,0,0,9.0,9.0
+Crusader,Zealous Accusation,Champion,5,12,1+2,,2,-40%,85,-4%,,5.3,0,0,0,0,0,0,0,0,0,0,5.3,10.6
+Crusader,Stunning Blow,Champion,5,12,12,,1,-50%,90,0%,Stun (140% base),4.5,2.8,0,0,0,0,0,0,0,0,0,7.3,7.3
+Crusader,Bulwark of Faith,Champion,5,12,self,,0,,,,Torch +24,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Crusader,Battle Heal,Champion,5,1234,1234,yes,1,2-3,,,,0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Crusader,Holy Lance,Champion,5,34,234,,1,+0%,85,6.5%,+35% DMG vs Unholy,9.3,0,0,0,0,0,0,0,0,0,0,9.3,9.3
+Crusader,Inspiring Cry,Champion,5,1234,1234,yes,1,1-1,,,Stress -8; Torch +10,0,0,0,0,0,0,0,0,0.8,8.0,0,8.8,8.8
+Duelist,Anticipation,Champion,5,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Duelist,Touché,Champion,5,1234,12,,1,+0%,90,1%,,6.0,0,0,0,0,0,0,0,0,0,0,6.0,6.0
+Duelist,Feint,Champion,5,123,12,,1,-50%,95,8%,-10 ACC vs Marked (150% Base); -30% PROT (150% Base),3.1,0,0,0,0,0,0,1.2,0,0,0,4.3,4.3
+Duelist,Disengage,Champion,5,12,12,,1,-50%,95,-1%,,3.0,0,0,0,0,0,0,0,0,0,0,3.0,3.0
+Duelist,Anticipation,Champion,5,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Duelist,Flèche,Champion,5,234,123,,1,+25%,90,9%,,7.8,0,0,0,0,0,0,0,0,0,0,7.8,7.8
+Duelist,Coup de Grâce,Champion,5,1234,1234,,1,-60%,95,7%,Armor Piercing; +100% CRT vs Stunned,2.5,0,0,0,0,0,0,0,0,0,0,2.5,2.5
+Duelist,The Boot,Champion,5,123,12,,1,-40%,95,1%,Stun (140% base); Knockback 1 (150% base),3.6,2.8,0,0,0,2.2,0,0,0,0,0,8.6,8.6
+Flagellant,Punish,Champion,5,12,12,,1,100%,95,5%,"Bleed (140% base) 6 pts/rd for 3 rds; -33% Bleed Resist (140% base, 3 rds)",4.6,0,0,6.4,0,0,0,1.0,0,0,0,12.0,12.0
+Flagellant,Rain of Sorrows,Champion,5,12,3+4,,2,-67%,95,2%,"Bleed (140% base) 5 pts/rd for 3 rds; -33% Bleed Resist (140% base, 3 rds)",1.5,0,0,5.3,0,0,0,1.0,0,0,0,7.8,15.7
+Flagellant,Exsanguinate,Champion,5,12,12,,1,100%,90,3%,Bleed (140% base); 9 pts/rd for 3 rds,4.6,0,0,9.6,0,0,0,0,0,0,0,14.2,14.2
+Flagellant,Reclaim,Champion,5,1234,1234,yes,1,2 pts/rd for 2 rds,,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+Flagellant,Redeem,Champion,5,1234,1234,yes,1,33% max HP,,,,0,0,0,0,0,0,0,0,5.4,0,0,5.4,5.4
+Flagellant,Endure,Champion,5,1234,1234,yes,1,,,,-14 Stress,0,0,0,0,0,0,0,0,0,4.0,1.4,5.4,5.4
+Flagellant,Suffer,Champion,5,1234,1234,yes,1,,,,Clear Marked Target; Transfer Blight/Bleed,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Grave Robber,Pick to the Face,Champion,5,123,12,,1,-15%,90,1%,Armor Piercing,5.1,0,0,0,0,0,0,0,0,0,0,5.1,5.1
+Grave Robber,Lunge,Champion,5,34,123,,1,+40%,95,8%,+33% DMG vs Blighted,8.7,0,0,0,0,0,0,0,0,0,0,8.7,8.7
+Grave Robber,Flashing Daggers,Champion,5,234,2+3,,2,-33%,90,-5%,"-33% Bleed Resist (140% base, 3 rds)",3.9,0,0,0,0,0,0,1.0,0,0,0,4.9,9.9
+Grave Robber,Shadow Fade,Champion,5,12,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Grave Robber,Thrown Dagger,Champion,5,234,234,,1,-10%,90,8%,+40% DMG vs Marked; +33% DMG vs Blighted,5.6,0,0,0,0,0,0,0,0,0,0,5.6,5.6
+Grave Robber,Poison Dart,Champion,5,234,1234,,1,-60%,95,7.5%,"Blight (140% base) 4 pts/rd for 4 rds; -33% Blight Resist (140% base, 3 rds)",2.5,0,10.0,0,0,0,0,1.0,0,0,0,13.5,13.5
+Grave Robber,Toxin Trickery,Champion,5,1234,self,,0,-,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Hellion,Wicked Hack,Champion,5,12,12,,1,+0%,85,4%,,9.2,0,0,0,0,0,0,0,0,0,0,9.2,9.2
+Hellion,Iron Swan,Champion,5,1,4,,1,+0%,85,5%,,9.2,0,0,0,0,0,0,0,0,0,0,9.2,9.2
+Hellion,Barbaric YAWP!,Champion,5,12,1+2,,2,-100%,95,,Stun (150% base),0,3.4,0,0,0,0,0,0,0,0,0,3.4,6.8
+Hellion,If It Bleeds,Champion,5,123,23,,1,-35%,85,0%,Bleed (140% base); 4 pts/rd for 3 rds,5.9,0,0,4.3,0,0,0,0,0,0,0,10.1,10.1
+Hellion,Breakthrough,Champion,5,234,1+2+3,,3,-50%,85,-1%,,4.5,0,0,0,0,0,0,0,0,0,0,4.5,13.4
+Hellion,Adrenaline Rush,Champion,5,1234,self,,0,1,,,,0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Hellion,Bleed Out,Champion,5,1,1,,1,+20%,85,6%,Bleed (140% base); 5 pts/rd for 3 rds,11.1,0,0,5.3,0,0,0,0,0,0,0,16.5,16.5
+Highwayman,Wicked Slice,Champion,5,123,12,,1,+15%,85,5%,,8.8,0,0,0,0,0,0,0,0,0,0,8.8,8.8
+Highwayman,Pistol Shot,Champion,5,234,234,,1,-15%,85,7.5%,+50% DMG vs Marked,6.6,0,0,0,0,0,0,0,0,0,0,6.6,6.6
+Highwayman,Point Blank Shot,Champion,5,1,1,,1,+50%,95,5%,Knockback 1 (140% base),11.5,0,0,0,0,1.9,0,0,0,0,0,13.4,13.4
+Highwayman,Grapeshot Blast,Champion,5,23,1+2+3,,3,-50%,75,-9%,"+8% Crits Received (140% base, 3 rds)",3.4,0,0,0,0,0,0,0,0,0,0,3.4,10.2
+Highwayman,Tracking Shot,Champion,5,1234,234,,1,-80%,95,0%,Bypass/Remove Stealth,1.5,0,0,0,0,0,0,0,0,0,0,1.5,1.5
+Highwayman,Duelist's Advance,Champion,5,234,123,,1,-20%,90,5%,,6.1,0,0,0,0,0,0,0,0,0,0,6.1,6.1
+Highwayman,Open Vein,Champion,5,123,12,,1,-15%,95,0%,"Bleed (140% base) 4 pts/rd for 3 rds; -33% Bleed Resist (140% base),; -3 SPD (140% base); (3 rds)",6.4,0,0,4.3,0,0,0,1.0,0,0,0,11.6,11.6
+Houndmaster,Hound's Rush,Champion,5,234,1234,,1,+0%,85,5%,Bleed (140% base); 2 pts/rd for 3 rds; +35% DMG vs Beast; +100% DMG vs Marked,5.6,0,0,2.1,0,0,0,0,0,0,0,7.8,7.8
+Houndmaster,Hound's Harry,Champion,5,1234,1+2+3+4,,4,-75%,85,-5%,Bleed (150% base); 3 pts/rd for 3 rds,1.3,0,0,4.1,0,0,0,0,0,0,0,5.4,21.8
+Houndmaster,Target Whistle,Champion,5,1234,1234,,1,-100%,100,,"Mark Target (3 rds); -30% PROT (170% base, 4 rds)",0,0,0,0,0,0,1.4,1.4,0,0,0,2.9,2.9
+Houndmaster,Cry Havoc,Champion,5,34,1+2+3+4,yes,4,,,,Stress -6 (74% base),0,0,0,0,0,0,0,0,0,4.4,1.4,5.9,23.5
+Houndmaster,Guard Dog,Champion,5,1234,1234,yes,1,,,,Guard Ally (2 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Houndmaster,Lick Wounds,Champion,5,234,self,,0,4,,,,0,0,0,0,0,0,0,0,3.0,0,0,3.0,3.0
+Houndmaster,Blackjack,Champion,5,12,123,,1,-65%,95,5%,Stun (150% base),2.0,3.4,0,0,0,0,0,0,0,0,0,5.4,5.4
+Jester,Dirk Stab,Champion,5,1234,123,,1,+0%,85,5%,,5.6,0,0,0,0,0,0,0,0,0,0,5.6,5.6
+Jester,Harvest,Champion,5,23,2+3,,2,-50%,90,0%,Bleed (140% base); 4 pts/rd for 3 rds,2.8,0,0,4.3,0,0,0,0,0,0,0,7.0,14.0
+Jester,Finale,Champion,5,12,1234,,1,+50%,140,5%,,8.5,0,0,0,0,0,0,0,0,0,0,8.5,8.5
+Jester,Solo,Champion,5,34,1+2+3+4,,4,-100%,125,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jester,Slice Off,Champion,5,23,23,,1,-33%,95,8%,Bleed (140% base); 5 pts/rd for 3 rds,3.8,0,0,5.3,0,0,0,0,0,0,0,9.2,9.2
+Jester,Battle Ballad,Champion,5,34,1+2+3+4,yes,4,,,,+10 ACC; +6% CRIT; +4 SPD; (4 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,5.7
+Jester,Inspiring Tune,Champion,5,34,1234,yes,1,,,,Stress -12; -20% Stress,0,0,0,0,0,0,0,0,0,12.0,1.4,13.4,13.4
+Leper,Chop,Champion,5,12,12,,1,+0%,75,3%,,11.6,0,0,0,0,0,0,0,0,0,0,11.6,11.6
+Leper,Hew,Champion,5,12,1+2,,2,-50%,75,-4%,,5.6,0,0,0,0,0,0,0,0,0,0,5.6,11.2
+Leper,Purge,Champion,5,1,1,,1,-40%,85,0%,Knockback 3 (140% base); Clear all Corpses,7.2,0,0,0,0,1.9,0,0,0,0,0,9.1,9.1
+Leper,Revenge,Champion,5,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Leper,Withstand,Champion,5,123,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Leper,Solemnity,Champion,5,12,self,,0,6,,,,0,0,0,0,0,0,0,0,4.5,5.0,0,9.5,9.5
+Leper,Intimidate,Champion,5,1,1234,,1,-85%,95,0%,Bypass/Remove Stealth; -33% DMG (140% base); -5 SPD (140% base); (3 rds),1.8,0,0,0,0,0,0,1.0,0,0,0,2.8,2.8
+Man-at-Arms,Crush,Champion,5,12,123,,1,+0%,85,5%,,7.2,0,0,0,0,0,0,0,0,0,0,7.2,7.2
+Man-at-Arms,Rampart,Champion,5,123,12,,1,-60%,90,5%,Knockback 1 (140% base); Stun (140% base),2.9,2.8,0,0,0,1.9,0,0,0,0,0,7.6,7.6
+Man-at-Arms,Bellow,Champion,5,1234,1+2+3+4,,4,-100%,90,,-10 DODGE (140% base); -7 SPD (140% base); +5% Crits Received while Marked (140% base); (3 rds),0,0,0,0,0,0,0,1.0,0,0,0,1.0,4.0
+Man-at-Arms,Defender,Champion,5,1234,1234,yes,1,-,,,Guard Ally (3 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Man-at-Arms,Retribution,Champion,5,123,123,,1,-75%,85,2.5%,,1.8,0,0,0,0,0,0,0,0,0,0,1.8,1.8
+Man-at-Arms,Command,Champion,5,1234,1+2+3+4,yes,4,,,,+10 ACC; +8% CRT; +25% DMG while Guarded; (3 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,5.7
+Man-at-Arms,Bolster,Champion,5,1234,1+2+3+4,yes,4,-,,,+10 DODGE (1 Battle); -20% Stress (1 Battle),0,0,0,0,0,0,0,0,0,0,1.4,1.4,5.7
+Musketeer,Aimed Shot,Champion,5,34,234,,1,+0%,95,5%,+100% DMG vs Marked; +13% CRIT vs Marked,6.1,0,0,0,0,0,0,0,0,0,0,6.1,6.1
+Musketeer,Smokescreen,Champion,5,34,3+4,,2,-80%,95,-10%,"-20 ACC (140% base, 2 rds); -19% CRIT (140% base, 2 rds)",1.1,0,0,0,0,0,0,1.0,0,0,0,2.1,4.3
+Musketeer,Call the Shot,Champion,5,34,234,,1,-100%,100,,"Mark Target (3 rds); -30 DODGE (140% base, 2 rds)",0,0,0,0,0,0,1.4,1.0,0,0,0,2.4,2.4
+Musketeer,Buckshot,Champion,5,34,1+2,,2,-50%,95,2%,Knockback 1 (105% base),3.0,0,0,0,0,0.9,0,0,0,0,0,3.9,7.8
+Musketeer,Sidearm,Champion,5,1234,1234,,1,-10%,75,0%,Random Target,5.1,0,0,0,0,0,0,0,0,0,0,5.1,5.1
+Musketeer,Patch Up,Champion,5,34,1234,yes,1,2-3,,,+38% Healing Received,0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Musketeer,Skeet Shot,Champion,5,1234,1+2+3+4,,4,-100%,95,,Bypass/Remove Stealth; Torch +7; Other Heroes:; Clear Stun; Clear Marked Target; Stress -3 (67% chance),0,0,0,0,0,0,0,0,0,0,0,0,0
+Occultist,Sacrifical Stab,Champion,5,123,123,,1,+0%,80,9%,+35% DMG vs Eldritch,5.7,0,0,0,0,0,0,0,0,0,0,5.7,5.7
+Occultist,Abyssal Artillery,Champion,5,34,3+4,,2,-33%,85,0%,+25% DMG vs Eldritch,3.7,0,0,0,0,0,0,0,0,0,0,3.7,7.4
+Occultist,Weakening Curse,Champion,5,1234,1234,,1,-75%,95,5%,-20% DMG (140% base); -20% PROT (140% base); (3 rds),1.4,0,0,0,0,0,0,1.0,0,0,0,2.4,2.4
+Occultist,Wyrd Reconstruction,Champion,5,1234,1234,yes,1,0-13,,,Bleed (85% base); 3 pt/rd for 3 rds,0,0,0,0,0,0,0,0,4.9,0,0,4.9,4.9
+Occultist,Vulnerability Hex,Champion,5,1234,1234,,1,-90%,95,5%,"Mark Target (3 rds); -20 DODGE (140% base, 3 rds)",0.6,0,0,0,0,0,1.4,1.0,0,0,0,3.0,3.0
+Occultist,Hands from the Abyss,Champion,5,12,123,,1,-50%,90,9%,Torch -5; Stun (150% base),2.9,3.4,0,0,0,0,0,0,0,0,0,6.3,6.3
+Occultist,Daemon's Pull,Champion,5,234,34,,1,-50%,90,5%,Pull 2 (140% base); Clear all Corpses,2.8,0,0,0,0,1.9,0,0,0,0,0,4.7,4.7
+Plague Doctor,Noxious Blast,Champion,5,234,12,,1,-80%,95,5%,"Blight (140% base) 7 pts/rd for 3 rds; -7 ACC (140% base, 3 rds)",1.1,0,13.2,0,0,0,0,1.0,0,0,0,15.3,15.3
+Plague Doctor,Plague Grenade,Champion,5,34,3+4,,2,-90%,95,0%,Blight (140% base); 6 pts/rd for 3 rds,0.5,0,11.3,0,0,0,0,0,0,0,0,11.8,23.7
+Plague Doctor,Blinding Gas,Champion,5,34,3+4,,2,-100%,95,,Stun (140% base),0,2.8,0,0,0,0,0,0,0,0,0,2.8,5.7
+Plague Doctor,Incision,Champion,5,123,12,,1,+0%,85,5%,Bleed (140% base); 4 pts/rd for 3 rds,5.6,0,0,4.3,0,0,0,0,0,0,0,9.9,9.9
+Plague Doctor,Battlefield Medicine,Champion,5,34,1234,yes,1,1-1,,,Cure Blight/Bleed,0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Plague Doctor,Emboldening Vapours,Champion,5,1234,1234,yes,1,,,,+25% DMG; +5 SPD; (1 Battle),0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Plague Doctor,Disorienting Blast,Champion,5,234,234,,1,-100%,95,,Shuffle Single (140% base); Stun (140% base); Clear all Corpses,0,2.8,0,0,0,1.9,0,0,0,0,0,4.7,4.7
+Runaway,Searing Strike,Champion,5,12,123,,1,+0%,85,2%,Burn 5; +35% DMG vs Burning,5.6,0,0,0,7.5,0,0,0,0,0,0,13.1,13.1
+Runaway,Firefly,Champion,5,34,234,,1,-75%,85,3%,"Burn 9; Debuff: -50% Burn Decay (140% base, 1 rd); Torch +6",1.4,0,0,0,13.5,0,0,0,0,0,0,14.9,14.9
+Runaway,Run and Hide,Champion,5,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Runaway,Ransack,Champion,5,1234,1234,,1,-10%,85,2%,Pull 1 (140% base); +10 ACC while Stealthed; Clear all Corpses,5.0,0,0,0,0,1.9,0,0,0,0,0,6.9,6.9
+Runaway,Hearthlight,Champion,5,1234,1+2+3+4,,4,-100%,100,,Bypass Stealth; Remove Stealth; Torch +8,0,0,0,0,0,0,0,0,0,0,0,0,0
+Runaway,Controlled Burn,Champion,5,123,123,,1,-100%,95,,Burn 6; Torch +6; Apply Controlled Burn Debuff (4) to enemy rank,0,0,0,0,9.0,0,0,0,0,0,0,9.0,9.0
+Runaway,Backdraft,Champion,5,123,12,,1,-50%,95,7%,Bypass Guard; Requires Burning Target; Also Deals Damage to Position Behind Target; On Each Target: +25% DMG per Burn Stack; Copy Burn from 1st Target to 2nd Target; Cure 1st Target Burn,2.8,0,0,0,0,0,0,0,0,0,0,2.8,2.8
+Shieldbreaker,Pierce,Champion,5,123,1234,,1,-10%,90,5%,Armor Piercing,6.9,0,0,0,0,0,0,0,0,0,0,6.9,6.9
+Shieldbreaker,Puncture,Champion,5,1234,1234,,1,-50%,90,0%,"Bypass Guard / Break Guard; Can't be Guarded (500% base, 2 rds); Pull 2 (140% base); -3 SPD (140% base, 4 rds)",3.8,0,0,0,0,1.9,0,1.0,0,0,0,6.7,6.7
+Shieldbreaker,Adder's Kiss,Champion,5,1,12,,1,+0%,90,5%,Blight (140% base); 5 pts/rd for 3rds,7.7,0,9.4,0,0,0,0,0,0,0,0,17.1,17.1
+Shieldbreaker,Impale,Champion,5,1,1+2+3+4,,4,-60%,90,-6%,Blight (140% base); 2 pts/rd for 3 rds,2.9,0,3.8,0,0,0,0,0,0,0,0,6.7,26.7
+Shieldbreaker,Expose,Champion,5,123,123,,1,-40%,85,2.5%,"Bypass/Remove Stealth; +10% Crits Received (140% base, 3 rds); -8 SPD (140% base, 4 rds)",4.6,0,0,0,0,0,0,1.0,0,0,0,5.6,5.6
+Shieldbreaker,Captivate,Champion,5,23,23,,1,-25%,85,4%,+60% DMG vs Marked; Blight (140% base) 5 pts/rd for 3 rds,5.7,0,9.4,0,0,0,0,0,0,0,0,15.1,15.1
+Shieldbreaker,Serpent Sway,Champion,5,123,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Vestal,Mace Bash,Champion,5,12,12,,1,+0%,85,0%,+35% DMG vs Unholy,6.0,0,0,0,0,0,0,0,0,0,0,6.0,6.0
+Vestal,Judgement,Champion,5,34,1234,,1,-25%,85,5%,,4.6,0,0,0,0,0,0,0,0,0,0,4.6,4.6
+Vestal,Dazzling Light,Champion,5,234,123,,1,-75%,90,5%,Torch +6; Stun (140% base),1.5,2.8,0,0,0,0,0,0,0,0,0,4.4,4.4
+Vestal,Divine Grace,Champion,5,34,1234,yes,1,4-5,,,,0,0,0,0,0,0,0,0,3.4,0,0,3.4,3.4
+Vestal,Divine Comfort,Champion,5,234,1+2+3+4,yes,4,1-3,,,,0,0,0,0,0,0,0,0,1.5,0,0,1.5,6.0
+Vestal,Illumination,Champion,5,123,1234,,1,-75%,90,,"Bypass/Remove Stealth; Torch +10; -30 DODGE (140% base, 4 rds)",1.5,0,0,0,0,0,0,1.0,0,0,0,2.5,2.5
+Vestal,Hand of Light,Champion,5,12,123,,1,-50%,85,1%,+35% DMG vs Unholy,3.0,0,0,0,0,0,0,0,0,0,0,3.0,3.0

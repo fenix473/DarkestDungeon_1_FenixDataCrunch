@@ -1,0 +1,191 @@
+dungeon,monster,level,category,type,native_to_dungeon,conditional_spawn,damage_type,moves,danger_pos1,danger_pos2,danger_pos3,danger_pos4,best_move_pos1,best_move_pos2,best_move_pos3,best_move_pos4,targets_your_pos1,targets_your_pos2,targets_your_pos3,targets_your_pos4,primary_threat,primary_score,secondary_threat,secondary_score,threat_damage,threat_stress,threat_stun,threat_blight,threat_bleed,threat_disease,threat_move,threat_mark,threat_debuff,threat_torch,threat_support,danger_points,overall_danger,move_data
+Ruins,Bone Arbalest,Apprentice,Common,Unholy,yes,,mixed,2,3,3,5,5,Bayonet Jab,Bayonet Jab,Quarrel,Quarrel,3,5,5,5,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,4.4,1,wiki
+Ruins,Bone Courtier,Apprentice,Common,Unholy,yes,,mixed,2,1,5,5,5,Knife in The Dark,Tempting Goblet,Tempting Goblet,Tempting Goblet,5,5,5,5,stress,5,damage,1,1,5,0,0,0,0,0,0,0,0,0,16.6,3,wiki
+Ruins,Bone Defender,Apprentice,Common,Unholy,yes,,melee,3,5,5,2,2,Dead Weight,Dead Weight,Clumsy Axeblade,Clumsy Axeblade,5,5,0,0,damage,5,stun,2,5,0,2,0,0,0,1,0,0,0,0,4.1,1,wiki
+Ruins,Bone Soldier,Apprentice,Common,Unholy,yes,,melee,2,5,5,5,2,Graveyard Slash,Graveyard Slash,Graveyard Slash,Graveyard Stumble,5,5,5,0,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,4.7,1,wiki
+Ruins,Large Pew,Apprentice,Boss / boss fight,Carpentry,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Ruins,Medium Pew,Apprentice,Boss / boss fight,Carpentry,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Ruins,Necromancer,Apprentice,Boss / boss fight,Unholy/Eldritch,yes,,mixed,3,5,5,5,5,Six Feet Under,Six Feet Under,Six Feet Under,Six Feet Under,5,5,5,5,stress,5,support,2,1,5,0,0,0,0,0,0,0,0,2,88.9,5,wiki
+Ruins,Prophet,Apprentice,Boss / boss fight,Unholy,yes,,ranged,4,5,5,5,5,Rubble of Ruin,Rubble of Ruin,Rubble of Ruin,Rubble of Ruin,5,5,5,5,damage,5,stress,3,5,3,1,1,0,0,0,0,0,0,0,28.0,4,wiki
+Ruins,Small Pew,Apprentice,Boss / boss fight,Carpentry,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Ruins,Adder,Apprentice,Common,Beast,,yes,mixed,3,5,5,5,5,Adder's Fang,Adder's Fang,Adder's Fang,Adder's Fang,5,5,5,5,damage,5,blight,4,5,0,1,4,0,0,0,0,0,0,0,8.9,2,wiki
+Ruins,Bone Rabble,Apprentice,Common,Unholy,,,melee,2,5,5,5,3,Bump in the Night,Bump in the Night,Bump in the Night,Tic-Toc,5,5,0,0,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,2.2,1,wiki
+Ruins,Brigand Bloodletter,Apprentice,Common,Human,,,mixed,3,5,5,2,2,Rain of Whips,Rain of Whips,Punishment,Punishment,5,5,5,5,stress,5,damage,2,2,5,0,0,2,0,1,0,0,0,0,25.5,4,wiki
+Ruins,Brigand Cutthroat,Apprentice,Common,Human,,,melee,4,5,5,5,1,Slice And Dice,Slice And Dice,Slice And Dice,Harmless Poke,5,5,5,5,damage,5,debuff,1,5,0,0,0,1,0,1,0,1,0,0,7.7,2,wiki
+Ruins,Brigand Fusilier,Apprentice,Common,Human,,,mixed,2,1,5,5,5,Rushed Shot,Blanket Fire,Blanket Fire,Blanket Fire,5,5,5,5,damage,5,debuff,3,5,0,0,0,0,0,0,0,3,0,0,8.8,2,wiki
+Ruins,Cultist Acolyte,Apprentice,Common,Human,,,ranged,3,5,5,5,5,Stressful Incantation,Stressful Incantation,Stressful Incantation,Stressful Incantation,5,5,5,5,stress,5,damage,1,1,5,0,0,0,0,1,0,0,1,0,13.9,3,wiki
+Ruins,Cultist Brawler,Apprentice,Common,Human,,,melee,2,5,5,1,1,Rend for the Old Gods,Rend for the Old Gods,Stumbling Scratch,Stumbling Scratch,5,5,0,0,damage,5,bleed,3,5,0,0,0,3,0,0,0,2,0,0,4.3,1,wiki
+Ruins,Gatekeeper,Apprentice,Common,Bloodsucker,,yes,ranged,2,5,5,5,5,Elusive Exit,Elusive Exit,Elusive Exit,Elusive Exit,5,5,5,5,stress,5,support,4,1,5,0,0,0,0,1,1,0,0,4,72.9,5,wiki
+Ruins,Madman,Apprentice,Common,Human,,,ranged,2,5,5,5,5,Doomsay,Doomsay,Doomsay,Doomsay,5,5,5,5,stress,5,debuff,1,1,5,0,0,0,0,0,0,1,0,0,22.4,3,wiki
+Ruins,Maggot,Apprentice,Common,Beast,,,melee,1,5,5,5,5,Grave Nibble,Grave Nibble,Grave Nibble,Grave Nibble,5,5,5,5,stress,5,damage,3,3,5,1,0,0,0,0,0,0,0,0,5.5,1,wiki
+Ruins,Pliskin,Apprentice,Common,Beast,,yes,mixed,2,5,5,2,2,Infuse,Infuse,Venomous Gleek,Venomous Gleek,5,5,2,2,blight,5,damage,4,4,0,0,5,0,0,0,0,0,0,0,8.3,2,wiki
+Ruins,Rattler,Apprentice,Common,Beast,,yes,mixed,4,5,5,5,2,Snakebite,Snakebite,Snakebite,Warning Rattle,5,5,5,1,damage,5,support,4,5,0,0,0,3,0,0,0,0,0,4,7.8,2,wiki
+Ruins,Spitter,Apprentice,Common,Beast,,,mixed,2,2,2,5,5,Bite,Bite,Spit,Spit,5,5,5,5,damage,5,blight,2,5,0,0,2,0,0,0,0,1,0,0,5.7,1,wiki
+Ruins,Supplicant,Apprentice,Common,Bloodsucker,,yes,melee,2,5,5,5,5,Predigestion,Predigestion,Predigestion,Predigestion,5,5,5,5,damage,5,blight,5,5,0,0,5,0,0,0,0,1,0,0,5.7,1,wiki
+Ruins,Sycophant,Apprentice,Common,Bloodsucker,,yes,mixed,2,5,5,5,5,Maddening Whine,Maddening Whine,Maddening Whine,Maddening Whine,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,9.1,2,wiki
+Ruins,Webber,Apprentice,Common,Beast,,,mixed,2,5,5,5,5,Web,Web,Web,Web,5,5,5,5,mark,5,damage,5,5,0,3,4,0,0,0,5,3,0,0,4.2,1,wiki
+Ruins,Collected Highwayman,Apprentice,Boss / boss fight,Eldritch,,yes,melee,1,5,5,5,5,Headhunt,Headhunt,Headhunt,Headhunt,5,5,5,5,damage,5,bleed,2,5,0,0,0,2,0,0,0,0,0,0,10.4,2,wiki
+Ruins,Collected Man-at-Arms,Apprentice,Boss / boss fight,Eldritch,,yes,melee,2,5,5,5,5,Head Knocker,Head Knocker,Head Knocker,Head Knocker,5,5,5,5,damage,5,support,4,5,0,1,0,0,0,0,0,0,0,4,5.8,1,wiki
+Ruins,Collected Vestal,Apprentice,Boss / boss fight,Eldritch,,yes,ranged,3,5,5,5,5,Head Rush,Head Rush,Head Rush,Head Rush,5,5,5,5,stress,5,support,3,2,5,0,0,0,0,0,0,0,0,3,12.7,3,wiki
+Ruins,Pyre,Apprentice,Boss / boss fight,Unholy/Wood,,yes,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Ruins,Shambler,Apprentice,Boss / boss fight,Eldritch,,yes,mixed,3,5,5,5,5,Obdurous Advancement,Obdurous Advancement,Obdurous Advancement,Obdurous Advancement,5,5,5,5,stress,5,support,4,1,5,0,2,2,0,1,0,0,0,4,43.6,4,wiki
+Ruins,Shambler Tentacle,Apprentice,Boss / boss fight,Eldritch,,yes,melee,1,5,5,5,5,Clapperclaw,Clapperclaw,Clapperclaw,Clapperclaw,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,10.7,2,wiki
+Ruins,The Collector,Apprentice,Boss / boss fight,Human/Eldritch,,yes,mixed,3,5,5,5,5,Show Collection,Show Collection,Show Collection,Show Collection,5,5,5,5,stress,5,support,2,2,5,0,0,1,0,0,1,0,0,2,16.7,3,wiki
+Ruins,The Fanatic,Apprentice,Boss / boss fight,Human,,yes,melee,6,5,5,5,5,Fury of the Righteous,Fury of the Righteous,Fury of the Righteous,Fury of the Righteous,5,5,5,5,damage,5,stress,5,5,5,1,0,2,0,1,1,1,0,0,36.6,4,wiki
+Ruins,Thing From The Stars,Apprentice,Boss / boss fight,Eldritch,,yes,mixed,6,5,5,5,5,Return to the Stars,Return to the Stars,Return to the Stars,Return to the Stars,5,5,3,3,support,5,stress,3,1,3,1,2,0,0,0,0,1,0,5,45.7,5,wiki
+Weald,Ectoplasm,Apprentice,Common,Eldritch,yes,,melee,3,5,5,5,5,Ectoplasmic Profusion,Ectoplasmic Profusion,Ectoplasmic Profusion,Ectoplasmic Profusion,5,5,5,5,stress,5,support,4,1,5,0,0,0,0,0,0,0,0,4,65.2,5,wiki
+Weald,Fungal Artillery,Apprentice,Common,Human/Eldritch,yes,,mixed,3,3,3,5,5,Escape Cloud,Escape Cloud,Rain of Blight,Rain of Blight,4,4,5,5,blight,5,damage,2,2,0,0,5,0,0,0,1,1,0,0,8.4,2,wiki
+Weald,Fungal Scratcher,Apprentice,Common,Human/Eldritch,yes,,melee,3,5,5,2,2,Rend The Marked,Rend The Marked,Harmless Swipe,Harmless Swipe,5,5,0,0,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,3.4,1,wiki
+Weald,Large Ectoplasm,Apprentice,Common,Eldritch,yes,,melee,3,5,5,5,5,Cytokinesis,Cytokinesis,Cytokinesis,Cytokinesis,5,5,5,5,support,5,damage,4,4,0,1,0,0,0,0,0,0,0,5,9.7,2,wiki
+Weald,Rabid Gnasher,Apprentice,Common,Beast,yes,,melee,1,5,5,5,5,Rabid Rush,Rabid Rush,Rabid Rush,Rabid Rush,5,5,5,5,damage,5,bleed,4,5,0,0,0,4,0,0,0,0,0,0,3.2,1,wiki
+Weald,Barrel O' Bombs,Apprentice,Boss / boss fight,Carpentry,yes,,melee,1,5,5,5,5,Riposte,Riposte,Riposte,Riposte,5,5,5,5,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,7.4,2,wiki
+Weald,Brigand Matchman,Apprentice,Boss / boss fight,Human,yes,,melee,2,5,5,5,5,Hot Shot,Hot Shot,Hot Shot,Hot Shot,5,5,5,5,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,3.1,1,wiki
+Weald,Brigand Pounder,Apprentice,Boss / boss fight,Ironwork,yes,,ranged,3,5,5,5,5,BOOOOOOOM!***,BOOOOOOOM!***,BOOOOOOOM!***,BOOOOOOOM!***,5,5,5,5,damage,5,stress,4,5,4,0,0,0,0,0,0,0,0,1,108.9,5,wiki
+Weald,Cauldron,Apprentice,Boss / boss fight,Crockery,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Weald,Hag,Apprentice,Boss / boss fight,Human,yes,,mixed,4,5,5,5,5,Season to Perfection**,Season to Perfection**,Season to Perfection**,Season to Perfection**,5,5,5,5,damage,5,stress,5,5,5,0,0,0,0,0,0,1,0,0,12.0,3,wiki
+Weald,Shrieker,Apprentice,Boss / boss fight,Eldritch/Beast,yes,yes,mixed,5,5,5,5,5,Shrieking Flight*,Shrieking Flight*,Shrieking Flight*,Shrieking Flight*,5,5,5,5,stress,5,damage,1,1,5,0,0,1,0,0,0,1,0,0,164.0,5,wiki
+Weald,Shrieker's Nest,Apprentice,Boss / boss fight,Thatchery,yes,yes,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Weald,Adder,Apprentice,Common,Beast,,yes,mixed,3,5,5,5,5,Adder's Fang,Adder's Fang,Adder's Fang,Adder's Fang,5,5,5,5,damage,5,blight,4,5,0,1,4,0,0,0,0,0,0,0,8.9,2,wiki
+Weald,Bone Rabble,Apprentice,Common,Unholy,,,melee,2,5,5,5,3,Bump in the Night,Bump in the Night,Bump in the Night,Tic-Toc,5,5,0,0,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,2.2,1,wiki
+Weald,Brigand Bloodletter,Apprentice,Common,Human,,,mixed,3,5,5,2,2,Rain of Whips,Rain of Whips,Punishment,Punishment,5,5,5,5,stress,5,damage,2,2,5,0,0,2,0,1,0,0,0,0,25.5,4,wiki
+Weald,Brigand Cutthroat,Apprentice,Common,Human,,,melee,4,5,5,5,1,Slice And Dice,Slice And Dice,Slice And Dice,Harmless Poke,5,5,5,5,damage,5,debuff,1,5,0,0,0,1,0,1,0,1,0,0,7.7,2,wiki
+Weald,Brigand Fusilier,Apprentice,Common,Human,,,mixed,2,1,5,5,5,Rushed Shot,Blanket Fire,Blanket Fire,Blanket Fire,5,5,5,5,damage,5,debuff,3,5,0,0,0,0,0,0,0,3,0,0,8.8,2,wiki
+Weald,Cultist Acolyte,Apprentice,Common,Human,,,ranged,3,5,5,5,5,Stressful Incantation,Stressful Incantation,Stressful Incantation,Stressful Incantation,5,5,5,5,stress,5,damage,1,1,5,0,0,0,0,1,0,0,1,0,13.9,3,wiki
+Weald,Cultist Brawler,Apprentice,Common,Human,,,melee,2,5,5,1,1,Rend for the Old Gods,Rend for the Old Gods,Stumbling Scratch,Stumbling Scratch,5,5,0,0,damage,5,bleed,3,5,0,0,0,3,0,0,0,2,0,0,4.3,1,wiki
+Weald,Gatekeeper,Apprentice,Common,Bloodsucker,,yes,ranged,2,5,5,5,5,Elusive Exit,Elusive Exit,Elusive Exit,Elusive Exit,5,5,5,5,stress,5,support,4,1,5,0,0,0,0,1,1,0,0,4,72.9,5,wiki
+Weald,Madman,Apprentice,Common,Human,,,ranged,2,5,5,5,5,Doomsay,Doomsay,Doomsay,Doomsay,5,5,5,5,stress,5,debuff,1,1,5,0,0,0,0,0,0,1,0,0,22.4,3,wiki
+Weald,Maggot,Apprentice,Common,Beast,,,melee,1,5,5,5,5,Grave Nibble,Grave Nibble,Grave Nibble,Grave Nibble,5,5,5,5,stress,5,damage,3,3,5,1,0,0,0,0,0,0,0,0,5.5,1,wiki
+Weald,Pliskin,Apprentice,Common,Beast,,yes,mixed,2,5,5,2,2,Infuse,Infuse,Venomous Gleek,Venomous Gleek,5,5,2,2,blight,5,damage,4,4,0,0,5,0,0,0,0,0,0,0,8.3,2,wiki
+Weald,Rattler,Apprentice,Common,Beast,,yes,mixed,4,5,5,5,2,Snakebite,Snakebite,Snakebite,Warning Rattle,5,5,5,1,damage,5,support,4,5,0,0,0,3,0,0,0,0,0,4,7.8,2,wiki
+Weald,Spitter,Apprentice,Common,Beast,,,mixed,2,2,2,5,5,Bite,Bite,Spit,Spit,5,5,5,5,damage,5,blight,2,5,0,0,2,0,0,0,0,1,0,0,5.7,1,wiki
+Weald,Supplicant,Apprentice,Common,Bloodsucker,,yes,melee,2,5,5,5,5,Predigestion,Predigestion,Predigestion,Predigestion,5,5,5,5,damage,5,blight,5,5,0,0,5,0,0,0,0,1,0,0,5.7,1,wiki
+Weald,Sycophant,Apprentice,Common,Bloodsucker,,yes,mixed,2,5,5,5,5,Maddening Whine,Maddening Whine,Maddening Whine,Maddening Whine,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,9.1,2,wiki
+Weald,Webber,Apprentice,Common,Beast,,,mixed,2,5,5,5,5,Web,Web,Web,Web,5,5,5,5,mark,5,damage,5,5,0,3,4,0,0,0,5,3,0,0,4.2,1,wiki
+Weald,Collected Highwayman,Apprentice,Boss / boss fight,Eldritch,,yes,melee,1,5,5,5,5,Headhunt,Headhunt,Headhunt,Headhunt,5,5,5,5,damage,5,bleed,2,5,0,0,0,2,0,0,0,0,0,0,10.4,2,wiki
+Weald,Collected Man-at-Arms,Apprentice,Boss / boss fight,Eldritch,,yes,melee,2,5,5,5,5,Head Knocker,Head Knocker,Head Knocker,Head Knocker,5,5,5,5,damage,5,support,4,5,0,1,0,0,0,0,0,0,0,4,5.8,1,wiki
+Weald,Collected Vestal,Apprentice,Boss / boss fight,Eldritch,,yes,ranged,3,5,5,5,5,Head Rush,Head Rush,Head Rush,Head Rush,5,5,5,5,stress,5,support,3,2,5,0,0,0,0,0,0,0,0,3,12.7,3,wiki
+Weald,Pyre,Apprentice,Boss / boss fight,Unholy/Wood,,yes,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Weald,Shambler,Apprentice,Boss / boss fight,Eldritch,,yes,mixed,3,5,5,5,5,Obdurous Advancement,Obdurous Advancement,Obdurous Advancement,Obdurous Advancement,5,5,5,5,stress,5,support,4,1,5,0,2,2,0,1,0,0,0,4,43.6,4,wiki
+Weald,Shambler Tentacle,Apprentice,Boss / boss fight,Eldritch,,yes,melee,1,5,5,5,5,Clapperclaw,Clapperclaw,Clapperclaw,Clapperclaw,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,10.7,2,wiki
+Weald,The Collector,Apprentice,Boss / boss fight,Human/Eldritch,,yes,mixed,3,5,5,5,5,Show Collection,Show Collection,Show Collection,Show Collection,5,5,5,5,stress,5,support,2,2,5,0,0,1,0,0,1,0,0,2,16.7,3,wiki
+Weald,The Fanatic,Apprentice,Boss / boss fight,Human,,yes,melee,6,5,5,5,5,Fury of the Righteous,Fury of the Righteous,Fury of the Righteous,Fury of the Righteous,5,5,5,5,damage,5,stress,5,5,5,1,0,2,0,1,1,1,0,0,36.6,4,wiki
+Weald,Thing From The Stars,Apprentice,Boss / boss fight,Eldritch,,yes,mixed,6,5,5,5,5,Return to the Stars,Return to the Stars,Return to the Stars,Return to the Stars,5,5,3,3,support,5,stress,3,1,3,1,2,0,0,0,0,1,0,5,45.7,5,wiki
+Warrens,Carrion Eater,Apprentice,Common,Beast,yes,,melee,1,5,5,5,5,Munch,Munch,Munch,Munch,5,5,5,0,damage,5,blight,3,5,0,0,3,0,0,0,0,0,0,0,3.5,1,wiki
+Warrens,Swine Chopper,Apprentice,Common,Beast/Human,yes,,mixed,2,5,5,3,3,Butcher Cut,Butcher Cut,Ball And Chain,Ball And Chain,5,5,5,3,damage,5,bleed,3,5,0,1,0,3,0,1,0,0,0,0,7.2,2,wiki
+Warrens,Swine Drummer,Apprentice,Common,Beast/Human,yes,,ranged,2,5,5,5,5,Drum of Doom,Drum of Doom,Drum of Doom,Drum of Doom,5,5,5,5,stress,5,damage,1,1,5,0,0,0,0,0,1,1,0,0,14.9,3,wiki
+Warrens,Swine Slasher,Apprentice,Common,Beast/Human,yes,,melee,1,5,5,5,5,Hook Where It Hurts,Hook Where It Hurts,Hook Where It Hurts,Hook Where It Hurts,5,5,5,0,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,4.5,1,wiki
+Warrens,Swine Wretch,Apprentice,Common,Beast,yes,,ranged,1,5,5,5,5,Vomit,Vomit,Vomit,Vomit,5,5,5,5,stress,5,damage,1,1,5,0,0,0,0,0,0,0,0,0,9.1,2,wiki
+Warrens,Swine Prince,Apprentice,Boss / boss fight,Beast,yes,,melee,4,5,5,5,5,Enraged Destruction*,Enraged Destruction*,Enraged Destruction*,Enraged Destruction*,5,5,5,5,damage,5,stun,1,5,0,1,0,0,0,0,0,0,0,0,31.3,4,wiki
+Warrens,Wilbur,Apprentice,Boss / boss fight,Beast,yes,,ranged,4,5,3,3,3,Squeal,End These Two,End These Two,End These Two,5,5,5,5,stun,5,damage,4,4,0,5,0,0,0,0,4,0,0,0,9.0,2,wiki
+Warrens,Adder,Apprentice,Common,Beast,,yes,mixed,3,5,5,5,5,Adder's Fang,Adder's Fang,Adder's Fang,Adder's Fang,5,5,5,5,damage,5,blight,4,5,0,1,4,0,0,0,0,0,0,0,8.9,2,wiki
+Warrens,Bone Rabble,Apprentice,Common,Unholy,,,melee,2,5,5,5,3,Bump in the Night,Bump in the Night,Bump in the Night,Tic-Toc,5,5,0,0,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,2.2,1,wiki
+Warrens,Brigand Bloodletter,Apprentice,Common,Human,,,mixed,3,5,5,2,2,Rain of Whips,Rain of Whips,Punishment,Punishment,5,5,5,5,stress,5,damage,2,2,5,0,0,2,0,1,0,0,0,0,25.5,4,wiki
+Warrens,Brigand Cutthroat,Apprentice,Common,Human,,,melee,4,5,5,5,1,Slice And Dice,Slice And Dice,Slice And Dice,Harmless Poke,5,5,5,5,damage,5,debuff,1,5,0,0,0,1,0,1,0,1,0,0,7.7,2,wiki
+Warrens,Brigand Fusilier,Apprentice,Common,Human,,,mixed,2,1,5,5,5,Rushed Shot,Blanket Fire,Blanket Fire,Blanket Fire,5,5,5,5,damage,5,debuff,3,5,0,0,0,0,0,0,0,3,0,0,8.8,2,wiki
+Warrens,Cultist Acolyte,Apprentice,Common,Human,,,ranged,3,5,5,5,5,Stressful Incantation,Stressful Incantation,Stressful Incantation,Stressful Incantation,5,5,5,5,stress,5,damage,1,1,5,0,0,0,0,1,0,0,1,0,13.9,3,wiki
+Warrens,Cultist Brawler,Apprentice,Common,Human,,,melee,2,5,5,1,1,Rend for the Old Gods,Rend for the Old Gods,Stumbling Scratch,Stumbling Scratch,5,5,0,0,damage,5,bleed,3,5,0,0,0,3,0,0,0,2,0,0,4.3,1,wiki
+Warrens,Gatekeeper,Apprentice,Common,Bloodsucker,,yes,ranged,2,5,5,5,5,Elusive Exit,Elusive Exit,Elusive Exit,Elusive Exit,5,5,5,5,stress,5,support,4,1,5,0,0,0,0,1,1,0,0,4,72.9,5,wiki
+Warrens,Madman,Apprentice,Common,Human,,,ranged,2,5,5,5,5,Doomsay,Doomsay,Doomsay,Doomsay,5,5,5,5,stress,5,debuff,1,1,5,0,0,0,0,0,0,1,0,0,22.4,3,wiki
+Warrens,Maggot,Apprentice,Common,Beast,,,melee,1,5,5,5,5,Grave Nibble,Grave Nibble,Grave Nibble,Grave Nibble,5,5,5,5,stress,5,damage,3,3,5,1,0,0,0,0,0,0,0,0,5.5,1,wiki
+Warrens,Pliskin,Apprentice,Common,Beast,,yes,mixed,2,5,5,2,2,Infuse,Infuse,Venomous Gleek,Venomous Gleek,5,5,2,2,blight,5,damage,4,4,0,0,5,0,0,0,0,0,0,0,8.3,2,wiki
+Warrens,Rattler,Apprentice,Common,Beast,,yes,mixed,4,5,5,5,2,Snakebite,Snakebite,Snakebite,Warning Rattle,5,5,5,1,damage,5,support,4,5,0,0,0,3,0,0,0,0,0,4,7.8,2,wiki
+Warrens,Spitter,Apprentice,Common,Beast,,,mixed,2,2,2,5,5,Bite,Bite,Spit,Spit,5,5,5,5,damage,5,blight,2,5,0,0,2,0,0,0,0,1,0,0,5.7,1,wiki
+Warrens,Supplicant,Apprentice,Common,Bloodsucker,,yes,melee,2,5,5,5,5,Predigestion,Predigestion,Predigestion,Predigestion,5,5,5,5,damage,5,blight,5,5,0,0,5,0,0,0,0,1,0,0,5.7,1,wiki
+Warrens,Sycophant,Apprentice,Common,Bloodsucker,,yes,mixed,2,5,5,5,5,Maddening Whine,Maddening Whine,Maddening Whine,Maddening Whine,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,9.1,2,wiki
+Warrens,Webber,Apprentice,Common,Beast,,,mixed,2,5,5,5,5,Web,Web,Web,Web,5,5,5,5,mark,5,damage,5,5,0,3,4,0,0,0,5,3,0,0,4.2,1,wiki
+Warrens,Collected Highwayman,Apprentice,Boss / boss fight,Eldritch,,yes,melee,1,5,5,5,5,Headhunt,Headhunt,Headhunt,Headhunt,5,5,5,5,damage,5,bleed,2,5,0,0,0,2,0,0,0,0,0,0,10.4,2,wiki
+Warrens,Collected Man-at-Arms,Apprentice,Boss / boss fight,Eldritch,,yes,melee,2,5,5,5,5,Head Knocker,Head Knocker,Head Knocker,Head Knocker,5,5,5,5,damage,5,support,4,5,0,1,0,0,0,0,0,0,0,4,5.8,1,wiki
+Warrens,Collected Vestal,Apprentice,Boss / boss fight,Eldritch,,yes,ranged,3,5,5,5,5,Head Rush,Head Rush,Head Rush,Head Rush,5,5,5,5,stress,5,support,3,2,5,0,0,0,0,0,0,0,0,3,12.7,3,wiki
+Warrens,Pyre,Apprentice,Boss / boss fight,Unholy/Wood,,yes,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Warrens,Shambler,Apprentice,Boss / boss fight,Eldritch,,yes,mixed,3,5,5,5,5,Obdurous Advancement,Obdurous Advancement,Obdurous Advancement,Obdurous Advancement,5,5,5,5,stress,5,support,4,1,5,0,2,2,0,1,0,0,0,4,43.6,4,wiki
+Warrens,Shambler Tentacle,Apprentice,Boss / boss fight,Eldritch,,yes,melee,1,5,5,5,5,Clapperclaw,Clapperclaw,Clapperclaw,Clapperclaw,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,10.7,2,wiki
+Warrens,The Collector,Apprentice,Boss / boss fight,Human/Eldritch,,yes,mixed,3,5,5,5,5,Show Collection,Show Collection,Show Collection,Show Collection,5,5,5,5,stress,5,support,2,2,5,0,0,1,0,0,1,0,0,2,16.7,3,wiki
+Warrens,The Fanatic,Apprentice,Boss / boss fight,Human,,yes,melee,6,5,5,5,5,Fury of the Righteous,Fury of the Righteous,Fury of the Righteous,Fury of the Righteous,5,5,5,5,damage,5,stress,5,5,5,1,0,2,0,1,1,1,0,0,36.6,4,wiki
+Warrens,Thing From The Stars,Apprentice,Boss / boss fight,Eldritch,,yes,mixed,6,5,5,5,5,Return to the Stars,Return to the Stars,Return to the Stars,Return to the Stars,5,5,3,3,support,5,stress,3,1,3,1,2,0,0,0,0,1,0,5,45.7,5,wiki
+Cove,Deep Stinger,Apprentice,Common,Eldritch,yes,,melee,2,5,5,5,5,Salty Gouge,Salty Gouge,Salty Gouge,Salty Gouge,5,5,5,5,bleed,5,damage,4,4,0,2,0,5,0,0,0,2,0,0,7.0,2,wiki
+Cove,Drowned Thrall,Apprentice,Common,Unholy/Eldritch,yes,,melee,2,5,5,5,5,The Revenge,The Revenge,The Revenge,The Revenge,5,5,5,5,damage,5,stress,3,5,3,0,0,0,0,0,0,0,0,0,40.9,4,wiki
+Cove,Pelagic Grouper,Apprentice,Common,Eldritch,yes,,melee,2,5,5,4,4,Seaward Slash,Seaward Slash,Spearfishing,Spearfishing,5,5,4,4,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,5.5,1,wiki
+Cove,Pelagic Guardian,Apprentice,Common,Eldritch,yes,,melee,2,5,5,5,5,Octocestus,Octocestus,Octocestus,Octocestus,5,5,0,0,support,5,damage,4,4,0,0,0,4,0,0,0,0,0,5,5.9,1,wiki
+Cove,Pelagic Shaman,Apprentice,Common,Eldritch,yes,,mixed,4,1,5,5,5,Ceremonial Cut,Stress Wave,Stress Wave,Stress Wave,5,5,5,5,stress,5,support,2,1,5,0,0,0,0,0,0,0,0,2,16.5,3,wiki
+Cove,Sea Maggot,Apprentice,Common,Eldritch,yes,,melee,1,5,5,5,5,Brine,Brine,Brine,Brine,5,5,5,5,damage,5,debuff,2,5,0,0,0,0,0,0,0,2,0,0,2.5,1,wiki
+Cove,Drowned Anchorman,Apprentice,Boss / boss fight,Unholy,yes,,melee,1,5,0,0,0,Heave to!,,,,5,0,0,0,move,5,stun,1,0,0,1,0,0,0,5,0,0,0,0,0.7,1,wiki
+Cove,Drowned Crew,Apprentice,Boss / boss fight,Unholy,yes,,mixed,4,5,5,5,5,Drink with the Dead,Drink with the Dead,Drink with the Dead,Drink with the Dead,4,5,5,5,stress,5,support,4,3,5,0,0,2,0,1,0,1,0,4,9.1,2,wiki
+Cove,Siren,Apprentice,Boss / boss fight,Eldritch,yes,,ranged,4,5,5,5,5,Pressure Crash,Pressure Crash,Pressure Crash,Pressure Crash,5,5,5,5,stress,5,bleed,1,1,5,0,0,1,0,0,0,0,0,0,36.3,4,wiki
+Cove,Adder,Apprentice,Common,Beast,,yes,mixed,3,5,5,5,5,Adder's Fang,Adder's Fang,Adder's Fang,Adder's Fang,5,5,5,5,damage,5,blight,4,5,0,1,4,0,0,0,0,0,0,0,8.9,2,wiki
+Cove,Bone Rabble,Apprentice,Common,Unholy,,,melee,2,5,5,5,3,Bump in the Night,Bump in the Night,Bump in the Night,Tic-Toc,5,5,0,0,damage,5,,0,5,0,0,0,0,0,0,0,0,0,0,2.2,1,wiki
+Cove,Brigand Bloodletter,Apprentice,Common,Human,,,mixed,3,5,5,2,2,Rain of Whips,Rain of Whips,Punishment,Punishment,5,5,5,5,stress,5,damage,2,2,5,0,0,2,0,1,0,0,0,0,25.5,4,wiki
+Cove,Brigand Cutthroat,Apprentice,Common,Human,,,melee,4,5,5,5,1,Slice And Dice,Slice And Dice,Slice And Dice,Harmless Poke,5,5,5,5,damage,5,debuff,1,5,0,0,0,1,0,1,0,1,0,0,7.7,2,wiki
+Cove,Brigand Fusilier,Apprentice,Common,Human,,,mixed,2,1,5,5,5,Rushed Shot,Blanket Fire,Blanket Fire,Blanket Fire,5,5,5,5,damage,5,debuff,3,5,0,0,0,0,0,0,0,3,0,0,8.8,2,wiki
+Cove,Cultist Acolyte,Apprentice,Common,Human,,,ranged,3,5,5,5,5,Stressful Incantation,Stressful Incantation,Stressful Incantation,Stressful Incantation,5,5,5,5,stress,5,damage,1,1,5,0,0,0,0,1,0,0,1,0,13.9,3,wiki
+Cove,Cultist Brawler,Apprentice,Common,Human,,,melee,2,5,5,1,1,Rend for the Old Gods,Rend for the Old Gods,Stumbling Scratch,Stumbling Scratch,5,5,0,0,damage,5,bleed,3,5,0,0,0,3,0,0,0,2,0,0,4.3,1,wiki
+Cove,Gatekeeper,Apprentice,Common,Bloodsucker,,yes,ranged,2,5,5,5,5,Elusive Exit,Elusive Exit,Elusive Exit,Elusive Exit,5,5,5,5,stress,5,support,4,1,5,0,0,0,0,1,1,0,0,4,72.9,5,wiki
+Cove,Madman,Apprentice,Common,Human,,,ranged,2,5,5,5,5,Doomsay,Doomsay,Doomsay,Doomsay,5,5,5,5,stress,5,debuff,1,1,5,0,0,0,0,0,0,1,0,0,22.4,3,wiki
+Cove,Maggot,Apprentice,Common,Beast,,,melee,1,5,5,5,5,Grave Nibble,Grave Nibble,Grave Nibble,Grave Nibble,5,5,5,5,stress,5,damage,3,3,5,1,0,0,0,0,0,0,0,0,5.5,1,wiki
+Cove,Pliskin,Apprentice,Common,Beast,,yes,mixed,2,5,5,2,2,Infuse,Infuse,Venomous Gleek,Venomous Gleek,5,5,2,2,blight,5,damage,4,4,0,0,5,0,0,0,0,0,0,0,8.3,2,wiki
+Cove,Rattler,Apprentice,Common,Beast,,yes,mixed,4,5,5,5,2,Snakebite,Snakebite,Snakebite,Warning Rattle,5,5,5,1,damage,5,support,4,5,0,0,0,3,0,0,0,0,0,4,7.8,2,wiki
+Cove,Spitter,Apprentice,Common,Beast,,,mixed,2,2,2,5,5,Bite,Bite,Spit,Spit,5,5,5,5,damage,5,blight,2,5,0,0,2,0,0,0,0,1,0,0,5.7,1,wiki
+Cove,Supplicant,Apprentice,Common,Bloodsucker,,yes,melee,2,5,5,5,5,Predigestion,Predigestion,Predigestion,Predigestion,5,5,5,5,damage,5,blight,5,5,0,0,5,0,0,0,0,1,0,0,5.7,1,wiki
+Cove,Sycophant,Apprentice,Common,Bloodsucker,,yes,mixed,2,5,5,5,5,Maddening Whine,Maddening Whine,Maddening Whine,Maddening Whine,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,9.1,2,wiki
+Cove,Webber,Apprentice,Common,Beast,,,mixed,2,5,5,5,5,Web,Web,Web,Web,5,5,5,5,mark,5,damage,5,5,0,3,4,0,0,0,5,3,0,0,4.2,1,wiki
+Cove,Collected Highwayman,Apprentice,Boss / boss fight,Eldritch,,yes,melee,1,5,5,5,5,Headhunt,Headhunt,Headhunt,Headhunt,5,5,5,5,damage,5,bleed,2,5,0,0,0,2,0,0,0,0,0,0,10.4,2,wiki
+Cove,Collected Man-at-Arms,Apprentice,Boss / boss fight,Eldritch,,yes,melee,2,5,5,5,5,Head Knocker,Head Knocker,Head Knocker,Head Knocker,5,5,5,5,damage,5,support,4,5,0,1,0,0,0,0,0,0,0,4,5.8,1,wiki
+Cove,Collected Vestal,Apprentice,Boss / boss fight,Eldritch,,yes,ranged,3,5,5,5,5,Head Rush,Head Rush,Head Rush,Head Rush,5,5,5,5,stress,5,support,3,2,5,0,0,0,0,0,0,0,0,3,12.7,3,wiki
+Cove,Pyre,Apprentice,Boss / boss fight,Unholy/Wood,,yes,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Cove,Shambler,Apprentice,Boss / boss fight,Eldritch,,yes,mixed,3,5,5,5,5,Obdurous Advancement,Obdurous Advancement,Obdurous Advancement,Obdurous Advancement,5,5,5,5,stress,5,support,4,1,5,0,2,2,0,1,0,0,0,4,43.6,4,wiki
+Cove,Shambler Tentacle,Apprentice,Boss / boss fight,Eldritch,,yes,melee,1,5,5,5,5,Clapperclaw,Clapperclaw,Clapperclaw,Clapperclaw,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,10.7,2,wiki
+Cove,The Collector,Apprentice,Boss / boss fight,Human/Eldritch,,yes,mixed,3,5,5,5,5,Show Collection,Show Collection,Show Collection,Show Collection,5,5,5,5,stress,5,support,2,2,5,0,0,1,0,0,1,0,0,2,16.7,3,wiki
+Cove,The Fanatic,Apprentice,Boss / boss fight,Human,,yes,melee,6,5,5,5,5,Fury of the Righteous,Fury of the Righteous,Fury of the Righteous,Fury of the Righteous,5,5,5,5,damage,5,stress,5,5,5,1,0,2,0,1,1,1,0,0,36.6,4,wiki
+Cove,Thing From The Stars,Apprentice,Boss / boss fight,Eldritch,,yes,mixed,6,5,5,5,5,Return to the Stars,Return to the Stars,Return to the Stars,Return to the Stars,5,5,3,3,support,5,stress,3,1,3,1,2,0,0,0,0,1,0,5,45.7,5,wiki
+Courtyard,Carrion Eater,Apprentice,Common,Beast,yes,,melee,1,5,5,5,5,Munch,Munch,Munch,Munch,5,5,5,0,damage,5,blight,3,5,0,0,3,0,0,0,0,0,0,0,3.5,1,wiki
+Courtyard,Courtesan,Apprentice,Common,Bloodsucker,yes,,mixed,5,2,5,5,5,Midnight Minuet,Careless Whispers,Careless Whispers,Careless Whispers,5,5,5,5,stress,5,support,2,1,5,0,0,0,1,0,1,1,0,2,54.3,5,wiki
+Courtyard,Esquire,Apprentice,Common,Bloodsucker,yes,,mixed,3,1,1,5,5,The Thirst,The Thirst,Skewering Repartee,Skewering Repartee,5,5,5,5,damage,5,bleed,3,5,1,0,0,3,1,1,0,1,0,0,33.4,4,wiki
+Courtyard,Maggot,Apprentice,Common,Beast,yes,,melee,1,5,5,5,5,Grave Nibble,Grave Nibble,Grave Nibble,Grave Nibble,5,5,5,5,stress,5,damage,3,3,5,1,0,0,0,0,0,0,0,0,5.5,1,wiki
+Courtyard,Manservant,Apprentice,Common,Bloodsucker,yes,,mixed,3,5,5,5,5,The Thirst,The Thirst,The Thirst,The Thirst,5,5,5,5,stress,5,support,1,1,5,0,0,0,0,1,1,1,0,1,20.1,3,wiki
+Courtyard,Spitter,Apprentice,Common,Beast,yes,,mixed,2,2,2,5,5,Bite,Bite,Spit,Spit,5,5,5,5,damage,5,blight,2,5,0,0,2,0,0,0,0,1,0,0,5.7,1,wiki
+Courtyard,Webber,Apprentice,Common,Beast,yes,,mixed,2,5,5,5,5,Web,Web,Web,Web,5,5,5,5,mark,5,damage,5,5,0,3,4,0,0,0,5,3,0,0,4.2,1,wiki
+Courtyard,Baron,Apprentice,Boss / boss fight,Bloodsucker,yes,,melee,8,5,5,5,5,Necessary Discipline,Necessary Discipline,Necessary Discipline,Necessary Discipline,1,5,5,5,stress,5,damage,3,3,5,0,0,1,0,1,0,0,0,0,49.6,5,wiki shows Veteran moves only
+Courtyard,Blood Fount,Apprentice,Boss / boss fight,Stonework/Eldritch,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Courtyard,Bloodstuffed Body,Apprentice,Boss / boss fight,Bloodbag,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Courtyard,Body,Apprentice,Boss / boss fight,Bloodbag,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Courtyard,Bulrush,Apprentice,Boss / boss fight,Vegetation,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Courtyard,Cattail,Apprentice,Boss / boss fight,Vegetation,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Courtyard,Countess,Apprentice,Boss / boss fight,Bloodsucker,yes,,mixed,4,5,5,5,5,Sway With Me,Sway With Me,Sway With Me,Sway With Me,5,5,5,5,stress,5,blight,3,1,5,0,3,0,0,0,0,0,0,0,184.0,5,wiki
+Courtyard,Crocodilian,Apprentice,Boss / boss fight,Bloodsucker,yes,,mixed,5,2,5,5,5,Apex Predator*,Swarming Corruption,Swarming Corruption,Swarming Corruption,4,5,5,5,stress,5,damage,4,4,5,0,0,1,0,1,0,1,0,0,38.7,4,wiki
+Courtyard,Emaciated Body,Apprentice,Boss / boss fight,Bloodbag,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Courtyard,Garden Guardian,Apprentice,Boss / boss fight,Stonework/Eldritch,yes,,ranged,2,5,5,5,5,Annihilating Glare,Annihilating Glare,Annihilating Glare,Annihilating Glare,5,5,5,5,damage,5,stress,4,5,4,0,0,0,0,0,0,0,0,0,36.9,4,wiki
+Courtyard,Pulsating Egg,Apprentice,Boss / boss fight,Eldritch/Bloodsucker,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Courtyard,Stone Shield,Apprentice,Boss / boss fight,Stonework/Eldritch,yes,,,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,no move list on the wiki
+Courtyard,Viscount,Apprentice,Boss / boss fight,Bloodsucker,yes,,ranged,7,5,5,5,5,Refined Pairing,Refined Pairing,Refined Pairing,Refined Pairing,5,5,5,5,damage,5,stress,4,5,4,0,0,4,0,1,0,0,0,0,41.1,4,wiki shows Champion moves only
+Courtyard,Supplicant,Apprentice,Common,Bloodsucker,,yes,melee,2,5,5,5,5,Predigestion,Predigestion,Predigestion,Predigestion,5,5,5,5,damage,5,blight,5,5,0,0,5,0,0,0,0,1,0,0,5.7,1,wiki
+Courtyard,Sycophant,Apprentice,Common,Bloodsucker,,yes,mixed,2,5,5,5,5,Maddening Whine,Maddening Whine,Maddening Whine,Maddening Whine,5,5,5,5,stress,5,damage,2,2,5,0,0,0,0,0,0,0,0,0,9.1,2,wiki
+Farmstead,Crystalline Aberration,Apprentice,Common,Husk,yes,,mixed,2,5,5,5,5,Explosive Undoing,Explosive Undoing,Explosive Undoing,Explosive Undoing,5,5,5,5,stress,5,damage,2,2,5,0,1,0,0,0,0,0,0,0,44.5,5,wiki
+Farmstead,Farmhand,Apprentice,Common,Husk/Human,yes,,mixed,4,5,5,5,5,Sow the Seeds,Sow the Seeds,Sow the Seeds,Sow the Seeds,5,5,5,5,stress,5,damage,2,2,5,0,2,0,0,0,0,0,0,0,12.2,3,wiki
+Farmstead,Foreman,Apprentice,Common,Husk/Human,yes,,melee,3,5,5,5,5,No Trespassers,No Trespassers,No Trespassers,No Trespassers,5,5,5,5,damage,5,support,3,5,0,0,0,2,0,0,1,1,0,3,10.8,3,wiki
+Farmstead,Plow Horse,Apprentice,Common,Husk/Beast,yes,,mixed,4,5,5,5,5,Trample*,Trample*,Trample*,Trample*,5,5,5,5,damage,5,stress,4,5,4,1,0,1,0,1,0,0,0,0,12.8,3,wiki
+Farmstead,Scarecrow,Apprentice,Common,Husk,yes,,mixed,2,5,5,5,5,Haunting Revelation,Haunting Revelation,Haunting Revelation,Haunting Revelation,5,5,5,5,stress,5,damage,3,3,5,0,2,0,0,0,0,0,0,0,9.7,2,wiki
+Farmstead,Fracture,Apprentice,Boss / boss fight,Husk,yes,,ranged,6,5,5,5,5,Slow the Sands,Slow the Sands,Slow the Sands,Slow the Sands,5,5,5,5,damage,5,support,2,5,0,2,0,0,0,0,0,2,0,2,27.9,4,wiki
+Farmstead,Frozen Farmhand,Apprentice,Boss / boss fight,Husk/Human,yes,,ranged,2,5,5,5,5,Hollow Keening,Hollow Keening,Hollow Keening,Hollow Keening,5,5,5,5,stress,5,,0,0,5,0,0,0,0,0,0,0,0,0,26.0,4,wiki
+Farmstead,Miller,Apprentice,Boss / boss fight,Poor Soul,yes,,mixed,5,5,5,5,5,The Reaping,The Reaping,The Reaping,The Reaping,5,5,5,5,damage,5,support,1,5,1,0,0,0,0,0,0,0,0,1,46.2,5,wiki
+Darkest Dungeon,Antibody,Apprentice,Common,Eldritch/Beast,yes,,ranged,1,5,5,5,5,Stunning Secretion,Stunning Secretion,Stunning Secretion,Stunning Secretion,5,5,5,0,damage,5,stun,1,5,0,1,0,0,0,0,0,0,0,0,14.7,3,wiki
+Darkest Dungeon,Ascended Brawler,Apprentice,Common,Human,yes,,melee,2,5,5,1,1,Rend for the New God,Rend for the New God,Stumbling Scratch,Stumbling Scratch,5,5,0,0,bleed,5,damage,2,2,0,0,0,5,0,0,0,1,0,0,25.2,4,wiki
+Darkest Dungeon,Ascended Witch,Apprentice,Common,Human,yes,,ranged,3,5,5,5,5,Fate's Push,Fate's Push,Fate's Push,Fate's Push,5,5,5,5,stress,5,damage,1,1,5,0,0,0,0,1,1,0,1,0,11.2,3,wiki
+Darkest Dungeon,Cultist Priest,Apprentice,Common,Eldritch/Beast,yes,,mixed,2,5,5,5,5,The Finger,The Finger,The Finger,The Finger,5,5,5,5,bleed,5,stress,4,3,4,0,0,5,0,0,0,1,0,0,44.4,4,wiki
+Darkest Dungeon,Defensive Growth,Apprentice,Common,Eldritch,yes,,ranged,4,5,5,5,5,Unbearable Tremors,Unbearable Tremors,Unbearable Tremors,Unbearable Tremors,5,5,5,5,stress,5,support,2,0,5,0,0,0,0,0,0,0,0,2,25.2,4,wiki
+Darkest Dungeon,Flesh Hound,Apprentice,Common,Eldritch/Beast,yes,,melee,3,5,5,5,1,Gnash,Gnash,Gnash,Nibble,5,5,5,3,damage,5,stress,2,5,2,1,0,0,0,1,0,0,0,0,15.2,3,wiki
+Darkest Dungeon,Malignant Growth,Apprentice,Common,Eldritch,yes,,melee,2,5,5,5,5,Maul the Flesh,Maul the Flesh,Maul the Flesh,Maul the Flesh,5,5,5,5,damage,5,bleed,5,5,0,1,0,5,0,0,0,0,0,0,24.1,3,wiki
+Darkest Dungeon,Polyp,Apprentice,Common,Eldritch/Beast,yes,,mixed,3,1,5,5,5,Violent Hack,Venomous Phlegm,Venomous Phlegm,Venomous Phlegm,1,5,5,5,blight,5,damage,2,2,0,0,5,0,0,1,1,0,0,0,26.7,4,wiki
+Darkest Dungeon,Rapturous Cultist,Apprentice,Common,Human/Unholy,yes,,none,2,5,5,5,5,Flesh to Flesh,Flesh to Flesh,Flesh to Flesh,Flesh to Flesh,0,0,0,0,support,5,,0,0,0,0,0,0,0,0,0,0,0,5,6.8,2,wiki
+Darkest Dungeon,Templar Gladiator,Apprentice,Common,Eldritch/Beast,yes,,melee,3,5,5,3,3,Stinger Stab,Stinger Stab,Torment,Torment,5,5,5,0,blight,5,damage,4,4,0,1,5,0,0,1,0,0,0,0,45.0,5,wiki
+Darkest Dungeon,Templar Sniper,Apprentice,Common,Eldritch/Beast,yes,,melee,3,2,2,5,5,Torment,Torment,Doomsday,Doomsday,3,5,5,5,blight,5,damage,3,3,0,0,5,0,0,0,0,1,0,0,74.9,5,wiki
+Darkest Dungeon,Ancestor,Apprentice,Boss / boss fight,Eldritch/Human,yes,,none,4,1,5,5,5,Perfect Replication,Time Heals All,Time Heals All,Time Heals All,0,0,0,0,support,5,,0,0,0,0,0,0,0,0,0,0,0,5,27.0,4,wiki
+Darkest Dungeon,Ancestor,Apprentice,Boss / boss fight,Eldritch/Human,yes,,none,4,1,5,5,5,Perfect Replication,Time Heals All,Time Heals All,Time Heals All,0,0,0,0,support,5,,0,0,0,0,0,0,0,0,0,0,0,5,27.0,4,wiki
+Darkest Dungeon,Gestating Heart,Apprentice,Boss / boss fight,Eldritch,yes,,melee,2,5,5,5,5,Dispersion,Dispersion,Dispersion,Dispersion,5,5,5,5,blight,5,,0,0,0,0,5,0,0,0,0,0,0,0,22.7,3,wiki
+Darkest Dungeon,Heart of Darkness,Apprentice,Boss / boss fight,Cosmic,yes,,mixed,4,5,5,5,5,Dissolution,Dissolution,Dissolution,Dissolution,5,5,5,5,stress,5,damage,4,4,5,1,3,3,0,0,0,0,0,0,42.8,4,wiki
+Darkest Dungeon,Imperfect Reflection,Apprentice,Boss / boss fight,Eldritch/Human,yes,,melee,2,5,5,5,5,We Are the Same,We Are the Same,We Are the Same,We Are the Same,5,5,5,5,stress,5,stun,1,1,5,1,0,0,0,0,1,0,0,0,10.0,2,wiki
+Darkest Dungeon,Mammoth Cyst,Apprentice,Boss / boss fight,Eldritch/Beast,yes,,ranged,4,5,5,5,5,Digestion,Digestion,Digestion,Digestion,5,5,5,5,blight,5,damage,3,3,2,0,5,0,0,0,0,1,0,1,46.1,5,wiki
+Darkest Dungeon,Perfect Reflection,Apprentice,Boss / boss fight,Eldritch/Human,yes,,ranged,2,5,5,5,5,Reunion,Reunion,Reunion,Reunion,5,5,5,5,stress,5,bleed,2,1,5,0,0,2,0,0,0,0,0,0,22.2,3,wiki
+Darkest Dungeon,Shuffling Horror,Apprentice,Boss / boss fight,Eldritch,yes,,mixed,3,5,5,5,5,Echoing Disassembly,Echoing Disassembly,Echoing Disassembly,Echoing Disassembly,5,5,5,5,stress,5,support,2,1,5,0,0,2,0,1,0,0,1,2,104.6,5,wiki
+Darkest Dungeon,Templar Impaler,Apprentice,Boss / boss fight,Eldritch/Beast,yes,,mixed,4,5,5,5,5,Revelation,Revelation,Revelation,Revelation,5,5,5,5,stress,5,blight,4,3,5,1,4,0,0,1,0,0,0,0,61.0,5,wiki
+Darkest Dungeon,Templar Warlord,Apprentice,Boss / boss fight,Eldritch/Beast,yes,,mixed,4,4,4,5,5,Revelation,Revelation,Doomsday,Doomsday,5,5,5,5,blight,5,stress,4,3,4,0,5,0,0,0,0,1,0,0,75.3,5,wiki
+Darkest Dungeon,White Cell Stalk,Apprentice,Boss / boss fight,Eldritch/Beast,yes,,ranged,3,5,5,5,5,Reconstitute,Reconstitute,Reconstitute,Reconstitute,5,5,5,5,support,5,damage,1,1,0,0,0,0,0,1,0,1,0,5,11.6,3,wiki
+Hamlet (town event),Brigand Vvulf,Apprentice,Boss / boss fight,Human,yes,yes,mixed,5,5,5,5,5,Time's Up!,Time's Up!,Time's Up!,Time's Up!,5,5,5,5,damage,5,support,2,5,1,1,0,0,0,0,0,0,0,2,71.4,5,wiki

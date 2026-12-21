@@ -1,0 +1,143 @@
+hero,skill,level,skill_level,use_from_ranks,target_ranks,targets_allies,targets_hit,dmg_mod,accuracy_lv1,crit_lv1,effect,pts_damage,pts_stun,pts_blight,pts_bleed,pts_burn,pts_move,pts_mark,pts_debuff,pts_heal,pts_stress_heal,pts_buff,pts_per_target,pts_total
+Abomination,Transform,Veteran,3,1234,self,,0,,,,Other Heroes: Stress +8,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Abomination,Manacles,Veteran,3,23,123,,1,-60%,95,1%,Stun (90% base),3.4,1.6,0,0,0,0,0,0,0,0,0,5.0,5.0
+Abomination,Beast's Bile,Veteran,3,23,2+3,,2,-90%,95,2%,"Blight (100% base) 2 pts/rd for 3 rds; -20% Blight Resist (100% base, 3 rds)",0.9,0,6.3,0,0,0,0,0.9,0,0,0,8.1,16.2
+Abomination,Absolution,Veteran,3,1234,self,,0,3,,,,0,0,0,0,0,0,0,0,2.2,7.0,0,9.2,9.2
+Abomination,Transform,Veteran,3,1234,self,,0,,,,Other Heroes: Stress -2,0,0,0,0,0,0,0,0,0,2.0,1.4,3.4,3.4
+Abomination,Rake,Veteran,3,12,1+2,,2,-50%,90,-3%,,4.2,0,0,0,0,0,0,0,0,0,0,4.2,8.4
+Abomination,Rage,Veteran,3,12,123,,1,+0%,85,7.5%,,8.4,0,0,0,0,0,0,0,0,0,0,8.4,8.4
+Abomination,Slam,Veteran,3,123,12,,1,-25%,80,1%,"Knockback 2 (100% base); -10 DODGE (100% base, 4 rds); -2 SPD (100% base, 4 rds)",5.8,0,0,0,0,1.2,0,0.8,0,0,0,7.8,7.8
+Antiquarian,Nervous Stab,Veteran,3,1234,123,,1,+0%,85,3%,,3.9,0,0,0,0,0,0,0,0,0,0,3.9,3.9
+Antiquarian,Festering Vapours,Veteran,3,1234,1234,,1,-75%,95,0%,"Blight (100% base) 1 pt/rd for 3 rds; -20% Blight Resist (100% base, 3 rds)",1.0,0,4.5,0,0,0,0,0.9,0,0,0,6.4,6.4
+Antiquarian,Get Down!,Veteran,3,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Antiquarian,Flashpowder,Veteran,3,1234,1234,,1,-100%,95,,"-10 ACC (100% base, 2 rds); Bypass/Remove Stealth",0,0,0,0,0,0,0,0.9,0,0,0,0.9,0.9
+Antiquarian,Fortifying Vapours,Veteran,3,34,1234,yes,1,1-1,,,+10% Bleed Resist ; +10% Blight Resist; (3 rds),0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Antiquarian,Invigorating Vapours,Veteran,3,34,1+2+3+4,yes,4,,,,+3 DODGE (3 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,5.4
+Antiquarian,Protect Me,Veteran,3,1234,1234,yes,1,,,,+4 DODGE (4 rds); +10% PROT (4 rds); Mark Target (3 rds); Force Guard by Ally (2 rds)*,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Arbalest,Sniper Shot,Veteran,3,34,234,,1,+0%,95,5%,+50% DMG vs Marked; +9% CRIT vs Marked,6.1,0,0,0,0,0,0,0,0,0,0,6.1,6.1
+Arbalest,Suppressing Fire,Veteran,3,34,3+4,,2,-80%,95,-10%,-15 ACC (100% base); -15% CRIT (100% base); (2 rds),1.1,0,0,0,0,0,0,0.9,0,0,0,2.1,4.1
+Arbalest,Sniper's Mark,Veteran,3,34,234,,1,-100%,100,,"Mark Target (3 rds); -20 DODGE (100% base, 2 rds)",0,0,0,0,0,0,1.4,0.9,0,0,0,2.3,2.3
+Arbalest,Bola,Veteran,3,34,1+2,,2,-50%,95,2%,Knockback 1 (75% base),3.0,0,0,0,0,0.7,0,0,0,0,0,3.7,7.5
+Arbalest,Blindfire,Veteran,3,1234,1234,,1,-10%,75,0%,Random Target,4.6,0,0,0,0,0,0,0,0,0,0,4.6,4.6
+Arbalest,Battlefield Bandage,Veteran,3,34,1234,yes,1,2-3,,,+20% Healing Received (3 rds),0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Arbalest,Rallying Flare,Veteran,3,1234,1+2+3+4,,4,-100%,95,,Bypass/Remove Stealth; Torch +3; Other Heroes:; Clear Stun; Clear Marked Target; Stress -1 (60% chance),0,0,0,0,0,0,0,0,0,0,0,0,0
+Bounty Hunter,Collect Bounty,Veteran,3,123,12,,1,+0%,85,7%,+90% DMG vs Marked; +15% DMG vs Human,7.4,0,0,0,0,0,0,0,0,0,0,7.4,7.4
+Bounty Hunter,Mark for Death,Veteran,3,1234,1234,,1,-100%,100,,"Mark Target (3 rds); -10% PROT (100% base, 3 rds)",0,0,0,0,0,0,1.4,0.9,0,0,0,2.3,2.3
+Bounty Hunter,Come Hither,Veteran,3,1234,34,,1,-80%,90,0%,Mark Target (2 rds); Pull 2 (100% base),1.5,0,0,0,0,1.4,1.4,0,0,0,0,4.2,4.2
+Bounty Hunter,Uppercut,Veteran,3,12,12,,1,-67%,90,0%,Knockback 2 (100% base); Stun (100% base),2.5,2.0,0,0,0,1.4,0,0,0,0,0,5.9,5.9
+Bounty Hunter,Flashbang,Veteran,3,234,234,,1,-100%,95,,Stun (110% base); Shuffle Single (100% base),0,2.5,0,0,0,1.4,0,0,0,0,0,3.8,3.8
+Bounty Hunter,Finish Him,Veteran,3,123,123,,1,+0%,85,5%,+25% DMG vs Stunned,7.3,0,0,0,0,0,0,0,0,0,0,7.3,7.3
+Bounty Hunter,Caltrops,Veteran,3,234,34,,1,-95%,90,5%,Bleed (100% base) 2 pts/rd for 3 rds; +10% DMG Taken (100% base); -4 SPD (100% base); (3 rds),0.4,0,0,3.0,0,0,0,0.9,0,0,0,4.3,4.3
+Crusader,Smite,Veteran,3,12,12,,1,+0%,85,0%,+15% DMG vs Unholy,8.5,0,0,0,0,0,0,0,0,0,0,8.5,8.5
+Crusader,Zealous Accusation,Veteran,3,12,1+2,,2,-40%,85,-4%,,5.0,0,0,0,0,0,0,0,0,0,0,5.0,10.1
+Crusader,Stunning Blow,Veteran,3,12,12,,1,-50%,90,0%,Stun (100% base),4.5,2.0,0,0,0,0,0,0,0,0,0,6.5,6.5
+Crusader,Bulwark of Faith,Veteran,3,12,self,,0,,,,Torch +24,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Crusader,Battle Heal,Veteran,3,1234,1234,yes,1,2-3,,,,0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Crusader,Holy Lance,Veteran,3,34,234,,1,+0%,85,6.5%,+15% DMG vs Unholy,8.8,0,0,0,0,0,0,0,0,0,0,8.8,8.8
+Crusader,Inspiring Cry,Veteran,3,1234,1234,yes,1,1-1,,,Stress -5; Torch +5,0,0,0,0,0,0,0,0,0.8,6.5,0,7.2,7.2
+Duelist,Anticipation,Veteran,3,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Duelist,Touché,Veteran,3,1234,12,,1,+0%,90,1%,,6.0,0,0,0,0,0,0,0,0,0,0,6.0,6.0
+Duelist,Feint,Veteran,3,123,12,,1,-50%,95,8%,-10 ACC vs Marked (110% Base); -20% PROT (110% Base),3.1,0,0,0,0,0,0,1.1,0,0,0,4.2,4.2
+Duelist,Disengage,Veteran,3,12,12,,1,-50%,95,-1%,,3.0,0,0,0,0,0,0,0,0,0,0,3.0,3.0
+Duelist,Anticipation,Veteran,3,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Duelist,Flèche,Veteran,3,234,123,,1,+25%,90,9%,,7.8,0,0,0,0,0,0,0,0,0,0,7.8,7.8
+Duelist,Coup de Grâce,Veteran,3,1234,1234,,1,-60%,95,7%,Armor Piercing; +100% CRT vs Stunned,2.5,0,0,0,0,0,0,0,0,0,0,2.5,2.5
+Duelist,The Boot,Veteran,3,123,12,,1,-40%,95,1%,Stun (100% base); Knockback 1 (110% base),3.6,2.0,0,0,0,1.6,0,0,0,0,0,7.2,7.2
+Flagellant,Punish,Veteran,3,12,12,,1,100%,95,5%,"Bleed (100% base) 4 pts/rd for 3 rds; -20% Bleed Resist (100% base, 3 rds)",4.6,0,0,4.9,0,0,0,0.9,0,0,0,10.5,10.5
+Flagellant,Rain of Sorrows,Veteran,3,12,3+4,,2,-67%,95,2%,"Bleed (100% base) 3 pts/rd for 3 rds; -20% Bleed Resist (100% base, 3 rds)",1.5,0,0,3.9,0,0,0,0.9,0,0,0,6.4,12.7
+Flagellant,Exsanguinate,Veteran,3,12,12,,1,100%,90,3%,Bleed (100% base); 5 pts/rd for 3 rds,4.6,0,0,6.9,0,0,0,0,0,0,0,11.5,11.5
+Flagellant,Reclaim,Veteran,3,1234,1234,yes,1,2 pts/rd for 2 rds,,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+Flagellant,Redeem,Veteran,3,1234,1234,yes,1,33% max HP,,,,0,0,0,0,0,0,0,0,5.4,0,0,5.4,5.4
+Flagellant,Endure,Veteran,3,1234,1234,yes,1,,,,-10 Stress,0,0,0,0,0,0,0,0,0,2.0,1.4,3.4,3.4
+Flagellant,Suffer,Veteran,3,1234,1234,yes,1,,,,Clear Marked Target; Transfer Blight/Bleed,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Grave Robber,Pick to the Face,Veteran,3,123,12,,1,-15%,90,1%,Armor Piercing,5.1,0,0,0,0,0,0,0,0,0,0,5.1,5.1
+Grave Robber,Lunge,Veteran,3,34,123,,1,+40%,95,8%,+20% DMG vs Blighted,8.7,0,0,0,0,0,0,0,0,0,0,8.7,8.7
+Grave Robber,Flashing Daggers,Veteran,3,234,2+3,,2,-33%,90,-5%,"-20% Bleed Resist (100% base, 3 rds)",3.9,0,0,0,0,0,0,0.9,0,0,0,4.8,9.7
+Grave Robber,Shadow Fade,Veteran,3,12,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Grave Robber,Thrown Dagger,Veteran,3,234,234,,1,-10%,90,8%,+25% DMG vs Marked; +20% DMG vs Blighted,5.6,0,0,0,0,0,0,0,0,0,0,5.6,5.6
+Grave Robber,Poison Dart,Veteran,3,234,1234,,1,-60%,95,7.5%,"Blight (100% base) 2 pts/rd for 4 rds; -20% Blight Resist (100% base, 3 rds)",2.5,0,7.2,0,0,0,0,0.9,0,0,0,10.6,10.6
+Grave Robber,Toxin Trickery,Veteran,3,1234,self,,0,-,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Hellion,Wicked Hack,Veteran,3,12,12,,1,+0%,85,4%,,8.7,0,0,0,0,0,0,0,0,0,0,8.7,8.7
+Hellion,Iron Swan,Veteran,3,1,4,,1,+0%,85,5%,,8.8,0,0,0,0,0,0,0,0,0,0,8.8,8.8
+Hellion,Barbaric YAWP!,Veteran,3,12,1+2,,2,-100%,95,,Stun (110% base),0,2.5,0,0,0,0,0,0,0,0,0,2.5,4.9
+Hellion,If It Bleeds,Veteran,3,123,23,,1,-35%,85,0%,Bleed (100% base); 2 pts/rd for 3 rds,5.6,0,0,2.8,0,0,0,0,0,0,0,8.4,8.4
+Hellion,Breakthrough,Veteran,3,234,1+2+3,,3,-50%,85,-1%,,4.3,0,0,0,0,0,0,0,0,0,0,4.3,12.8
+Hellion,Adrenaline Rush,Veteran,3,1234,self,,0,1,,,,0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Hellion,Bleed Out,Veteran,3,1,1,,1,+20%,85,6%,Bleed (100% base); 3 pts/rd for 3 rds,10.6,0,0,3.8,0,0,0,0,0,0,0,14.3,14.3
+Highwayman,Wicked Slice,Veteran,3,123,12,,1,+15%,85,5%,,8.4,0,0,0,0,0,0,0,0,0,0,8.4,8.4
+Highwayman,Pistol Shot,Veteran,3,234,234,,1,-15%,85,7.5%,+25% DMG vs Marked,6.3,0,0,0,0,0,0,0,0,0,0,6.3,6.3
+Highwayman,Point Blank Shot,Veteran,3,1,1,,1,+50%,95,5%,Knockback 1 (100% base),11.5,0,0,0,0,1.4,0,0,0,0,0,12.9,12.9
+Highwayman,Grapeshot Blast,Veteran,3,23,1+2+3,,3,-50%,75,-9%,"+4% Crits Received (100% base, 3 rds)",3.0,0,0,0,0,0,0,0,0,0,0,3.0,9.1
+Highwayman,Tracking Shot,Veteran,3,1234,234,,1,-80%,95,0%,Bypass/Remove Stealth,1.5,0,0,0,0,0,0,0,0,0,0,1.5,1.5
+Highwayman,Duelist's Advance,Veteran,3,234,123,,1,-20%,90,5%,,6.1,0,0,0,0,0,0,0,0,0,0,6.1,6.1
+Highwayman,Open Vein,Veteran,3,123,12,,1,-15%,95,0%,Bleed (100% base) 2 pts/rd for 3 rds; -20% Bleed Resist (100% base); -1 SPD (100% base); (3 rds),6.4,0,0,3.0,0,0,0,0.9,0,0,0,10.3,10.3
+Houndmaster,Hound's Rush,Veteran,3,234,1234,,1,+0%,85,5%,Bleed (100% base); 1 pts/rd for 3 rds; +15% DMG vs Beast; +60% DMG vs Marked,5.4,0,0,1.4,0,0,0,0,0,0,0,6.8,6.8
+Houndmaster,Hound's Harry,Veteran,3,1234,1+2+3+4,,4,-75%,85,-5%,Bleed (110% base); 1 pts/rd for 3 rds,1.3,0,0,2.4,0,0,0,0,0,0,0,3.7,14.9
+Houndmaster,Target Whistle,Veteran,3,1234,1234,,1,-100%,100,,"Mark Target (3 rds); -20% PROT (130% base, 4 rds)",0,0,0,0,0,0,1.4,1.3,0,0,0,2.7,2.7
+Houndmaster,Cry Havoc,Veteran,3,34,1+2+3+4,yes,4,,,,Stress -2 (66% base),0,0,0,0,0,0,0,0,0,2.9,1.4,4.2,17.0
+Houndmaster,Guard Dog,Veteran,3,1234,1234,yes,1,,,,Guard Ally (2 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Houndmaster,Lick Wounds,Veteran,3,234,self,,0,4,,,,0,0,0,0,0,0,0,0,3.0,0,0,3.0,3.0
+Houndmaster,Blackjack,Veteran,3,12,123,,1,-65%,95,5%,Stun (110% base),2.0,2.5,0,0,0,0,0,0,0,0,0,4.4,4.4
+Jester,Dirk Stab,Veteran,3,1234,123,,1,+0%,85,5%,,5.4,0,0,0,0,0,0,0,0,0,0,5.4,5.4
+Jester,Harvest,Veteran,3,23,2+3,,2,-50%,90,0%,Bleed (100% base); 2 pts/rd for 3 rds,2.8,0,0,3.0,0,0,0,0,0,0,0,5.7,11.4
+Jester,Finale,Veteran,3,12,1234,,1,+50%,140,5%,,8.5,0,0,0,0,0,0,0,0,0,0,8.5,8.5
+Jester,Solo,Veteran,3,34,1+2+3+4,,4,-100%,125,,,0,0,0,0,0,0,0,0,0,0,0,0,0
+Jester,Slice Off,Veteran,3,23,23,,1,-33%,95,8%,Bleed (100% base); 3 pts/rd for 3 rds,3.8,0,0,3.9,0,0,0,0,0,0,0,7.8,7.8
+Jester,Battle Ballad,Veteran,3,34,1+2+3+4,yes,4,,,,+5 ACC; +2% CRIT; +2 SPD; (4 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,5.4
+Jester,Inspiring Tune,Veteran,3,34,1234,yes,1,,,,Stress -8; -10% Stress,0,0,0,0,0,0,0,0,0,10.0,1.4,11.4,11.4
+Leper,Chop,Veteran,3,12,12,,1,+0%,75,3%,,10.4,0,0,0,0,0,0,0,0,0,0,10.4,10.4
+Leper,Hew,Veteran,3,12,1+2,,2,-50%,75,-4%,,5.0,0,0,0,0,0,0,0,0,0,0,5.0,10.0
+Leper,Purge,Veteran,3,1,1,,1,-40%,85,0%,Knockback 3 (100% base); Clear all Corpses,6.8,0,0,0,0,1.3,0,0,0,0,0,8.1,8.1
+Leper,Revenge,Veteran,3,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Leper,Withstand,Veteran,3,123,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Leper,Solemnity,Veteran,3,12,self,,0,6,,,,0,0,0,0,0,0,0,0,4.5,5.0,0,9.5,9.5
+Leper,Intimidate,Veteran,3,1,1234,,1,-85%,95,0%,Bypass/Remove Stealth; -20% DMG (100% base); -3 SPD (100% base); (3 rds),1.8,0,0,0,0,0,0,0.9,0,0,0,2.7,2.7
+Man-at-Arms,Crush,Veteran,3,12,123,,1,+0%,85,5%,,6.8,0,0,0,0,0,0,0,0,0,0,6.8,6.8
+Man-at-Arms,Rampart,Veteran,3,123,12,,1,-60%,90,5%,Knockback 1 (100% base); Stun (100% base),2.9,2.0,0,0,0,1.4,0,0,0,0,0,6.3,6.3
+Man-at-Arms,Bellow,Veteran,3,1234,1+2+3+4,,4,-100%,90,,-5 DODGE (100% base); -5 SPD (100% base); +5% Crits Received while Marked (100% base); (3 rds),0,0,0,0,0,0,0,0.9,0,0,0,0.9,3.7
+Man-at-Arms,Defender,Veteran,3,1234,1234,yes,1,-,,,Guard Ally (3 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Man-at-Arms,Retribution,Veteran,3,123,123,,1,-75%,85,2.5%,,1.7,0,0,0,0,0,0,0,0,0,0,1.7,1.7
+Man-at-Arms,Command,Veteran,3,1234,1+2+3+4,yes,4,,,,+5 ACC; +4% CRT; +15% DMG while Guarded; (3 rds),0,0,0,0,0,0,0,0,0,0,1.4,1.4,5.4
+Man-at-Arms,Bolster,Veteran,3,1234,1+2+3+4,yes,4,-,,,+5 DODGE (1 Battle); -10% Stress (1 Battle),0,0,0,0,0,0,0,0,0,0,1.4,1.4,5.4
+Musketeer,Aimed Shot,Veteran,3,34,234,,1,+0%,95,5%,+50% DMG vs Marked; +9% CRIT vs Marked,6.1,0,0,0,0,0,0,0,0,0,0,6.1,6.1
+Musketeer,Smokescreen,Veteran,3,34,3+4,,2,-80%,95,-10%,"-15 ACC (100% base, 2 rds); -15% CRIT (100% base, 2 rds)",1.1,0,0,0,0,0,0,0.9,0,0,0,2.1,4.1
+Musketeer,Call the Shot,Veteran,3,34,234,,1,-100%,100,,"Mark Target (3 rds); -20 DODGE (100% base, 2 rds)",0,0,0,0,0,0,1.4,0.9,0,0,0,2.3,2.3
+Musketeer,Buckshot,Veteran,3,34,1+2,,2,-50%,95,2%,Knockback 1 (75% base),3.0,0,0,0,0,0.7,0,0,0,0,0,3.7,7.5
+Musketeer,Sidearm,Veteran,3,1234,1234,,1,-10%,75,0%,Random Target,4.6,0,0,0,0,0,0,0,0,0,0,4.6,4.6
+Musketeer,Patch Up,Veteran,3,34,1234,yes,1,2-3,,,+20% Healing Received,0,0,0,0,0,0,0,0,1.9,0,0,1.9,1.9
+Musketeer,Skeet Shot,Veteran,3,1234,1+2+3+4,,4,-100%,95,,Bypass/Remove Stealth; Torch +3; Other Heroes:; Clear Stun; Clear Marked Target; Stress -1 (60% chance),0,0,0,0,0,0,0,0,0,0,0,0,0
+Occultist,Sacrifical Stab,Veteran,3,123,123,,1,+0%,80,9%,+15% DMG vs Eldritch,5.2,0,0,0,0,0,0,0,0,0,0,5.2,5.2
+Occultist,Abyssal Artillery,Veteran,3,34,3+4,,2,-33%,85,0%,+15% DMG vs Eldritch,3.5,0,0,0,0,0,0,0,0,0,0,3.5,7.0
+Occultist,Weakening Curse,Veteran,3,1234,1234,,1,-75%,95,5%,-10% DMG (100% base); -10% PROT (100% base); (3 rds),1.4,0,0,0,0,0,0,0.9,0,0,0,2.3,2.3
+Occultist,Wyrd Reconstruction,Veteran,3,1234,1234,yes,1,0-13,,,Bleed (60% base); 1 pt/rd for 3 rds,0,0,0,0,0,0,0,0,4.9,0,0,4.9,4.9
+Occultist,Vulnerability Hex,Veteran,3,1234,1234,,1,-90%,95,5%,"Mark Target (3 rds); -15 DODGE (100% base, 3 rds)",0.6,0,0,0,0,0,1.4,0.9,0,0,0,2.8,2.8
+Occultist,Hands from the Abyss,Veteran,3,12,123,,1,-50%,90,9%,Torch -5; Stun (110% base),2.9,2.5,0,0,0,0,0,0,0,0,0,5.3,5.3
+Occultist,Daemon's Pull,Veteran,3,234,34,,1,-50%,90,5%,Pull 2 (100% base); Clear all Corpses,2.8,0,0,0,0,1.4,0,0,0,0,0,4.2,4.2
+Plague Doctor,Noxious Blast,Veteran,3,234,12,,1,-80%,95,5%,"Blight (100% base) 5 pts/rd for 3 rds; -5 ACC (100% base, 3 rds)",1.1,0,10.8,0,0,0,0,0.9,0,0,0,12.9,12.9
+Plague Doctor,Plague Grenade,Veteran,3,34,3+4,,2,-90%,95,0%,Blight (100% base); 4 pts/rd for 3 rds,0.5,0,9.0,0,0,0,0,0,0,0,0,9.6,19.1
+Plague Doctor,Blinding Gas,Veteran,3,34,3+4,,2,-100%,95,,Stun (100% base),0,2.0,0,0,0,0,0,0,0,0,0,2.0,4.0
+Plague Doctor,Incision,Veteran,3,123,12,,1,+0%,85,5%,Bleed (100% base); 2 pts/rd for 3 rds,5.4,0,0,2.8,0,0,0,0,0,0,0,8.2,8.2
+Plague Doctor,Battlefield Medicine,Veteran,3,34,1234,yes,1,1-1,,,Cure Blight/Bleed,0,0,0,0,0,0,0,0,0.8,0,0,0.8,0.8
+Plague Doctor,Emboldening Vapours,Veteran,3,1234,1234,yes,1,,,,+20% DMG; +3 SPD; (1 Battle),0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Plague Doctor,Disorienting Blast,Veteran,3,234,234,,1,-100%,95,,Shuffle Single (100% base); Stun (100% base); Clear all Corpses,0,2.0,0,0,0,1.4,0,0,0,0,0,3.4,3.4
+Runaway,Searing Strike,Veteran,3,12,123,,1,+0%,85,2%,Burn 3; +15% DMG vs Burning,5.3,0,0,0,5.7,0,0,0,0,0,0,11.0,11.0
+Runaway,Firefly,Veteran,3,34,234,,1,-75%,85,3%,"Burn 7; Debuff: -50% Burn Decay (100% base, 1 rd); Torch +4",1.3,0,0,0,11.4,0,0,0,0,0,0,12.7,12.7
+Runaway,Run and Hide,Veteran,3,1234,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Runaway,Ransack,Veteran,3,1234,1234,,1,-10%,85,2%,Pull 1 (100% base); +10 ACC while Stealthed; Clear all Corpses,4.7,0,0,0,0,1.3,0,0,0,0,0,6.1,6.1
+Runaway,Hearthlight,Veteran,3,1234,1+2+3+4,,4,-100%,100,,Bypass Stealth; Remove Stealth; Torch +6,0,0,0,0,0,0,0,0,0,0,0,0,0
+Runaway,Controlled Burn,Veteran,3,123,123,,1,-100%,95,,Burn 6; Torch +6; Apply Controlled Burn Debuff (2) to enemy rank,0,0,0,0,9.0,0,0,0,0,0,0,9.0,9.0
+Runaway,Backdraft,Veteran,3,123,12,,1,-50%,95,7%,Bypass Guard; Requires Burning Target; Also Deals Damage to Position Behind Target; On Each Target: +25% DMG per Burn Stack; Copy Burn from 1st Target to 2nd Target; Cure 1st Target Burn,2.8,0,0,0,0,0,0,0,0,0,0,2.8,2.8
+Shieldbreaker,Pierce,Veteran,3,123,1234,,1,-10%,90,5%,Armor Piercing,6.9,0,0,0,0,0,0,0,0,0,0,6.9,6.9
+Shieldbreaker,Puncture,Veteran,3,1234,1234,,1,-50%,90,0%,"Bypass Guard / Break Guard; Can't be Guarded (500% base, 2 rds); Pull 2 (100% base); -1 SPD (100% base, 4 rds)",3.8,0,0,0,0,1.4,0,0.9,0,0,0,6.0,6.0
+Shieldbreaker,Adder's Kiss,Veteran,3,1,12,,1,+0%,90,5%,Blight (100% base); 3 pts/rd for 3rds,7.7,0,7.2,0,0,0,0,0,0,0,0,14.9,14.9
+Shieldbreaker,Impale,Veteran,3,1,1+2+3+4,,4,-60%,90,-6%,,2.9,0,4.8,0,0,0,0,0,0,0,0,7.7,30.9
+Shieldbreaker,Expose,Veteran,3,123,123,,1,-40%,85,2.5%,"Bypass/Remove Stealth; +8% Crits Received (100% base, 3 rds); -4 SPD (100% base, 4 rds)",4.3,0,0,0,0,0,0,0.9,0,0,0,5.2,5.2
+Shieldbreaker,Captivate,Veteran,3,23,23,,1,-25%,85,4%,+40% DMG vs Marked; Blight (100% base) 3 pts/rd for 3 rds,5.5,0,6.9,0,0,0,0,0,0,0,0,12.3,12.3
+Shieldbreaker,Serpent Sway,Veteran,3,123,self,,0,,,,,0,0,0,0,0,0,0,0,0,0,1.4,1.4,1.4
+Vestal,Mace Bash,Veteran,3,12,12,,1,+0%,85,0%,+15% DMG vs Unholy,5.7,0,0,0,0,0,0,0,0,0,0,5.7,5.7
+Vestal,Judgement,Veteran,3,34,1234,,1,-25%,85,5%,,4.4,0,0,0,0,0,0,0,0,0,0,4.4,4.4
+Vestal,Dazzling Light,Veteran,3,234,123,,1,-75%,90,5%,Torch +6; Stun (100% base),1.5,2.0,0,0,0,0,0,0,0,0,0,3.5,3.5
+Vestal,Divine Grace,Veteran,3,34,1234,yes,1,4-5,,,,0,0,0,0,0,0,0,0,3.4,0,0,3.4,3.4
+Vestal,Divine Comfort,Veteran,3,234,1+2+3+4,yes,4,1-3,,,,0,0,0,0,0,0,0,0,1.5,0,0,1.5,6.0
+Vestal,Illumination,Veteran,3,123,1234,,1,-75%,90,,"Bypass/Remove Stealth; Torch +5; -20 DODGE (100% base, 4 rds)",1.5,0,0,0,0,0,0,0.9,0,0,0,2.4,2.4
+Vestal,Hand of Light,Veteran,3,12,123,,1,-50%,85,1%,+15% DMG vs Unholy,2.9,0,0,0,0,0,0,0,0,0,0,2.9,2.9
