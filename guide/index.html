@@ -6,123 +6,206 @@
 <title>Estate field guide</title>
 <meta name="claude:search" content="A fan-made field guide for Darkest Dungeon 1 party planning, illustrated with the game's own hero portraits, provision icons and dungeon loading-screen art. Location plates show each dungeon's enemy resistances and which provisions its curios want; a roster rates every hero 1 to 5 for every dungeon; an expedition planner ranks heroes, lists threats and says what to pack for a chosen dungeon and difficulty. Dark gothic styling with framed portraits, like a game wiki cheat sheet or tier list.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Cinzel:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0b0909;--panel:#141211;--line:#4a4540;--ink:#e6dcc8;--muted:#a8997f;--accent:#b3261e;--good:#7fa868;--bad:#c9412f;--fell:"IM Fell English SC","IM Fell English",Georgia,serif}
+:root{color-scheme:dark;--bg:#0a0908;--ink:#e9e0cd;--muted:#a59985;--faint:#7a6f62;--line:#46403a;--line2:#2a2623;--gold:#dcbc6e;--accent:#a3221a;--ember:#e0643a;--good:#93b46c;--bad:#d8503a;
+--fell:"IM Fell English SC","IM Fell English",Georgia,serif;--num:"Cinzel","IM Fell English SC",Georgia,serif;
+--stone:linear-gradient(#1a1715,#0f0d0c);--frame:inset 0 0 0 1px #000,inset 0 0 0 3px #0d0c0b,inset 0 0 0 4px #2b2724,0 1px 0 #ffffff08,0 14px 30px #000d}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:radial-gradient(ellipse 90% 60% at 50% -8%,#2a1712 0%,#140e0c 35%,transparent 70%),radial-gradient(ellipse at center,transparent 55%,#000 100%) fixed,var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:var(--fell);font-weight:400;line-height:1.05;margin:0;letter-spacing:.01em;text-shadow:0 2px 0 #000}
-h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:24px}
+html{scroll-padding-top:90px;scrollbar-color:#4a423b #0d0c0b}
+::selection{background:#7a1a12;color:#fff}
+body{margin:0;background:radial-gradient(ellipse 80% 50% at 50% -10%,#2a1610 0%,#120d0b 40%,transparent 75%),radial-gradient(ellipse at center,transparent 50%,#000 100%) fixed,var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:var(--fell);font-weight:400;line-height:1.05;margin:0;letter-spacing:.01em;text-shadow:0 2px 0 #000,0 0 18px #000}
+h1{font-size:clamp(28px,3.6vw,40px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:23px}
 p{margin:.3em 0}
 a{color:var(--ink)}
 button{font:inherit;color:inherit;cursor:pointer}
-button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
 .band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .muted{color:var(--muted)}
 .small{font-size:14px}
-header{background:linear-gradient(#000,#0b0909);border-bottom:1px solid var(--line);box-shadow:0 1px 0 #000,0 6px 18px #000;padding-block:12px}
-@media(min-width:900px){header{position:sticky;top:0;z-index:5}}
-header .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
-.title{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.title h1{font-size:clamp(30px,4vw,42px)}
-nav,.seg{display:flex;flex-wrap:wrap;gap:6px}
-nav a,.seg button,.pick button{font-family:var(--fell);font-size:17px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:2px;background:linear-gradient(#211a14,#120e0b);box-shadow:inset 0 0 0 2px #0b0909,inset 0 1px 0 3px #ffffff0a;text-decoration:none;display:inline-flex;align-items:center}
-nav a[aria-current=page],.seg button[aria-pressed=true],.pick button[aria-pressed=true]{background:linear-gradient(#6e1a12,#3e0c08);border-color:#c9412f;color:#f3e6cf;text-shadow:0 0 8px #ff6a3a66}
-
+.tag{font-size:13px;color:var(--faint);font-style:italic}
 section[hidden]{display:none}
-/* atlas */
-.vista{position:relative;background:linear-gradient(90deg,#000c 0%,#0007 45%,#0000 85%),linear-gradient(#0000 60%,var(--bg) 100%),var(--img,none) center 40%/cover,#0d0b0a;border-bottom:1px solid #000;min-height:clamp(260px,34vw,420px);display:flex;align-items:end}
+
+/* header */
+header{background:linear-gradient(#000,#0c0a09);border-bottom:1px solid #000;box-shadow:0 1px 0 var(--line2),0 8px 20px #000;padding-block:10px}
+@media(min-width:900px){header{position:sticky;top:0;z-index:5}}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.title{flex:1 1 auto;display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
+.title .muted{font-style:italic;font-family:"IM Fell English",Georgia,serif;font-size:15px}
+@media(max-width:1399px){.title .muted{display:none}}
+nav a{font-size:16px;padding:8px 13px}
+nav,.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg{gap:0;align-items:center}
+.seg .lbl{font-size:13px;color:var(--faint);margin-right:8px}
+
+/* buttons: one family */
+nav a,.seg button,.pick button{font-family:var(--fell);font-size:17px;min-height:44px;padding:8px 15px;border:1px solid #4d4640;border-radius:1px;color:#d9cfbb;background:linear-gradient(#26211d,#141110);box-shadow:inset 0 1px 0 #ffffff12,inset 0 0 0 1px #000,0 2px 4px #000a;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:border-color .15s,color .15s,filter .15s}
+nav a:hover,.seg button:hover,.pick button:hover{border-color:#8a7b6a;color:#fff;filter:brightness(1.15)}
+nav a:active,.seg button:active,.pick button:active{transform:translateY(1px)}
+nav a[aria-current=page],.seg button[aria-pressed=true],.pick button[aria-pressed=true]{background:linear-gradient(#7a1d14,#3c0b07);border-color:#c8432e;color:#fbeedb;text-shadow:0 0 10px #ff7a4a88;box-shadow:inset 0 1px 0 #ffffff22,inset 0 0 0 1px #000,0 0 14px #b3261e44}
+.seg button{font-size:15px;padding:6px 12px;min-height:44px}
+.seg button+button{margin-left:-1px}
+
+/* vista banners */
+.vista{position:relative;background:linear-gradient(90deg,#000c 0%,#0007 45%,#0000 85%),linear-gradient(#0000 60%,var(--bg) 100%),var(--img,none) center 40%/cover,#0d0b0a;min-height:clamp(260px,34vw,420px);display:flex;align-items:end}
 .vista .wrap{width:100%}
 .vista h2{font-size:clamp(32px,4.4vw,52px)}
-.vista p{max-width:60ch}
-.card.loc{padding:0;gap:0}
-.plate{display:flex;flex-direction:column;justify-content:end;gap:2px;aspect-ratio:16/8;padding:14px 18px;margin:4px 4px 0;text-decoration:none;background:linear-gradient(#0000 45%,#000b 95%),var(--img,none) center/cover,#1a1715;border-bottom:2px solid #000;box-shadow:inset 0 0 0 1px #000,inset 0 0 40px #000a;transition:filter .2s}
-.plate:hover{filter:brightness(1.18)}
-.pname{font-family:var(--fell);font-size:32px;line-height:1;text-shadow:0 2px 3px #000,0 0 12px #000}
-.plate .lore{font-size:15px;text-shadow:0 1px 3px #000}
-.loc .body{padding:14px 18px 18px;display:flex;flex-direction:column;gap:10px}
-.pt{width:56px;height:56px;flex:none;border:2px solid #57524c;outline:1px solid #000;box-shadow:0 0 0 3px #0c0b0a,0 0 0 4px #2f2b28,0 4px 10px #000;background:#000;display:block}
-.who{display:flex;align-items:center;gap:12px}
-.ics{display:flex;flex-wrap:wrap;gap:8px}
-.ic{display:inline-flex;align-items:center;gap:7px;padding:3px 10px 3px 3px;background:#1b1816;border:1px solid var(--line);box-shadow:inset 0 0 0 1px #000;font-size:14px}
-.ic img,.bring img{width:22px;height:44px;display:block;outline:1px solid #000}
-.ic b{font-family:var(--fell);font-weight:400;font-size:17px;color:#e9c46a}
-img.gone{display:none}
-.lead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:end;margin-bottom:16px}
+.vista p{max-width:60ch;color:#d8cdb8;text-shadow:0 1px 2px #000}
+.lead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:end;margin-bottom:18px}
 .lead p{max-width:62ch}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px;margin-top:22px}
- .card{background:linear-gradient(#181614,#0d0c0b);border:1px solid var(--line);border-radius:2px;box-shadow:inset 0 0 0 3px #0b0909,inset 0 0 0 4px #2a2725,0 12px 28px #000c;position:relative;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+
+/* stone panels */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card,.panel{background:var(--stone);border:1px solid #514a43;border-radius:1px;box-shadow:var(--frame);position:relative;padding:20px 22px}
+.card{display:flex;flex-direction:column;gap:12px}
+.card::before,.card::after,.panel::before,.panel::after{content:"";position:absolute;top:-5px;width:9px;height:9px;background:linear-gradient(135deg,#b3a891,#5d554c);transform:rotate(45deg);box-shadow:0 0 0 2px #0a0908}
+.card::before,.panel::before{left:-5px}.card::after,.panel::after{right:-5px}
+h3::after{content:"";display:block;height:1px;margin-top:10px;background:linear-gradient(90deg,#6b6157,#6b615700)}
 .card h3 a{text-decoration:none}
-.verdict{font-weight:700}
-.verdict .y{color:var(--good)}.verdict .n{color:var(--bad)}
-.bars{display:grid;gap:5px}
-.bar{display:grid;grid-template-columns:4.2em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px}
-.bar .t{height:12px;background:#2e252f;border-radius:6px;position:relative;overflow:hidden}
-.bar .f{position:absolute;inset:0 auto 0 0;border-radius:6px}
-.bar .t::after{content:"";position:absolute;left:calc(100%*100/250);top:-2px;bottom:-2px;border-left:1px dashed #ffffff55}
-.bar b{text-align:right;font-weight:500}
+.card.loc{padding:0;gap:0}
+.plate{display:flex;flex-direction:column;justify-content:end;gap:2px;aspect-ratio:16/8;padding:14px 18px;margin:4px 4px 0;text-decoration:none;background:linear-gradient(#0000 45%,#000b 95%),var(--img,none) center/cover,#1a1715;border-bottom:1px solid #000;box-shadow:inset 0 0 0 1px #000,inset 0 0 40px #000a,0 1px 0 #3a3430;transition:filter .25s,background-size .4s}
+.plate:hover{filter:brightness(1.2) saturate(1.1)}
+.pname{font-family:var(--fell);font-size:32px;line-height:1;text-shadow:0 2px 3px #000,0 0 12px #000}
+.loc .body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:12px}
+.lore{font-family:"IM Fell English",Georgia,serif;font-style:italic;color:#cdbf9f;font-size:17px}
+.plate .lore{font-size:15px;text-shadow:0 1px 3px #000}
+.lab{font-family:var(--fell);font-size:14px;color:var(--muted);display:flex;align-items:center;gap:10px;margin-top:4px}
+.lab::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),#0000)}
+
+/* verdict pills */
+.verdict{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:14px;font-weight:700;padding:3px 10px 3px 8px;border:1px solid;border-radius:1px;display:inline-flex;align-items:center;gap:6px;background:#0006}
+.pill::before{content:"";width:7px;height:7px;transform:rotate(45deg);background:currentColor;box-shadow:0 0 6px currentColor}
+.pill.y{color:var(--good);border-color:#93b46c55}.pill.n{color:var(--bad);border-color:#d8503a55}
+
+/* resistance meters */
+.bars{display:grid;gap:7px}
+.bar,.hbar{display:grid;grid-template-columns:4.4em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:14px}
+.hbar{grid-template-columns:7.8em minmax(0,1fr) 3em;font-size:15px;margin:6px 0}
+.bar b,.hbar b{text-align:right;font-family:var(--num);font-weight:600;font-size:14px;font-variant-numeric:lining-nums tabular-nums}
+.t{position:relative;height:11px;background:repeating-linear-gradient(90deg,#0000 0 calc(25% - 1px),#0008 calc(25% - 1px) 25%),linear-gradient(#0b0a09,#1c1917);border:1px solid #000;box-shadow:0 0 0 1px #3a342e,inset 0 2px 3px #000;overflow:visible}
+.f{position:absolute;inset:0 auto 0 0;display:block;background:linear-gradient(#fff3 0 1px,#ffffff18 1px 40%,#0000 40%,#0005),var(--c,#c9412f);box-shadow:0 0 8px -1px var(--c,#c9412f);max-width:100%}
+.f::after{content:"";position:absolute;right:-1px;top:-1px;bottom:-1px;width:2px;background:#fff8;box-shadow:0 0 6px #fff6}
+.f[style*="width:0"]::after{display:none}
+.bar .t::before{content:"";position:absolute;left:40%;top:-4px;bottom:-4px;width:3px;margin-left:-1px;background:linear-gradient(#e8d29a,#8a7340);border:1px solid #000;z-index:1}
+.hbar .f{--c:#b52e1f;background:linear-gradient(#fff3 0 1px,#ffffff14 1px 40%,#0000 40%,#0005),linear-gradient(90deg,#4d0e08,#c9412f)}
+
+/* chips */
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{font-size:14px;padding:3px 9px;border-radius:999px;background:#2e252f;border:1px solid var(--line);white-space:nowrap}
-.chip.y{border-color:#4fb38f88}.chip.n{border-color:#d2402f88}
-/* roster */
+.chip{font-size:13.5px;padding:3px 9px;border-radius:1px;background:#1e1b19;border:1px solid #3d3732;box-shadow:inset 0 1px 0 #ffffff0a;white-space:nowrap;color:#d6ccb8}
+.chip.y,.chip.n{padding-left:8px}
+.chip.y::before,.chip.n::before{content:"";display:inline-block;width:6px;height:6px;margin-right:7px;vertical-align:2px;transform:rotate(45deg)}
+.chip.y::before{background:var(--good)}.chip.n::before{background:var(--bad)}
+.ics{display:flex;flex-wrap:wrap;gap:8px}
+.ic{display:inline-flex;align-items:center;gap:8px;padding:3px 10px 3px 3px;background:linear-gradient(#211d1a,#161412);border:1px solid #3d3732;box-shadow:inset 0 1px 0 #ffffff0a,0 2px 4px #0008;font-size:14px;transition:border-color .15s}
+.ic:hover{border-color:#8a7b6a}
+.ic img,.bring img{width:22px;height:44px;object-fit:cover;display:block;outline:1px solid #000;flex:none}
+.ic b{font-family:var(--num);font-weight:700;font-size:14px;color:var(--gold);text-shadow:0 0 8px #dcbc6e55}
+img.gone{display:none}
+
+/* portraits */
+.pt{width:56px;height:56px;flex:none;display:block;background:#000;border:2px solid #5a544d;outline:1px solid #000;box-shadow:0 0 0 3px #0c0b0a,0 0 0 4px #3a3530,0 4px 10px #000}
+.who{display:flex;align-items:center;gap:14px}
+
+/* rating seals */
+.rt{--a:#6a5e50;--b:#2c241c;--ring:#8a7c6a;position:relative;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;font-family:var(--num);font-weight:700;font-size:18px;line-height:1;color:#f6ead2;text-shadow:0 -1px 0 #0009,0 1px 0 #ffffff26;
+background:radial-gradient(circle at 50% 50%,#0000 58%,#0004 61%,#0000 64%),radial-gradient(circle at 34% 28%,#ffffff55 0 4%,#0000 22%),radial-gradient(circle at 40% 35%,var(--a),var(--b) 78%);
+box-shadow:0 0 0 2px #0a0908,0 0 0 3px var(--ring),0 3px 6px #000,inset 0 -3px 5px #0009,inset 0 2px 2px #ffffff22;cursor:default}
+.r1{--a:#9b2418;--b:#3d0805;--ring:#6e2219}.r2{--a:#b25a2e;--b:#4e1e0d;--ring:#7d4a30}.r3{--a:#6f6456;--b:#29221b;--ring:#6a6052}.r4{--a:#869a58;--b:#2f3a19;--ring:#62703f}
+.r5{--a:#ecd9a0;--b:#8c6f33;--ring:#d2b46a;color:#2b1d0a;text-shadow:0 1px 0 #fff6}
+.r5{box-shadow:0 0 0 2px #0a0908,0 0 0 3px var(--ring),0 0 12px #dcbc6e66,0 3px 6px #000,inset 0 -3px 5px #6b4f1c99,inset 0 2px 2px #fff8}
+.rt:hover{filter:brightness(1.15)}
+
+/* tables */
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%}
-th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
-th{font-size:14px;color:var(--muted)}
-th button{background:none;border:0;padding:6px 2px;font-weight:700;color:var(--ink);min-height:36px;text-align:left}
-#rtable td.r{text-align:center;width:11%}
-.rt{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;font-family:var(--fell);font-size:20px;color:#f3e6cf;text-shadow:0 1px 1px #000;box-shadow:inset 0 -3px 4px #0008,inset 0 2px 3px #ffffff30,0 2px 3px #000}
-.r1{background:radial-gradient(circle at 35% 30%,#8a1d15,#4a0a07)}.r2{background:radial-gradient(circle at 35% 30%,#a9512b,#5c2412)}.r3{background:radial-gradient(circle at 35% 30%,#6a5e50,#33291f)}.r4{background:radial-gradient(circle at 35% 30%,#7e8f55,#3a4522)}.r5{background:radial-gradient(circle at 35% 30%,#d8c58e,#8a7340);color:#2a1c0c;text-shadow:none}
-.hero{font-weight:700}
-.sum{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px}
-.toggle{display:flex;align-items:center;gap:8px;min-height:44px}
-.toggle input{width:20px;height:20px;accent-color:var(--accent)}
-/* expedition */
-.pick{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:18px}
-.panel{background:linear-gradient(#181614,#0d0c0b);border:1px solid var(--line);border-radius:2px;box-shadow:inset 0 0 0 3px #0b0909,inset 0 0 0 4px #2a2725,0 12px 28px #000c;position:relative;padding:18px 20px}
-.card::before,.card::after,.panel::before,.panel::after{content:"";position:absolute;top:-5px;width:9px;height:9px;background:#7a746c;transform:rotate(45deg);box-shadow:0 0 0 2px #0b0909}
-.card::before,.panel::before{left:-5px}.card::after,.panel::after{right:-5px}
-.lore{font-family:"IM Fell English",Georgia,serif;font-style:italic;color:#c9b99a;font-size:17px}
-.panel h3{margin-bottom:10px}
-.rank{display:grid;grid-template-columns:60px minmax(0,1fr);gap:6px 12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
-.rank .pt{grid-row:span 2}.rank .nm{display:flex;align-items:center;gap:10px}.rank .rt{width:30px;height:30px;font-size:16px}
-.rank:last-child{border-bottom:0}
-.rank .chips{grid-column:2}
-.hbar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:15px;margin:4px 0}
-.hbar .t{height:12px;background:#2e252f;border-radius:6px;overflow:hidden}
-.hbar .f{display:block;height:100%;background:linear-gradient(90deg,#5c120c,#c9412f);border-radius:6px}
-.bring li{margin:6px 0;display:flex;gap:10px;align-items:center}
-.bring{padding:0;margin:0;list-style:none}
-.bring li:not(:has(img))::before{content:"";width:22px;flex:none}
-.big{font-size:clamp(40px,6vw,64px);font-family:var(--fell);line-height:1;text-shadow:0 2px 0 #000}
-.kpis{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:8px}
-.kpi span{display:block;color:var(--muted);font-size:14px}
-.full{grid-column:1/-1}
-td.num{text-align:right;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:middle}
+th{font-family:var(--fell);font-weight:400;font-size:16px;color:var(--muted);border-bottom:1px solid var(--line)}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:#ffffff07}
+th.num,td.num{text-align:center;font-variant-numeric:lining-nums tabular-nums}
+td.num{font-family:var(--num);font-weight:600;font-size:15px}
 .lo{color:var(--good)}.hi{color:var(--bad)}
-th{font-family:var(--fell);font-weight:400;font-size:16px}
-.tag{font-size:13px;color:var(--muted)}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+th button{background:none;border:0;padding:6px 2px;font-family:var(--fell);font-size:16px;color:#d9cfbb;min-height:40px;width:100%;transition:color .15s}
+th button:hover,th button[aria-pressed=true]{color:var(--gold)}
+#rtable td.r{text-align:center;width:11%}
+#rtable td.on{background:#dcbc6e0a}
+.hero{font-weight:700;letter-spacing:.01em}
+#rtable .tag{display:block;line-height:1.2}
+#xcurios td:nth-child(2){white-space:nowrap}
+.sum{font-family:var(--num);font-size:12px;color:var(--faint);letter-spacing:.05em}
+.toggle{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.toggle input{appearance:none;width:22px;height:22px;margin:0;border:1px solid #5a524a;background:#0d0c0b;box-shadow:inset 0 2px 3px #000;display:grid;place-items:center;cursor:pointer}
+.toggle input:checked::after{content:"";width:10px;height:10px;transform:rotate(45deg);background:var(--ember);box-shadow:0 0 8px var(--ember)}
+
+/* expedition */
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 8px}
+.pick button{background:linear-gradient(#0008,#000b),var(--img) center/cover,#141110;min-width:6.5em;text-shadow:0 1px 3px #000}
+.pick button[aria-pressed=true]{background:linear-gradient(#7a1d14cc,#3c0b07ee),var(--img) center/cover}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:10px}
+.big{font-family:var(--num);font-weight:700;font-size:clamp(34px,5vw,54px);line-height:1;text-shadow:0 2px 0 #000,0 0 20px #000}
+.kpi span{display:block;color:#bfb29c;font-size:14px;margin-top:4px;text-shadow:0 1px 2px #000}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;margin-top:22px;align-items:start}
+.cols .side{display:grid;gap:20px}
+.full{grid-column:1/-1}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.panel h3{margin-bottom:12px}
+.rank{display:grid;grid-template-columns:60px minmax(0,1fr);gap:6px 14px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line2)}
+.rank:last-of-type{border-bottom:0}
+.rank .pt{grid-row:span 2}
+.rank .nm{display:flex;align-items:center;gap:10px}
+.rank .rt{width:30px;height:30px;font-size:14px}
+.rank .chips{gap:5px}
+.rank .chip{font-size:13px;padding:2px 8px}
+.bring{padding:0;margin:0;list-style:none}
+.bring li{margin:0;padding:7px 0;display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line2)}
+.bring li:last-child{border-bottom:0}
+.bring li:not(:has(img))::before{content:"";width:22px;flex:none}
 #status{padding:40px 0;color:var(--muted)}
+
+/* footer */
+footer{color:var(--faint);font-size:13.5px;text-align:center}
+footer .wrap{max-width:80ch}
+footer .orn{display:flex;align-items:center;gap:14px;justify-content:center;margin-bottom:14px;color:#6b6157}
+footer .orn::before,footer .orn::after{content:"";height:1px;width:min(30vw,220px);background:linear-gradient(90deg,#0000,#5a524a)}
+footer .orn::after{transform:scaleX(-1)}
+footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
+
 .sh{display:none}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}#rtable th,#rtable td{padding:6px 2px}#rtable td.r{width:auto}#rtable .rt{width:30px;height:30px;font-size:15px}.lg{display:none}.sh{display:inline}#rtable .sum{display:none}#rtable .pt{width:36px;height:36px;box-shadow:none}#rtable .who{gap:6px}}
-@media(prefers-reduced-motion:no-preference){.bar .f,.hbar .f{transition:width .3s}}
+@media(max-width:600px){
+ table{font-size:13px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line2)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--faint);font-family:var(--fell)}.stack td:empty{display:none}
+ .etable thead{display:none}
+ .etable tr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:10px 0;border-bottom:1px solid var(--line2)}
+ .etable td{border:0;padding:2px 0}
+ .etable td:nth-child(1){grid-column:1/4;font-weight:700}.etable td:nth-child(2){grid-column:4/6;text-align:right;color:var(--muted)}
+ .etable td.num{text-align:center;font-size:14px;padding-top:6px}
+ .etable td.num::before{content:attr(data-l);display:block;font-family:var(--fell);font-size:12px;color:var(--faint);font-weight:400}
+ .etable td:last-child{grid-column:1/-1;color:var(--muted);padding-top:4px}.etable td:last-child:empty{display:none}
+ #rtable th,#rtable td{padding:6px 2px}#rtable td.r{width:auto}#rtable .rt{width:30px;height:30px;font-size:14px}
+ .lg{display:none}.sh{display:inline}#rtable .sum{display:none}#rtable .pt{width:36px;height:36px;box-shadow:0 0 0 2px #0c0b0a}#rtable .who{gap:8px}
+ nav a{font-size:15px;padding:8px 11px}.seg button{font-size:14px;padding:6px 10px}.seg .lbl{display:none}
+ .title .muted{display:none}
+ .pname{font-size:28px}
+}
+@media(prefers-reduced-motion:no-preference){.f{transition:width .35s ease}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l]),.etable td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header>
   <div class="wrap band" style="padding-block:0">
-    <div class="title"><h1>Estate field guide</h1><span class="muted small">Darkest Dungeon 1 party planner</span></div>
+    <div class="title"><h1>Estate field guide</h1><span class="muted">a party planner for Darkest Dungeon</span></div>
     <nav aria-label="Screens">
       <a href="#atlas" data-v="atlas">Atlas</a>
       <a href="#roster" data-v="roster">Hero ratings</a>
       <a href="#expedition-ruins" data-v="expedition">Expedition</a>
     </nav>
-    <div class="seg" role="group" aria-label="Difficulty">
+    <div class="seg" role="group" aria-label="Difficulty"><span class="lbl">Difficulty</span>
       <button id="lv-app" data-lv="app">Apprentice</button>
       <button id="lv-vet" data-lv="vet">Veteran</button>
       <button id="lv-champ" data-lv="champ">Champion</button>
@@ -162,16 +245,18 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
   <div class="band" style="padding-top:0"><div class="wrap">
     <div class="cols">
       <div class="panel"><h3>Bring these heroes</h3><div id="xheroes"></div></div>
-      <div class="panel"><h3>What will hurt you</h3><div id="xthreat"></div></div>
-      <div class="panel"><h3>Pack for the road</h3><div id="xbring"></div></div>
-      <div class="panel full"><h3>Enemies and their resistances</h3><div class="scroll"><table class="stack" id="xenemies"></table></div><p class="tag" id="xest"></p></div>
+      <div class="side">
+        <div class="panel"><h3>What will hurt you</h3><div id="xthreat"></div></div>
+        <div class="panel"><h3>Pack for the road</h3><div id="xbring"></div></div>
+      </div>
+      <div class="panel full"><h3>Enemies and their resistances</h3><div class="scroll"><table class="etable" id="xenemies"></table></div><p class="tag" id="xest"></p></div>
       <div class="panel full"><h3>Curio cheat sheet</h3><div class="scroll"><table class="stack" id="xcurios"></table></div></div>
     </div>
   </div></div>
 </section>
 </main>
 
-<footer class="band"><div class="wrap">Data: the community Darkest Dungeon Wiki (wiki.gg), CC BY-SA, compiled in the DarkestDungeon_1_FenixDataCrunch repository. Some Veteran/Champion resistances are estimated from the game's standard +20/+45 scaling. Hero portraits, provision icons and location art © Red Hook Studios, via the wiki, shown to identify heroes, items and places. Unofficial fan project, not affiliated with or endorsed by Red Hook Studios; Darkest Dungeon is their trademark.</div></footer>
+<footer class="band"><div class="orn"><i></i></div><div class="wrap">Data: the community Darkest Dungeon Wiki (wiki.gg), CC BY-SA, compiled in the DarkestDungeon_1_FenixDataCrunch repository. Some Veteran/Champion resistances are estimated from the game's standard +20/+45 scaling. Hero portraits, provision icons and location art © Red Hook Studios, via the wiki, shown to identify heroes, items and places. Unofficial fan project, not affiliated with or endorsed by Red Hook Studios; Darkest Dungeon is their trademark.</div></footer>
 
 <script>
 {
@@ -190,7 +275,7 @@ try { Object.assign(state, JSON.parse(localStorage.getItem("eg-state")||"{}")); 
 const save = () => { try { localStorage.setItem("eg-state", JSON.stringify({lv:state.lv,dlc:state.dlc})); } catch(e) {} };
 
 // colour for a resist value: low (good for you) -> green, ~70 -> ochre, >=140 -> red
-const resCol = v => v == null ? "#555" : v < 45 ? "#7fa868" : v < 90 ? "#b39a5e" : v < 140 ? "#b5562b" : "#c9412f";
+const resCol = v => v == null ? "#555" : v < 45 ? "#93b46c" : v < 90 ? "#c4a35c" : v < 140 ? "#c4612f" : "#d23f2a";
 
 /* ---------------- art ---------------- */
 const ICONS = new Set(["Antivenom","Bandage","Dog Treats","Holy Water","Medicinal Herbs","Shovel","Skeleton Key","The Blood","Torch","Laudanum","Food"]);
@@ -203,8 +288,8 @@ document.addEventListener("error", e => { if (e.target.tagName === "IMG") e.targ
 function verdict(m) {
   const t = ["stun","blight","bleed"].map(r => [r, m[r]]).filter(x => x[1] != null).sort((a,b) => a[1]-b[1]);
   const lo = t[0], hi = t[t.length-1];
-  let s = `<span class="y">Use ${lo[0]}</span>`;
-  if (hi[1] >= 90 || hi[1]-lo[1] >= 30) s += ` · <span class="n">avoid ${hi[0]}</span>`;
+  let s = `<span class="pill y">Use ${lo[0]}</span>`;
+  if (hi[1] >= 90 || hi[1]-lo[1] >= 30) s += `<span class="pill n">Avoid ${hi[0]}</span>`;
   return s;
 }
 function curioItems(d) {
@@ -214,11 +299,11 @@ function curioItems(d) {
 function drawCards() {
   document.getElementById("cards").innerHTML = D.dungeons.map(d => {
     const m = d.medians[state.lv];
-    const bars = RES.map(r => { const v = m[r]; return `<div class="bar"><span>${cap(r)}</span><span class="t"><span class="f" style="width:${Math.min(v??0,250)/2.5}%;background:${resCol(v)}"></span></span><b>${v ?? "–"}%</b></div>`; }).join("");
+    const bars = RES.map(r => { const v = m[r]; return `<div class="bar"><span>${cap(r)}</span><span class="t"><span class="f" style="width:${Math.min(v??0,250)/2.5}%;--c:${resCol(v)}"></span></span><b>${v ?? "–"}%</b></div>`; }).join("");
     return `<article class="card loc"><a class="plate" href="#expedition-${slug(d.name)}" style="--img:url('${placeImg(d.name)}')"><span class="pname">${esc(d.name)}</span><span class="lore">${LORE[d.name]}</span></a>
       <div class="body"><div class="verdict">${verdict(m)}</div><div class="bars">${bars}</div>
-      <div class="small muted">Its curios want</div>${curioItems(d.name)}</div></article>`;
-  }).join("") + `<article class="card"><h3>Anywhere</h3><p class="muted small">Shared curios can appear in any dungeon. Worth carrying:</p>${curioItems("Any")}<p class="muted small">Dashed line on each bar marks 100% resist: past it, statuses rarely land without trinkets.</p></article>`;
+      <div class="lab">Its curios want</div>${curioItems(d.name)}</div></article>`;
+  }).join("") + `<article class="card"><h3>Anywhere</h3><p class="muted small">Shared curios can appear in any dungeon. Worth carrying:</p>${curioItems("Any")}<p class="muted small">The brass notch on each bar marks 100% resist: past it, statuses rarely land without trinkets.</p></article>`;
 }
 
 /* ---------------- roster ---------------- */
@@ -237,7 +322,7 @@ function drawRoster() {
   if (state.sort) hs.sort((a,b) => b.rating[state.sort][state.lv].rating - a.rating[state.sort][state.lv].rating || a.name.localeCompare(b.name));
   const head = `<thead><tr><th>Hero</th>${DUNG.map(d => `<th><button data-sort="${esc(d)}" aria-pressed="${state.sort===d}" aria-label="Sort by ${esc(d)}"><span class="lg">${esc(SHORT[d]||d)}</span><span class="sh">${ABBR[d]}</span>${state.sort===d?" ▾":""}</button></th>`).join("")}</tr></thead>`;
   const body = hs.map(h => `<tr><td><div class="who">${portrait(h.name)}<div><span class="hero">${esc(h.name)}</span><br><span class="sum">${DUNG.map(d => h.rating[d][state.lv].rating).join(" / ")}</span>${h.dlc!=="Base game"?` <span class="tag">${esc(h.dlc)}</span>`:""}</div></div></td>${
-    DUNG.map(d => { const r = h.rating[d][state.lv]; return `<td class="r"><span class="rt r${r.rating}" title="${esc(h.name+" in "+d+": "+reasons(r).join("; "))}" tabindex="0">${r.rating}</span></td>`; }).join("")}</tr>`).join("");
+    DUNG.map(d => { const r = h.rating[d][state.lv]; return `<td class="r${state.sort===d?" on":""}"><span class="rt r${r.rating}" title="${esc(h.name+" in "+d+": "+reasons(r).join("; "))}" tabindex="0">${r.rating}</span></td>`; }).join("")}</tr>`).join("");
   document.getElementById("rtable").innerHTML = head + `<tbody>${body}</tbody>`;
   document.getElementById("rnote").textContent = `${LVN[state.lv]} ratings. Columns and the numbers under each name: ${DUNG.map(d => d+" ("+ABBR[d]+")").join(", ")}. A 1 isn't "useless": it means this dungeon works against the hero's kit compared with other dungeons and heroes.`;
 }
@@ -248,7 +333,7 @@ function drawExpedition() {
   document.getElementById("xtitle").textContent = `${dn} at ${LVN[lv]}`;
   document.getElementById("xlore").textContent = LORE[dn];
   document.getElementById("xvista").style.setProperty("--img", `url('${placeImg(dn)}')`);
-  document.getElementById("xpick").innerHTML = DUNG.map(n => `<button data-go="${esc(n)}" aria-pressed="${n===dn}">${esc(n)}</button>`).join("");
+  document.getElementById("xpick").innerHTML = DUNG.map(n => `<button data-go="${esc(n)}" aria-pressed="${n===dn}" style="--img:url('${placeImg(n)}')">${esc(n)}</button>`).join("");
   const m = d.medians[lv];
   const top = Object.entries(d.types).sort((a,b) => b[1]-a[1]).slice(0,2).map(([t,c]) => `${t} ${Math.round(100*c/d.pool)}%`).join(", ");
   document.getElementById("xkpi").innerHTML = ["stun","blight","bleed"].map(r => `<div class="kpi"><div class="big" style="color:${resCol(m[r])}">${m[r]}%</div><span>median ${r} resist</span></div>`).join("") + `<div class="kpi"><div class="big">${d.pool}</div><span>native enemy kinds · ${esc(top)}</span></div>`;
@@ -259,9 +344,9 @@ function drawExpedition() {
   // threats
   const th = Object.entries(d.threat).filter(([,v]) => v > 0).sort((a,b) => b[1]-a[1]);
   const bosses = d.enemies.filter(e => e.cat === "boss" && !e.cond && e.res[lv][0] != null && e.res[lv][0] < 200).slice(0,6);
-  document.getElementById("xthreat").innerHTML = `<p class="muted small">Share of native enemies that can inflict each</p>` +
+  document.getElementById("xthreat").innerHTML = `<div class="lab">Share of native enemies that inflict each</div>` +
     th.map(([k,v]) => `<div class="hbar"><span>${THREAT[k]}</span><span class="t"><span class="f" style="width:${v}%"></span></span><b>${v}%</b></div>`).join("") +
-    (bosses.length ? `<p class="muted small" style="margin-top:12px">Bosses (stun / blight / bleed resist)</p><div class="chips">${bosses.map(b => `<span class="chip">${esc(b.name)}: ${b.res[lv].slice(0,3).map(v => v ?? "–").join(" / ")}</span>`).join("")}</div>` : "");
+    (bosses.length ? `<div class="lab" style="margin-top:14px">Bosses · stun / blight / bleed resist</div><div class="chips">${bosses.map(b => `<span class="chip">${esc(b.name)}: ${b.res[lv].slice(0,3).map(v => v ?? "–").join(" / ")}</span>`).join("")}</div>` : "");
   // bring
   const cures = [];
   if (d.threat.blight >= 20) cures.push(`${icon("Antivenom")}<span><b>Antivenom</b>: ${d.threat.blight}% of enemies blight you</span>`);
@@ -272,12 +357,12 @@ function drawExpedition() {
   const items = {};
   for (const p of D.provisions.filter(p => (p.dungeon === dn || p.dungeon === "Any") && p.good > 0)) (items[p.item] ??= []).push(...p.where.split(", "));
   const il = Object.entries(items).sort((a,b) => b[1].length-a[1].length);
-  document.getElementById("xbring").innerHTML = (cures.length ? `<p class="muted small">Against the enemies</p><ul class="bring">${cures.map(c => `<li>${c}</li>`).join("")}</ul>` : "")
-    + `<p class="muted small" style="margin-top:12px">For the curios (this dungeon + shared ones)</p>` + (il.length ? `<ul class="bring">${il.map(([k,v]) => `<li>${icon(k)}<span><b>${esc(k)}</b> ×${v.length}: ${esc(v.join(", "))}</span></li>`).join("")}</ul>` : `<p>No curios here.</p>`);
+  document.getElementById("xbring").innerHTML = (cures.length ? `<div class="lab">Against the enemies</div><ul class="bring">${cures.map(c => `<li>${c}</li>`).join("")}</ul>` : "")
+    + `<div class="lab" style="margin-top:14px">For the curios here and shared ones</div>` + (il.length ? `<ul class="bring">${il.map(([k,v]) => `<li>${icon(k)}<span><b>${esc(k)}</b> ×${v.length}: ${esc(v.join(", "))}</span></li>`).join("")}</ul>` : `<p>No curios here.</p>`);
   // enemies table
   const es = d.enemies.filter(e => e.res[lv][0] != null).sort((a,b) => ({common:0,elite:1,boss:2}[a.cat]-{common:0,elite:1,boss:2}[b.cat]) || a.name.localeCompare(b.name));
-  const cell = v => v == null ? "<td></td>" : `<td class="num ${v<45?"lo":v>=100?"hi":""}">${v}</td>`;
-  document.getElementById("xenemies").innerHTML = `<thead><tr><th>Enemy</th><th>Type</th><th>Stun</th><th>Blight</th><th>Bleed</th><th>Debuff</th><th>Move</th><th>Inflicts</th></tr></thead><tbody>${
+  const cell = v => v == null ? `<td class="num muted">–</td>` : `<td class="num ${v<45?"lo":v>=100?"hi":""}">${v}</td>`;
+  document.getElementById("xenemies").innerHTML = `<thead><tr><th>Enemy</th><th>Type</th><th class="num">Stun</th><th class="num">Blight</th><th class="num">Bleed</th><th class="num">Debuff</th><th class="num">Move</th><th>Inflicts</th></tr></thead><tbody>${
     es.map(e => `<tr><td>${esc(e.name)}${e.cat!=="common"?` <span class="tag">${e.cat}</span>`:""}${e.est?" *":""}</td><td>${esc(e.types.join(" / "))}</td>${e.res[lv].map(cell).join("")}<td class="small">${esc(e.inflicts.map(t => THREAT[t]).join(", "))}</td></tr>`).join("")}</tbody>`;
   document.getElementById("xest").textContent = "* Veteran/Champion values estimated (+20/+45 over Apprentice). Elites only spawn at Veteran and Champion. Green under 45%, red at 100% and above.";
   // curios
