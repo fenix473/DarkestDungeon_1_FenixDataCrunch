@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estate field guide</title>
+<meta name="claude:search" content="A fan-made, game-styled field guide for Darkest Dungeon 1 party planning. An illustrated map of the Estate shows each dungeon's enemy resistances and which provisions its curios want; a roster rates every hero 1 to 5 for every dungeon; an expedition planner ranks heroes, lists threats and says what to bring for a chosen dungeon and difficulty. Torch-lit gothic styling with an inked map, stone panels, wax-seal ratings and resistance bars, like a game wiki cheat sheet or tier list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0909;--panel:#16120f;--line:#5a4b38;--ink:#e6dcc8;--muted:#a8997f;--accent:#b3261e;--good:#7fa868;--bad:#c9412f;--fell:"IM Fell English SC","IM Fell English",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:radial-gradient(ellipse 90% 60% at 50% -8%,#3b2413 0%,#1a110b 35%,transparent 70%),radial-gradient(ellipse at center,transparent 55%,#000 100%) fixed,var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--fell);font-weight:400;line-height:1.05;margin:0;letter-spacing:.01em;text-shadow:0 2px 0 #000}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:24px}
+p{margin:.3em 0}
+a{color:var(--ink)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+header{background:linear-gradient(#000,#0b0909);border-bottom:1px solid var(--line);box-shadow:0 1px 0 #000,0 6px 18px #000;padding-block:12px}
+@media(min-width:900px){header{position:sticky;top:0;z-index:5}}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+.title{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.title h1{font-size:clamp(30px,4vw,42px)}
+nav,.seg{display:flex;flex-wrap:wrap;gap:6px}
+nav a,.seg button,.pick button{font-family:var(--fell);font-size:17px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:2px;background:linear-gradient(#211a14,#120e0b);box-shadow:inset 0 0 0 2px #0b0909,inset 0 1px 0 3px #ffffff0a;text-decoration:none;display:inline-flex;align-items:center}
+nav a[aria-current=page],.seg button[aria-pressed=true],.pick button[aria-pressed=true]{background:linear-gradient(#6e1a12,#3e0c08);border-color:#c9412f;color:#f3e6cf;text-shadow:0 0 8px #ff6a3a66}
+
+section[hidden]{display:none}
+/* atlas */
+#map{width:100%;height:auto;display:block;border:1px solid var(--line);box-shadow:inset 0 0 0 3px #000,0 0 0 4px #0b0909,0 0 0 5px #3a3024,0 18px 40px #000;background:#0b0807}
+#map .art *{stroke:#070505;stroke-width:2.2;stroke-linejoin:round;paint-order:stroke}
+#map .node{cursor:pointer}
+#map .node:focus{outline:none}
+#map .node:focus-visible .ring,#map .node:hover .ring{stroke:var(--accent);stroke-width:4}
+.lead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:end;margin-bottom:16px}
+.lead p{max-width:62ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px;margin-top:22px}
+ .card{background:linear-gradient(#1c1612,#110d0b);border:1px solid var(--line);border-radius:2px;box-shadow:inset 0 0 0 3px #0b0909,inset 0 0 0 4px #2e261d,0 12px 28px #000c;position:relative;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.card h3 a{text-decoration:none}
+.verdict{font-weight:700}
+.verdict .y{color:var(--good)}.verdict .n{color:var(--bad)}
+.bars{display:grid;gap:5px}
+.bar{display:grid;grid-template-columns:4.2em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px}
+.bar .t{height:12px;background:#2e252f;border-radius:6px;position:relative;overflow:hidden}
+.bar .f{position:absolute;inset:0 auto 0 0;border-radius:6px}
+.bar .t::after{content:"";position:absolute;left:calc(100%*100/250);top:-2px;bottom:-2px;border-left:1px dashed #ffffff55}
+.bar b{text-align:right;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:14px;padding:3px 9px;border-radius:999px;background:#2e252f;border:1px solid var(--line);white-space:nowrap}
+.chip.y{border-color:#4fb38f88}.chip.n{border-color:#d2402f88}
+/* roster */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{font-size:14px;color:var(--muted)}
+th button{background:none;border:0;padding:6px 2px;font-weight:700;color:var(--ink);min-height:36px;text-align:left}
+#roster td.r{text-align:center;width:11%}
+.rt{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;font-family:var(--fell);font-size:20px;color:#f3e6cf;text-shadow:0 1px 1px #000;box-shadow:inset 0 -3px 4px #0008,inset 0 2px 3px #ffffff30,0 2px 3px #000}
+.r1{background:radial-gradient(circle at 35% 30%,#8a1d15,#4a0a07)}.r2{background:radial-gradient(circle at 35% 30%,#a9512b,#5c2412)}.r3{background:radial-gradient(circle at 35% 30%,#6a5e50,#33291f)}.r4{background:radial-gradient(circle at 35% 30%,#7e8f55,#3a4522)}.r5{background:radial-gradient(circle at 35% 30%,#d8c58e,#8a7340);color:#2a1c0c;text-shadow:none}
+.hero{font-weight:700}
+.sum{font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px}
+.toggle{display:flex;align-items:center;gap:8px;min-height:44px}
+.toggle input{width:20px;height:20px;accent-color:var(--accent)}
+/* expedition */
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:18px}
+.panel{background:linear-gradient(#1c1612,#110d0b);border:1px solid var(--line);border-radius:2px;box-shadow:inset 0 0 0 3px #0b0909,inset 0 0 0 4px #2e261d,0 12px 28px #000c;position:relative;padding:18px 20px}
+.card::before,.card::after,.panel::before,.panel::after{content:"";position:absolute;top:-5px;width:9px;height:9px;background:#8c7a5b;transform:rotate(45deg);box-shadow:0 0 0 2px #0b0909}
+.card::before,.panel::before{left:-5px}.card::after,.panel::after{right:-5px}
+.lore{font-family:"IM Fell English",Georgia,serif;font-style:italic;color:#c9b99a;font-size:17px}
+.panel h3{margin-bottom:10px}
+.rank{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.rank:last-child{border-bottom:0}
+.rank .chips{grid-column:2}
+.hbar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:15px;margin:4px 0}
+.hbar .t{height:12px;background:#2e252f;border-radius:6px;overflow:hidden}
+.hbar .f{display:block;height:100%;background:linear-gradient(90deg,#5c120c,#c9412f);border-radius:6px}
+.bring li{margin:6px 0}
+.bring{padding-left:1.1em;margin:0}
+.big{font-size:clamp(40px,6vw,64px);font-family:var(--fell);line-height:1;text-shadow:0 2px 0 #000}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:8px}
+.kpi span{display:block;color:var(--muted);font-size:14px}
+.full{grid-column:1/-1}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.lo{color:var(--good)}.hi{color:var(--bad)}
+th{font-family:var(--fell);font-weight:400;font-size:16px}
+.tag{font-size:13px;color:var(--muted)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+#status{padding:40px 0;color:var(--muted)}
+.sh{display:none}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}#roster th,#roster td{padding:6px 2px}#roster td.r{width:auto}#roster .rt{width:30px;height:30px;font-size:15px}.lg{display:none}.sh{display:inline}#roster .sum{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar .f,.hbar .f{transition:width .3s}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+  <div class="wrap band" style="padding-block:0">
+    <div class="title"><h1>Estate field guide</h1><span class="muted small">Darkest Dungeon 1 party planner</span></div>
+    <nav aria-label="Screens">
+      <a href="#atlas" data-v="atlas">Atlas</a>
+      <a href="#roster" data-v="roster">Hero ratings</a>
+      <a href="#expedition-ruins" data-v="expedition">Expedition</a>
+    </nav>
+    <div class="seg" role="group" aria-label="Difficulty">
+      <button id="lv-app" data-lv="app">Apprentice</button>
+      <button id="lv-vet" data-lv="vet">Veteran</button>
+      <button id="lv-champ" data-lv="champ">Champion</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap band" id="status">Loading the Estate's records…</div>
+
+<section id="v-atlas" class="band" hidden>
+  <div class="wrap">
+    <div class="lead">
+      <div><h2>Bleed dies in the Ruins, blight dies in the Weald and Warrens</h2>
+      <p class="muted">Each location's median enemy resistance at the chosen difficulty, for its own enemies (not the brigands and cultists that roam everywhere). Click a location to plan an expedition there.</p></div>
+    </div>
+    <svg id="map" viewBox="0 0 1000 440" role="img" aria-label="Map of the Estate with seven locations"></svg>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section id="v-roster" class="band" hidden>
+  <div class="wrap">
+    <div class="lead">
+      <div><h2>Who fits where</h2>
+      <p class="muted">Rating 1–5 per dungeon at the chosen difficulty. It rewards stuns and DoTs that land on that dungeon's enemies, damage bonuses against its enemy types, and resists against what it inflicts. Hover or tap a rating for the reasons. Click a column to sort.</p></div>
+      <label class="toggle"><input type="checkbox" id="hidedlc"> Hide DLC heroes</label>
+    </div>
+    <div class="scroll"><table id="roster"></table></div>
+    <p class="muted small" id="rnote"></p>
+  </div>
+</section>
+
+<section id="v-expedition" class="band" hidden>
+  <div class="wrap">
+    <h2 id="xtitle">Expedition</h2><p class="lore" id="xlore"></p>
+    <div class="pick" id="xpick" role="group" aria-label="Dungeon"></div>
+    <div class="kpis" id="xkpi"></div>
+    <div class="cols">
+      <div class="panel"><h3>Bring these heroes</h3><div id="xheroes"></div></div>
+      <div class="panel"><h3>What will hurt you</h3><div id="xthreat"></div></div>
+      <div class="panel"><h3>Pack for the road</h3><div id="xbring"></div></div>
+      <div class="panel full"><h3>Enemies and their resistances</h3><div class="scroll"><table class="stack" id="xenemies"></table></div><p class="tag" id="xest"></p></div>
+      <div class="panel full"><h3>Curio cheat sheet</h3><div class="scroll"><table class="stack" id="xcurios"></table></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band"><div class="wrap">Data: the community Darkest Dungeon Wiki (wiki.gg), CC BY-SA, compiled in the DarkestDungeon_1_FenixDataCrunch repository. Some Veteran/Champion resistances are estimated from the game's standard +20/+45 scaling. Unofficial fan project; Darkest Dungeon is a trademark of Red Hook Studios.</div></footer>
+
+<script>
+{
+const DUNG = ["Ruins","Weald","Warrens","Cove","Courtyard","Farmstead","Darkest Dungeon"];
+const SHORT = {"Darkest Dungeon":"Darkest"};
+const ABBR = {Ruins:"Ru",Weald:"We",Warrens:"Wa",Cove:"Co",Courtyard:"Ct",Farmstead:"Fa","Darkest Dungeon":"DD"};
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,"-");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const RES = ["stun","blight","bleed","debuff","move"];
+const LORE = {Ruins:"Old stones remember every prayer, and every scream.",Weald:"The trees grow thick here, and so does the rot.",Warrens:"Down in the filth, something still feasts.",Cove:"The tide gives back what it takes, changed.",Courtyard:"The revels never ended. Only the guests changed.",Farmstead:"Time is broken in these fields. Mind the light.","Darkest Dungeon":"At the bottom of everything, the heart still beats."};
+const LVN = {app:"Apprentice",vet:"Veteran",champ:"Champion"};
+const THREAT = {stun:"Stun",bleed:"Bleed",blight:"Blight",stress:"Stress",horror:"Horror",disease:"Disease",move:"Shuffle / knockback",mark:"Mark",debuff:"Debuffs",torch:"Torch drain",crimson_curse:"Crimson Curse",summon:"Summons"};
+const cap = s => s[0].toUpperCase()+s.slice(1);
+let D, state = {lv:"champ", dlc:false, sort:null, dungeon:"Ruins"};
+try { Object.assign(state, JSON.parse(localStorage.getItem("eg-state")||"{}")); } catch(e) {}
+const save = () => { try { localStorage.setItem("eg-state", JSON.stringify({lv:state.lv,dlc:state.dlc})); } catch(e) {} };
+
+// colour for a resist value: low (good for you) -> green, ~70 -> ochre, >=140 -> red
+const resCol = v => v == null ? "#555" : v < 45 ? "#7fa868" : v < 90 ? "#b39a5e" : v < 140 ? "#b5562b" : "#c9412f";
+
+/* ---------------- map ---------------- */
+const POS = {Ruins:[120,105],Weald:[360,105],Warrens:[600,105],Cove:[860,105],Courtyard:[240,290],Farmstead:[480,290],"Darkest Dungeon":[740,290]};
+const ART = {
+  Ruins: `<path d="M-48 30V-18q0-34 24-34t24 34V30h-14V-14q0-18-10-18t-10 18V30z" fill="#6d6470"/><path d="M8 30V-30q0-28 22-28t22 28V30H40V-26q0-14-10-14t-10 14V30z" fill="#575062"/><path d="M-48 30V-18q0-34 24-34v12q-10 0-10 26V30z" fill="#837a86"/><rect x="-60" y="30" width="122" height="8" rx="2" fill="#3c3442"/><path d="M52 -30l8 -6 2 10z" fill="#6d6470"/>`,
+  Weald: `<path d="M-40 32l22-74 22 74z" fill="#2f4a3a"/><path d="M-18 -42l22 74H-18z" fill="#3c5e48"/><path d="M6 32l24-90 24 90z" fill="#263d30"/><path d="M30 -58l24 90H30z" fill="#35553f"/><path d="M-62 32l16-46 16 46z" fill="#3c5e48"/><circle cx="-6" cy="22" r="7" fill="#b9b06a"/><circle cx="16" cy="25" r="5" fill="#a39a5a"/><rect x="-66" y="32" width="128" height="6" rx="2" fill="#1e2a22"/>`,
+  Warrens: `<ellipse cx="0" cy="30" rx="66" ry="10" fill="#3b2a26"/><path d="M-56 30q0-70 56-70t56 70z" fill="#5a3e33"/><path d="M-34 30q0-46 34-46t34 46z" fill="#120d0f"/><path d="M-56 30q0-70 56-70v12q-44 0-44 58z" fill="#6e4d3f"/><circle cx="-12" cy="8" r="3" fill="#d2402f"/><circle cx="10" cy="8" r="3" fill="#d2402f"/>`,
+  Cove: `<path d="M-70 30Q-60-40-10-50q20 30 10 80z" fill="#4b5a66"/><path d="M-10-50q20 30 10 80H-20q8-44-6-74z" fill="#3a4651"/><path d="M-80 30q20-14 40 0t40 0 40 0 40 0V40H-80z" fill="#2c6f7a"/><path d="M-80 20q20-14 40 0t40 0 40 0 40 0" fill="none" stroke="#7fc4c9" stroke-width="3"/><path d="M30-6l16-18 16 18-16 6z" fill="#e8e1d3" opacity=".8"/>`,
+  Courtyard: `<rect x="-58" y="-30" width="22" height="62" fill="#5d4650"/><rect x="36" y="-30" width="22" height="62" fill="#5d4650"/><path d="M-62-30h30l-15-20zM32-30h30l-15-20z" fill="#7a2f3a"/><path d="M-36 32V-6q36-30 72 0V32" fill="none" stroke="#8a7782" stroke-width="5"/><path d="M-30 32V-2q30-24 60 0V32" fill="#1a1016"/><circle cx="0" cy="-34" r="9" fill="#d2402f"/><path d="M-36 0h72M-36 14h72M-18-14V32M0-20V32M18-14V32" stroke="#8a7782" stroke-width="2"/>`,
+  Farmstead: `<path d="M-16 32l6-56h20l6 56z" fill="#6b5a4a"/><path d="M-16 32l6-56h8l-4 56z" fill="#806c58"/><g transform="translate(0,-26)"><path d="M0 0L-40-14-38-4zM0 0L14-40 4-40zM0 0L40 14 38 4zM0 0L-14 40-4 40z" fill="#c7bba7"/><circle r="5" fill="#3a2f2a"/></g><rect x="-70" y="32" width="140" height="6" rx="2" fill="#4a5d3a"/><path d="M30 32l10-18 10 18z" fill="#6fa6c0" opacity=".9"/>`,
+  "Darkest Dungeon": `<ellipse cx="0" cy="22" rx="70" ry="20" fill="#2a1a22"/><ellipse cx="0" cy="22" rx="46" ry="12" fill="#09060a"/><ellipse cx="0" cy="22" rx="24" ry="5" fill="#d2402f" opacity=".75"/><path d="M-60 22l-8-40 14 20 6-36 10 34 8-26 4 30z" fill="#3a2a32"/><path d="M60 22l8-40-14 20-6-36-10 34-8-26-4 30z" fill="#2f222a"/>`
+};
+function drawMap() {
+  const svg = document.getElementById("map");
+  const road = "M120 145 C 200 175, 280 120, 360 145 S 520 175, 600 145 S 780 120, 860 145 M240 330 C 320 360, 400 300, 480 330 S 660 360, 740 330 M360 145 C 330 230, 270 260, 240 330 M600 145 C 640 230, 700 270, 740 330";
+  let s = `<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1c14"/><stop offset="1" stop-color="#0a0706"/></linearGradient>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V7" stroke="#000" stroke-width="2" opacity=".45"/></pattern><radialGradient id="glow"><stop offset="0" stop-color="#ff9a4a" stop-opacity=".45"/><stop offset=".5" stop-color="#b3401a" stop-opacity=".15"/><stop offset="1" stop-color="#b3401a" stop-opacity="0"/></radialGradient><radialGradient id="moon"><stop offset="0" stop-color="#efe6d6"/><stop offset="1" stop-color="#efe6d6" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1000" height="440" fill="url(#sky)"/>
+  <circle cx="740" cy="36" r="50" fill="url(#moon)" opacity=".22"/><circle cx="740" cy="36" r="17" fill="#e9dfcd"/><circle cx="747" cy="32" r="15" fill="#241a2a" opacity=".35"/>
+  <path d="M0 250 Q120 200 240 235 T480 220 T720 240 T1000 215 V440 H0z" fill="#1c1510"/><path d="M0 250 Q120 200 240 235 T480 220 T720 240 T1000 215 V440 H0z" fill="url(#hatch)"/>
+  <path d="M0 320 Q160 280 320 315 T640 300 T1000 310 V440 H0z" fill="#140f0b"/><path d="M0 320 Q160 280 320 315 T640 300 T1000 310 V440 H0z" fill="url(#hatch)"/>
+  <path d="${road}" fill="none" stroke="#2c2117" stroke-width="16" stroke-linecap="round"/>
+  <path d="${road}" fill="none" stroke="#5a4a50" stroke-width="2" stroke-dasharray="6 10"/>`;
+  for (const d of D.dungeons) {
+    const [x,y] = POS[d.name], m = d.medians[state.lv];
+    const bars = ["stun","blight","bleed"].map((r,i) => {
+      const v = m[r] ?? 0, w = Math.min(v,250)/250*96;
+      return `<rect x="-48" y="${62+i*11}" width="96" height="7" rx="3.5" fill="#2e252f"/><rect x="-48" y="${62+i*11}" width="${w.toFixed(1)}" height="7" rx="3.5" fill="${resCol(v)}"/><text x="-54" y="${68+i*11}" text-anchor="end" font-size="12" fill="#b3a698">${r}</text>`;
+    }).join("");
+    s += `<g class="node" tabindex="0" role="link" aria-label="Plan ${esc(d.name)}" data-d="${esc(d.name)}" transform="translate(${x},${y})">
+      <circle cx="0" cy="0" r="95" fill="url(#glow)"/><ellipse class="ring" cx="0" cy="40" rx="78" ry="12" fill="#0a0706" stroke="#5a4b38" stroke-width="2"/><g class="art">${ART[d.name]}</g>
+      <text y="57" text-anchor="middle" font-family="IM Fell English SC, Georgia, serif" font-size="24" fill="#e6dcc8" stroke="#000" stroke-width="4" paint-order="stroke">${esc(d.name)}</text>${bars}</g>`;
+  }
+  svg.innerHTML = s;
+}
+
+/* ---------------- atlas cards ---------------- */
+function verdict(m) {
+  const t = ["stun","blight","bleed"].map(r => [r, m[r]]).filter(x => x[1] != null).sort((a,b) => a[1]-b[1]);
+  const lo = t[0], hi = t[t.length-1];
+  let s = `<span class="y">Use ${lo[0]}</span>`;
+  if (hi[1] >= 90 || hi[1]-lo[1] >= 30) s += ` · <span class="n">avoid ${hi[0]}</span>`;
+  return s;
+}
+function curioItems(d) {
+  const rows = D.provisions.filter(p => p.dungeon === d && p.good > 0);
+  return rows.map(p => `<span class="chip y">${esc(p.item)} ×${p.good}</span>`).join("") || `<span class="muted small">No curios of its own</span>`;
+}
+function drawCards() {
+  document.getElementById("cards").innerHTML = D.dungeons.map(d => {
+    const m = d.medians[state.lv];
+    const bars = RES.map(r => { const v = m[r]; return `<div class="bar"><span>${cap(r)}</span><span class="t"><span class="f" style="width:${Math.min(v??0,250)/2.5}%;background:${resCol(v)}"></span></span><b>${v ?? "–"}%</b></div>`; }).join("");
+    return `<article class="card"><h3><a href="#expedition-${slug(d.name)}">${esc(d.name)}</a></h3>
+      <p class="lore">${LORE[d.name]}</p><div class="verdict">${verdict(m)}</div><div class="bars">${bars}</div>
+      <div class="small muted">Its curios want</div><div class="chips">${curioItems(d.name)}</div></article>`;
+  }).join("") + `<article class="card"><h3>Anywhere</h3><p class="muted small">Shared curios can appear in any dungeon. Worth carrying:</p><div class="chips">${curioItems("Any")}</div><p class="muted small">Dashed line on each bar marks 100% resist: past it, statuses rarely land without trinkets.</p></article>`;
+}
+
+/* ---------------- roster ---------------- */
+function reasons(r) {
+  const out = [];
+  for (const w of r.why) {
+    if (w.k === "bonus") { if (w.v) out.push(`+dmg vs ${w.t}: ${w.v}% of foes`); }
+    else if (w.k === "burn") out.push(`Burn ignores resists`);
+    else out.push(`${cap(w.k)} lands ${w.v}%`);
+  }
+  out.push(`Covers its threats with ${r.def_res}% resist`);
+  return out;
+}
+function drawRoster() {
+  const hs = D.heroes.filter(h => !(state.dlc && h.dlc !== "Base game"));
+  if (state.sort) hs.sort((a,b) => b.rating[state.sort][state.lv].rating - a.rating[state.sort][state.lv].rating || a.name.localeCompare(b.name));
+  const head = `<thead><tr><th>Hero</th>${DUNG.map(d => `<th><button data-sort="${esc(d)}" aria-pressed="${state.sort===d}" aria-label="Sort by ${esc(d)}"><span class="lg">${esc(SHORT[d]||d)}</span><span class="sh">${ABBR[d]}</span>${state.sort===d?" ▾":""}</button></th>`).join("")}</tr></thead>`;
+  const body = hs.map(h => `<tr><td><span class="hero">${esc(h.name)}</span><br><span class="sum">${DUNG.map(d => h.rating[d][state.lv].rating).join(" / ")}</span>${h.dlc!=="Base game"?` <span class="tag">${esc(h.dlc)}</span>`:""}</td>${
+    DUNG.map(d => { const r = h.rating[d][state.lv]; return `<td class="r"><span class="rt r${r.rating}" title="${esc(h.name+" in "+d+": "+reasons(r).join("; "))}" tabindex="0">${r.rating}</span></td>`; }).join("")}</tr>`).join("");
+  document.getElementById("roster").innerHTML = head + `<tbody>${body}</tbody>`;
+  document.getElementById("rnote").textContent = `${LVN[state.lv]} ratings. Columns and the numbers under each name: ${DUNG.map(d => d+" ("+ABBR[d]+")").join(", ")}. A 1 isn't "useless": it means this dungeon works against the hero's kit compared with other dungeons and heroes.`;
+}
+
+/* ---------------- expedition ---------------- */
+function drawExpedition() {
+  const dn = state.dungeon, d = D.dungeons.find(x => x.name === dn), lv = state.lv;
+  document.getElementById("xtitle").textContent = `${dn} at ${LVN[lv]}`;
+  document.getElementById("xlore").textContent = LORE[dn];
+  document.getElementById("xpick").innerHTML = DUNG.map(n => `<button data-go="${esc(n)}" aria-pressed="${n===dn}">${esc(n)}</button>`).join("");
+  const m = d.medians[lv];
+  const top = Object.entries(d.types).sort((a,b) => b[1]-a[1]).slice(0,2).map(([t,c]) => `${t} ${Math.round(100*c/d.pool)}%`).join(", ");
+  document.getElementById("xkpi").innerHTML = ["stun","blight","bleed"].map(r => `<div class="kpi"><div class="big" style="color:${resCol(m[r])}">${m[r]}%</div><span>median ${r} resist</span></div>`).join("") + `<div class="kpi"><div class="big">${d.pool}</div><span>native enemy kinds · ${esc(top)}</span></div>`;
+  // heroes
+  const hs = D.heroes.filter(h => !(state.dlc && h.dlc !== "Base game")).map(h => [h, h.rating[dn][lv]]).sort((a,b) => b[1].rating-a[1].rating || (b[1].status+b[1].bonus+b[1].defence)-(a[1].status+a[1].bonus+a[1].defence));
+  document.getElementById("xheroes").innerHTML = hs.slice(0,10).map(([h,r]) => `<div class="rank"><span class="rt r${r.rating}">${r.rating}</span><span class="hero">${esc(h.name)}</span><div class="chips">${reasons(r).map(x => `<span class="chip ${/lands (\d+)/.test(x)&&+x.match(/lands (\d+)/)[1]<40?"n":"y"}">${esc(x)}</span>`).join("")}</div></div>`).join("")
+    + `<p class="muted small">Weakest fits here: ${hs.slice(-4).reverse().map(([h,r]) => esc(h.name)+" ("+r.rating+")").join(", ")}.</p>`;
+  // threats
+  const th = Object.entries(d.threat).filter(([,v]) => v > 0).sort((a,b) => b[1]-a[1]);
+  const bosses = d.enemies.filter(e => e.cat === "boss" && !e.cond && e.res[lv][0] != null && e.res[lv][0] < 200).slice(0,6);
+  document.getElementById("xthreat").innerHTML = `<p class="muted small">Share of native enemies that can inflict each</p>` +
+    th.map(([k,v]) => `<div class="hbar"><span>${THREAT[k]}</span><span class="t"><span class="f" style="width:${v}%"></span></span><b>${v}%</b></div>`).join("") +
+    (bosses.length ? `<p class="muted small" style="margin-top:12px">Bosses (stun / blight / bleed resist)</p><div class="chips">${bosses.map(b => `<span class="chip">${esc(b.name)}: ${b.res[lv].slice(0,3).map(v => v ?? "–").join(" / ")}</span>`).join("")}</div>` : "");
+  // bring
+  const cures = [];
+  if (d.threat.blight >= 20) cures.push(`<b>Antivenom</b>: ${d.threat.blight}% of enemies blight you`);
+  if (d.threat.bleed >= 20) cures.push(`<b>Bandages</b>: ${d.threat.bleed}% of enemies make you bleed`);
+  if (d.threat.horror >= 10) cures.push(`<b>Laudanum</b>: horror from ${d.threat.horror}% of enemies`);
+  if (d.threat.torch >= 15) cures.push(`<b>Extra torches</b>: ${d.threat.torch}% of enemies drain light`);
+  if (d.threat.stun >= 30) cures.push(`Stun-resist trinkets: ${d.threat.stun}% of enemies stun`);
+  const items = {};
+  for (const p of D.provisions.filter(p => (p.dungeon === dn || p.dungeon === "Any") && p.good > 0)) (items[p.item] ??= []).push(...p.where.split(", "));
+  const il = Object.entries(items).sort((a,b) => b[1].length-a[1].length);
+  document.getElementById("xbring").innerHTML = (cures.length ? `<p class="muted small">Against the enemies</p><ul class="bring">${cures.map(c => `<li>${c}</li>`).join("")}</ul>` : "")
+    + `<p class="muted small" style="margin-top:12px">For the curios (this dungeon + shared ones)</p>` + (il.length ? `<ul class="bring">${il.map(([k,v]) => `<li><b>${esc(k)}</b> ×${v.length}: ${esc(v.join(", "))}</li>`).join("")}</ul>` : `<p>No curios here.</p>`);
+  // enemies table
+  const es = d.enemies.filter(e => e.res[lv][0] != null).sort((a,b) => ({common:0,elite:1,boss:2}[a.cat]-{common:0,elite:1,boss:2}[b.cat]) || a.name.localeCompare(b.name));
+  const cell = v => v == null ? "<td></td>" : `<td class="num ${v<45?"lo":v>=100?"hi":""}">${v}</td>`;
+  document.getElementById("xenemies").innerHTML = `<thead><tr><th>Enemy</th><th>Type</th><th>Stun</th><th>Blight</th><th>Bleed</th><th>Debuff</th><th>Move</th><th>Inflicts</th></tr></thead><tbody>${
+    es.map(e => `<tr><td>${esc(e.name)}${e.cat!=="common"?` <span class="tag">${e.cat}</span>`:""}${e.est?" *":""}</td><td>${esc(e.types.join(" / "))}</td>${e.res[lv].map(cell).join("")}<td class="small">${esc(e.inflicts.map(t => THREAT[t]).join(", "))}</td></tr>`).join("")}</tbody>`;
+  document.getElementById("xest").textContent = "* Veteran/Champion values estimated (+20/+45 over Apprentice). Elites only spawn at Veteran and Champion. Green under 45%, red at 100% and above.";
+  // curios
+  const cs = D.curios.filter(c => c.dungeon === dn || c.dungeon === "Any").sort((a,b) => (a.dungeon==="Any")-(b.dungeon==="Any") || a.name.localeCompare(b.name));
+  document.getElementById("xcurios").innerHTML = cs.length ? `<thead><tr><th>Curio</th><th>Where</th><th>Do this</th><th>With the item</th><th>By hand</th></tr></thead><tbody>${
+    cs.map(c => { const it = c.best ? c.best.split(" or ").map(b => c.uses[b.toLowerCase().replace(/ /g,"_").replace("the_blood","the_blood")]).filter(Boolean)[0] || "" : "";
+      return `<tr><td>${esc(c.name)}${c.dungeon==="Any"?' <span class="tag">shared</span>':""}</td><td>${esc(c.loc)}</td><td><b class="${/^Skip/.test(c.advice)?"hi":/^Use/.test(c.advice)?"lo":""}">${esc(c.advice)}</b></td><td class="small">${esc(it)}</td><td class="small">${esc(c.hand)}</td></tr>`; }).join("")}</tbody>` : `<tbody><tr><td>No curios recorded for this location.</td></tr></tbody>`;
+}
+
+/* ---------------- routing / state ---------------- */
+function route() {
+  const h = location.hash.slice(1) || "atlas";
+  let v = h.startsWith("expedition") ? "expedition" : (h === "roster" ? "roster" : "atlas");
+  if (v === "expedition") { const want = h.slice("expedition-".length); const hit = DUNG.find(n => slug(n) === want); if (hit) state.dungeon = hit; }
+  for (const s of ["atlas","roster","expedition"]) document.getElementById("v-"+s).hidden = s !== v;
+  for (const a of document.querySelectorAll("nav a")) a.setAttribute("aria-current", a.dataset.v === v ? "page" : "false");
+  document.querySelector('nav a[data-v=expedition]').href = "#expedition-" + slug(state.dungeon);
+  render();
+}
+function render() {
+  for (const b of document.querySelectorAll("[data-lv]")) b.setAttribute("aria-pressed", b.dataset.lv === state.lv);
+  document.getElementById("hidedlc").checked = state.dlc;
+  drawMap(); drawCards(); drawRoster(); drawExpedition();
+}
+document.querySelector(".seg").addEventListener("click", e => { const b = e.target.closest("[data-lv]"); if (b) { state.lv = b.dataset.lv; save(); render(); } });
+document.getElementById("hidedlc").addEventListener("change", e => { state.dlc = e.target.checked; save(); render(); });
+document.getElementById("roster").addEventListener("click", e => { const b = e.target.closest("[data-sort]"); if (b) { state.sort = state.sort === b.dataset.sort ? null : b.dataset.sort; drawRoster(); } });
+document.getElementById("xpick").addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) location.hash = "expedition-" + slug(b.dataset.go); });
+const goNode = e => { const g = e.target.closest(".node"); if (g) location.hash = "expedition-" + slug(g.dataset.d); };
+document.getElementById("map").addEventListener("click", goNode);
+document.getElementById("map").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goNode(e); } });
+addEventListener("hashchange", () => { const keep = location.hash.startsWith("#expedition") && !document.getElementById("v-expedition").hidden; route(); if (!keep) scrollTo(0, 0); });
+
+(async () => {
+  const st = document.getElementById("status");
+  try {
+    const res = await fetch("data.json");
+    const rd = res.body.getReader(); let got = 0, parts = [];
+    for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); got += value.length; st.textContent = `Loading the Estate's records… ${Math.round(got/1024)} KB`; }
+    D = JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
+    st.remove();
+    route();
+  } catch (err) { st.textContent = "Couldn't load the data: " + err.message; }
+})();
+}
+</script>
+</body>
+</html>

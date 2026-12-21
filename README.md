@@ -20,7 +20,8 @@ Enemy and hero data for **Darkest Dungeon 1** (base game + The Crimson Court, Th
 | `data/dungeon_curio_provisions.csv` | Per dungeon and provision: how many curios it's **good** to use it on (and which), plus the curios where it does nothing useful or backfires. A shopping list for provisions. |
 | `data/DarkestDungeon1_data.xlsx` | All of the above in one workbook, with filters and colour scales (green = easy to land, red = resisted). |
 | `data/qa_discrepancies.txt` | The 33 values where the wiki contradicts itself (monster page vs. enemy list), so you know where to be sceptical. |
-| `scripts/` | `fetch_wiki.py` re-downloads the source pages; `build.py` rebuilds every CSV; `make_xlsx.py` rebuilds the workbook. |
+| `guide/` | **Visual field guide**: a single page (`index.html` + `data.json`) with three screens. The Atlas shows each dungeon's resistances and which provisions its curios want. Hero ratings gives every hero a 1–5 score per dungeon. Expedition picks a dungeon and shows the best heroes, its threats, bosses and a packing list. Open it with `cd guide && python3 -m http.server`, then visit http://localhost:8000. |
+| `scripts/` | `fetch_wiki.py` re-downloads the source pages; `build.py` rebuilds every CSV; `build_curios.py` rebuilds the curio CSVs; `make_xlsx.py` rebuilds the workbook; `build_guide.py` rebuilds `guide/data.json`. |
 | `raw_wikitext/` | The exact wiki source the tables were built from (snapshot, December 2026). |
 
 ### Monster columns worth knowing
@@ -114,6 +115,16 @@ For those, the Veteran and Champion values are **estimated** as Apprentice +20 a
 * The Runaway's Burn can't be resisted (per the wiki), so it isn't scored against resistances.
 * Where the wiki contradicts itself, monster-page values win; every conflict is listed in `data/qa_discrepancies.txt`.
 
+## How the hero ratings work
+
+Each rating is computed per dungeon and difficulty, against that dungeon's own regular enemies. It adds three parts:
+
+* **Status:** how far above 50% the hero's stun, blight and bleed skills land, weighted by how many such skills the hero has. Burn counts as a DoT that lands 75% of the time.
+* **Bonus:** the share of enemies the hero gets a damage bonus against.
+* **Defence:** how well the hero's own resistances, plus the usual Resolve, cover what the dungeon inflicts.
+
+Within each dungeon and difficulty the scores are cut into quintiles, so **5** means top fifth of the roster for that dungeon. It is a rating relative to the other heroes, not an absolute measure of power, and it ignores party synergy, trinkets and camping skills.
+
 ## Rebuild
 
 ```bash
@@ -121,6 +132,7 @@ python3 scripts/fetch_wiki.py raw_wikitext   # optional: refresh the wiki snapsh
 python3 scripts/build.py                      # -> monster / hero CSVs
 python3 scripts/build_curios.py               # -> curio CSVs
 python3 scripts/make_xlsx.py                  # -> data/DarkestDungeon1_data.xlsx (needs openpyxl)
+python3 scripts/build_guide.py                # -> guide/data.json
 ```
 
 ## License
