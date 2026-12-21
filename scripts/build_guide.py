@@ -8,8 +8,9 @@ the dungeon's native regular enemies (no bosses, no conditional spawns):
   defence = 0.5 * (hero resist vs what the dungeon inflicts, weighted by how many enemies inflict it, - 50) / 100
 Hero resists get the usual Resolve bonus for the difficulty: Apprentice +10, Veteran +30, Champion +50
 (stun, blight, bleed, move; disease doesn't scale).
+Dungeon resist spread = min, 25th percentile, 75th percentile, max and count of the same enemy pool as the medians.
 """
-import csv, json, os, re
+import csv, json, os, re, statistics
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -45,6 +46,17 @@ for d in DUNGEONS:
         if r["dungeon"] == d and r["enemy_pool"] == "native only":
             lv = {"Apprentice": "app", "Veteran": "vet", "Champion": "champ"}[r["level"]]
             med[lv][r["resist"]] = f(r["median"])
+    # spread of the same pool the medians use (regular natives; elites skipped at Apprentice): quartiles + min/max
+    spread = {lv: {} for lv, _, _ in LEVELS}
+    for lv, _, _ in LEVELS:
+        for rs in RES:
+            vals = sorted(f(m[f"{rs}_res_{lv}"]) for m in monsters
+                          if m["dungeon"] == d and m["native_to_dungeon"] == "yes" and m["category"] != "Boss / boss fight"
+                          and not m["conditional_spawn"] and m[f"{rs}_res_{lv}"] != ""
+                          and not (lv == "app" and m["category"].startswith("Elite")))
+            if vals:
+                q1, _, q3 = statistics.quantiles(vals, n=4, method="inclusive") if len(vals) > 1 else (vals[0],) * 3
+                spread[lv][rs] = [vals[0], round(q1, 1), round(q3, 1), vals[-1], len(vals)]
     threat = {t: round(100 * sum(m[f"inflicts_{t}"] == "yes" for m in pool) / len(pool)) for t in THREATS}
     types = defaultdict(int)
     for m in pool:
@@ -60,7 +72,7 @@ for d in DUNGEONS:
             hp={lv: f(m[f"hp_{lv}"]) for lv, _, _ in LEVELS},
             inflicts=[t for t in THREATS if m[f"inflicts_{t}"] == "yes"],
             est="estimated" in m["resist_values"]))
-    out_d.append(dict(name=d, medians=med, threat=threat, types=dict(types), pool=len(pool), enemies=enemies))
+    out_d.append(dict(name=d, medians=med, spread=spread, threat=threat, types=dict(types), pool=len(pool), enemies=enemies))
 
 # ---- curios (dungeon + Any)
 out_c = [dict(dungeon=c["dungeon"], name=c["curio"], loc=c["location"], advice=c["advice"], best=c["best_item"],

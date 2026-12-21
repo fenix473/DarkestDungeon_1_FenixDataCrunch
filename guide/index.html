@@ -291,7 +291,7 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
 .ruler .sc i{position:absolute;transform:translateX(-50%);font-style:normal;font-family:var(--num);font-size:10.5px}
 .ruler .sc i:first-child{transform:none}.ruler .sc i:last-child{transform:translateX(-100%)}
 .t{background:repeating-linear-gradient(90deg,#0000 0 calc(25% - 1px),#ffffff24 calc(25% - 1px) 25%),var(--noise),linear-gradient(#070605,#1b1714 70%,#24201c)}
-.t.bands i{position:absolute;top:3px;bottom:3px;background:linear-gradient(var(--c),color-mix(in srgb,var(--c) 55%,#000));opacity:.85;box-shadow:inset -1px 0 #000}
+.t.bands i.bd{position:absolute;top:3px;bottom:3px;background:linear-gradient(var(--c),color-mix(in srgb,var(--c) 55%,#000));opacity:.85;box-shadow:inset -1px 0 #000}
 .blab{margin-top:-4px}.blab .sc{position:relative;height:14px;margin-inline:5px}.blab .sc i{position:absolute;transform:translateX(-50%);font-style:normal;font-size:12px;white-space:nowrap;font-family:var(--fell)}
 .t.over .f::after{right:-6px;width:0;height:0;margin-top:-6px;border-radius:0;background:none;border-left:7px solid #ff8a6a;border-top:6px solid #0000;border-bottom:6px solid #0000;box-shadow:none;filter:drop-shadow(0 0 4px #ff5a3a)}
 .vkey{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:14px 28px;align-items:center;max-width:980px;margin-top:18px;padding:14px 18px;background:#000a;border:1px solid #ffffff14;box-shadow:inset 0 0 0 1px #000}
@@ -300,6 +300,28 @@ footer .orn i{width:8px;height:8px;transform:rotate(45deg);background:#7a746c}
 .vkey .ktext p{margin:0 0 6px;font-size:14.5px}
 .vkey .ktext p.muted{font-size:13.5px;margin:0}
 @media(max-width:700px){.vkey{grid-template-columns:minmax(0,1fr)}.blab .sc i{font-size:10px;letter-spacing:0}}
+
+/* range bars: dim band strip, whisker = min..max, lit box = 25th..75th percentile, brass pin = median */
+.bar.rb{grid-template-columns:4.4em minmax(0,1fr) 3.6em;align-items:center}
+.rb b{line-height:1.05}.rb b small{display:block;font-family:var(--num);font-weight:400;font-size:10.5px;color:var(--faint);letter-spacing:.02em}
+.rb .t.bands i.bd{opacity:.5}
+.t .wh{position:absolute;top:50%;height:2px;margin-top:-1px;z-index:2;background:#e9dcc0b0;box-shadow:0 0 0 1px #0008}
+.t .wh::before,.t .wh::after{content:"";position:absolute;top:-4px;height:10px;width:2px;background:#e9dcc0;box-shadow:0 0 0 1px #0009}
+.t .wh::before{left:-1px}.t .wh::after{right:-1px}
+.t .wh.over::after{right:-17px;top:-5px;width:0;height:0;background:none;box-shadow:none;border-left:7px solid #ff8a6a;border-top:6px solid #0000;border-bottom:6px solid #0000;filter:drop-shadow(0 0 3px #ff5a3a)}
+.t .iq{position:absolute;top:-3px;bottom:-3px;min-width:4px;margin-left:-2px;padding-right:4px;box-sizing:content-box;z-index:3;
+ background:linear-gradient(#fff3 0 1px,#f3e6c533 1px,#f3e6c51c);border:1px solid #f0dfb2d0;border-radius:2px;box-shadow:0 0 8px #f0dfb240,inset 0 0 6px #0006,0 0 0 1px #000a}
+.t .md{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;z-index:4;border:1px solid #000;border-radius:2px;
+ background:linear-gradient(90deg,#8a6a2c,#f4dc9a 45%,#a5803a);box-shadow:0 0 6px #f4d27a90}
+.t .md.over{box-shadow:0 0 8px #ff6a4a}
+.kg{display:inline-block;vertical-align:-2px;margin-right:4px;position:relative}
+.kg.md{width:4px;height:14px;border:1px solid #000;border-radius:2px;background:linear-gradient(90deg,#8a6a2c,#f4dc9a 45%,#a5803a)}
+.kg.iq{width:18px;height:12px;border:1px solid #f0dfb2d0;border-radius:2px;background:#f3e6c52a}
+.kg.wh{width:18px;height:2px;vertical-align:3px;background:#e9dcc0;box-shadow:-1px 0 0 0 #e9dcc0}
+.vkey .kbar .rb{margin-top:10px}
+/* threat bars: same flat strip as the bands, red pigment */
+.hbar .f{top:3px;bottom:3px;box-shadow:inset -1px 0 #000;background:linear-gradient(#ffffff22 0 1px,#0000 1px),linear-gradient(#c2402a,#6e150c)}
+.hbar .f::after{display:none}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l]),.etable td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 
@@ -407,17 +429,23 @@ function curioItems(d) {
 }
 const RULER = `<div class="bar ruler" aria-hidden="true"><span></span><span class="sc"><i style="left:0">0</i><i style="left:25%">50</i><i style="left:50%">100</i><i style="left:75%">150</i><i style="left:100%">200</i></span><b>resist</b></div>`;
 const BANDS = [[0,45,"low","#93b46c"],[45,90,"moderate","#c4a35c"],[90,140,"high","#c4612f"],[140,200,"very high","#d23f2a"]];
+const X = v => Math.min(v, 200) / 2, fmtN = v => +(+v).toFixed(1);
+const segs = cls => BANDS.map(([a,b,,c]) => `<i class="${cls}" style="left:${a/2}%;width:${(b-a)/2}%;--c:${c}"></i>`).join("");
+function rbar(label, v, [lo, q1, q3, hi, n] = [v, v, v, v, 1]) {
+  const tip = `${label}: median ${v}%, middle half ${fmtN(q1)}–${fmtN(q3)}%, range ${lo}–${hi}% (${n} enemy kinds)`;
+  return `<div class="bar rb" title="${tip}"><span>${label}</span><span class="t bands">${segs("bd")}<i class="wh${hi>200?" over":""}" style="left:${X(lo)}%;width:${X(hi)-X(lo)}%"></i><i class="iq" style="left:${X(q1)}%;width:${X(q3)-X(q1)}%"></i><i class="md${v>200?" over":""}" style="left:${X(v)}%"></i></span><b>${v}%<small>${Math.round(q1)}–${Math.round(q3)}</small></b></div>`;
+}
 function drawKey() {
-  document.getElementById("vkey").innerHTML = `<div class="kbar">${RULER}<div class="bar"><span>Bands</span><span class="t bands">${BANDS.map(([a,b,,c])=>`<i style="left:${a/2}%;width:${(b-a)/2}%;--c:${c}"></i>`).join("")}</span><b></b></div><div class="bar blab"><span></span><span class="sc">${BANDS.map(([a,b,n,c])=>`<i style="left:${(a+b)/4}%;color:${c}">${n}</i>`).join("")}</span><b></b></div></div>
-  <div class="ktext"><p><b>How to read a bar.</b> Every bar is drawn to the same scale, 0 to 200% resist, with a notch every 50%. A 100% bar is twice as long as a 50% one, so you can compare lengths directly across dungeons.</p>
-  <p class="muted">Reference points: under 45% is low, 45–89% moderate, 90–139% high, 140% and up very high. The colour of each bar follows these bands. The odd resist above 200% ends in an arrow.</p></div>`;
+  document.getElementById("vkey").innerHTML = `<div class="kbar">${RULER}<div class="bar"><span>Bands</span><span class="t bands">${segs("bd")}</span><b></b></div><div class="bar blab"><span></span><span class="sc">${BANDS.map(([a,b,n,c])=>`<i style="left:${(a+b)/4}%;color:${c}">${n}</i>`).join("")}</span><b></b></div>${rbar("Example", 90, [55, 70, 120, 160, 9])}</div>
+  <div class="ktext"><p><b>How to read a bar.</b> Every bar uses the same scale, 0 to 200% resist, with a notch every 50%, so lengths compare directly across dungeons. Each bar covers that location's own regular enemies at the chosen difficulty.</p>
+  <p class="muted"><span class="kg md"></span> the brass pin is the median enemy. <span class="kg iq"></span> the lit box holds the middle half of enemies (25th to 75th percentile), the small numbers under the median. <span class="kg wh"></span> the thin line runs from the lowest resist to the highest, ending in an arrow past 200%. A tight box means you can count on the median; a long line means an outlier waits. Bands: under 45% low, 45–89% moderate, 90–139% high, 140%+ very high.</p></div>`;
 }
 function drawCards() {
   drawKey();
   document.getElementById("cards").innerHTML = D.dungeons.map(d => {
     const m = d.medians[state.lv];
-    const bars = RULER + RES.map(r => { const v = m[r]; if (v == null) return "";
-      return `<div class="bar"><span>${cap(r)}</span><span class="t${v>200?" over":""}"><span class="f" style="width:${Math.min(v,200)/2}%;--c:${resCol(v)}"></span></span><b>${v}%</b></div>`; }).join("");
+    const sp = d.spread[state.lv];
+    const bars = RULER + RES.map(r => { const v = m[r]; if (v == null) return ""; return rbar(cap(r), v, sp[r]); }).join("");
     const types = Object.entries(d.types).sort((a,b) => b[1]-a[1]).slice(0,2).map(([t]) => t).join(" · ");
     return `<article class="card loc${d.name==="Darkest Dungeon"?" wide":""}"><a class="plate" href="#expedition-${slug(d.name)}" style="--img:url('${placeImg(d.name)}')"><span class="ptypes">${esc(types)}</span><span class="pname">${esc(d.name)}</span><span class="lore">${LORE[d.name]}</span></a>
       <div class="body"><div class="verdict">${verdict(m)}</div><div class="bars">${bars}</div>
